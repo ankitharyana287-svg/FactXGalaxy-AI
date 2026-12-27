@@ -1,150 +1,140 @@
 #!/usr/bin/env python3
-"""Render a simple vertical 9:16 MP4 from a Fact.xGalaxy JSON brief.
-
-Requires: Python 3.10+, Pillow, and FFmpeg available on PATH.
-Optional: provide a recorded/generated voiceover audio file.
-No API keys or network access are used.
-"""
-import argparse
-import json
-import shutil
-import subprocess
-import tempfile
-import textwrap
+"""Render an animated vertical science short with Devanagari text and captions."""
+import argparse, json, math, shutil, subprocess, tempfile
 from pathlib import Path
-
 from PIL import Image, ImageDraw, ImageFont
 
-W, H = 1080, 1920
-BG = (14, 19, 38)
-WHITE = (247, 248, 255)
-ACCENT = (116, 205, 255)
-MUTED = (183, 197, 220)
+W, H, FPS = 540, 960, 12
+BG=(8,13,29); WHITE=(247,249,255); CYAN=(80,220,255); PURPLE=(174,132,255); MUTED=(190,204,226)
 
 def load_font(size, bold=False):
-    candidates = [
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-        "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+    names = [
+      "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf",
+      "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Regular.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     ]
-    for path in candidates:
-        if Path(path).exists():
-            return ImageFont.truetype(path, size)
-    return ImageFont.load_default()
+    for p in names:
+      if Path(p).exists():
+        try: return ImageFont.truetype(p, size, layout_engine=ImageFont.Layout.RAQM)
+        except Exception: return ImageFont.truetype(p, size)
+    raise RuntimeError("Hindi font not found. Install fonts-noto-core.")
 
-def wrap_by_width(draw, text, font, max_width):
-    words = str(text).split()
-    lines, line = [], ""
+def wrap(draw, text, font, width):
+    words=str(text).split(); lines=[]; line=""
     for word in words:
-        candidate = (line + " " + word).strip()
-        if line and draw.textbbox((0, 0), candidate, font=font)[2] > max_width:
-            lines.append(line)
-            line = word
-        else:
-            line = candidate
-    if line:
-        lines.append(line)
+      test=(line+" "+word).strip()
+      if line and draw.textbbox((0,0),test,font=font)[2] > width:
+        lines.append(line); line=word
+      else: line=test
+    if line: lines.append(line)
     return lines
 
-def draw_scene(scene, index, total, brand, out_path):
-    image = Image.new("RGB", (W, H), BG)
-    draw = ImageDraw.Draw(image)
-    # Subtle abstract background accents; all visuals are generated locally.
-    draw.ellipse((690, -220, 1320, 410), fill=(24, 45, 78))
-    draw.ellipse((-300, 1320, 360, 1980), fill=(25, 38, 69))
-    draw.rounded_rectangle((64, 78, W-64, H-78), radius=54, outline=(53, 77, 111), width=4)
+def centered(draw, text, y, font, fill, width=W):
+    box=draw.textbbox((0,0),text,font=font)
+    draw.text(((width-(box[2]-box[0]))/2,y),text,font=font,fill=fill)
 
-    brand_font = load_font(42, True)
-    small_font = load_font(32)
-    title_font = load_font(76, True)
-    text = scene.get("text") or scene.get("visual") or "Fact.xGalaxy"
-    visual = scene.get("visual", "")
-    draw.text((105, 125), brand, font=brand_font, fill=ACCENT)
-    draw.text((105, 205), f"{index:02d} / {total:02d}", font=small_font, fill=MUTED)
+def dna(draw, cx, cy, scale, phase):
+    for j in range(34):
+      t=j/33
+      y=cy+(t-.5)*scale*2.2
+      x1=cx+math.sin(t*math.pi*5+phase)*scale*.55
+      x2=cx-math.sin(t*math.pi*5+phase)*scale*.55
+      col=CYAN if j%2==0 else PURPLE
+      draw.line((x1,y,x2,y),fill=(90,130,190),width=2)
+      draw.ellipse((x1-5,y-5,x1+5,y+5),fill=col)
+      draw.ellipse((x2-5,y-5,x2+5,y+5),fill=(210,170,255))
+    for side,col in [(1,CYAN),(-1,PURPLE)]:
+      pts=[]
+      for k in range(100):
+        t=k/99; pts.append((cx+side*math.sin(t*math.pi*5+phase)*scale*.55,cy+(t-.5)*scale*2.2))
+      draw.line(pts,fill=col,width=5)
 
-    # Scene copy is the main readable visual. Keep a concise on-screen line.
-    lines = wrap_by_width(draw, text, title_font, W-220)
-    line_height = 104
-    y = (H - len(lines)*line_height)//2 - 50
+def draw_visual(draw, kind, phase):
+    pulse=1+0.045*math.sin(phase*2)
+    if kind in ("cell","packing"):
+      r=int(165*pulse)
+      draw.ellipse((W//2-r,245-r,W//2+r,245+r),outline=(70,180,220),width=7)
+      draw.ellipse((W//2-r+16,245-r+16,W//2+r-16,245+r-16),outline=(35,90,130),width=3)
+      nr=int(67*pulse)
+      draw.ellipse((W//2-nr,245-nr,W//2+nr,245+nr),fill=(71,46,126),outline=PURPLE,width=6)
+      if kind=="packing":
+        dna(draw,W//2,245,27,phase*1.4)
+      else:
+        for i in range(8):
+          a=phase+i*math.pi/4
+          x=W//2+int(math.cos(a)*115); y=245+int(math.sin(a)*115)
+          draw.ellipse((x-7,y-7,x+7,y+7),fill=CYAN)
+    elif kind=="dna":
+      dna(draw,W//2,280,85,phase*1.4)
+    elif kind=="factcheck":
+      # Animated verification ring and source cards
+      r=int(115+8*math.sin(phase*2))
+      draw.ellipse((W//2-r,115,W//2+r,115+2*r),outline=CYAN,width=8)
+      draw.line((W//2-48,220,W//2-8,260,W//2+65,165),fill=(120,245,180),width=13)
+      for i in range(3):
+        y=430+i*62
+        draw.rounded_rectangle((95,y,445,y+42),radius=12,fill=(25,42,70),outline=(65,100,145),width=2)
+        draw.ellipse((115,y+13,131,y+29),fill=CYAN if i==0 else PURPLE)
+        draw.rounded_rectangle((150,y+15,395,y+25),radius=5,fill=(90,120,160))
+    else:
+      dna(draw,W//2,250,52,phase)
+
+def make_frame(scene, brand, phase, out):
+    im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
+    # soft orbital backdrop
+    d.ellipse((350+int(12*math.sin(phase)), -160, 680, 170),fill=(17,34,66))
+    d.ellipse((-180,690,170,1040),fill=(25,22,65))
+    d.text((42,38),brand,font=load_font(24,True),fill=CYAN)
+    kind=scene.get("visual_type","dna")
+    draw_visual(d,kind,phase)
+    title=scene.get("text","")
+    title_font=load_font(35,True)
+    lines=wrap(d,title,title_font,450)[:3]
+    yy=520-(len(lines)*48)//2
     for line in lines:
-        box = draw.textbbox((0, 0), line, font=title_font)
-        x = (W - (box[2]-box[0]))//2
-        draw.text((x+3, y+5), line, font=title_font, fill=(5, 9, 20))
-        draw.text((x, y), line, font=title_font, fill=WHITE)
-        y += line_height
-
-    if visual:
-        caption_font = load_font(34)
-        caption_lines = wrap_by_width(draw, visual, caption_font, W-240)[:3]
-        cy = H-440
-        for line in caption_lines:
-            box = draw.textbbox((0, 0), line, font=caption_font)
-            x = (W-(box[2]-box[0]))//2
-            draw.text((x, cy), line, font=caption_font, fill=MUTED)
-            cy += 48
-
-    draw.rounded_rectangle((105, H-210, W-105, H-194), radius=8, fill=(53, 77, 111))
-    draw.rounded_rectangle((105, H-210, 105 + int((W-210)*index/total), H-194), radius=8, fill=ACCENT)
-    image.save(out_path, quality=95)
+      centered(d,line,yy,title_font,WHITE); yy+=48
+    # Captions: concise scene caption stays in sync with the scene's narration section.
+    d.rounded_rectangle((26,790,514,912),radius=24,fill=(18,28,49),outline=(64,94,135),width=2)
+    cap_font=load_font(27,True)
+    caps=wrap(d,scene.get("caption",title),cap_font,430)[:2]
+    cy=815 if len(caps)==1 else 800
+    for line in caps:
+      centered(d,line,cy,cap_font,WHITE); cy+=39
+    im.save(out)
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("brief", help="Path to the JSON brief")
-    parser.add_argument("--audio", help="Optional voiceover audio file (wav/mp3/m4a)")
-    parser.add_argument("--output", help="Output MP4 path; defaults to output/<slug>/final-video.mp4")
-    args = parser.parse_args()
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("brief"); ap.add_argument("--audio"); ap.add_argument("--output")
+    args=ap.parse_args()
+    ffmpeg=shutil.which("ffmpeg")
+    if not ffmpeg: raise SystemExit("FFmpeg not found.")
+    brief=json.loads(Path(args.brief).read_text(encoding="utf-8"))
+    scenes=brief.get("scenes") or []
+    if not scenes: raise SystemExit("Brief needs a non-empty scenes list.")
+    durations=[max(3,int(s.get("duration_seconds",5))) for s in scenes]
+    total=sum(durations)
+    safe="".join(c.lower() if c.isalnum() else "-" for c in brief.get("title","short")).strip("-")
+    out=Path(args.output or f"output/{safe}/final-video.mp4"); out.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="fxg-") as td:
+      td=Path(td); n=0
+      for scene,duration in zip(scenes,durations):
+        for frame in range(duration*FPS):
+          make_frame(scene,brief.get("brand","Fact.xGalaxy"),frame/FPS,td/f"frame_{n:05d}.png"); n+=1
+      silent=td/"silent.mp4"
+      subprocess.run([ffmpeg,"-y","-framerate",str(FPS),"-i",str(td/"frame_%05d.png"),
+        "-vf","scale=1080:1920:flags=lanczos,format=yuv420p","-r","30","-c:v","libx264",
+        "-preset","medium","-crf","21","-an",str(silent)],check=True)
+      if args.audio:
+        audio=Path(args.audio)
+        if not audio.is_file(): raise SystemExit(f"Audio file not found: {audio}")
+        # Trim long dead air, add a very quiet generated ambient bed, and normalize for Shorts.
+        filt="[1:a]silenceremove=start_periods=1:start_duration=0.15:start_threshold=-48dB:stop_periods=-1:stop_duration=0.45:stop_threshold=-48dB,asetpts=PTS-STARTPTS,volume=1.0[voice];sine=frequency=92:sample_rate=44100,volume=0.018,lowpass=f=180[bed];[voice][bed]amix=inputs=2:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11,apad[a]"
+        subprocess.run([ffmpeg,"-y","-i",str(silent),"-i",str(audio),"-filter_complex",filt,
+          "-map","0:v:0","-map","[a]","-c:v","copy","-c:a","aac","-b:a","160k",
+          "-t",str(total),"-movflags","+faststart",str(out)],check=True)
+      else:
+        shutil.copy2(silent,out)
+        print("WARNING: no narration audio supplied.")
+    print(f"Created: {out} ({W*2}x{H*2}, 30 fps, {total}s)")
 
-    ffmpeg = shutil.which("ffmpeg")
-    if not ffmpeg:
-        raise SystemExit("FFmpeg not found. Install FFmpeg and make sure 'ffmpeg' is on PATH.")
-    brief_path = Path(args.brief)
-    brief = json.loads(brief_path.read_text(encoding="utf-8"))
-    scenes = brief.get("scenes") or []
-    if not scenes:
-        raise SystemExit("The brief must contain a non-empty 'scenes' list.")
-
-    safe_name = "".join(c.lower() if c.isalnum() else "-" for c in brief.get("title", "factxgalaxy-short")).strip("-")
-    out_path = Path(args.output) if args.output else Path("output") / safe_name / "final-video.mp4"
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-
-    durations = [max(2, int(s.get("duration_seconds", 5))) for s in scenes]
-    total_duration = sum(durations)
-    with tempfile.TemporaryDirectory(prefix="factxgalaxy-") as tmp:
-        tmpdir = Path(tmp)
-        concat_file = tmpdir / "concat.txt"
-        with concat_file.open("w", encoding="utf-8") as listing:
-            for i, scene in enumerate(scenes, 1):
-                frame = tmpdir / f"scene-{i:03d}.png"
-                draw_scene(scene, i, len(scenes), brief.get("brand", "Fact.xGalaxy"), frame)
-                listing.write(f"file '{frame.as_posix()}'\n")
-                listing.write(f"duration {durations[i-1]}\n")
-            # concat demuxer needs the last frame repeated.
-            listing.write(f"file '{(tmpdir / f'scene-{len(scenes):03d}.png').as_posix()}'\n")
-
-        silent = tmpdir / "silent.mp4"
-        subprocess.run([
-            ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat_file),
-            "-vf", f"scale={W}:{H},format=yuv420p", "-r", "30",
-            "-c:v", "libx264", "-preset", "medium", "-crf", "22",
-            "-t", str(total_duration), str(silent)
-        ], check=True)
-
-        if args.audio:
-            audio = Path(args.audio)
-            if not audio.is_file():
-                raise SystemExit(f"Audio file not found: {audio}")
-            subprocess.run([
-                ffmpeg, "-y", "-i", str(silent), "-i", str(audio),
-                "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
-                "-af", "apad", "-c:a", "aac", "-b:a", "160k", "-t", str(total_duration),
-                "-movflags", "+faststart", str(out_path)
-            ], check=True)
-            print("Voiceover audio added.")
-        else:
-            shutil.copy2(silent, out_path)
-            print("WARNING: No audio supplied; this MP4 is silent. Add a voiceover with --audio.")
-
-    print(f"Created: {out_path.resolve()}")
-    print(f"Duration target: {total_duration}s | Format: 1080x1920 vertical MP4")
-
-if __name__ == "__main__":
-    main()
+if __name__=="__main__": main()
