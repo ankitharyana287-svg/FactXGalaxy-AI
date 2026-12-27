@@ -40,7 +40,7 @@ def call_claude(prompt):
     return "\n".join(x.get("text","") for x in result.get("content",[]) if x.get("type")=="text")
 
 def call_gemini(prompt):
-    key=os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    key=os.getenv("FACTXGALAXY_GEMINI_KEY") or os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
     if not key: return None
     model=os.getenv("GEMINI_MODEL","gemini-2.0-flash")
     result=post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
