@@ -4,6 +4,7 @@
 Configure API keys as environment variables / GitHub Actions secrets.
 No key is required for the existing offline renderer.
 Meta Llama is accessed through an OpenAI-compatible hosted endpoint.
+Gemini credentials are checked using the FACTXGALAXY_GEMINI_KEY secret first.
 """
 import argparse
 import json
