@@ -17,6 +17,7 @@ on:
       - "tools/daily_factory.py"
       - "tools/quality_check.py"
       - "tools/render_short.py"
+      - "tools/research_scout.py"
       - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
 
@@ -48,6 +49,9 @@ jobs:
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
 
+      - name: Discover source-linked research leads
+        run: python tools/research_scout.py
+
       - name: Build next queued short
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -67,13 +71,13 @@ jobs:
             python tools/daily_factory.py
           fi
 
-      - name: Save generated queue status
+      - name: Save generated queue status and research leads
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content-queue/
+          git add content-queue/ research-inbox/
           if ! git diff --cached --quiet; then
-            git commit -m "Mark daily content item as generated"
+            git commit -m "Save research leads and daily content status"
             git fetch origin "$GITHUB_REF_NAME"
             git rebase "origin/$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
