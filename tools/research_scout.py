@@ -7,7 +7,6 @@ researcher and are never promoted directly into the video production queue.
 import hashlib
 import json
 import re
-import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -102,7 +101,7 @@ def main():
             for lead in leads:
                 path = OUT / f"{lead['id']}.json"
                 if not path.exists():
-                    path.write_text(json.dumps(lead, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+                    path.write_text(json.dumps(lead, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                     total += 1
             print(f"{source}: discovered {len(leads)} entries")
         except Exception as exc:
