@@ -2,7 +2,7 @@
 """Render an animated vertical science short with Devanagari text and captions."""
 import argparse, json, math, shutil, subprocess, tempfile
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, features
 
 W, H, FPS = 540, 960, 12
 BG=(8,13,29); WHITE=(247,249,255); CYAN=(80,220,255); PURPLE=(174,132,255); MUTED=(190,204,226)
@@ -23,8 +23,7 @@ def load_font(size, bold=False, text=""):
       ]
     for p in names:
       if Path(p).exists():
-        try: return ImageFont.truetype(p, size, layout_engine=ImageFont.Layout.RAQM)
-        except Exception: return ImageFont.truetype(p, size)
+        return ImageFont.truetype(p, size, layout_engine=ImageFont.Layout.RAQM)
     raise RuntimeError("Required Hindi/Latin font not found. Install fonts-noto-core and fonts-dejavu-core.")
 
 def font_for_run(run, size, bold=False):
@@ -41,8 +40,7 @@ def font_for_run(run, size, bold=False):
       ]
     for path in paths:
       if Path(path).exists():
-        try: return ImageFont.truetype(path, size, layout_engine=ImageFont.Layout.RAQM)
-        except Exception: return ImageFont.truetype(path, size)
+        return ImageFont.truetype(path, size, layout_engine=ImageFont.Layout.RAQM)
     raise RuntimeError("Required Hindi/Latin font not found.")
 
 def text_runs(text):
