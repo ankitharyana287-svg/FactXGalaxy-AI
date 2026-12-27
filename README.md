@@ -2,25 +2,27 @@
 
 A free-first Hindi/Hinglish short-video production pipeline for **YouTube Shorts + Instagram Reels**.
 
-## What is implemented
+## Implemented
 
-- Daily content queue: one pending JSON brief is selected per scheduled run.
-- Optional multi-model editorial review: ChatGPT/OpenAI, Gemini, Claude and hosted Meta Llama. Each provider is skipped unless its credentials are configured.
+- Daily source scout reads public RSS feeds from NASA, NOAA and ESA and saves new source-linked leads to `research-inbox/`.
+- The scout records the source title, feed summary, URL and publication date; it does not claim that the source has been fully read or that a fact has been verified.
+- A separate human-reviewed `content-queue/` brief is still required before a research lead becomes a video.
+- Daily queue: one pending JSON brief is selected per scheduled run.
+- Optional multi-model editorial review: ChatGPT/OpenAI, Gemini, Claude and hosted Meta Llama. Providers are skipped unless credentials are configured; API use may be paid or rate-limited.
 - Hindi voiceover generation through the Edge TTS endpoint (availability and limits can change).
 - Vertical MP4 rendering at 1080×1920 with captions.
-- Automated structural/media checks: brief fields, scene timing, source URL format, MP4 dimensions and audio-track presence.
-- Review package artifacts: MP4, narration, AI review and quality report.
-- Human approval checkpoint before any public publishing.
+- Structural/media checks: brief fields, scene timing, source URL format, MP4 dimensions and audio-track presence.
+- Review package artifacts and a human approval checkpoint before public publishing.
 
 ## Daily workflow
 
-1. Add a new JSON brief to `content-queue/` with `"queue_status": "pending"`. Include sources you have actually read.
-2. The scheduled GitHub Actions workflow runs daily at 09:00 IST (03:30 UTC), takes the first pending brief and builds one review-ready short.
-3. After a successful render, the queue item is marked `generated` so it is not repeated.
-4. Open the Actions run and download the `factxgalaxy-daily-review` artifact.
-5. Read every source, watch/listen to the complete MP4, fix issues, and approve the exact video yourself.
+1. At 09:00 IST (03:30 UTC), the source scout checks the configured official RSS feeds and saves unseen leads in `research-inbox/`.
+2. Open each lead's source URL and verify the original material, date, context and exact claim. RSS snippets alone are not sufficient evidence.
+3. Convert an approved topic into a JSON brief in `content-queue/` with `"queue_status": "pending"`.
+4. The same scheduled workflow builds one pending brief into a review-ready short and marks it generated only after successful checks.
+5. Download the `factxgalaxy-daily-review` artifact, watch/listen to the complete MP4, check captions and approve the exact video yourself.
 
-You can also run it manually from **GitHub → Actions → Fact.xGalaxy Daily Content Factory → Run workflow**. Optionally provide a JSON brief path.
+Run manually from **GitHub → Actions → Fact.xGalaxy Daily Content Factory → Run workflow**. An optional brief path can be supplied.
 
 ## Optional AI provider configuration
 
@@ -31,14 +33,15 @@ Add keys only in GitHub repository Settings → Secrets and variables → Action
 - `FACTXGALAXY_GEMINI_KEY` (or `GEMINI_API_KEY`)
 - `LLAMA_API_KEY` and variable `LLAMA_BASE_URL`
 
-Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROVIDERS.md). Provider API use may be paid or rate-limited; the pipeline does not guarantee free API access. If credentials are absent, those reviewers are skipped.
+Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROVIDERS.md). If credentials are absent, those reviewers are skipped.
 
-## What is not automated yet
+## Not automated
 
-- Trend discovery and competitor analytics: no live research/analytics provider is connected. AI-generated suggestions are not proof of trends.
-- Google Flow generation: Flow clips must be generated and exported manually; see [tools/FLOW_WORKFLOW.md](tools/FLOW_WORKFLOW.md).
-- Public YouTube/Instagram publishing: not connected. No video is posted automatically. Platform OAuth/app permissions and a separate explicit approval/publishing step are required.
-- Fact verification: the quality checker only checks structure and media metadata. It does not confirm factual truth or whether sources support claims.
+- Social trend ranking, competitor analytics and viral-score prediction: no social analytics provider is connected.
+- Full article fact verification: the scout captures RSS leads only; it does not prove the article supports every claim. The quality checker does not verify factual truth.
+- Automatic conversion of research leads into publishable scripts: human source review and a reviewed brief are required.
+- Google Flow generation: Flow clips must be generated/exported manually; see [tools/FLOW_WORKFLOW.md](tools/FLOW_WORKFLOW.md).
+- Public YouTube/Instagram publishing: not connected. No video is posted automatically; platform OAuth/app permissions and separate explicit approval are required.
 
 ## Brand defaults
 
@@ -47,4 +50,4 @@ Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROV
 - Format: vertical 9:16
 - Platforms: YouTube Shorts + Instagram Reels
 - Target cadence: one review-ready video per day
-- Budget: free-first; external API/voice service availability and charges may vary
+- Budget: free-first; external services may have changing limits or costs
