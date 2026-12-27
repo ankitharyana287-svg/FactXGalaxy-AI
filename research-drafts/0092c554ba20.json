@@ -1,0 +1,55 @@
+{
+  "title": "Curiosity Rover Makes Mars History!",
+  "hook": "Mars par ek naya record banne ja raha hai! Kya aap jaante hain?",
+  "voiceover": "Mars par NASA ka Curiosity rover ek naya itihas rach raha hai! Sols 5111 se 5124 ke is holiday season mein, Curiosity official taur par kisi doosri duniya ki satah par sabse lambe samay tak chalne wala spacecraft ban jayega. Yeh record pehle Opportunity rover ke paas tha. Itna hi nahi, Curiosity ne 15 saal launch ke, 14 saal Gale crater mein roving, aur 49 rock samples drill karne ki uplabdhi haasil ki hai. Holiday break ke baad, rover apne naye saal ke naye mission aur science observations ke liye fir se taiyar hoga!",
+  "key_points": [
+    "Curiosity will become the longest-running spacecraft on the surface of another world on sol 5112.",
+    "The title was previously held by the Opportunity Mars Exploration Rover.",
+    "Curiosity is planning 14 sols of holiday activities and science observations in Gale crater.",
+    "Milestones include 15 years since launch, 14 years roving, and 49 rock samples drilled."
+  ],
+  "caveat": "Based on NASA's Curiosity Blog for Sols 5111-5124.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Mars par ban raha hai naya record!",
+      "visual_type": "science",
+      "visual": "NASA's Mars rover Curiosity exploring a resistant ridge on Mars."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Sabse lamba chalne wala spacecraft",
+      "visual_type": "science",
+      "visual": "View looking along the resistant ridge taken by Navcam on Sol 5109."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "14 saal Gale Crater mein roving",
+      "visual_type": "science",
+      "visual": "Curiosity rover at the base of Mount Sharp."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Holiday plan aur science observations",
+      "visual_type": "science",
+      "visual": "Darker-toned bedrock and geological formations on Mars."
+    }
+  ],
+  "description": "NASA's Curiosity rover is set to become the longest-running spacecraft on the surface of another world, breaking Opportunity's record during its holiday season blog period (Sols 5111-5124).",
+  "hashtags": "#NASA #CuriosityRover #Mars #SpaceExploration #ScienceNews",
+  "claims_to_check": [
+    "Curiosity becomes the longest running spacecraft on the surface of another world on sol 5112",
+    "Opportunity sent its final communication on sol 5111",
+    "Curiosity celebrated 15 years since launch and 14 years roving in Gale crater"
+  ],
+  "sources": [
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+  ],
+  "source_name": "NASA",
+  "source_title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "0092c554ba20",
+  "draft_id": "4434c736ba96"
+}
