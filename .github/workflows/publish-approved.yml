@@ -41,12 +41,12 @@ jobs:
           if not approved:
               print("No chat-approved brief is waiting to publish.")
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                  output.write("found=false\\n")
+                  output.write("found=false\n")
               raise SystemExit(0)
           selected = approved[0]
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write("found=true\\n")
-              output.write("path=" + selected.as_posix() + "\\n")
+              output.write("found=true\n")
+              output.write("path=" + selected.as_posix() + "\n")
           print("Selected chat-approved brief:", selected)
           PY
       - name: Stop when no approval is waiting
@@ -88,7 +88,7 @@ jobs:
           if b.get("human_approved") is not True or b.get("queue_status") != "approved":
               raise SystemExit("Approval changed before publishing; stopping.")
           b["queue_status"]="publishing"
-          p.write_text(json.dumps(b,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          p.write_text(json.dumps(b,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -126,7 +126,7 @@ jobs:
               if "YouTube: https://www.youtube.com/watch?v=" in line:
                   b["published_url"]=line.split("YouTube: ",1)[1].strip()
           b["published_platforms"]=["YouTube"] if b.get("published_url") else ["Configured platform"]
-          p.write_text(json.dumps(b,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          p.write_text(json.dumps(b,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
