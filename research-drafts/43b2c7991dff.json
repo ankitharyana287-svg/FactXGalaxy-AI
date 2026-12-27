@@ -1,0 +1,61 @@
+{
+  "title": "BepiColombo orbiters to separate on 9–10 December",
+  "hook": "Kya Mercury par history create hone wali hai? BepiColombo mission ke do spacecrafts alag hone wale hain!",
+  "voiceover": "8 saal ke safar ke baad, ESA aur JAXA ka BepiColombo mission ek naye padaav par hai! 9 December ki raat ko, MPO aur Mio orbiters ek doosre se alag ho jayenge. Yeh history ka pehla aesa mission hoga jo do spacecrafts ko ek sath Mercury ke orbit mein rakhega. Separation ke liye ek blade wires ko cut karega aur spring mechanism dono ko alag karega. 10 December subah tak signals milne ki umeed hai. Kya yeh risky separation successfully poora hoga? Space ki har update ke liye jude rahein!",
+  "key_points": [
+    "ESA and JAXA BepiColombo orbiters MPO and Mio are separating on 9–10 December.",
+    "First mission ever to orbit Mercury with two spacecraft simultaneously.",
+    "Separation involves cutting wires with a blade and pushing apart with a spring mechanism.",
+    "Signals expected include Doppler signal, Mio wake-up signal, and MPO 'I'm awake' signal."
+  ],
+  "caveat": "Unverified draft based solely on the provided ESA text. Operations and schedules depend on mission control confirmations.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "BepiColombo to split into two!",
+      "visual_type": "science",
+      "visual": "3D animation of the BepiColombo composite spacecraft orbiting Mercury."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "MPO and Mio separation on 9 December",
+      "visual_type": "science",
+      "visual": "Animation showing a blade cutting connecting wires and a spring pushing MPO and Mio apart."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "First time two spacecraft orbit Mercury",
+      "visual_type": "science",
+      "visual": "Graphic showing two independent spacecraft orbiting the planet Mercury."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Mission control waiting for signals",
+      "visual_type": "science",
+      "visual": "Footage or graphic of scientists inside the main control room at ESOC."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Confirmation expected on 10 December",
+      "visual_type": "science",
+      "visual": "Text graphic indicating ESA confirmation on 10 December at 10:00 CET."
+    }
+  ],
+  "description": "Get the latest update on the ESA/JAXA BepiColombo mission as the MPO and Mio orbiters prepare to separate on 9–10 December around planet Mercury.",
+  "hashtags": "#BepiColombo #Mercury #SpaceExploration #ESA #JAXA #Astronomy #ScienceNews",
+  "claims_to_check": [
+    "BepiColombo orbiters will separate on 9-10 December.",
+    "It is the first mission to orbit Mercury with two spacecraft at the same time.",
+    "Separation uses a blade to cut wires and a spring mechanism."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+  ],
+  "source_name": "ESA",
+  "source_title": "BepiColombo orbiters to separate on 9–10 December",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "43b2c7991dff",
+  "draft_id": "35fbad316bd6"
+}

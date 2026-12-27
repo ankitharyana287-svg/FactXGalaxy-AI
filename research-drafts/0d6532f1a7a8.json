@@ -1,0 +1,65 @@
+{
+  "title": "Starry Night by Jean-François Millet APOD",
+  "hook": "Kya aapko pata hai 1850s ki is painting mein kaunse famous stars chup hain?",
+  "voiceover": "NASA APOD ke mutabiq, December 26, 2026 ko featured 'Starry Night' painting French artist Jean-François Millet ki hai. Yeh ek atmospheric nocturnal landscape hai jo lagbhag 1850 mein banaya gaya tha. Is dark night sky mein shooting stars yaani meteors, aur Canis Major constellation mein bright star Sirius left side par dikhte hain. Right side par Orion constellation ke belt aur sword ke stars chamakte hain. Millet ne ise Paris ke light pollution se door Barbizon mein paint kiya tha. Unhone kaha tha ki raat ki calm aur grandeur itni awesome hai ki woh overwhelmed feel karte hain!",
+  "key_points": [
+    "Starry Night painting painted by French artist Jean-François Millet around 1850.",
+    "Features shooting stars, bright star Sirius, and stars of Orion.",
+    "Painted in Barbizon, away from 19th-century Paris light pollution."
+  ],
+  "caveat": "Yeh ek unverified Shorts draft hai jo sirf di gayi source text par आधारित hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Jean-François Millet's Starry Night",
+      "visual_type": "science",
+      "visual": "Displaying the APOD title and artwork reference for Starry Night by Jean-François Millet."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "1850 Atmospheric Nocturnal Landscape",
+      "visual_type": "science",
+      "visual": "A dark night sky showing a landscape with a path and silhouette trees."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Sirius and Orion Constellation",
+      "visual_type": "science",
+      "visual": "Highlighting shooting stars, Sirius on the left, and Orion's belt and sword on the right."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Painted Away From Paris Light Pollution",
+      "visual_type": "science",
+      "visual": "Text showing Millet painted this after moving to Barbizon, about 30 km southeast of Paris."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "The Calm and Grandeur of Night",
+      "visual_type": "science",
+      "visual": "Displaying Millet's quote about the awesome calm and grandeur of the night sky."
+    }
+  ],
+  "description": "NASA APOD highlights Jean-François Millet's 1850 oil painting 'Starry Night', featuring meteors, Sirius, and Orion.",
+  "hashtags": [
+    "#NASA",
+    "#APOD",
+    "#StarryNight",
+    "#Astronomy",
+    "#Millet"
+  ],
+  "claims_to_check": [
+    "Painting was created around 1850 by Jean-François Millet.",
+    "Includes Sirius in Canis Major and stars of Orion."
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+  ],
+  "source_name": "NASA",
+  "source_title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "0d6532f1a7a8",
+  "draft_id": "78d136649d93"
+}

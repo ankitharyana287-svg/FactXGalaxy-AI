@@ -1,0 +1,62 @@
+{
+  "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+  "hook": "NASA ke JPL me ban rahe hain naye MoonFall lunar drones jo Moon ke South Pole ko karenge scout!",
+  "voiceover": "NASA ke Jet Propulsion Laboratory me MoonFall mission ke liye teen propulsive drones par kaam tezi se chal raha hai. Yeh Mars ke Ingenuity helicopter se inspired hain aur inka maqsad Moon Base ke liye lunar surface ki reconnaissance karna hai. 2028 me ye trio drones Blue Origin ke New Glenn rocket se launch honge. Har drone 550 pounds ka hoga aur hydrazine monopropellant se chalne wale six rocket engines ka use karega. Yeh lunar surface par autonomous landing karenge aur Lunar Dashcam ke zariye ultra-HD images aur science data Earth par bhejenge!",
+  "key_points": [
+    "MoonFall mission includes a trio of propulsive drones taking shape at JPL.",
+    "Inspired by Ingenuity Mars Helicopter, scheduled to launch by the end of 2028.",
+    "Will scout the Moon's South Pole region for Moon Base.",
+    "Weighing 550 pounds each, powered by six small rocket engines using hydrazine monopropellant.",
+    "Equipped with Lunar Dashcam, Neutron Spectrometer, and other science instruments."
+  ],
+  "caveat": "All technical specs, mission timelines, and equipment details are directly sourced from NASA's official MoonFall mission release and remain unverified externally.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "NASA's MoonFall Lunar Drones Taking Shape at JPL",
+      "visual_type": "science",
+      "visual": "Artist's concept of three propulsive drones scouting the lunar surface, with one in the foreground."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Inspired by Mars Ingenuity Helicopter",
+      "visual_type": "science",
+      "visual": "Engineers and specialists working on drone design and prototypes at JPL."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Launching in 2028 via Blue Origin New Glenn Rocket",
+      "visual_type": "science",
+      "visual": "Commercial drone test in the Arroyo Seco dry streambed near JPL."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Propelled by Hydrazine Rocket Engines",
+      "visual_type": "science",
+      "visual": "Full-size 3D-printed model of the propulsive lunar drones in the Makerspace at NASA JPL."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Equipped with Lunar Dashcam for High-Def Mapping",
+      "visual_type": "science",
+      "visual": "Close-up view of drone testing with electronics, sensors, cameras, and software."
+    }
+  ],
+  "description": "Discover NASA's MoonFall lunar drones taking shape at JPL, designed to scout the Moon's South Pole for the upcoming Moon Base initiative.",
+  "hashtags": "#NASA #MoonFall #LunarDrones #SpaceExploration #JPL #MoonBase",
+  "claims_to_check": [
+    "MoonFall mission consists of three propulsive drones launching in 2028.",
+    "Each drone weighs 550 pounds (250 kilograms) and uses six hydrazine monopropellant rocket engines.",
+    "Drones feature Lunar Dashcam with 10 ultra-high-definition cameras."
+  ],
+  "sources": [
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+  ],
+  "source_name": "NASA",
+  "source_title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "c1b642f09203",
+  "draft_id": "daa353eb6338"
+}

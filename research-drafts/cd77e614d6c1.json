@@ -1,0 +1,61 @@
+{
+  "title": "NASA Hubble Spots Star Siphoning Planet's Atmosphere!",
+  "hook": "Kya ek star ek planet ki poori hawa khinch raha hai? Dekhiye Hubble ka yeh hairan karne wala khulasa!",
+  "voiceover": "NASA ke Hubble Space Telescope ne ek ajeeb aur naya nazaara dekha hai! Exoplanet DS Tucanae A b ki atmosphere sirf strip nahi ho rahi, balki star ke magnetic field se siphon ho rahi hai. Yeh young Neptune-sized planet apne star ke itna kareeb hai ki iski escaping hydrogen gas star ki taraf high speeds mein khechi ja rahi hai. Scientists ke mutabiq, yeh magnetic star-planet interaction ka pehla aisa unokha example hai. Kya yeh planet apna sab kuch kho dega? Aise hi space mysteries ke liye bane rahiye!",
+  "key_points": [
+    "Hubble spots host star stripping planet DS Tucanae A b atmosphere",
+    "Gas is funneled toward the star by its magnetic field (magnetic siphoning)",
+    "Planet orbits a young Sun-like star located 140 light-years away",
+    "Escaping hydrogen gas moves inward at speeds between 60 and 250 miles per second"
+  ],
+  "caveat": "Yeh draft sirf di gayi source text par aadharit hai aur isme koi extra ya unverified fact nahi joda gaya hai.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "NASA Hubble Space Telescope Discoveries",
+      "visual_type": "science",
+      "visual": "Artist's concept animation of exoplanet DS Tucanae A b and its host star."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Exoplanet Atmosphere Stripped by Star",
+      "visual_type": "science",
+      "visual": "Graphic showing stellar winds and radiation stripping gas away from a planet."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Magnetic Siphoning Phenomenon",
+      "visual_type": "science",
+      "visual": "Animation showing gas flowing inward and splitting toward the star's magnetic poles."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "High-Speed Hydrogen Gas Streams",
+      "visual_type": "science",
+      "visual": "Ultraviolet light visualization of gas streaming at 60 to 250 miles per second."
+    }
+  ],
+  "description": "NASA's Hubble Telescope spots host star stripping planet's atmosphere in a unique magnetic siphoning phenomenon. Watch to learn about exoplanet DS Tucanae A b.",
+  "hashtags": [
+    "#NASA",
+    "#HubbleTelescope",
+    "#Space",
+    "#Astronomy",
+    "#Exoplanet",
+    "#ScienceNews"
+  ],
+  "claims_to_check": [
+    "Did Hubble observe DS Tucanae A b atmosphere being siphoned by its host star?",
+    "Is the star located 140 light-years from Earth?"
+  ],
+  "sources": [
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  ],
+  "source_name": "NASA",
+  "source_title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "cd77e614d6c1",
+  "draft_id": "7b5efd807239"
+}

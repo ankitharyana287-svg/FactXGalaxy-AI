@@ -1,0 +1,62 @@
+{
+  "title": "A Christmas Tree Star Cluster in X-Rays",
+  "hook": "Dekho space ka apna Christmas Tree star cluster, jo X-rays mein chamakta hai!",
+  "voiceover": "Space mein bhi ek Christmas tree hai! NASA ke Astronomy Picture of the Day ke mutabiq, NGC 2264 star forming region ko ek Christmas tree star cluster kehte hain. Yeh constellation Monoceros, the Unicorn mein hai. Is image mein interstellar gas aur dust ko false color green mein dikhaya gaya hai. Tree ke colorful ornaments jaise young stars, jinki age one se five million years hai, NASA ke Chandra X-ray Observatory se observe kiye gaye hain. Hamara Sun lagbhag 4.5 billion years purana hai. Zyada massive aur hotter stars jaldi evolve hote hain, aur inme B-type stars bhi shamil hain.",
+  "key_points": [
+    "NGC 2264 is a star forming region known as the Christmas Tree Star Cluster in the constellation Monoceros.",
+    "Observed with NASA's Chandra X-ray Observatory, showing young stars aged 1 to 5 million years.",
+    "Interstellar gas and dust are shown in false color green in the featured image.",
+    "Includes B-type stars hotter than 10 thousand kelvins that change brightness periodically."
+  ],
+  "caveat": "The claims are based entirely on the provided NASA APOD source text and remain unverified by external sources.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Christmas Tree Star Cluster in X-Rays",
+      "visual_type": "science",
+      "visual": "False color image showing green interstellar gas and dust of star forming region NGC 2264."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Monoceros Constellation",
+      "visual_type": "science",
+      "visual": "Graphic/image highlighting the region in the constellation of Monoceros, the Unicorn."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Young Stars as Ornaments",
+      "visual_type": "science",
+      "visual": "Zoomed view of young stars observed with NASA's Chandra X-ray Observatory."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hot B-Type Stars",
+      "visual_type": "science",
+      "visual": "Animation or graphic showing massive stars hotter than 10 thousand kelvins changing brightness."
+    }
+  ],
+  "description": "Discover the Christmas Tree Star Cluster in X-rays based on NASA's Astronomy Picture of the Day for December 24, 2026.",
+  "hashtags": [
+    "#NASA",
+    "#APOD",
+    "#Space",
+    "#Astronomy",
+    "#ChristmasTreeCluster",
+    "#ChandraXray"
+  ],
+  "claims_to_check": [
+    "NGC 2264 is a Christmas Tree Star Cluster located in Monoceros.",
+    "Young stars in the cluster have ages from one to five million years.",
+    "B-type stars in the region are hotter than 10 thousand kelvins."
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  ],
+  "source_name": "NASA",
+  "source_title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "44a238c09a9f",
+  "draft_id": "ff9c70c08ae9"
+}
