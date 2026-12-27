@@ -1,0 +1,60 @@
+{
+  "title": "BepiColombo Becomes First Two-Spacecraft Mission at Mercury",
+  "hook": "History ban gayi hai! BepiColombo ban gaya hai Mercury par orbit karne wala pehla two-spacecraft mission!",
+  "voiceover": "Space exploration mein ek bada milestone achieve ho gaya hai! ESA aur JAXA ka BepiColombo mission ab successfully Mercury ke orbit mein hai, aur woh bhi do alag-alag spacecraft ke sath. 9 December 2026 ki raat ko, ESA ka Mercury Planetary Orbiter yaani MPO aur JAXA ka Mio orbiter ek dusre se separate ho gaye. Yeh history ka pehla aesa mission hai jo do spacecraft ke sath Mercury ko orbit kar raha hai. Alag-alag locations se measurements lekar yeh mission Mercury ka ek complete picture dega. Science operations April 2027 se start honge, jisse hamare Solar System aur Earth ke evolution ke baare mein aur bhi naye secrets pata chalenge!",
+  "key_points": [
+    "ESA and JAXA's BepiColombo is the first mission to orbit Mercury with two spacecraft at the same time.",
+    "The European MPO and Japan's Mio orbiters successfully separated on the night of 9 December 2026.",
+    "Taking measurements from two different locations will provide a complete picture of Mercury.",
+    "Science operations for both orbiters are scheduled to begin in April 2027."
+  ],
+  "caveat": "Science operations are set to begin in April 2027, and full health checks and orbit adjustments are still ongoing.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "BepiColombo reaches Mercury!",
+      "visual_type": "science",
+      "visual": "Animation showing BepiColombo spacecraft arriving at Mercury in the inner Solar System."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "MPO and Mio separate",
+      "visual_type": "science",
+      "visual": "Simulation of ESA's MPO and JAXA's Mio orbiters separating from each other in space."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Mission Control celebration",
+      "visual_type": "science",
+      "visual": "ESA and JAXA team members at the mission control center overseeing the separation milestone."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "First photo of Mercury",
+      "visual_type": "science",
+      "visual": "The first image of Mercury captured by the SIMBIO-SYS science camera on ESA's MPO."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Groundbreaking science ahead",
+      "visual_type": "science",
+      "visual": "Graphic illustrating the two orbiters studying Mercury's magnetic field and surface structure."
+    }
+  ],
+  "description": "ESA and JAXA's BepiColombo mission achieves a historic milestone by successfully separating its MPO and Mio orbiters at Mercury, becoming the first two-spacecraft mission to orbit the planet.",
+  "hashtags": "#BepiColombo #Mercury #SpaceExploration #ESA #JAXA #Astronomy #ScienceNews",
+  "claims_to_check": [
+    "MPO and Mio separated on 9 December 2026.",
+    "Science operations will begin in April 2027."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+  ],
+  "source_name": "ESA",
+  "source_title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "9bc90a2da729",
+  "draft_id": "626ad6a270a2"
+}

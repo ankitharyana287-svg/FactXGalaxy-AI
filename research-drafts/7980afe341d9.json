@@ -1,0 +1,60 @@
+{
+  "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+  "hook": "NASA ka Curiosity rover ban gaya hai Mars par sabse lamba chalne wala surface mission!",
+  "voiceover": "NASA ka Curiosity Mars rover ab history create kar chuka hai! Isne Mars par 5,112 Martian days yaani sols pure kar liye hain, jo ki Opportunity rover ke record se zyada hain. Gale Crater mein 2012 se land hone ke baad, Curiosity ne yeh milestone achieve kiya aur ek shandar selfie bhi capture ki. Yeh selfie Mars ke 'Valle Grande' valley mein li gayi, jahan rover ne MAHLI camera aur robotic arm ka use kiya. Mount Sharp ke foothills par chadhte hue, Curiosity abhi bhi Mars par valuable science data collect kar raha hai aur space exploration ki nayi misal pesh kar raha hai!",
+  "key_points": [
+    "Curiosity rover reached 5,112 Martian days (sols), becoming the longest-operating surface mission on Mars.",
+    "It surpassed the operating record of NASA's Opportunity rover.",
+    "The rover captured a new selfie using its MAHLI camera on a 7-foot robotic arm in 'Valle Grande'.",
+    "It has been exploring Gale Crater and ascending Mount Sharp since landing in 2012."
+  ],
+  "caveat": "Yeh details NASA ke official article par based hain aur ise independent sources ya peer review ke bina publish kiya ja raha hai.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Curiosity Rover on Mars!",
+      "visual_type": "science",
+      "visual": "NASA's Curiosity rover standing on the dusty surface of Mars with Gale Crater in the background."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Breaking Records!",
+      "visual_type": "science",
+      "visual": "Graphic showing 5,112 Martian days (sols) crossed by the Curiosity rover."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "The New Selfie!",
+      "visual_type": "science",
+      "visual": "Close-up of the dust-covered Curiosity rover showing its robotic arm and mast cameras."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Exploring Mount Sharp",
+      "visual_type": "science",
+      "visual": "Visual representation of Mount Sharp rising from the floor of Gale Crater."
+    }
+  ],
+  "description": "NASA's Curiosity Mars rover has officially broken the record to become the longest-operating surface mission on Mars, completing over 5,112 sols. Watch to know more about its latest selfie and mission milestones!",
+  "hashtags": [
+    "#Mars",
+    "#CuriosityRover",
+    "#NASA",
+    "#SpaceExploration",
+    "#ScienceNews"
+  ],
+  "claims_to_check": [
+    "Curiosity operated for 5,112 Martian days to break the record.",
+    "The selfie was captured using the MAHLI camera on its robotic arm."
+  ],
+  "sources": [
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+  ],
+  "source_name": "NASA",
+  "source_title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "7980afe341d9",
+  "draft_id": "c205fcef3ae5"
+}

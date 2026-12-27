@@ -1,0 +1,63 @@
+{
+  "title": "Celestial Snow Angel: Star Forming Region S106",
+  "hook": "Space mein angel ke wings kaise bante hain? Dekhiye yeh hairatangeez star-forming region!",
+  "voiceover": "Space mein ek angel ke wings kaise bante hain? Iska jawab hai ek star! NASA ki APOD 25 December 2026 ki feature ke mutabiq, Star Forming Region S106 yaani The Celestial Snow Angel ko Hubble Space Telescope aur Subaru Telescope ne capture kiya hai. Iske center mein IRS4 naam ka ek massive star hai, jo hamare sun se 20 times bada hai. Yeh sirf 100,000 years purana hai aur Earth se 2,000 light-years door hai. Is star ki ultraviolet light aas-paas ki gas ko ionize karti hai, jisse yeh emission nebula banta hai aur angel ke wings shape hote hain!",
+  "key_points": [
+    "Star Forming Region S106 is known as The Celestial Snow Angel.",
+    "Imaged by NASA's Hubble Space Telescope and the Subaru Telescope.",
+    "Contains a massive central star named IRS4, about 20 times the mass of our Sun.",
+    "IRS4 is about 100,000 years old and located 2,000 light-years from Earth.",
+    "Ultraviolet light from IRS4 ionizes surrounding gas to shape the nebula wings."
+  ],
+  "caveat": "Unverified draft based strictly on the provided NASA source text date and details.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Space Angel Wings?",
+      "visual_type": "science",
+      "visual": "Astrophotography showing the glowing nebula shaped like wings."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hubble & Subaru View",
+      "visual_type": "science",
+      "visual": "Visible light image of Star Forming Region S106 in red, brown, and blue."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Massive Star IRS4",
+      "visual_type": "science",
+      "visual": "Graphic/zoom-in pointing to the central massive star IRS4."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Ultraviolet Ionization",
+      "visual_type": "science",
+      "visual": "Animation or visual representation of gas glowing around the star."
+    }
+  ],
+  "description": "Discover the Celestial Snow Angel in this NASA APOD feature from December 25, 2026. Learn about star forming region S106 and the massive star IRS4.",
+  "hashtags": [
+    "#NASA",
+    "#Space",
+    "#Astronomy",
+    "#Hubble",
+    "#SnowAngel",
+    "#Science"
+  ],
+  "claims_to_check": [
+    "Star forming region S106 date December 25, 2026",
+    "IRS4 star mass is 20 times the sun",
+    "Distance is approximately 2000 light-years"
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+  ],
+  "source_name": "NASA",
+  "source_title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "8d0a38846881",
+  "draft_id": "c4c6bf51cd2d"
+}

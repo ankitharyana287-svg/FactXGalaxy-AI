@@ -1,0 +1,61 @@
+{
+  "title": "Webb Details First Stars in Ancient Galaxy Hebe",
+  "hook": "Kya James Webb telescope ne universe ke sabse pehle stars ko dhund liya hai?",
+  "voiceover": "Kya James Webb telescope ne universe ke sabse pehle stars ko dhund liya hai? Astronomers ne ek purani galaxy, Hebe, mein massive Population III stars ke direct evidence discover kiye hain. Yeh galaxy tab exist karti thi jab universe sirf 440 million years purana tha. Hebe ke andar ke stars mein sirf hydrogen aur helium hai, heavy elements bilkul nahi. Research se pata chala hai ki yeh pristine stars sun se 100 times zyada massive ho sakte hain aur clusters mein form hote hain. Yeh discovery astronomy mein ek bada breakthrough hai!",
+  "key_points": [
+    "James Webb Space Telescope found evidence of Population III stars in galaxy Hebe.",
+    "Hebe existed when the universe was 440 million years old.",
+    "These stars consist primarily of hydrogen and helium with no heavy elements.",
+    "Analyses suggest these stars may exceed 100 times the mass of our Sun."
+  ],
+  "caveat": "Findings are based on new research papers and telescope observations, interpreted by scientists as the best fit for the data.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Universe ke sabse pehle stars!",
+      "visual_type": "science",
+      "visual": "Animation of primordial gas clouds in the early universe."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "James Webb Telescope ki nayi khoj",
+      "visual_type": "science",
+      "visual": "Rendering of the James Webb Space Telescope in space."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Pragya galaxy Hebe",
+      "visual_type": "science",
+      "visual": "NIRCam image showing Hebe and surrounding deep field."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Heavy elements ka absence",
+      "visual_type": "science",
+      "visual": "Graphic representation of hydrogen and helium gas composition."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Sun se 100 guna bade stars",
+      "visual_type": "science",
+      "visual": "Comparison graphic of a massive Population III star versus our Sun."
+    }
+  ],
+  "description": "James Webb Space Telescope reveals evidence of some of the earliest Population III stars in the primordial galaxy Hebe, dating back 440 million years after the Big Bang.",
+  "hashtags": "#JWST #Space #Astronomy #Universe #ScienceFacts #Hinglish",
+  "claims_to_check": [
+    "Hebe existed when the Universe was 440 million years old.",
+    "Hebe's stars may exceed 100 times the mass of our Sun.",
+    "Population III stars contain no elements heavier than hydrogen and helium."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+  ],
+  "source_name": "ESA",
+  "source_title": "Evidence stacks up: Webb details some of first stars to form",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "238cb74c0cb7",
+  "draft_id": "61990b01c4f1"
+}

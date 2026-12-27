@@ -1,0 +1,68 @@
+{
+  "title": "First images from Roman space telescope unveiled",
+  "hook": "NASA ke Roman Space Telescope ne apne pehle breathtaking images release kar diye hain!",
+  "voiceover": "NASA ke Nancy Grace Roman Space Telescope ne universe ke ab tak ke sabse detailed aur massive views unveiled kiye hain. Yeh telescope dark energy, dark matter, aur hamare Solar System ke baahar planets ko explore karne ke liye launch kiya gaya hai. Iske pehle images mein Carina Nebula, Milky Way galaxy ka core, aur Fornax A galaxy shamil hain, jismein 10 billion pixels tak ki clarity hai. ESA ke contributions se bane is powerful telescope ne apne coronagraph instrument se star ki blinding light ko cancel karke groundbreaking testing bhi prove ki hai. Full science operations 1 January 2027 se start honge!",
+  "key_points": [
+    "Nancy Grace Roman Space Telescope unveiled its first seven views and high-resolution images.",
+    "Designed to study dark energy, dark matter, and discover exoplanets at massive speed.",
+    "Images include the Carina Nebula Complex, Milky Way core, and Fornax A galaxy.",
+    "ESA contributed star trackers, batteries, and detectors for the coronagraph instrument.",
+    "Full science operations are expected to begin by 1 January 2027."
+  ],
+  "caveat": "The claims are based on a published ESA article and represent early mission updates and instrument testing.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Roman Space Telescope pehli images",
+      "visual_type": "science",
+      "visual": "A futuristic CGI or graphic of the Roman Space Telescope in space with text overlay about its first images."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Carina Nebula Complex high resolution",
+      "visual_type": "science",
+      "visual": "Stunning, high-resolution visual of the Carina Nebula showing glowing cosmic gas and stars."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Milky Way Galaxy Core mosaic",
+      "visual_type": "science",
+      "visual": "A dense star-filled mosaic showing millions of stars at the center of the Milky Way galaxy."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Coronagraph instrument starlight cancellation",
+      "visual_type": "science",
+      "visual": "Animation showing a bright star's glare being filtered out to reveal faint orbiting objects."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Fornax A galaxy merger remnants",
+      "visual_type": "science",
+      "visual": "Panoramic image of the Fornax A galaxy highlighting shell-like structures and rings."
+    },
+    {
+      "duration_seconds": 5,
+      "caption": "Full operations starting soon",
+      "visual_type": "science",
+      "visual": "Graphic displaying countdown or launch details towards full science operations by January 1, 2027."
+    }
+  ],
+  "description": "NASA's Nancy Grace Roman Space Telescope has unveiled its first breathtaking high-resolution images of the universe, showcasing cosmic structures, dark matter clues, and advanced coronagraph testing with ESA support.",
+  "hashtags": "#RomanSpaceTelescope #NASA #ESA #SpaceDiscovery #Astronomy #DarkMatter #Universe",
+  "claims_to_check": [
+    "Roman space telescope launched on 30 August",
+    "First images unveiled on 7 December at American Geophysical Union Annual Meeting",
+    "Full science operations expected to begin by 1 January 2027"
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+  ],
+  "source_name": "ESA",
+  "source_title": "First images from Roman space telescope unveiled",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "c4a137dd54a8",
+  "draft_id": "dd90678c0f52"
+}
