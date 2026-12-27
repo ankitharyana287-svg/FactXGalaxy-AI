@@ -12,29 +12,34 @@
   ],
   "scenes": [
     {
-      "visual": "Microscopic human cell, camera zooms toward nucleus; clean scientific 3D animation",
       "text": "एक कोशिका में ~2 मीटर DNA?",
-      "duration_seconds": 7
+      "duration_seconds": 7,
+      "visual_type": "cell",
+      "caption": "एक कोशिका में ~2 मीटर DNA?"
     },
     {
-      "visual": "DNA double helix slowly uncoils inside a glowing nucleus",
       "text": "DNA = genetic instructions",
-      "duration_seconds": 9
+      "duration_seconds": 9,
+      "visual_type": "dna",
+      "caption": "DNA = genetic instructions"
     },
     {
-      "visual": "Scientific infographic showing DNA packed inside cell nucleus",
       "text": "बहुत छोटी जगह में लंबी जानकारी",
-      "duration_seconds": 9
+      "duration_seconds": 9,
+      "visual_type": "packing",
+      "caption": "बहुत छोटी जगह में लंबी जानकारी"
     },
     {
-      "visual": "Fact-check stamp and space-distance graphic, no exaggerated numeric claim",
       "text": "Viral claims को verify करो",
-      "duration_seconds": 8
+      "duration_seconds": 8,
+      "visual_type": "factcheck",
+      "caption": "Viral claims को verify करो"
     },
     {
-      "visual": "Minimal Fact.xGalaxy end card",
       "text": "ऐसे facts के लिए Subscribe",
-      "duration_seconds": 5
+      "duration_seconds": 5,
+      "visual_type": "endcard",
+      "caption": "ऐसे facts के लिए Subscribe"
     }
   ],
   "fact_status": "Needs human verification",
