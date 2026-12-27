@@ -1,0 +1,85 @@
+name: Test YouTube Connection
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-youtube-auth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify required secrets exist
+        env:
+          CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          test -n "$CLIENT_ID" || { echo "Missing YOUTUBE_CLIENT_ID"; exit 1; }
+          test -n "$CLIENT_SECRET" || { echo "Missing YOUTUBE_CLIENT_SECRET"; exit 1; }
+          test -n "$REFRESH_TOKEN" || { echo "Missing YOUTUBE_REFRESH_TOKEN"; exit 1; }
+          echo "All three YouTube secrets are present."
+
+      - name: Exchange refresh token and verify YouTube channel access
+        env:
+          CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request, urllib.error
+
+          data = urllib.parse.urlencode({
+              "client_id": os.environ["CLIENT_ID"],
+              "client_secret": os.environ["CLIENT_SECRET"],
+              "refresh_token": os.environ["REFRESH_TOKEN"],
+              "grant_type": "refresh_token",
+          }).encode()
+
+          req = urllib.request.Request(
+              "https://oauth2.googleapis.com/token",
+              data=data,
+              headers={"Content-Type": "application/x-www-form-urlencoded"},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  token_data = json.loads(response.read().decode())
+          except urllib.error.HTTPError as exc:
+              try:
+                  detail = json.loads(exc.read().decode())
+                  print("Google token exchange failed:", detail.get("error", "unknown_error"))
+                  print(detail.get("error_description", "No further details supplied."))
+              except Exception:
+                  print("Google token exchange failed with HTTP", exc.code)
+              sys.exit(1)
+
+          access_token = token_data.get("access_token")
+          if not access_token:
+              print("Google did not return an access token.")
+              sys.exit(1)
+
+          channel_req = urllib.request.Request(
+              "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+              headers={"Authorization": "Bearer " + access_token},
+          )
+          try:
+              with urllib.request.urlopen(channel_req, timeout=30) as response:
+                  channel_data = json.loads(response.read().decode())
+          except urllib.error.HTTPError as exc:
+              try:
+                  detail = json.loads(exc.read().decode())
+                  errors = detail.get("error", {}).get("errors", [])
+                  reason = errors[0].get("reason", "youtube_api_error") if errors else "youtube_api_error"
+                  print("YouTube API check failed:", reason)
+              except Exception:
+                  print("YouTube API check failed with HTTP", exc.code)
+              sys.exit(1)
+
+          items = channel_data.get("items", [])
+          if not items:
+              print("OAuth worked, but no YouTube channel was returned for this Google account.")
+              sys.exit(1)
+          print("SUCCESS: OAuth refresh token works and YouTube channel access is confirmed.")
+          print("Channel ID:", items[0].get("id", "(not returned)"))
+          PY
