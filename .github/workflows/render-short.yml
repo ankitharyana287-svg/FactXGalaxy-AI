@@ -7,7 +7,8 @@ on:
       - "examples/**"
       - "tools/render_short.py"
       - "tools/generate_voiceover.py"
-      - "tools/ai_team.py"\n      - "tools/assemble_flow.py"
+      - "tools/ai_team.py"
+      - "tools/assemble_flow.py"
       - "requirements.txt"
       - ".github/workflows/render-short.yml"
 
