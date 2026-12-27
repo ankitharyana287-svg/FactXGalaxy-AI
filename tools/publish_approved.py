@@ -4,8 +4,10 @@ import json, os, sys, time
 from pathlib import Path
 
 brief_path = Path(os.environ["BRIEF_PATH"])
-video_path = Path(os.environ["VIDEO_PATH"])
+video_path = None
 brief = json.loads(brief_path.read_text(encoding="utf-8"))
+slug = "".join(c.lower() if c.isalnum() else "-" for c in brief.get("title", "short")).strip("-")[:48] or "short"
+video_path = Path("output") / (slug + ".mp4")
 if brief.get("human_approved") is not True or brief.get("queue_status") != "approved":
     raise SystemExit("BLOCKED: brief must contain human_approved=true and queue_status='approved'.")
 if not brief.get("sources") or not brief.get("title"):
