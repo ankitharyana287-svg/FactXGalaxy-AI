@@ -45,11 +45,10 @@ jobs:
               raise SystemExit("Brief must have human_approved=true and queue_status='approved'.")
           if not b.get("sources"): raise SystemExit("Approved brief must list source URLs.")
           PY
-          python tools/daily_factory.py --brief "${{ inputs.brief_path }}"
+          python tools/daily_factory.py --brief "$BRIEF_PATH"
       - name: Publish to configured platforms
         env:
           BRIEF_PATH: ${{ inputs.brief_path }}
-          VIDEO_PATH: ${{ github.workspace }}/output/$(python -c "import json,os; b=json.load(open(os.environ['BRIEF_PATH'])); print(''.join(c.lower() if c.isalnum() else '-' for c in b.get('title','short')).strip('-')[:48] or 'short')").mp4
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
