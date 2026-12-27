@@ -11,6 +11,7 @@ import json
 import os
 import urllib.request
 import urllib.error
+import urllib.parse
 from pathlib import Path
 
 
@@ -24,14 +25,16 @@ def post(url, headers, payload):
         with urllib.request.urlopen(req, timeout=90) as response:
             return json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
-        # Include Google's diagnostic message, but never print request headers or keys.
         detail = exc.read().decode("utf-8", errors="replace")
         try:
             parsed = json.loads(detail)
             detail = parsed.get("error", {}).get("message", detail)
         except (ValueError, AttributeError):
             pass
-        raise RuntimeError(f"HTTP {exc.code}: {detail[:1200]}") from None
+        reason = getattr(exc, "reason", "request failed")
+        raise RuntimeError(
+            f"HTTP {exc.code} ({reason}): {detail[:1200] or 'Provider returned no error body.'}"
+        ) from None
 
 
 def openai_compatible(base, key, model, prompt):
@@ -79,17 +82,30 @@ def call_gemini(prompt):
     )
     if not key:
         return None
-    model = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
-    result = post(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-        {"x-goog-api-key": key},
-        {"contents": [{"parts": [{"text": prompt}]}]}
-    )
-    return "\n".join(
-        p.get("text", "")
-        for p in result.get("candidates", [{}])[0].get("content", {}).get("parts", [])
-        if not p.get("thought")
-    )
+    configured = os.getenv("GEMINI_MODEL")
+    models = [configured] if configured else [
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+    ]
+    payload = {"contents": [{"parts": [{"text": prompt}]}]}
+    errors = []
+    for model in models:
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?"
+            + urllib.parse.urlencode({"key": key})
+        )
+        try:
+            result = post(url, {}, payload)
+            parts = result.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            answer = "\n".join(
+                p.get("text", "") for p in parts if not p.get("thought")
+            )
+            if not answer.strip():
+                raise RuntimeError("Gemini returned no text candidate.")
+            return answer
+        except Exception as exc:
+            errors.append(f"{model}: {exc}")
+    raise RuntimeError("All configured Gemini model attempts failed: " + " | ".join(errors))
 
 
 def call_llama(prompt):
@@ -138,7 +154,6 @@ def main():
             else:
                 out += ["Skipped: API credentials are not configured.", ""]
         except Exception as exc:
-            # One provider outage must not prevent the video render from continuing.
             out += [f"Provider call failed: {type(exc).__name__}: {exc}", ""]
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_text("\n".join(out), encoding="utf-8")
