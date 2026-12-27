@@ -1,0 +1,65 @@
+{
+  "brand": "Fact.xGalaxy",
+  "title": "चाँद हर साल पृथ्वी से दूर जा रहा है!",
+  "hook": "हमारा चाँद हर साल पृथ्वी से थोड़ा और दूर जा रहा है—लेकिन क्यों?",
+  "voiceover": "हमारा चाँद पृथ्वी से औसतन लगभग तीन लाख चौरासी हजार किलोमीटर दूर है। वैज्ञानिक माप बताते हैं कि वह हर साल करीब 3.8 सेंटीमीटर दूर जा रहा है। इसकी वजह समुद्र के ज्वार और पृथ्वी-चाँद के बीच गुरुत्वाकर्षण का जटिल असर है। पृथ्वी का घूमना ज्वारीय उभार बनाता है, जो चाँद की कक्षा में ऊर्जा पहुँचाता है। यह बदलाव बहुत धीमा है, इसलिए घबराने की कोई वजह नहीं। अंतरिक्ष की ऐसी बातें जानने के लिए Fact.xGalaxy को subscribe करो।",
+  "key_points": [
+    "चाँद हर साल लगभग 3.8 सेंटीमीटर दूर जा रहा है।",
+    "ज्वारीय पारस्परिक क्रिया इस बदलाव का मुख्य कारण है।",
+    "यह बहुत धीमी प्रक्रिया है।"
+  ],
+  "sources": [
+    "https://science.nasa.gov/moon/tidal-locking/",
+    "https://science.nasa.gov/moon/facts/"
+  ],
+  "scenes": [
+    {
+      "text": "चाँद धीरे-धीरे दूर जा रहा है",
+      "caption": "Moon is moving away!",
+      "duration_seconds": 7,
+      "visual_type": "moon"
+    },
+    {
+      "text": "हर साल करीब 3.8 सेंटीमीटर",
+      "caption": "लगभग 3.8 cm प्रति वर्ष",
+      "duration_seconds": 8,
+      "visual_type": "moon"
+    },
+    {
+      "text": "कारण: ज्वार और गुरुत्वाकर्षण",
+      "caption": "Tides + Gravity",
+      "duration_seconds": 9,
+      "visual_type": "moon"
+    },
+    {
+      "text": "यह बदलाव बहुत धीमा है",
+      "caption": "कोई अचानक खतरा नहीं",
+      "duration_seconds": 8,
+      "visual_type": "moon"
+    },
+    {
+      "text": "Science को समझो, डर नहीं",
+      "caption": "ऐसे facts के लिए Subscribe",
+      "duration_seconds": 7,
+      "visual_type": "factcheck"
+    }
+  ],
+  "fact_status": "Needs human verification",
+  "caveat": "3.8 cm/year वर्तमान औसत recession rate का लगभग मान है। दर समय के साथ बदल सकती है; इसे किसी तात्कालिक खतरे की तरह प्रस्तुत न करें।",
+  "description": "NASA के अनुसार चाँद हर साल पृथ्वी से लगभग 3.8 सेंटीमीटर दूर जा रहा है। जानिए इसके पीछे ज्वार और गुरुत्वाकर्षण की भूमिका।",
+  "tags": [
+    "Moon",
+    "NASA",
+    "Space Facts",
+    "Earth Moon",
+    "Hindi Facts",
+    "FactxGalaxy"
+  ],
+  "hashtags": [
+    "#Moon",
+    "#NASA",
+    "#SpaceFacts",
+    "#ScienceFacts",
+    "#Shorts"
+  ]
+}
