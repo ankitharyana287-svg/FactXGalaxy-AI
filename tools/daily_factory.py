@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Build one pending Fact.xGalaxy content-queue item into a review-ready MP4.
-
-The queue entry is marked generated only after the video and media checks succeed.
-"""
+"""Build one queued short, or a clearly labelled unverified research preview."""
 import argparse
 import json
 import subprocess
@@ -19,9 +16,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--brief", help="Use a specific JSON brief instead of the pending queue.")
     ap.add_argument("--queue", default="content-queue")
+    ap.add_argument("--drafts", default="research-drafts")
     args = ap.parse_args()
 
     queue_file = None
+    review_only = False
     if args.brief:
         brief_path = Path(args.brief)
     else:
@@ -30,12 +29,31 @@ def main():
             data = json.loads(path.read_text(encoding="utf-8"))
             if data.get("queue_status", "pending") == "pending":
                 pending.append(path)
-        if not pending:
-            raise SystemExit("No pending topic briefs. Add a new JSON brief to content-queue/ with queue_status='pending'.")
-        queue_file = pending[0]
-        brief_path = queue_file
+        if pending:
+            queue_file = pending[0]
+            brief_path = queue_file
+        else:
+            # Research drafts may be rendered as review previews, never production-approved.
+            drafts = []
+            for path in sorted(Path(args.drafts).glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+                try:
+                    data = json.loads(path.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    continue
+                if data.get("queue_status") == "draft_only" and data.get("fact_status", "").startswith("UNVERIFIED"):
+                    drafts.append(path)
+            if not drafts:
+                raise SystemExit("No pending briefs or eligible research drafts. Nothing to render today.")
+            brief_path = drafts[0]
+            review_only = True
+            print("No approved queue item; rendering an UNVERIFIED review preview only:", brief_path)
 
     brief = json.loads(brief_path.read_text(encoding="utf-8"))
+    if review_only:
+        brief["fact_status"] = "UNVERIFIED — HUMAN SOURCE REVIEW REQUIRED"
+        brief["queue_status"] = "draft_only"
+        brief["publication_allowed"] = False
+        brief["review_notice"] = "Preview only. Verify every claim against the cited source before approval or publication."
     slug = "".join(c.lower() if c.isalnum() else "-" for c in brief.get("title", "short")).strip("-")[:48] or "short"
     output = Path("output")
     output.mkdir(exist_ok=True)
@@ -46,7 +64,6 @@ def main():
 
     run([sys.executable, "tools/quality_check.py", str(working_brief),
          "--output", str(output / "preflight-report.md")])
-    # Each provider is optional; the renderer must remain usable without paid API keys.
     run([sys.executable, "tools/ai_team.py", str(working_brief),
          "--output", str(output / "ai-team-review.md")])
     run([sys.executable, "tools/generate_voiceover.py", str(working_brief),
@@ -61,6 +78,8 @@ def main():
         brief["generated_video"] = str(video)
         queue_file.write_text(json.dumps(brief, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Marked queue item generated: {queue_file}")
+    elif review_only:
+        print("Research draft remains draft_only; it was NOT promoted to the production queue.")
     print(f"REVIEW VIDEO: {video}")
 
 
