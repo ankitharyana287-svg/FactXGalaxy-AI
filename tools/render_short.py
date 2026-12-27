@@ -27,19 +27,66 @@ def load_font(size, bold=False, text=""):
         except Exception: return ImageFont.truetype(p, size)
     raise RuntimeError("Required Hindi/Latin font not found. Install fonts-noto-core and fonts-dejavu-core.")
 
+def font_for_run(run, size, bold=False):
+    has_devanagari = any("\\u0900" <= ch <= "\\u097f" for ch in run)
+    if has_devanagari:
+      paths = [
+        "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf",
+        "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Regular.ttf",
+      ]
+    else:
+      paths = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+      ]
+    for path in paths:
+      if Path(path).exists():
+        try: return ImageFont.truetype(path, size, layout_engine=ImageFont.Layout.RAQM)
+        except Exception: return ImageFont.truetype(path, size)
+    raise RuntimeError("Required Hindi/Latin font not found.")
+
+def text_runs(text):
+    text = str(text)
+    if not text: return []
+    runs=[]; current=text[0]; is_dev="\\u0900" <= text[0] <= "\\u097f"
+    for ch in text[1:]:
+      dev="\\u0900" <= ch <= "\\u097f"
+      if dev == is_dev:
+        current += ch
+      else:
+        runs.append((current,is_dev)); current=ch; is_dev=dev
+    runs.append((current,is_dev))
+    return runs
+
+def measure_text(draw, text, size, bold=False):
+    total=0
+    for run,_ in text_runs(text):
+      font=font_for_run(run,size,bold)
+      total += draw.textlength(run,font=font)
+    return total
+
+def draw_text(draw, xy, text, size, fill, bold=False):
+    x,y=xy
+    for run,_ in text_runs(text):
+      font=font_for_run(run,size,bold)
+      draw.text((x,y),run,font=font,fill=fill)
+      x += draw.textlength(run,font=font)
+
 def wrap(draw, text, font, width):
     words=str(text).split(); lines=[]; line=""
+    size=getattr(font,"size",35); bold=True
     for word in words:
       test=(line+" "+word).strip()
-      if line and draw.textbbox((0,0),test,font=font)[2] > width:
+      if line and measure_text(draw,test,size,bold) > width:
         lines.append(line); line=word
       else: line=test
     if line: lines.append(line)
     return lines
 
 def centered(draw, text, y, font, fill, width=W):
-    box=draw.textbbox((0,0),text,font=font)
-    draw.text(((width-(box[2]-box[0]))/2,y),text,font=font,fill=fill)
+    size=getattr(font,"size",35)
+    text_width=measure_text(draw,text,size,True)
+    draw_text(draw,((width-text_width)/2,y),text,size,fill,True)
 
 def dna(draw, cx, cy, scale, phase):
     for j in range(34):
@@ -125,7 +172,7 @@ def make_frame(scene, brand, phase, out):
     # soft orbital backdrop
     d.ellipse((350+int(12*math.sin(phase)), -160, 680, 170),fill=(17,34,66))
     d.ellipse((-180,690,170,1040),fill=(25,22,65))
-    d.text((42,38),brand,font=load_font(24,True,brand),fill=CYAN)
+    draw_text(d,(42,38),brand,24,CYAN,True)
     kind=scene.get("visual_type","dna")
     draw_visual(d,kind,phase)
     title=scene.get("text","")
