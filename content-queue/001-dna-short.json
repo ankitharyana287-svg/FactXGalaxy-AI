@@ -1,5 +1,5 @@
 {
-  "queue_status": "pending",
+  "queue_status": "generated",
   "title": "DNA की लंबाई का कमाल",
   "hook": "तुम्हारे शरीर की एक सामान्य कोशिका के अंदर मौजूद DNA कितना लंबा होता है?",
   "voiceover": "तुम्हारे शरीर की एक सामान्य कोशिका के केंद्रक में DNA की लंबाई लगभग दो मीटर हो सकती है। सोचो, इतनी लंबी genetic जानकारी एक microscopic जगह में पैक रहती है! DNA शरीर को बनाने और चलाने के लिए जरूरी निर्देश रखता है। लेकिन पूरे शरीर के DNA को लेकर Pluto तक पहुँचने वाले वायरल दावों को बिना सही गणना और भरोसेमंद स्रोतों के सच मत मानना। ऐसे ही science facts के लिए Fact.xGalaxy को subscribe करो।",
@@ -12,15 +12,54 @@
     "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
   ],
   "scenes": [
-    {"text":"एक कोशिका में ~2 मीटर DNA?","duration_seconds":7,"visual_type":"cell","caption":"एक कोशिका में ~2 मीटर DNA?"},
-    {"text":"DNA = genetic instructions","duration_seconds":9,"visual_type":"dna","caption":"DNA = genetic instructions"},
-    {"text":"बहुत छोटी जगह में लंबी जानकारी","duration_seconds":9,"visual_type":"packing","caption":"बहुत छोटी जगह में लंबी जानकारी"},
-    {"text":"Viral claims को verify करो","duration_seconds":8,"visual_type":"factcheck","caption":"Viral claims को verify करो"},
-    {"text":"ऐसे facts के लिए Subscribe","duration_seconds":5,"visual_type":"endcard","caption":"ऐसे facts के लिए Subscribe"}
+    {
+      "text": "एक कोशिका में ~2 मीटर DNA?",
+      "duration_seconds": 7,
+      "visual_type": "cell",
+      "caption": "एक कोशिका में ~2 मीटर DNA?"
+    },
+    {
+      "text": "DNA = genetic instructions",
+      "duration_seconds": 9,
+      "visual_type": "dna",
+      "caption": "DNA = genetic instructions"
+    },
+    {
+      "text": "बहुत छोटी जगह में लंबी जानकारी",
+      "duration_seconds": 9,
+      "visual_type": "packing",
+      "caption": "बहुत छोटी जगह में लंबी जानकारी"
+    },
+    {
+      "text": "Viral claims को verify करो",
+      "duration_seconds": 8,
+      "visual_type": "factcheck",
+      "caption": "Viral claims को verify करो"
+    },
+    {
+      "text": "ऐसे facts के लिए Subscribe",
+      "duration_seconds": 5,
+      "visual_type": "endcard",
+      "caption": "ऐसे facts के लिए Subscribe"
+    }
   ],
   "fact_status": "Needs human verification",
   "caveat": "2 मीटर का आँकड़ा सामान्य nucleated cell के लिए approximate है। पूरे शरीर के DNA की कुल लंबाई या Pluto comparison का दावा इस वीडियो में नहीं किया गया है।",
   "description": "एक सामान्य मानव कोशिका के केंद्रक में DNA लगभग 2 मीटर लंबा हो सकता है। Science facts को share करने से पहले verify करें।",
-  "tags": ["DNA","Human DNA","Science Facts","Hindi Facts","Biology","FactxGalaxy"],
-  "hashtags": ["#DNA","#ScienceFacts","#HindiFacts","#FactxGalaxy","#Shorts"]
+  "tags": [
+    "DNA",
+    "Human DNA",
+    "Science Facts",
+    "Hindi Facts",
+    "Biology",
+    "FactxGalaxy"
+  ],
+  "hashtags": [
+    "#DNA",
+    "#ScienceFacts",
+    "#HindiFacts",
+    "#FactxGalaxy",
+    "#Shorts"
+  ],
+  "generated_video": "output/dna-क--ल-ब-ई-क--कम-ल.mp4"
 }
