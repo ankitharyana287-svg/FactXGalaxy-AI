@@ -7,17 +7,25 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 540, 960, 12
 BG=(8,13,29); WHITE=(247,249,255); CYAN=(80,220,255); PURPLE=(174,132,255); MUTED=(190,204,226)
 
-def load_font(size, bold=False):
-    names = [
-      "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf",
-      "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Regular.ttf",
-      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-    ]
+def load_font(size, bold=False, text=""):
+    # Noto Devanagari covers Hindi but not every Latin glyph on all runners.
+    # Use DejaVu for Latin-only labels and Noto for Devanagari text.
+    has_devanagari = any("\\u0900" <= ch <= "\\u097f" for ch in str(text))
+    if has_devanagari:
+      names = [
+        "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf",
+        "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagariUI-Regular.ttf",
+      ]
+    else:
+      names = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+      ]
     for p in names:
       if Path(p).exists():
         try: return ImageFont.truetype(p, size, layout_engine=ImageFont.Layout.RAQM)
         except Exception: return ImageFont.truetype(p, size)
-    raise RuntimeError("Hindi font not found. Install fonts-noto-core.")
+    raise RuntimeError("Required Hindi/Latin font not found. Install fonts-noto-core and fonts-dejavu-core.")
 
 def wrap(draw, text, font, width):
     words=str(text).split(); lines=[]; line=""
@@ -117,18 +125,18 @@ def make_frame(scene, brand, phase, out):
     # soft orbital backdrop
     d.ellipse((350+int(12*math.sin(phase)), -160, 680, 170),fill=(17,34,66))
     d.ellipse((-180,690,170,1040),fill=(25,22,65))
-    d.text((42,38),brand,font=load_font(24,True),fill=CYAN)
+    d.text((42,38),brand,font=load_font(24,True,brand),fill=CYAN)
     kind=scene.get("visual_type","dna")
     draw_visual(d,kind,phase)
     title=scene.get("text","")
-    title_font=load_font(35,True)
+    title_font=load_font(35,True,title)
     lines=wrap(d,title,title_font,450)[:3]
     yy=520-(len(lines)*48)//2
     for line in lines:
       centered(d,line,yy,title_font,WHITE); yy+=48
     # Captions: concise scene caption stays in sync with the scene's narration section.
     d.rounded_rectangle((26,790,514,912),radius=24,fill=(18,28,49),outline=(64,94,135),width=2)
-    cap_font=load_font(27,True)
+    cap_text=" ".join(caps)\n    cap_font=load_font(27,True,cap_text)
     caps=wrap(d,scene.get("caption",title),cap_font,430)[:2]
     cy=815 if len(caps)==1 else 800
     for line in caps:
