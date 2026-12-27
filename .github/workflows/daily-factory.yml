@@ -71,7 +71,9 @@ jobs:
           git add content-queue/
           if ! git diff --cached --quiet; then
             git commit -m "Mark daily content item as generated"
-            git push
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
 
       - name: Upload review package
