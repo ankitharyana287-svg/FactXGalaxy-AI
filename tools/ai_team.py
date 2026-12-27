@@ -81,7 +81,8 @@ def main():
           out += [answer,""]; used+=1
         else:
           out += ["Skipped: API credentials are not configured.",""]
-      except (urllib.error.URLError, urllib.error.HTTPError, KeyError, IndexError, ValueError, TimeoutError) as e:
+      except Exception as e:
+        # One provider outage must not prevent the video render from continuing.
         out += [f"Provider call failed: {type(e).__name__}: {e}",""]
     Path(args.output).parent.mkdir(parents=True,exist_ok=True)
     Path(args.output).write_text("\n".join(out),encoding="utf-8")
