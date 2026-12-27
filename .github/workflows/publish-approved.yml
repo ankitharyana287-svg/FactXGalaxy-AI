@@ -2,22 +2,12 @@ name: Fact.xGalaxy Approved Publisher
 
 on:
   workflow_dispatch:
-    inputs:
-      brief_path:
-        description: "Path to a reviewed JSON brief in the repository"
-        required: true
-        type: string
-      confirmation:
-        description: "Type PUBLISH to authorize this one public upload"
-        required: true
-        type: string
 
 permissions:
   contents: read
 
 jobs:
   render-and-publish:
-    if: ${{ inputs.confirmation == 'PUBLISH' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -25,6 +15,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Select the next approved brief automatically
+        id: brief
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          approved = []
+          for path in sorted(Path("content-queue").glob("*.json")):
+              try:
+                  brief = json.loads(path.read_text(encoding="utf-8"))
+              except (OSError, json.JSONDecodeError):
+                  continue
+              if brief.get("human_approved") is True and brief.get("queue_status") == "approved" and brief.get("sources") and brief.get("title"):
+                  approved.append(path)
+          if not approved:
+              raise SystemExit("No human-approved brief is waiting to publish.")
+          selected = approved[0]
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("path=" + selected.as_posix() + "\\n")
+          print("Selected approved brief:", selected)
+          PY
       - name: Install media and publishing dependencies
         run: |
           sudo apt-get update
@@ -33,7 +45,7 @@ jobs:
           python -m pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib requests
       - name: Validate approved brief and render final MP4
         env:
-          BRIEF_PATH: ${{ inputs.brief_path }}
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
         run: |
           python - <<'PY'
           import json, os
@@ -48,7 +60,7 @@ jobs:
           python tools/daily_factory.py --brief "$BRIEF_PATH"
       - name: Publish to configured platforms
         env:
-          BRIEF_PATH: ${{ inputs.brief_path }}
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
