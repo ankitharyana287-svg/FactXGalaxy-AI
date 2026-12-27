@@ -41,7 +41,7 @@ jobs:
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FACTXGALAXY_GEMINI_KEY: ${{ secrets.FACTXGALAXY_GEMINI_KEY }}\n          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           LLAMA_API_KEY: ${{ secrets.LLAMA_API_KEY }}
           LLAMA_BASE_URL: ${{ vars.LLAMA_BASE_URL }}
