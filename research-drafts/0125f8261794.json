@@ -1,0 +1,54 @@
+{
+  "title": "Gaia Unveils Massive Two-Billion-Star Galaxy Map!",
+  "hook": "Kya aapko pata hai hamari galaxy ka ab tak ka sabse bada aur khufiya map release ho gaya hai?",
+  "voiceover": "European Space Agency ke Gaia telescope ne ek extraordinary cosmic data release kiya hai! Yeh Milky Way aur uske aaspaas ka sabse extensive survey hai. Is naye dataset mein lagbhag do billion se zyada stars ki positions, motions aur characteristics ka pata chalta hai. Isne 23 naye dormant black holes bhi dhundhe hain, jismein sabse heavy aur Earth ke sabse close wala black hole bhi shamil hai! Yeh black holes apne companion stars ke 'wobble' se detect kiye gaye kyunki yeh surrounding material consume nahi karte. Saath hi, isne thousands of possible exoplanets ka census bhi reveal kiya hai!",
+  "key_points": [
+    "Gaia Data Release 4 covers nearly two billion stars in our galaxy and beyond.",
+    "Discovered 23 new dormant black holes by tracking stellar 'wobbles'.",
+    "Includes the most massive dormant black hole (37 Suns) and closest one (650 light-years away).",
+    "Revealed thousands of possible temperate giant exoplanets."
+  ],
+  "caveat": "All facts and figures are based strictly on the provided ESA Gaia Data Release source text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Gaia Releases Epic Galaxy Map!",
+      "visual_type": "science",
+      "visual": "A vibrant digital map showing stars and galaxies rotating in space."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "23 Dormant Black Holes Found!",
+      "visual_type": "science",
+      "visual": "An animation representing a hidden black hole pulling on a companion star, making it wobble."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Record-Breaking Discoveries",
+      "visual_type": "science",
+      "visual": "Graphics highlighting a massive black hole 37 times the mass of the Sun."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Thousands of Possible Exoplanets",
+      "visual_type": "science",
+      "visual": "Visualisation of distant exoplanets orbiting alien star systems in the Milky Way."
+    }
+  ],
+  "description": "Discover the secrets of the Milky Way with ESA's Gaia Data Release 4, featuring a map of nearly two billion stars, new dormant black holes, and thousands of potential exoplanets.",
+  "hashtags": "#Gaia #MilkyWay #Astronomy #SpaceNews #BlackHoles #ESA",
+  "claims_to_check": [
+    "Gaia DR4 contains data on nearly two billion stars.",
+    "23 new dormant black holes were discovered, including one 37 times the mass of the Sun and another 650 light-years away."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+  ],
+  "source_name": "ESA",
+  "source_title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "0125f8261794",
+  "draft_id": "9288af52f325"
+}

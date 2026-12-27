@@ -1,0 +1,65 @@
+{
+  "title": "Gaia Releases Largest-Ever Cosmic Data!",
+  "hook": "Kya aapko pata hai ki ESA ka Gaia mission lekar aa raha hai sabse bada cosmic data?",
+  "voiceover": "European Space Agency aur Gaia mission representatives unveil karne wale hain Gaia Data Release 4, jo mission ka pehla principal data release hai. Yeh data based hai half observations par jo gather ki gayi hain mission ke 11-year lifetime ke dauran. Yeh cosmic data ka treasure trove offer karega unprecedented insights hamari Milky Way galaxy aur galactic neighbourhood ke baare mein. ESA ke Gaia ne map kiya hai position, distance, proper motions, brightness aur colour do billion se zyada stars ka. Yeh observations advance karegi hamari understanding ko galaxy ki origin aur evolutionary history par.",
+  "key_points": [
+    "Gaia Data Release 4 is the mission's first principal data release.",
+    "It is based on half the observations gathered over an 11-year lifetime.",
+    "Gaia surveyed the sky mapping over two billion stars."
+  ],
+  "caveat": "This is unverified cosmic data information based solely on the provided ESA text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Gaia releases largest-ever cosmic data!",
+      "visual_type": "science",
+      "visual": "A graphic showing cosmic data release headlines from ESA."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Gaia Data Release 4",
+      "visual_type": "science",
+      "visual": "Animation representing space missions and satellite data collection."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "11 years of observations",
+      "visual_type": "science",
+      "visual": "Visuals depicting the Milky Way galaxy and distant space."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Mapping over two billion stars",
+      "visual_type": "science",
+      "visual": "Graphic stars mapping positions, brightness, and colors."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Understanding galaxy evolution",
+      "visual_type": "science",
+      "visual": "Astrophysics graphics showing the structure and origin of the galaxy."
+    }
+  ],
+  "description": "Watch live as ESA's Gaia mission unveils its largest-ever cosmic data release, offering unprecedented insights into our Milky Way galaxy.",
+  "hashtags": [
+    "#Gaia",
+    "#ESA",
+    "#Space",
+    "#MilkyWay",
+    "#Astronomy"
+  ],
+  "claims_to_check": [
+    "Gaia Data Release 4 is the mission's first principal data release.",
+    "Gaia surveyed more than two billion stars."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data"
+  ],
+  "source_name": "ESA",
+  "source_title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "be25100da016",
+  "draft_id": "40c57779158a"
+}

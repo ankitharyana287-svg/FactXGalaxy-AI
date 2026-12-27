@@ -1,0 +1,66 @@
+{
+  "title": "How a Secret Dust Blindly Tested BepiColombo's Mercury Instruments!",
+  "hook": "Can a secret artificial dust help scientists blindly test instruments heading to the least explored planet of our inner Solar System? Let's find out!",
+  "voiceover": "Meet Mercury Y, a secret simulant dust created in Germany by Océane Barraud's team at DLR and Iris Weber from the University of Münster. Because we cannot visit Mercury's surface to collect physical samples, scientists crafted this mysterious 40-gram dust combining synthetic and natural materials with low iron content. They posted small grams of this confidential dust to laboratories worldwide. Using replica instruments, teams tested the samples blindly without knowing the composition! After analysis, they compared results, proving that combining multiple instruments gives the most accurate analysis. Now, BepiColombo has arrived at Mercury to start science observations in April!",
+  "key_points": [
+    "Mercury Y is a secret simulant dust created in Germany by DLR and the University of Münster.",
+    "Scientists posted grams of the confidential dust to teams working on five BepiColombo instruments for blind testing.",
+    "The dust mimics Mercury's expected low iron content and volatile elements.",
+    "Combining data from multiple instruments showed the most accurate analysis, giving scientists confidence for real data."
+  ],
+  "caveat": "This draft is unverified and based solely on the provided ESA text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "A secret dust for Mercury!",
+      "visual_type": "science",
+      "visual": "Close-up of dark simulant dust in a laboratory setting representing Mercury Y."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Why build a fake Mercury surface?",
+      "visual_type": "science",
+      "visual": "Graphic or photo showing the cratered, difficult-to-observe surface of planet Mercury."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Crafting Mercury Y in Germany",
+      "visual_type": "science",
+      "visual": "Laboratory setup showing instruments and materials used to combine synthetic and low-iron natural elements."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Blind testing instrument teams",
+      "visual_type": "science",
+      "visual": "Scientists working in a laboratory or cleanroom analyzing samples without knowing the exact composition."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "BepiColombo arrives at Mercury!",
+      "visual_type": "science",
+      "visual": "Animation or graphic of the BepiColombo spacecraft near Mercury."
+    }
+  ],
+  "description": "Discover how scientists used a secret artificial dust called Mercury Y to blindly test BepiColombo's scientific instruments before its observations of Mercury.",
+  "hashtags": [
+    "#BepiColombo",
+    "#Mercury",
+    "#SpaceScience",
+    "#ESA",
+    "#Astronomy"
+  ],
+  "claims_to_check": [
+    "Mercury Y was created by Océane Barraud's team at DLR in collaboration with Iris Weber from the University of Münster.",
+    "BepiColombo arrived at Mercury and scientific observations are due to start in April."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments"
+  ],
+  "source_name": "ESA",
+  "source_title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "2939a778377f",
+  "draft_id": "b57d8bd773f8"
+}

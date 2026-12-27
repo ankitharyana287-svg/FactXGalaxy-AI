@@ -1,0 +1,55 @@
+{
+  "title": "BepiColombo’s Epic Arrival at Mercury!",
+  "hook": "After eight years of travelling through space, BepiColombo has finally reached Mercury! Let's look at the updates!",
+  "voiceover": "After eight long years travelling through the inner Solar System, the BepiColombo mission has arrived at Mercury! Led by ESA and JAXA, it is the first mission to orbit Mercury with two spacecraft at the same time: ESA's Mercury Planetary Orbiter and JAXA's Mio. In November 2026, it entered orbit using a special technique called weak stability capture. Despite a software glitch during a thruster burn, the team adapted the trajectory successfully. Following this, both orbiters successfully separated in December, marking a massive milestone for space science as the mission prepares for its full science phase!",
+  "key_points": [
+    "BepiColombo arrived at Mercury after eight years of travel.",
+    "Joint mission by ESA and JAXA utilizing two simultaneous orbiters: MPO and Mio.",
+    "Successfully entered Mercury orbit in November 2026 using weak stability capture.",
+    "MPO and Mio successfully separated in December 2026, preparing for the science phase."
+  ],
+  "caveat": "While orbiters separated successfully, recent updates noted that teams are analyzing data regarding the sunshield separation sequence.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "8 Years of Space Travel",
+      "visual_type": "science",
+      "visual": "Animation showing a spacecraft travelling through the inner Solar System towards a grey rocky planet."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Two Spacecraft Orbiting Mercury",
+      "visual_type": "science",
+      "visual": "Diagram showing two separate orbiters, MPO and Mio, circling Mercury simultaneously."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Weak Stability Capture",
+      "visual_type": "science",
+      "visual": "Simulation of a spacecraft entering a planetary orbit at lower speeds."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "MPO and Mio Separation",
+      "visual_type": "science",
+      "visual": "Animation depicting two connected spacecraft units pushing apart via a spring mechanism in space."
+    }
+  ],
+  "description": "Catch up on the latest updates from the ESA and JAXA BepiColombo mission as it arrives at Mercury, deploys its orbiters, and prepares for groundbreaking science.",
+  "hashtags": "#BepiColombo #Mercury #SpaceExploration #ESA #JAXA #Astronomy",
+  "claims_to_check": [
+    "BepiColombo is a joint ESA and JAXA mission.",
+    "MPO and Mio separated in December 2026.",
+    "Entered orbit using weak stability capture."
+  ],
+  "sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+  ],
+  "source_name": "ESA",
+  "source_title": "Latest updates: BepiColombo's arrival at Mercury",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "fbbe641cf320",
+  "draft_id": "f14701e2df2f"
+}

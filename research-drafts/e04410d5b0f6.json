@@ -1,0 +1,61 @@
+{
+  "title": "Geminid Meteors over the Mangyu Waterfall",
+  "hook": "Ever seen over a hundred meteors rushing down like water before a stunning waterfall?",
+  "voiceover": "Look at this breathtaking view! Over a hundred Geminid meteors were captured flowing out from the constellation Gemini, gleaming right over the Mangyu Waterfall in Yunnan Province, China. Captured during the mid-December meteor shower over the night of December 14 and 15, these streaks trace back to a radiant point near Pollux and Castor. Even the constellation Orion and the faint Milky Way galaxy are visible in the vista! These meteors started as sand-sized bits expelled from asteroid 3200 Phaethon. This incredible sight was featured as NASA's Astronomy Picture of the Day.",
+  "key_points": [
+    "Over a hundred Geminid meteors captured over the Mangyu Waterfall in Yunnan Province, China.",
+    "Meteors were photographed in successively added exposures on the night of December 14 and 15.",
+    "Streaks trace back to a radiant point near the bright stars Pollux and Castor in the constellation Gemini.",
+    "The meteors originated as sand-sized bits expelled from asteroid 3200 Phaethon during its orbit."
+  ],
+  "caveat": "Unverified draft based solely on the provided text dated December 27, 2026.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "Geminid Meteors over the Mangyu Waterfall",
+      "visual_type": "science",
+      "visual": "A scenic view of a waterfall with bright meteor streaks lighting up the night sky above it."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Captured in China over December 14 and 15",
+      "visual_type": "science",
+      "visual": "Successively added exposures showing over a hundred meteors flowing out from the constellation Gemini in Yunnan Province."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Orion and the Milky Way Visible",
+      "visual_type": "science",
+      "visual": "A wide night sky vista showing the constellation Orion on the lower left and the faint band of the Milky Way galaxy."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Asteroid 3200 Phaethon's Debris",
+      "visual_type": "science",
+      "visual": "Graphic showing sand-sized bits expelled from an elliptical orbit through the inner Solar System."
+    }
+  ],
+  "description": "Discover NASA's Astronomy Picture of the Day featuring Geminid Meteors over the Mangyu Waterfall in Yunnan Province, China, captured by Luo Hongyang.",
+  "hashtags": [
+    "#NASA",
+    "#APOD",
+    "#Meteors",
+    "#Geminids",
+    "#Astronomy",
+    "#MilkyWay"
+  ],
+  "claims_to_check": [
+    "Over a hundred meteors were caught in successively added exposures over the night of December 14 and 15 before the Mangyu Waterfall.",
+    "Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon."
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+  ],
+  "source_name": "NASA",
+  "source_title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "e04410d5b0f6",
+  "draft_id": "e8963723b49e"
+}
