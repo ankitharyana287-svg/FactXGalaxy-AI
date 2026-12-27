@@ -6,6 +6,7 @@ on:
     paths:
       - "examples/**"
       - "tools/render_short.py"
+      - "tools/generate_voiceover.py"
       - "requirements.txt"
       - ".github/workflows/render-short.yml"
 
@@ -25,21 +26,24 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install FFmpeg
+      - name: Install FFmpeg and Hindi fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg fonts-noto-core
 
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
 
-      - name: Render sample vertical MP4
-        run: python tools/render_short.py examples/dna-short.json --output output/factxgalaxy-dna-short.mp4
+      - name: Generate Hindi voiceover (free Edge TTS endpoint)
+        run: python tools/generate_voiceover.py examples/dna-short.json --output output/voiceover.mp3
+
+      - name: Render vertical MP4 with narration
+        run: python tools/render_short.py examples/dna-short.json --audio output/voiceover.mp3 --output output/factxgalaxy-dna-short.mp4
 
       - name: Upload rendered MP4 as workflow artifact
         uses: actions/upload-artifact@v4
         with:
-          name: factxgalaxy-short-video
+          name: factxgalaxy-short-video-with-voice
           path: output/factxgalaxy-dna-short.mp4
           if-no-files-found: error
           retention-days: 7
