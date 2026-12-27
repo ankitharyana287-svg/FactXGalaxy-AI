@@ -166,27 +166,59 @@ def draw_visual(draw, kind, phase):
       dna(draw,W//2,250,52,phase)
 
 def make_frame(scene, brand, phase, out):
-    im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
-    # soft orbital backdrop
-    d.ellipse((350+int(12*math.sin(phase)), -160, 680, 170),fill=(17,34,66))
-    d.ellipse((-180,690,170,1040),fill=(25,22,65))
-    draw_text(d,(42,38),brand,24,CYAN,True)
+    # Premium science-motion-graphics frame: layered midnight gradient,
+    # soft orbital glow, restrained particles, clear title and captions.
+    im=Image.new("RGB",(W,H))
+    px=im.load()
+    for y in range(H):
+      t=y/(H-1)
+      col=(int(5+8*t),int(10+9*t),int(25+24*t))
+      for x in range(W):
+        glow=max(0,1-math.sqrt(((x-390)/520)**2+((y-180)/680)**2))
+        px[x,y]=(min(255,col[0]+int(8*glow)),min(255,col[1]+int(19*glow)),min(255,col[2]+int(35*glow)))
+    d=ImageDraw.Draw(im,"RGBA")
+    # Fine orbital rings and drifting stars create depth without distracting.
+    drift=phase*8
+    for i in range(34):
+      x=(i*97+int(drift*(1 if i%2 else -1)))%W
+      y=(i*173+41)%H
+      rad=1+(i%3)
+      alpha=65+(i%4)*20
+      d.ellipse((x-rad,y-rad,x+rad,y+rad),fill=(130,205,255,alpha))
+    d.ellipse((315,-195,675,165),outline=(70,155,220,42),width=2)
+    d.ellipse((-210,690,165,1065),outline=(145,110,255,36),width=2)
+    # Top brand strip
+    d.rounded_rectangle((28,26,512,78),radius=18,fill=(9,19,39,220),outline=(72,128,190,105),width=1)
+    draw_text(d,(48,40),brand,23,CYAN,True)
+    d.rounded_rectangle((397,42,488,62),radius=9,fill=(20,48,75,220),outline=(80,180,220,100),width=1)
+    draw_text(d,(412,43),"SCIENCE",13,WHITE,True)
     kind=scene.get("visual_type","dna")
     draw_visual(d,kind,phase)
+    # Soft frame around the central visual stage
+    d.rounded_rectangle((32,105,508,490),radius=34,outline=(82,139,195,75),width=2)
     title=scene.get("text","")
     title_font=load_font(35,True,title)
     lines=wrap(d,title,title_font,450)[:3]
-    yy=520-(len(lines)*48)//2
+    yy=535-(len(lines)*49)//2
     for line in lines:
-      centered(d,line,yy,title_font,WHITE); yy+=48
-    # Captions: concise scene caption stays in sync with the scene's narration section.
-    d.rounded_rectangle((26,790,514,912),radius=24,fill=(18,28,49),outline=(64,94,135),width=2)
+      centered(d,line,yy,title_font,WHITE); yy+=49
+    # Accent divider
+    d.rounded_rectangle((205,650,335,655),radius=3,fill=(80,220,255,190))
+    # Caption panel
+    d.rounded_rectangle((25,770,515,916),radius=25,fill=(8,17,35,235),outline=(70,115,170,130),width=2)
+    d.rounded_rectangle((45,790,51,895),radius=3,fill=(80,220,255,230))
     caption_text=scene.get("caption",title)
     cap_font=load_font(27,True,caption_text)
-    caps=wrap(d,caption_text,cap_font,430)[:2]
-    cy=815 if len(caps)==1 else 800
+    caps=wrap(d,caption_text,cap_font,420)[:2]
+    cy=813 if len(caps)==1 else 800
     for line in caps:
-      centered(d,line,cy,cap_font,WHITE); cy+=39
+      centered(d,line,cy,cap_font,WHITE); cy+=40
+    # Cinematic vignette
+    overlay=Image.new("RGBA",(W,H),(0,0,0,0)); od=ImageDraw.Draw(overlay)
+    for inset in range(0,100,8):
+      alpha=max(0,18-int(inset*.16))
+      od.rectangle((inset,inset,W-inset,H-inset),outline=(0,0,0,alpha),width=8)
+    im=Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB")
     im.save(out)
 
 def main():
