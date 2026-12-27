@@ -1,0 +1,64 @@
+{
+  "brand": "Fact.xGalaxy",
+  "title": "शुक्र ग्रह पर दिन साल से लंबा क्यों?",
+  "hook": "एक ऐसा ग्रह जहाँ एक दिन, उसके पूरे साल से भी लंबा होता है!",
+  "voiceover": "हमारी पृथ्वी पर एक दिन 24 घंटे का होता है। लेकिन शुक्र ग्रह पर अपनी धुरी पर एक चक्कर पूरा करने में लगभग 243 पृथ्वी-दिन लगते हैं। जबकि सूर्य का एक चक्कर लगाने में उसे करीब 225 पृथ्वी-दिन लगते हैं। यानी शुक्र का rotation period उसके year से भी लंबा है। एक जरूरी बात: यहाँ दिन से मतलब ग्रह के अपनी धुरी पर घूमने का समय है। शुक्र उल्टी दिशा में भी घूमता है। अंतरिक्ष के ऐसे facts के लिए Fact.xGalaxy को subscribe करो।",
+  "key_points": [
+    "शुक्र का sidereal rotation period लगभग 243 पृथ्वी-दिन है।",
+    "शुक्र का orbital period लगभग 225 पृथ्वी-दिन है।",
+    "शुक्र अधिकांश ग्रहों के उलट दिशा में घूमता है।"
+  ],
+  "sources": [
+    "https://science.nasa.gov/venus/venus-facts/",
+    "https://spaceplace.nasa.gov/all-about-venus/en/"
+  ],
+  "scenes": [
+    {
+      "text": "एक दिन, एक साल से भी लंबा!",
+      "caption": "शुक्र पर दिन साल से लंबा?",
+      "duration_seconds": 7,
+      "visual_type": "venus"
+    },
+    {
+      "text": "243 पृथ्वी-दिन में एक rotation",
+      "caption": "Rotation: लगभग 243 दिन",
+      "duration_seconds": 9,
+      "visual_type": "venus"
+    },
+    {
+      "text": "225 पृथ्वी-दिन में एक orbit",
+      "caption": "एक साल: लगभग 225 दिन",
+      "duration_seconds": 9,
+      "visual_type": "venus"
+    },
+    {
+      "text": "शुक्र उल्टी दिशा में घूमता है",
+      "caption": "यह उल्टी दिशा में घूमता है",
+      "duration_seconds": 8,
+      "visual_type": "venus"
+    },
+    {
+      "text": "Rotation और revolution अलग हैं",
+      "caption": "ऐसे facts के लिए Subscribe",
+      "duration_seconds": 7,
+      "visual_type": "factcheck"
+    }
+  ],
+  "fact_status": "Needs human verification",
+  "caveat": "243 दिन का आँकड़ा शुक्र के sidereal rotation period के लिए है; सूर्योदय से अगले सूर्योदय तक का solar day लगभग 117 पृथ्वी-दिन है। Script में दोनों अवधारणाओं को अलग रखा गया है।",
+  "description": "शुक्र ग्रह का rotation period उसके orbital year से लंबा है। NASA के स्रोतों के आधार पर आसान हिंदी में समझें।",
+  "tags": [
+    "Venus",
+    "Space Facts",
+    "Astronomy",
+    "Hindi Science",
+    "FactxGalaxy"
+  ],
+  "hashtags": [
+    "#Venus",
+    "#SpaceFacts",
+    "#ScienceFacts",
+    "#HindiFacts",
+    "#Shorts"
+  ]
+}
