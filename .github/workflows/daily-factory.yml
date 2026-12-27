@@ -11,10 +11,13 @@ on:
     - cron: "30 3 * * *"
   push:
     branches:
+      - main
       - feature/free-daily-pipeline
     paths:
       - "tools/daily_factory.py"
       - "tools/quality_check.py"
+      - "tools/render_short.py"
+      - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
 
 permissions:
