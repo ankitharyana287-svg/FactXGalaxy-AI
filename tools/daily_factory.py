@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Build one pending Fact.xGalaxy content-queue item into a review-ready MP4."""
+"""Build one pending Fact.xGalaxy content-queue item into a review-ready MP4.
+
+The queue entry is marked generated only after the video and media checks succeed.
+"""
 import argparse
 import json
 import subprocess
