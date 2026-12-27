@@ -66,6 +66,39 @@ def draw_visual(draw, kind, phase):
           draw.ellipse((x-7,y-7,x+7,y+7),fill=CYAN)
     elif kind=="dna":
       dna(draw,W//2,280,85,phase*1.4)
+    elif kind=="venus":
+      # Stylized Venus-like planet with a slow retrograde rotation cue.
+      r=int(142*pulse)
+      draw.ellipse((W//2-r,155,W//2+r,155+2*r),fill=(178,116,75),outline=(255,205,145),width=7)
+      for j in range(5):
+        y=205+j*48+int(5*math.sin(phase+j))
+        draw.arc((W//2-r+12,y-28,W//2+r-12,y+42),190,350,fill=(235,177,119),width=7)
+      draw.arc((95,95,445,475),205,330,fill=CYAN,width=5)
+      draw.polygon([(120,135),(101,163),(137,158)],fill=CYAN)
+    elif kind=="moon":
+      r=int(137*pulse)
+      draw.ellipse((W//2-r,140,W//2+r,140+2*r),fill=(194,199,210),outline=WHITE,width=5)
+      for x,y,rr in [(215,235,20),(305,330,28),(235,405,14),(330,205,12)]:
+        draw.ellipse((x-rr,y-rr,x+rr,y+rr),fill=(130,140,158))
+      draw.arc((55,110,485,480),205,335,fill=CYAN,width=5)
+      draw.polygon([(430,140),(455,157),(425,165)],fill=CYAN)
+      draw.ellipse((65,495,110,540),outline=PURPLE,width=5)
+      draw.ellipse((425,495,470,540),outline=PURPLE,width=5)
+      draw.line((115,518,420,518),fill=(100,145,195),width=3)
+    elif kind=="octopus":
+      cx,cy=W//2,270
+      # Simple educational octopus silhouette, not a species-specific depiction.
+      draw.ellipse((cx-78,cy-88,cx+78,cy+82),fill=(150,105,205),outline=(220,190,255),width=6)
+      for i in range(8):
+        a=math.pi+i*math.pi/7
+        x1=cx+int(math.cos(a)*58); y1=cy+int(math.sin(a)*62)
+        x2=cx+int(math.cos(a)*150); y2=cy+int(math.sin(a)*150)
+        draw.line((x1,y1,x2,y2),fill=(174,132,255),width=13)
+        draw.ellipse((x2-7,y2-7,x2+7,y2+7),fill=(225,205,255))
+      for x in (cx-28,cx+28):
+        draw.ellipse((x-9,cy-18,x+9,cy+1),fill=WHITE)
+      for x,y in [(cx-28,cy+45),(cx+28,cy+45),(cx,cy+72)]:
+        draw.ellipse((x-17,y-17,x+17,y+17),fill=(255,112,155))
     elif kind=="factcheck":
       # Animated verification ring and source cards
       r=int(115+8*math.sin(phase*2))
