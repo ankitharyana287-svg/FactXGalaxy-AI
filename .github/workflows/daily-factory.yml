@@ -52,7 +52,7 @@ jobs:
       - name: Discover source-linked research leads
         run: python tools/research_scout.py
 
-      - name: Build next queued short
+      - name: Create source-grounded AI research drafts\n        env:\n          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}\n          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}\n          FACTXGALAXY_GEMINI_KEY: ${{ secrets.FACTXGALAXY_GEMINI_KEY }}\n          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}\n        run: python tools/draft_research.py\n\n      - name: Build next queued short
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
