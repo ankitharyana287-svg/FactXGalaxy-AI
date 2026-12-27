@@ -28,7 +28,7 @@ def load_font(size, bold=False, text=""):
     raise RuntimeError("Required Hindi/Latin font not found. Install fonts-noto-core and fonts-dejavu-core.")
 
 def font_for_run(run, size, bold=False):
-    has_devanagari = any("\\u0900" <= ch <= "\\u097f" for ch in run)
+    has_devanagari = any("\u0900" <= ch <= "\u097f" for ch in run)
     if has_devanagari:
       paths = [
         "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf",
@@ -48,9 +48,9 @@ def font_for_run(run, size, bold=False):
 def text_runs(text):
     text = str(text)
     if not text: return []
-    runs=[]; current=text[0]; is_dev="\\u0900" <= text[0] <= "\\u097f"
+    runs=[]; current=text[0]; is_dev="\u0900" <= text[0] <= "\u097f"
     for ch in text[1:]:
-      dev="\\u0900" <= ch <= "\\u097f"
+      dev="\u0900" <= ch <= "\u097f"
       if dev == is_dev:
         current += ch
       else:
