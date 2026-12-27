@@ -56,3 +56,39 @@ Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROV
 ## AI research draft stage
 
 After RSS discovery, `tools/draft_research.py` opens up to five unseen source pages from the approved NASA/NOAA/ESA domains, extracts readable article text, and asks a configured OpenAI or Gemini model to prepare a Hindi/Hinglish draft with source URL, caveats, storyboard and claims-to-check. Drafts are stored in `research-drafts/` with `queue_status: draft_only`; they are **never** sent to video generation automatically. A human must open the source, verify every claim, edit the draft and deliberately promote an approved JSON brief into `content-queue/`. Without a working OpenAI or Gemini API key, draft creation is skipped; RSS discovery still works. API usage may incur charges or rate limits.
+
+
+## Optional approved publishing (manual trigger, per-video confirmation)
+
+The repository includes `.github/workflows/publish-approved.yml` and `tools/publish_approved.py`. Publishing is **not** part of the unattended daily schedule. Each upload requires a reviewed brief with:
+
+```json
+{
+  "queue_status": "approved",
+  "human_approved": true
+}
+```
+
+The brief must also contain a title and source URLs. After watching the complete rendered video and checking every claim/caption, edit the brief to mark it approved. Then open **Actions → Fact.xGalaxy Approved Publisher → Run workflow**, provide the brief path, and type exactly `PUBLISH`. This authorizes one public upload for that run.
+
+### YouTube setup
+
+Create an OAuth client in Google Cloud for the YouTube Data API and obtain a refresh token for the channel owner. Add these GitHub Actions repository secrets (Settings → Secrets and variables → Actions → Secrets):
+
+- `YOUTUBE_CLIENT_ID`
+- `YOUTUBE_CLIENT_SECRET`
+- `YOUTUBE_REFRESH_TOKEN`
+
+The workflow uploads the rendered MP4 as a **public YouTube video** only after the explicit per-run confirmation. Never commit OAuth credentials or paste them into chat.
+
+### Instagram setup
+
+Instagram Reels publishing requires an eligible professional Instagram account connected to a Facebook Page, the required Meta app permissions/access token, and a publicly reachable HTTPS video URL. Add secrets:
+
+- `INSTAGRAM_ACCESS_TOKEN`
+- `INSTAGRAM_USER_ID`
+- `INSTAGRAM_PUBLIC_VIDEO_URL`
+
+Add repository variable `META_GRAPH_VERSION` with a currently supported Graph API version. The video URL must point to the approved rendered MP4 hosted on an HTTPS location that Meta can fetch. If these are absent, Instagram is skipped; YouTube can still publish.
+
+**Important:** No credentials are currently assumed to exist. Until the secrets and required account/API setup are completed, no social account can be uploaded to. A successful render is not a fact-check; human source review and approval remain required.
