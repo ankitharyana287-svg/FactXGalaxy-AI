@@ -2,11 +2,17 @@ name: Fact.xGalaxy Approved Publisher
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
   repository_dispatch:
     types: [publish_approved]
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: factxgalaxy-approved-publisher
+  cancel-in-progress: false
 
 jobs:
   render-and-publish:
@@ -17,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Select the next approved brief automatically
+      - name: Select the next chat-approved brief
         id: brief
         shell: bash
         run: |
@@ -33,19 +39,28 @@ jobs:
               if brief.get("human_approved") is True and brief.get("queue_status") == "approved" and brief.get("sources") and brief.get("title"):
                   approved.append(path)
           if not approved:
-              raise SystemExit("No human-approved brief is waiting to publish.")
+              print("No chat-approved brief is waiting to publish.")
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+                  output.write("found=false\\n")
+              raise SystemExit(0)
           selected = approved[0]
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write("path=" + selected.as_posix() + "\n")
-          print("Selected approved brief:", selected)
+              output.write("found=true\\n")
+              output.write("path=" + selected.as_posix() + "\\n")
+          print("Selected chat-approved brief:", selected)
           PY
+      - name: Stop when no approval is waiting
+        if: steps.brief.outputs.found != 'true'
+        run: echo "Nothing to publish."
       - name: Install media and publishing dependencies
+        if: steps.brief.outputs.found == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-core
           python -m pip install -r requirements.txt
           python -m pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib requests
-      - name: Validate approved brief and render final MP4
+      - name: Validate and render the approved preview
+        if: steps.brief.outputs.found == 'true'
         env:
           BRIEF_PATH: ${{ steps.brief.outputs.path }}
         run: |
@@ -56,11 +71,32 @@ jobs:
           if not p.is_file(): raise SystemExit("Brief path not found")
           b=json.loads(p.read_text(encoding="utf-8"))
           if b.get("human_approved") is not True or b.get("queue_status") != "approved":
-              raise SystemExit("Brief must have human_approved=true and queue_status='approved'.")
-          if not b.get("sources"): raise SystemExit("Approved brief must list source URLs.")
+              raise SystemExit("A fresh chat approval is required.")
+          if not b.get("sources") or not b.get("title"): raise SystemExit("Title and sources are required.")
           PY
           python tools/daily_factory.py --brief "$BRIEF_PATH"
+      - name: Claim this approval to prevent duplicate uploads
+        if: steps.brief.outputs.found == 'true'
+        env:
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path(os.environ["BRIEF_PATH"])
+          b=json.loads(p.read_text(encoding="utf-8"))
+          if b.get("human_approved") is not True or b.get("queue_status") != "approved":
+              raise SystemExit("Approval changed before publishing; stopping.")
+          b["queue_status"]="publishing"
+          p.write_text(json.dumps(b,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$BRIEF_PATH"
+          git commit -m "Claim chat-approved short for publishing"
+          git push
       - name: Publish to configured platforms
+        if: steps.brief.outputs.found == 'true'
         env:
           BRIEF_PATH: ${{ steps.brief.outputs.path }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -70,7 +106,33 @@ jobs:
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           INSTAGRAM_PUBLIC_VIDEO_URL: ${{ secrets.INSTAGRAM_PUBLIC_VIDEO_URL }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
-        run: python tools/publish_approved.py
+        run: |
+          set -o pipefail
+          python tools/publish_approved.py | tee output/publish.log
+      - name: Mark the upload complete
+        if: steps.brief.outputs.found == 'true' && success()
+        env:
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path(os.environ["BRIEF_PATH"])
+          b=json.loads(p.read_text(encoding="utf-8"))
+          b["queue_status"]="published"
+          b["human_approved"]=False
+          log=Path("output/publish.log").read_text(encoding="utf-8") if Path("output/publish.log").exists() else ""
+          for line in log.splitlines():
+              if "YouTube: https://www.youtube.com/watch?v=" in line:
+                  b["published_url"]=line.split("YouTube: ",1)[1].strip()
+          b["published_platforms"]=["YouTube"] if b.get("published_url") else ["Configured platform"]
+          p.write_text(json.dumps(b,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$BRIEF_PATH"
+          git commit -m "Mark approved short as published"
+          git push
       - name: Upload published video and logs for records
         if: always()
         uses: actions/upload-artifact@v4
