@@ -9,6 +9,13 @@ on:
         type: string
   schedule:
     - cron: "30 3 * * *"
+  push:
+    branches:
+      - feature/free-daily-pipeline
+    paths:
+      - "tools/daily_factory.py"
+      - "tools/quality_check.py"
+      - ".github/workflows/daily-factory.yml"
 
 permissions:
   contents: write
