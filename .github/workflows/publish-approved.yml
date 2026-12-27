@@ -47,7 +47,7 @@ jobs:
           python -m pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib requests
       - name: Validate approved brief and render final MP4
         env:
-          BRIEF_PATH: \${{ steps.brief.outputs.path }}
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
         run: |
           python - <<'PY'
           import json, os
@@ -62,14 +62,14 @@ jobs:
           python tools/daily_factory.py --brief "$BRIEF_PATH"
       - name: Publish to configured platforms
         env:
-          BRIEF_PATH: \${{ steps.brief.outputs.path }}
-          YOUTUBE_CLIENT_ID: \${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: \${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: \${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          INSTAGRAM_ACCESS_TOKEN: \${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          INSTAGRAM_USER_ID: \${{ secrets.INSTAGRAM_USER_ID }}
-          INSTAGRAM_PUBLIC_VIDEO_URL: \${{ secrets.INSTAGRAM_PUBLIC_VIDEO_URL }}
-          META_GRAPH_VERSION: \${{ vars.META_GRAPH_VERSION }}
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_PUBLIC_VIDEO_URL: ${{ secrets.INSTAGRAM_PUBLIC_VIDEO_URL }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
         run: python tools/publish_approved.py
       - name: Upload published video and logs for records
         if: always()
