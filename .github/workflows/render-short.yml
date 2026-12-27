@@ -2,13 +2,19 @@ name: Render Fact.xGalaxy Short
 
 on:
   workflow_dispatch:
+    inputs:
+      brief:
+        description: "JSON brief path to render"
+        required: true
+        default: "content-queue/001-dna-short.json"
+        type: string
   push:
     paths:
-      - "examples/**"
       - "tools/render_short.py"
       - "tools/generate_voiceover.py"
       - "tools/ai_team.py"
-      - "tools/assemble_flow.py"
+      - "tools/quality_check.py"
+      - "tools/daily_factory.py"
       - "requirements.txt"
       - ".github/workflows/render-short.yml"
 
@@ -18,7 +24,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -38,7 +44,7 @@ jobs:
           python -m pip install -r requirements.txt
           python -c 'from PIL import features; print("Pillow RAQM:", features.check_feature("raqm")); assert features.check_feature("raqm"), "RAQM shaping is required for Hindi text"'
 
-      - name: Run optional AI editorial team
+      - name: Render selected brief with Hindi voiceover and checks
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
@@ -50,26 +56,20 @@ jobs:
           LLAMA_API_KEY: ${{ secrets.LLAMA_API_KEY }}
           LLAMA_BASE_URL: ${{ vars.LLAMA_BASE_URL }}
           LLAMA_MODEL: ${{ vars.LLAMA_MODEL }}
-        run: python tools/ai_team.py examples/dna-short.json --output output/ai-team-review.md
+        run: |
+          mkdir -p output
+          python tools/daily_factory.py --brief "${{ inputs.brief || 'content-queue/001-dna-short.json' }}"
 
-      - name: Generate Hindi voiceover (free Edge TTS endpoint)
-        run: python tools/generate_voiceover.py examples/dna-short.json --output output/voiceover.mp3
-
-      - name: Render vertical MP4 with narration
-        run: python tools/render_short.py examples/dna-short.json --audio output/voiceover.mp3 --output output/factxgalaxy-dna-short.mp4
-
-      - name: Upload AI team review
-        if: always() && hashFiles('output/ai-team-review.md') != ''
+      - name: Upload review package
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: factxgalaxy-ai-team-review
-          path: output/ai-team-review.md
-          retention-days: 7
-
-      - name: Upload rendered MP4 as workflow artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: factxgalaxy-short-video-with-voice
-          path: output/factxgalaxy-dna-short.mp4
-          if-no-files-found: error
+          name: factxgalaxy-dna-review-package
+          path: |
+            output/*.mp4
+            output/*.mp3
+            output/*report.md
+            output/ai-team-review.md
+            output/selected-brief.json
+          if-no-files-found: warn
           retention-days: 7
