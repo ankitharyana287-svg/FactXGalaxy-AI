@@ -8,8 +8,8 @@ video_path = None
 brief = json.loads(brief_path.read_text(encoding="utf-8"))
 slug = "".join(c.lower() if c.isalnum() else "-" for c in brief.get("title", "short")).strip("-")[:48] or "short"
 video_path = Path("output") / (slug + ".mp4")
-if brief.get("human_approved") is not True or brief.get("queue_status") != "approved":
-    raise SystemExit("BLOCKED: brief must contain human_approved=true and queue_status='approved'.")
+if brief.get("human_approved") is not True or brief.get("queue_status") != "publishing":
+    raise SystemExit("BLOCKED: brief must be chat-approved and claimed for publishing.")
 if not brief.get("sources") or not brief.get("title"):
     raise SystemExit("BLOCKED: title and source URLs are required.")
 if not video_path.is_file() or video_path.stat().st_size < 100_000:
