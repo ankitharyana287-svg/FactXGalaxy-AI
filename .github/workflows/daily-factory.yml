@@ -1,0 +1,82 @@
+name: Fact.xGalaxy Daily Content Factory
+
+on:
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: "Optional JSON brief path. Leave blank to use the next pending item in content-queue/"
+        required: false
+        type: string
+  schedule:
+    - cron: "30 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: factxgalaxy-daily-factory
+  cancel-in-progress: false
+
+jobs:
+  build-one-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and Hindi fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Build next queued short
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          FACTXGALAXY_GEMINI_KEY: ${{ secrets.FACTXGALAXY_GEMINI_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          LLAMA_API_KEY: ${{ secrets.LLAMA_API_KEY }}
+          LLAMA_BASE_URL: ${{ vars.LLAMA_BASE_URL }}
+          LLAMA_MODEL: ${{ vars.LLAMA_MODEL }}
+        run: |
+          if [ -n "${{ inputs.brief }}" ]; then
+            python tools/daily_factory.py --brief "${{ inputs.brief }}"
+          else
+            python tools/daily_factory.py
+          fi
+
+      - name: Save generated queue status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content-queue/
+          if ! git diff --cached --quiet; then
+            git commit -m "Mark daily content item as generated"
+            git push
+          fi
+
+      - name: Upload review package
+        uses: actions/upload-artifact@v4
+        with:
+          name: factxgalaxy-daily-review
+          path: |
+            output/*.mp4
+            output/voiceover.mp3
+            output/selected-brief.json
+            output/ai-team-review.md
+            output/preflight-report.md
+            output/quality-report.md
+          if-no-files-found: error
+          retention-days: 7
