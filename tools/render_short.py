@@ -135,8 +135,8 @@ def main():
             subprocess.run([
                 ffmpeg, "-y", "-i", str(silent), "-i", str(audio),
                 "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
-                "-c:a", "aac", "-b:a", "160k", "-t", str(total_duration),
-                "-shortest", "-movflags", "+faststart", str(out_path)
+                "-af", "apad", "-c:a", "aac", "-b:a", "160k", "-t", str(total_duration),
+                "-movflags", "+faststart", str(out_path)
             ], check=True)
             print("Voiceover audio added.")
         else:
