@@ -82,15 +82,22 @@ jobs:
           fi
 
       - name: Save generated queue status and research leads
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -euxo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content-queue/ research-inbox/ research-drafts/
+          mkdir -p content-queue research-inbox research-drafts
+          git add -A -- content-queue research-inbox research-drafts
+          git status --short
           if ! git diff --cached --quiet; then
             git commit -m "Save research leads and daily content status"
             git fetch origin "$GITHUB_REF_NAME"
             git rebase "origin/$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
+          else
+            echo "No tracked research or queue changes to save."
           fi
 
       - name: Upload review package
