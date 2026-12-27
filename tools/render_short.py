@@ -136,8 +136,9 @@ def make_frame(scene, brand, phase, out):
       centered(d,line,yy,title_font,WHITE); yy+=48
     # Captions: concise scene caption stays in sync with the scene's narration section.
     d.rounded_rectangle((26,790,514,912),radius=24,fill=(18,28,49),outline=(64,94,135),width=2)
-    cap_text=" ".join(caps)\n    cap_font=load_font(27,True,cap_text)
-    caps=wrap(d,scene.get("caption",title),cap_font,430)[:2]
+    caption_text=scene.get("caption",title)
+    cap_font=load_font(27,True,caption_text)
+    caps=wrap(d,caption_text,cap_font,430)[:2]
     cy=815 if len(caps)==1 else 800
     for line in caps:
       centered(d,line,cy,cap_font,WHITE); cy+=39
