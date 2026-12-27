@@ -10,7 +10,7 @@ BG=(8,13,29); WHITE=(247,249,255); CYAN=(80,220,255); PURPLE=(174,132,255); MUTE
 def load_font(size, bold=False, text=""):
     # Noto Devanagari covers Hindi but not every Latin glyph on all runners.
     # Use DejaVu for Latin-only labels and Noto for Devanagari text.
-    has_devanagari = any("\\u0900" <= ch <= "\\u097f" for ch in str(text))
+    has_devanagari = any("\u0900" <= ch <= "\u097f" for ch in str(text))
     if has_devanagari:
       names = [
         "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf" if bold else "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf",
