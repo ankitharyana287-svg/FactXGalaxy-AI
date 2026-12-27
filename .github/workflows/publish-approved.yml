@@ -1,0 +1,68 @@
+name: Fact.xGalaxy Approved Publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      brief_path:
+        description: "Path to a reviewed JSON brief in the repository"
+        required: true
+        type: string
+      confirmation:
+        description: "Type PUBLISH to authorize this one public upload"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render-and-publish:
+    if: ${{ inputs.confirmation == 'PUBLISH' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install media and publishing dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          python -m pip install -r requirements.txt
+          python -m pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib requests
+      - name: Validate approved brief and render final MP4
+        env:
+          BRIEF_PATH: ${{ inputs.brief_path }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path(os.environ["BRIEF_PATH"])
+          if not p.is_file(): raise SystemExit("Brief path not found")
+          b=json.loads(p.read_text(encoding="utf-8"))
+          if b.get("human_approved") is not True or b.get("queue_status") != "approved":
+              raise SystemExit("Brief must have human_approved=true and queue_status='approved'.")
+          if not b.get("sources"): raise SystemExit("Approved brief must list source URLs.")
+          PY
+          python tools/daily_factory.py --brief "${{ inputs.brief_path }}"
+      - name: Publish to configured platforms
+        env:
+          BRIEF_PATH: ${{ inputs.brief_path }}
+          VIDEO_PATH: ${{ github.workspace }}/output/$(python -c "import json,os; b=json.load(open(os.environ['BRIEF_PATH'])); print(''.join(c.lower() if c.isalnum() else '-' for c in b.get('title','short')).strip('-')[:48] or 'short')").mp4
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_PUBLIC_VIDEO_URL: ${{ secrets.INSTAGRAM_PUBLIC_VIDEO_URL }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+        run: python tools/publish_approved.py
+      - name: Upload published video and logs for records
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: factxgalaxy-publish-run
+          path: output/
+          if-no-files-found: warn
+          retention-days: 7
