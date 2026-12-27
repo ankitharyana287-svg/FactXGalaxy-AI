@@ -51,3 +51,8 @@ Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROV
 - Platforms: YouTube Shorts + Instagram Reels
 - Target cadence: one review-ready video per day
 - Budget: free-first; external services may have changing limits or costs
+
+
+## AI research draft stage
+
+After RSS discovery, `tools/draft_research.py` opens up to five unseen source pages from the approved NASA/NOAA/ESA domains, extracts readable article text, and asks a configured OpenAI or Gemini model to prepare a Hindi/Hinglish draft with source URL, caveats, storyboard and claims-to-check. Drafts are stored in `research-drafts/` with `queue_status: draft_only`; they are **never** sent to video generation automatically. A human must open the source, verify every claim, edit the draft and deliberately promote an approved JSON brief into `content-queue/`. Without a working OpenAI or Gemini API key, draft creation is skipped; RSS discovery still works. API usage may incur charges or rate limits.
