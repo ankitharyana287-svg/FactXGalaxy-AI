@@ -1,0 +1,65 @@
+{
+  "brand": "Fact.xGalaxy",
+  "title": "ऑक्टोपस के तीन दिल और नीला खून!",
+  "hook": "इस समुद्री जीव के एक नहीं, पूरे तीन दिल होते हैं!",
+  "voiceover": "ऑक्टोपस के शरीर में सचमुच तीन दिल होते हैं। इनमें से दो दिल खून को गलफड़ों तक पहुँचाते हैं, जहाँ उसे ऑक्सीजन मिलती है। तीसरा दिल ऑक्सीजन वाला खून पूरे शरीर में भेजता है। और हैरानी की बात—उसका खून नीला दिखाई देता है। इसकी वजह hemocyanin नाम का copper-based protein है, जो ऑक्सीजन ढोने में मदद करता है। यानी ऑक्टोपस का circulatory system इंसानों से काफी अलग है। ऐसे कमाल के nature facts के लिए Fact.xGalaxy को subscribe करो।",
+  "key_points": [
+    "ऑक्टोपस के तीन दिल होते हैं।",
+    "दो branchial hearts खून को गलफड़ों तक भेजते हैं।",
+    "Copper-containing hemocyanin के कारण खून नीला होता है।"
+  ],
+  "sources": [
+    "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+  ],
+  "scenes": [
+    {
+      "text": "ऑक्टोपस के तीन दिल होते हैं!",
+      "caption": "3 Hearts!",
+      "duration_seconds": 8,
+      "visual_type": "octopus"
+    },
+    {
+      "text": "दो दिल खून को गलफड़ों तक भेजते हैं",
+      "caption": "दो दिल: गलफड़ों के लिए",
+      "duration_seconds": 9,
+      "visual_type": "octopus"
+    },
+    {
+      "text": "तीसरा दिल शरीर में खून भेजता है",
+      "caption": "तीसरा दिल: पूरे शरीर में",
+      "duration_seconds": 8,
+      "visual_type": "octopus"
+    },
+    {
+      "text": "उसका खून नीला होता है",
+      "caption": "Blue blood: copper-based protein",
+      "duration_seconds": 8,
+      "visual_type": "octopus"
+    },
+    {
+      "text": "प्रकृति सच में कमाल है!",
+      "caption": "ऐसे facts के लिए Subscribe",
+      "duration_seconds": 7,
+      "visual_type": "factcheck"
+    }
+  ],
+  "fact_status": "Needs human verification",
+  "caveat": "नीला रंग hemocyanin के copper-containing oxygen-transport protein के कारण है। Script में इसे सामान्यीकृत रूप से बताया गया है; ऑक्टोपस की प्रजाति और पर्यावरण के अनुसार physiology में विविधता हो सकती है।",
+  "description": "ऑक्टोपस के तीन दिल और नीले खून के पीछे का विज्ञान। स्रोत: Smithsonian Ocean और Smithsonian Magazine.",
+  "tags": [
+    "Octopus",
+    "Ocean Facts",
+    "Animal Facts",
+    "Biology",
+    "Hindi Facts",
+    "FactxGalaxy"
+  ],
+  "hashtags": [
+    "#Octopus",
+    "#AnimalFacts",
+    "#OceanFacts",
+    "#ScienceFacts",
+    "#Shorts"
+  ]
+}
