@@ -19,7 +19,6 @@ on:
       - "tools/render_short.py"
       - "tools/render_flow_short.py"
       - "tools/FLOW_WORKFLOW.md"
-      - "flow-clips/**"
       - "tools/research_scout.py"
       - "tools/draft_research.py"
       - "content-queue/*.json"
