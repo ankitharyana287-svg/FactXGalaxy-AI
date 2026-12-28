@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:58:19.137770+00:00",
+  "generated_at": "2026-12-28T17:09:24.625705+00:00",
   "window_hours": 72,
   "region": "IN",
   "language_hint": "hi",
@@ -8,41 +8,22 @@
   "ranking_method": "Estimated views/hour plus a capped likes-and-comments per view signal; not a guaranteed viral predictor.",
   "videos": [
     {
-      "video_id": "Xs0msf_zYWk",
-      "title": "BTS ARMY मिली ISHOWSPEED से! 😳💜 | Mystery Hindi Shorts #shorts",
-      "channel_title": "Mystery Hindi Shorts",
-      "published_at": "2026-12-28T12:30:29Z",
+      "video_id": "oHoUtSgcBm4",
+      "title": "Rocket Wapas Aakar Seedha Khada Kaise Ho Jata Hai? 🚀 #shorts",
+      "channel_title": "3D Me Samjho",
+      "published_at": "2026-12-28T16:40:22Z",
       "matched_queries": [
-        "amazing facts hindi shorts"
+        "space facts hindi shorts"
       ],
-      "video_url": "https://www.youtube.com/watch?v=Xs0msf_zYWk",
-      "views": 3629,
-      "likes": 227,
-      "comments": 27,
-      "age_hours": 4.46,
-      "views_per_hour_estimate": 813.0,
-      "engagement_rate_estimate": 0.06999,
-      "duration": "PT23S",
-      "trend_score": 74.02,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "Bpuu1GxDon0",
-      "title": "Phone Farms Ek Computer Use Kyu Nahi Karte? #Ravate",
-      "channel_title": "Ravate",
-      "published_at": "2026-12-28T10:30:35Z",
-      "matched_queries": [
-        "technology facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=Bpuu1GxDon0",
-      "views": 3648,
-      "likes": 220,
-      "comments": 3,
-      "age_hours": 6.46,
-      "views_per_hour_estimate": 564.5,
-      "engagement_rate_estimate": 0.06113,
-      "duration": "PT34S",
-      "trend_score": 69.49,
+      "video_url": "https://www.youtube.com/watch?v=oHoUtSgcBm4",
+      "views": 431,
+      "likes": 2,
+      "comments": 0,
+      "age_hours": 0.5,
+      "views_per_hour_estimate": 862.0,
+      "engagement_rate_estimate": 0.00464,
+      "duration": "PT33S",
+      "trend_score": 68.07,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -54,14 +35,14 @@
         "amazing facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=nLgTe6R49ZU",
-      "views": 827,
+      "views": 977,
       "likes": 14,
       "comments": 0,
-      "age_hours": 1.08,
-      "views_per_hour_estimate": 764.1,
-      "engagement_rate_estimate": 0.01693,
+      "age_hours": 1.27,
+      "views_per_hour_estimate": 771.0,
+      "engagement_rate_estimate": 0.01433,
       "duration": "PT54S",
-      "trend_score": 68.09,
+      "trend_score": 67.92,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -73,14 +54,14 @@
         "science facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=QuZbWraqsR4",
-      "views": 2407,
-      "likes": 48,
+      "views": 2508,
+      "likes": 49,
       "comments": 2,
-      "age_hours": 3.46,
-      "views_per_hour_estimate": 695.0,
-      "engagement_rate_estimate": 0.02077,
+      "age_hours": 3.65,
+      "views_per_hour_estimate": 687.5,
+      "engagement_rate_estimate": 0.02033,
       "duration": "PT40S",
-      "trend_score": 67.53,
+      "trend_score": 67.38,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -95,11 +76,11 @@
       "views": 835,
       "likes": 9,
       "comments": 0,
-      "age_hours": 1.16,
-      "views_per_hour_estimate": 717.9,
+      "age_hours": 1.35,
+      "views_per_hour_estimate": 619.5,
       "engagement_rate_estimate": 0.01078,
       "duration": "PT35S",
-      "trend_score": 66.86,
+      "trend_score": 65.38,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -112,14 +93,14 @@
         "technology facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=uMVpui7_Ex8",
-      "views": 846,
-      "likes": 26,
+      "views": 865,
+      "likes": 30,
       "comments": 4,
-      "age_hours": 1.84,
-      "views_per_hour_estimate": 460.2,
-      "engagement_rate_estimate": 0.03546,
+      "age_hours": 2.02,
+      "views_per_hour_estimate": 427.5,
+      "engagement_rate_estimate": 0.03931,
       "duration": "PT1M30S",
-      "trend_score": 64.88,
+      "trend_score": 64.53,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -131,14 +112,14 @@
         "history facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=PxSKGkgbfyc",
-      "views": 899,
+      "views": 910,
       "likes": 40,
       "comments": 0,
-      "age_hours": 2.49,
-      "views_per_hour_estimate": 361.6,
-      "engagement_rate_estimate": 0.04449,
+      "age_hours": 2.67,
+      "views_per_hour_estimate": 340.7,
+      "engagement_rate_estimate": 0.04396,
       "duration": "PT58S",
-      "trend_score": 63.38,
+      "trend_score": 62.73,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -150,14 +131,14 @@
         "space facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=zm00ZCCwEJI",
-      "views": 754,
-      "likes": 33,
+      "views": 758,
+      "likes": 32,
       "comments": 0,
-      "age_hours": 2.11,
-      "views_per_hour_estimate": 357.1,
-      "engagement_rate_estimate": 0.04377,
+      "age_hours": 2.3,
+      "views_per_hour_estimate": 330.1,
+      "engagement_rate_estimate": 0.04222,
       "duration": "PT1M",
-      "trend_score": 63.18,
+      "trend_score": 62.25,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -169,14 +150,14 @@
         "space facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=ggRInBEWorE",
-      "views": 1809,
+      "views": 1844,
       "likes": 0,
       "comments": 1,
-      "age_hours": 3.72,
-      "views_per_hour_estimate": 486.9,
-      "engagement_rate_estimate": 0.00055,
+      "age_hours": 3.9,
+      "views_per_hour_estimate": 472.8,
+      "engagement_rate_estimate": 0.00054,
       "duration": "PT54S",
-      "trend_score": 61.96,
+      "trend_score": 61.66,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -188,14 +169,33 @@
         "amazing facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=Dnja-wqUkD4",
-      "views": 575,
-      "likes": 8,
+      "views": 611,
+      "likes": 10,
       "comments": 0,
-      "age_hours": 1.37,
-      "views_per_hour_estimate": 420.8,
-      "engagement_rate_estimate": 0.01391,
+      "age_hours": 1.55,
+      "views_per_hour_estimate": 393.9,
+      "engagement_rate_estimate": 0.01637,
       "duration": "PT55S",
-      "trend_score": 61.84,
+      "trend_score": 61.42,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "yXuZsfpwS9c",
+      "title": "The Noodle Road",
+      "channel_title": "copy paste",
+      "published_at": "2026-12-28T12:34:27Z",
+      "matched_queries": [
+        "history facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=yXuZsfpwS9c",
+      "views": 1680,
+      "likes": 35,
+      "comments": 1,
+      "age_hours": 4.58,
+      "views_per_hour_estimate": 366.6,
+      "engagement_rate_estimate": 0.02143,
+      "duration": "PT1M9S",
+      "trend_score": 61.21,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -211,30 +211,11 @@
       "views": 925,
       "likes": 23,
       "comments": 0,
-      "age_hours": 2.48,
-      "views_per_hour_estimate": 373.6,
+      "age_hours": 2.66,
+      "views_per_hour_estimate": 347.6,
       "engagement_rate_estimate": 0.02486,
       "duration": "PT31S",
-      "trend_score": 61.75,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "oHoUtSgcBm4",
-      "title": "Rocket Wapas Aakar Seedha Khada Kaise Ho Jata Hai? 🚀 #shorts",
-      "channel_title": "3D Me Samjho",
-      "published_at": "2026-12-28T16:40:22Z",
-      "matched_queries": [
-        "space facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=oHoUtSgcBm4",
-      "views": 224,
-      "likes": 1,
-      "comments": 0,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 448.0,
-      "engagement_rate_estimate": 0.00446,
-      "duration": "PT33S",
-      "trend_score": 61.52,
+      "trend_score": 61.03,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -246,14 +227,71 @@
         "technology facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=ZUE_RdCrU8U",
-      "views": 1991,
+      "views": 2058,
       "likes": 0,
       "comments": 0,
-      "age_hours": 4.47,
-      "views_per_hour_estimate": 445.6,
+      "age_hours": 4.65,
+      "views_per_hour_estimate": 442.3,
       "engagement_rate_estimate": 0.0,
       "duration": "PT32S",
-      "trend_score": 61.02,
+      "trend_score": 60.94,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "qq5XyaPkDIY",
+      "title": "Chand Har Saal Dharti Se Door Ja Raha Hai! 🌕 #shorts",
+      "channel_title": "ImagineVerse9s",
+      "published_at": "2026-12-28T15:08:57Z",
+      "matched_queries": [
+        "space facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=qq5XyaPkDIY",
+      "views": 603,
+      "likes": 22,
+      "comments": 0,
+      "age_hours": 2.01,
+      "views_per_hour_estimate": 300.3,
+      "engagement_rate_estimate": 0.03648,
+      "duration": "PT35S",
+      "trend_score": 60.73,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "CPfK9O-3TR8",
+      "title": "The Cobra Bounty That Backfired in Old Delhi! #shorts",
+      "channel_title": "video-clip009",
+      "published_at": "2026-12-28T14:00:13Z",
+      "matched_queries": [
+        "history facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=CPfK9O-3TR8",
+      "views": 1294,
+      "likes": 0,
+      "comments": 0,
+      "age_hours": 3.15,
+      "views_per_hour_estimate": 410.4,
+      "engagement_rate_estimate": 0.0,
+      "duration": "PT28S",
+      "trend_score": 60.2,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "CYhEO704KAo",
+      "title": "Banana Hamesha Tedha Hi Kyun Hota Hai?🍌#shorts #amazingfacts",
+      "channel_title": "Eager orbit",
+      "published_at": "2026-12-28T13:56:26Z",
+      "matched_queries": [
+        "amazing facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=CYhEO704KAo",
+      "views": 1311,
+      "likes": 0,
+      "comments": 0,
+      "age_hours": 3.22,
+      "views_per_hour_estimate": 407.6,
+      "engagement_rate_estimate": 0.0,
+      "duration": "PT54S",
+      "trend_score": 60.13,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -268,144 +306,11 @@
       "views": 985,
       "likes": 24,
       "comments": 0,
-      "age_hours": 2.96,
-      "views_per_hour_estimate": 332.5,
+      "age_hours": 3.15,
+      "views_per_hour_estimate": 312.9,
       "engagement_rate_estimate": 0.02437,
       "duration": "PT36S",
-      "trend_score": 60.53,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "qq5XyaPkDIY",
-      "title": "Chand Har Saal Dharti Se Door Ja Raha Hai! 🌕 #shorts",
-      "channel_title": "ImagineVerse9s",
-      "published_at": "2026-12-28T15:08:57Z",
-      "matched_queries": [
-        "space facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=qq5XyaPkDIY",
-      "views": 523,
-      "likes": 20,
-      "comments": 0,
-      "age_hours": 1.82,
-      "views_per_hour_estimate": 286.9,
-      "engagement_rate_estimate": 0.03824,
-      "duration": "PT35S",
-      "trend_score": 60.45,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "joch4Fl_pNo",
-      "title": "Kya Aapne Socha? Aeroplane Hawa Me Itna Tez Kaise Chalta Hai😱?#fact#viral",
-      "channel_title": "Straw hat",
-      "published_at": "2026-12-28T13:00:03Z",
-      "matched_queries": [
-        "amazing facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=joch4Fl_pNo",
-      "views": 1279,
-      "likes": 29,
-      "comments": 0,
-      "age_hours": 3.97,
-      "views_per_hour_estimate": 322.1,
-      "engagement_rate_estimate": 0.02267,
-      "duration": "PT38S",
-      "trend_score": 60.05,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "CYhEO704KAo",
-      "title": "Banana Hamesha Tedha Hi Kyun Hota Hai?🍌#shorts #amazingfacts",
-      "channel_title": "Eager orbit",
-      "published_at": "2026-12-28T13:56:26Z",
-      "matched_queries": [
-        "amazing facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=CYhEO704KAo",
-      "views": 1215,
-      "likes": 0,
-      "comments": 0,
-      "age_hours": 3.03,
-      "views_per_hour_estimate": 400.8,
-      "engagement_rate_estimate": 0.0,
-      "duration": "PT54S",
-      "trend_score": 59.96,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "UHkZuzlArTU",
-      "title": "क्या लोहा आसमान से गिरा था? 🔥 Tata Steel 1907 Story) #shorts  #facts",
-      "channel_title": "DhruvAiFacts! 415",
-      "published_at": "2026-12-28T12:32:29Z",
-      "matched_queries": [
-        "history facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=UHkZuzlArTU",
-      "views": 1286,
-      "likes": 37,
-      "comments": 0,
-      "age_hours": 4.43,
-      "views_per_hour_estimate": 290.3,
-      "engagement_rate_estimate": 0.02877,
-      "duration": "PT1M18S",
-      "trend_score": 59.62,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "CPfK9O-3TR8",
-      "title": "The Cobra Bounty That Backfired in Old Delhi! #shorts",
-      "channel_title": "video-clip009",
-      "published_at": "2026-12-28T14:00:13Z",
-      "matched_queries": [
-        "history facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=CPfK9O-3TR8",
-      "views": 1145,
-      "likes": 0,
-      "comments": 0,
-      "age_hours": 2.97,
-      "views_per_hour_estimate": 385.7,
-      "engagement_rate_estimate": 0.0,
-      "duration": "PT28S",
-      "trend_score": 59.58,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "MOUWZvbkBNU",
-      "title": "Pimple Fodne Se Pehle Yeh Dekh Lo! ⚠️ #shorts #facts",
-      "channel_title": "TathyaLoop",
-      "published_at": "2026-12-28T14:47:45Z",
-      "matched_queries": [
-        "science facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=MOUWZvbkBNU",
-      "views": 700,
-      "likes": 10,
-      "comments": 2,
-      "age_hours": 2.18,
-      "views_per_hour_estimate": 321.7,
-      "engagement_rate_estimate": 0.01714,
-      "duration": "PT36S",
-      "trend_score": 59.48,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "2i8Rc7VWC-o",
-      "title": "समुद्र के नीचे बना टनल पानी से भरता क्यों नहीं? 🌊🚇 | Engineering Fact #shorts",
-      "channel_title": "Fact story ",
-      "published_at": "2026-12-28T13:00:38Z",
-      "matched_queries": [
-        "science facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=2i8Rc7VWC-o",
-      "views": 1039,
-      "likes": 36,
-      "comments": 0,
-      "age_hours": 3.96,
-      "views_per_hour_estimate": 262.3,
-      "engagement_rate_estimate": 0.03465,
-      "duration": "PT51S",
-      "trend_score": 59.2,
+      "trend_score": 59.93,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -417,52 +322,52 @@
         "science facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=lQAZ4TJi9jU",
-      "views": 1118,
+      "views": 1271,
       "likes": 6,
       "comments": 0,
-      "age_hours": 3.18,
-      "views_per_hour_estimate": 351.7,
-      "engagement_rate_estimate": 0.00537,
+      "age_hours": 3.36,
+      "views_per_hour_estimate": 377.8,
+      "engagement_rate_estimate": 0.00472,
       "duration": "PT47S",
-      "trend_score": 59.19,
+      "trend_score": 59.84,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
-      "video_id": "9jKf7p1K9yI",
-      "title": "बारिश की बूँद गोल नहीं होती?! 🌧️😲 #shorts",
-      "channel_title": "shivansh Dubey",
-      "published_at": "2026-12-28T15:52:14Z",
+      "video_id": "joch4Fl_pNo",
+      "title": "Kya Aapne Socha? Aeroplane Hawa Me Itna Tez Kaise Chalta Hai😱?#fact#viral",
+      "channel_title": "Straw hat",
+      "published_at": "2026-12-28T13:00:03Z",
       "matched_queries": [
-        "science facts hindi shorts"
+        "amazing facts hindi shorts"
       ],
-      "video_url": "https://www.youtube.com/watch?v=9jKf7p1K9yI",
-      "views": 348,
-      "likes": 4,
-      "comments": 1,
-      "age_hours": 1.1,
-      "views_per_hour_estimate": 316.0,
-      "engagement_rate_estimate": 0.01437,
-      "duration": "PT41S",
-      "trend_score": 59.02,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "hRVhFGveHFw",
-      "title": "80 KM/H Par Engine Band Ho Gaya Toh? 😱 Kya Brake Fail Ho Jayenge? #shorts #shortsfeed",
-      "channel_title": "Aisa Kyun?",
-      "published_at": "2026-12-28T13:16:38Z",
-      "matched_queries": [
-        "science facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=hRVhFGveHFw",
-      "views": 1220,
-      "likes": 7,
+      "video_url": "https://www.youtube.com/watch?v=joch4Fl_pNo",
+      "views": 1286,
+      "likes": 29,
       "comments": 0,
-      "age_hours": 3.69,
-      "views_per_hour_estimate": 330.2,
-      "engagement_rate_estimate": 0.00574,
-      "duration": "PT29S",
-      "trend_score": 58.6,
+      "age_hours": 4.16,
+      "views_per_hour_estimate": 309.4,
+      "engagement_rate_estimate": 0.02255,
+      "duration": "PT38S",
+      "trend_score": 59.63,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "MOUWZvbkBNU",
+      "title": "Pimple Fodne Se Pehle Yeh Dekh Lo! ⚠️ #shorts #facts",
+      "channel_title": "TathyaLoop",
+      "published_at": "2026-12-28T14:47:45Z",
+      "matched_queries": [
+        "science facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=MOUWZvbkBNU",
+      "views": 777,
+      "likes": 10,
+      "comments": 2,
+      "age_hours": 2.36,
+      "views_per_hour_estimate": 329.1,
+      "engagement_rate_estimate": 0.01544,
+      "duration": "PT36S",
+      "trend_score": 59.54,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -474,14 +379,33 @@
         "history facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=H-HSvtwyd9U",
-      "views": 1060,
+      "views": 1246,
       "likes": 14,
       "comments": 0,
-      "age_hours": 3.46,
-      "views_per_hour_estimate": 306.1,
-      "engagement_rate_estimate": 0.01321,
+      "age_hours": 3.65,
+      "views_per_hour_estimate": 341.5,
+      "engagement_rate_estimate": 0.01124,
       "duration": "PT1M45S",
-      "trend_score": 58.59,
+      "trend_score": 59.49,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "UHkZuzlArTU",
+      "title": "क्या लोहा आसमान से गिरा था? 🔥 Tata Steel 1907 Story) #shorts  #facts",
+      "channel_title": "DhruvAiFacts! 415",
+      "published_at": "2026-12-28T12:32:29Z",
+      "matched_queries": [
+        "history facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=UHkZuzlArTU",
+      "views": 1291,
+      "likes": 37,
+      "comments": 0,
+      "age_hours": 4.62,
+      "views_per_hour_estimate": 279.7,
+      "engagement_rate_estimate": 0.02866,
+      "duration": "PT1M18S",
+      "trend_score": 59.24,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -493,14 +417,90 @@
         "amazing facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=63RY29cfBUk",
-      "views": 965,
+      "views": 1105,
       "likes": 7,
       "comments": 1,
-      "age_hours": 3.0,
-      "views_per_hour_estimate": 321.2,
-      "engagement_rate_estimate": 0.00829,
+      "age_hours": 3.19,
+      "views_per_hour_estimate": 346.4,
+      "engagement_rate_estimate": 0.00724,
       "duration": "PT27S",
-      "trend_score": 58.58,
+      "trend_score": 59.23,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "4KG7UuuBlF8",
+      "title": "Aankh Nahi, Dimaag Dekhta Hai! 😱 How Human Eyes Work | Soch TKC",
+      "channel_title": "Soch-TKC",
+      "published_at": "2026-12-28T16:34:16Z",
+      "matched_queries": [
+        "amazing facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=4KG7UuuBlF8",
+      "views": 170,
+      "likes": 0,
+      "comments": 4,
+      "age_hours": 0.59,
+      "views_per_hour_estimate": 290.2,
+      "engagement_rate_estimate": 0.02353,
+      "duration": "PT28S",
+      "trend_score": 59.09,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "9jKf7p1K9yI",
+      "title": "बारिश की बूँद गोल नहीं होती?! 🌧️😲 #shorts",
+      "channel_title": "shivansh Dubey",
+      "published_at": "2026-12-28T15:52:14Z",
+      "matched_queries": [
+        "science facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=9jKf7p1K9yI",
+      "views": 388,
+      "likes": 4,
+      "comments": 1,
+      "age_hours": 1.29,
+      "views_per_hour_estimate": 301.6,
+      "engagement_rate_estimate": 0.01289,
+      "duration": "PT41S",
+      "trend_score": 58.41,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "-UdT_LGdBjM",
+      "title": "शरीर से बाहर भी धड़कता है दिल? 😱❤️ | Heart Facts in Hindi #Shorts",
+      "channel_title": "The Twist Ending ",
+      "published_at": "2026-12-28T13:59:37Z",
+      "matched_queries": [
+        "amazing facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=-UdT_LGdBjM",
+      "views": 1022,
+      "likes": 6,
+      "comments": 0,
+      "age_hours": 3.16,
+      "views_per_hour_estimate": 323.1,
+      "engagement_rate_estimate": 0.00587,
+      "duration": "PT44S",
+      "trend_score": 58.4,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "A6HLz_cXtic",
+      "title": "200 साल पहले भारत में होती थी बर्फ की खेती! 😱#hindishorts #history #icemaking #shorts",
+      "channel_title": "The Lost Yug",
+      "published_at": "2026-12-28T14:00:00Z",
+      "matched_queries": [
+        "history facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=A6HLz_cXtic",
+      "views": 645,
+      "likes": 32,
+      "comments": 0,
+      "age_hours": 3.16,
+      "views_per_hour_estimate": 204.3,
+      "engagement_rate_estimate": 0.04961,
+      "duration": "PT44S",
+      "trend_score": 58.21,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -515,30 +515,11 @@
       "views": 1371,
       "likes": 13,
       "comments": 0,
-      "age_hours": 4.36,
-      "views_per_hour_estimate": 314.5,
+      "age_hours": 4.54,
+      "views_per_hour_estimate": 301.7,
       "engagement_rate_estimate": 0.00948,
       "duration": "PT56S",
-      "trend_score": 58.49,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "aRrSUI21a9I",
-      "title": "Website Par &#39;Accept All Cookies&#39; Dabane Se Kya Hota Hai? | Tech Facts #shorts",
-      "channel_title": "Anmol Bate",
-      "published_at": "2026-12-28T13:32:29Z",
-      "matched_queries": [
-        "technology facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=aRrSUI21a9I",
-      "views": 1060,
-      "likes": 7,
-      "comments": 2,
-      "age_hours": 3.43,
-      "views_per_hour_estimate": 309.0,
-      "engagement_rate_estimate": 0.00849,
-      "duration": "PT39S",
-      "trend_score": 58.21,
+      "trend_score": 58.08,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -550,52 +531,71 @@
         "space facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=EOoxaKVmeDw",
-      "views": 889,
+      "views": 927,
       "likes": 0,
       "comments": 1,
-      "age_hours": 2.68,
-      "views_per_hour_estimate": 331.5,
-      "engagement_rate_estimate": 0.00112,
+      "age_hours": 2.87,
+      "views_per_hour_estimate": 323.4,
+      "engagement_rate_estimate": 0.00108,
       "duration": "PT52S",
-      "trend_score": 58.18,
+      "trend_score": 57.93,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
-      "video_id": "JYdXZ_SNSyA",
-      "title": "2 ATOM BOMBS… PHIR BHI ZINDA! 😳💔#Shorts #HistoryFacts #FactsHindi #Hiroshima #Nagasaki #WorldWar2",
-      "channel_title": "Parthvisuals",
-      "published_at": "2026-12-28T16:13:36Z",
+      "video_id": "aRrSUI21a9I",
+      "title": "Website Par &#39;Accept All Cookies&#39; Dabane Se Kya Hota Hai? | Tech Facts #shorts",
+      "channel_title": "Anmol Bate",
+      "published_at": "2026-12-28T13:32:29Z",
       "matched_queries": [
-        "history facts hindi shorts"
+        "technology facts hindi shorts"
       ],
-      "video_url": "https://www.youtube.com/watch?v=JYdXZ_SNSyA",
-      "views": 240,
+      "video_url": "https://www.youtube.com/watch?v=aRrSUI21a9I",
+      "views": 1067,
+      "likes": 7,
+      "comments": 2,
+      "age_hours": 3.62,
+      "views_per_hour_estimate": 295.1,
+      "engagement_rate_estimate": 0.00843,
+      "duration": "PT39S",
+      "trend_score": 57.75,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "OkAk3Zh3cGU",
+      "title": "Kya Hum Ek BLACK HOLE Ke Andar Jee Rahe Hain?! 🤯🌌 #shorts",
+      "channel_title": "The Curious X",
+      "published_at": "2026-12-28T14:50:35Z",
+      "matched_queries": [
+        "science facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=OkAk3Zh3cGU",
+      "views": 646,
+      "likes": 0,
+      "comments": 2,
+      "age_hours": 2.31,
+      "views_per_hour_estimate": 279.2,
+      "engagement_rate_estimate": 0.0031,
+      "duration": "PT27S",
+      "trend_score": 56.66,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "_58B3hm6HxQ",
+      "title": "110 KM PER SECOND! Andromeda Hamari Taraf 😱 #shorts #spacefacts",
+      "channel_title": "3D FactWala",
+      "published_at": "2026-12-28T13:30:25Z",
+      "matched_queries": [
+        "space facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=_58B3hm6HxQ",
+      "views": 1027,
       "likes": 0,
       "comments": 0,
-      "age_hours": 0.75,
-      "views_per_hour_estimate": 322.0,
+      "age_hours": 3.65,
+      "views_per_hour_estimate": 281.4,
       "engagement_rate_estimate": 0.0,
-      "duration": "PT42S",
-      "trend_score": 57.78,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "-UdT_LGdBjM",
-      "title": "शरीर से बाहर भी धड़कता है दिल? 😱❤️ | Heart Facts in Hindi #Shorts",
-      "channel_title": "The Twist Ending ",
-      "published_at": "2026-12-28T13:59:37Z",
-      "matched_queries": [
-        "amazing facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=-UdT_LGdBjM",
-      "views": 883,
-      "likes": 6,
-      "comments": 0,
-      "age_hours": 2.98,
-      "views_per_hour_estimate": 296.5,
-      "engagement_rate_estimate": 0.0068,
-      "duration": "PT44S",
-      "trend_score": 57.63,
+      "duration": "PT29S",
+      "trend_score": 56.43,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -607,33 +607,14 @@
         "science facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=qvWz-9zq3f4",
-      "views": 463,
+      "views": 465,
       "likes": 0,
       "comments": 0,
-      "age_hours": 1.47,
-      "views_per_hour_estimate": 314.7,
+      "age_hours": 1.66,
+      "views_per_hour_estimate": 280.7,
       "engagement_rate_estimate": 0.0,
       "duration": "PT44S",
-      "trend_score": 57.55,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "A6HLz_cXtic",
-      "title": "200 साल पहले भारत में होती थी बर्फ की खेती! 😱#hindishorts #history #icemaking #shorts",
-      "channel_title": "The Lost Yug",
-      "published_at": "2026-12-28T14:00:00Z",
-      "matched_queries": [
-        "history facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=A6HLz_cXtic",
-      "views": 520,
-      "likes": 27,
-      "comments": 0,
-      "age_hours": 2.97,
-      "views_per_hour_estimate": 175.0,
-      "engagement_rate_estimate": 0.05192,
-      "duration": "PT44S",
-      "trend_score": 56.9,
+      "trend_score": 56.41,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -645,14 +626,14 @@
         "amazing facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=A1k0siR1-64",
-      "views": 876,
+      "views": 879,
       "likes": 10,
       "comments": 1,
-      "age_hours": 3.46,
-      "views_per_hour_estimate": 253.1,
-      "engagement_rate_estimate": 0.01256,
+      "age_hours": 3.65,
+      "views_per_hour_estimate": 241.1,
+      "engagement_rate_estimate": 0.01251,
       "duration": "PT32S",
-      "trend_score": 56.63,
+      "trend_score": 56.14,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -667,201 +648,11 @@
       "views": 746,
       "likes": 2,
       "comments": 0,
-      "age_hours": 2.69,
-      "views_per_hour_estimate": 277.0,
+      "age_hours": 2.88,
+      "views_per_hour_estimate": 259.2,
       "engagement_rate_estimate": 0.00268,
       "duration": "PT32S",
-      "trend_score": 56.54,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "_58B3hm6HxQ",
-      "title": "110 KM PER SECOND! Andromeda Hamari Taraf 😱 #shorts #spacefacts",
-      "channel_title": "3D FactWala",
-      "published_at": "2026-12-28T13:30:25Z",
-      "matched_queries": [
-        "space facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=_58B3hm6HxQ",
-      "views": 985,
-      "likes": 0,
-      "comments": 0,
-      "age_hours": 3.47,
-      "views_per_hour_estimate": 284.3,
-      "engagement_rate_estimate": 0.0,
-      "duration": "PT29S",
-      "trend_score": 56.53,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "Y7eRjI6k65U",
-      "title": "Neutron Star पर खड़े हुए तो क्या होगा? 😱 #shorts",
-      "channel_title": "CRAZY SCIENCE 821",
-      "published_at": "2026-12-28T12:30:11Z",
-      "matched_queries": [
-        "space facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=Y7eRjI6k65U",
-      "views": 1167,
-      "likes": 0,
-      "comments": 3,
-      "age_hours": 4.47,
-      "views_per_hour_estimate": 261.1,
-      "engagement_rate_estimate": 0.00257,
-      "duration": "PT32S",
-      "trend_score": 55.95,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "CqxejwXYnTs",
-      "title": "Antariksh Me Rona Aaye To AANSU Kahan Jate Hain? 😢 Astronaut Ka Ajeeb Sach | Space Facts Hindi",
-      "channel_title": "Galaxy Univexa",
-      "published_at": "2026-12-28T12:31:22Z",
-      "matched_queries": [
-        "space facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=CqxejwXYnTs",
-      "views": 878,
-      "likes": 26,
-      "comments": 0,
-      "age_hours": 4.45,
-      "views_per_hour_estimate": 197.3,
-      "engagement_rate_estimate": 0.02961,
-      "duration": "PT42S",
-      "trend_score": 55.86,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "ojK2L5Px74Y",
-      "title": "Amazing Facts About Food 🍒 | Mind Blowing Facts in Hindi #shorts #facts",
-      "channel_title": "👑 Jatav King Yash",
-      "published_at": "2026-12-28T11:36:56Z",
-      "matched_queries": [
-        "technology facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=ojK2L5Px74Y",
-      "views": 1217,
-      "likes": 18,
-      "comments": 0,
-      "age_hours": 5.36,
-      "views_per_hour_estimate": 227.2,
-      "engagement_rate_estimate": 0.01479,
-      "duration": "PT22S",
-      "trend_score": 55.78,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "OkAk3Zh3cGU",
-      "title": "Kya Hum Ek BLACK HOLE Ke Andar Jee Rahe Hain?! 🤯🌌 #shorts",
-      "channel_title": "The Curious X",
-      "published_at": "2026-12-28T14:50:35Z",
-      "matched_queries": [
-        "science facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=OkAk3Zh3cGU",
-      "views": 529,
-      "likes": 0,
-      "comments": 2,
-      "age_hours": 2.13,
-      "views_per_hour_estimate": 248.5,
-      "engagement_rate_estimate": 0.00378,
-      "duration": "PT27S",
-      "trend_score": 55.57,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "JPMlxju2tgk",
-      "title": "vilupt janwaro ki real awaaz 🦖 #factsvisible #facts #viral #viralshorts",
-      "channel_title": "Facts Visible",
-      "published_at": "2026-12-28T12:02:58Z",
-      "matched_queries": [
-        "technology facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=JPMlxju2tgk",
-      "views": 1226,
-      "likes": 0,
-      "comments": 3,
-      "age_hours": 4.92,
-      "views_per_hour_estimate": 249.1,
-      "engagement_rate_estimate": 0.00245,
-      "duration": "PT30S",
-      "trend_score": 55.46,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "07N9KlzvQ3g",
-      "title": "1. मकड़ी अपने ही चिपचिपे जाल में क्यों नहीं फँसती? 🕷️ #shorts #Faktika #SpiderFacts",
-      "channel_title": "Faktika",
-      "published_at": "2026-12-28T13:44:15Z",
-      "matched_queries": [
-        "science facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=07N9KlzvQ3g",
-      "views": 807,
-      "likes": 1,
-      "comments": 0,
-      "age_hours": 3.23,
-      "views_per_hour_estimate": 249.5,
-      "engagement_rate_estimate": 0.00124,
-      "duration": "PT36S",
-      "trend_score": 55.36,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "yjM57CjAxyo",
-      "title": "कोयले जैसा काला कार्बन कैसे बनता है चमकता हीरा? 😱💎 #shorts #shortsfeed #hindifacts #science",
-      "channel_title": "FactScope Hindi",
-      "published_at": "2026-12-28T12:38:55Z",
-      "matched_queries": [
-        "technology facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=yjM57CjAxyo",
-      "views": 1088,
-      "likes": 0,
-      "comments": 0,
-      "age_hours": 4.32,
-      "views_per_hour_estimate": 251.7,
-      "engagement_rate_estimate": 0.0,
-      "duration": "PT2M22S",
-      "trend_score": 55.32,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "WDffW637ntk",
-      "title": "Tumhari zodiac sign? Aasman kuch aur kehta hai 😳 #shorts",
-      "channel_title": "AsquareFacts",
-      "published_at": "2026-12-28T14:30:39Z",
-      "matched_queries": [
-        "space facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=WDffW637ntk",
-      "views": 505,
-      "likes": 10,
-      "comments": 0,
-      "age_hours": 2.46,
-      "views_per_hour_estimate": 205.2,
-      "engagement_rate_estimate": 0.0198,
-      "duration": "PT54S",
-      "trend_score": 55.27,
-      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
-    },
-    {
-      "video_id": "UImCs02-rgo",
-      "title": "दुश्मन की मिसाइल कैसे गिरती है? 🚀🇮🇳 S-400 #shorts",
-      "channel_title": "Kx shotgun",
-      "published_at": "2026-12-28T14:44:24Z",
-      "matched_queries": [
-        "amazing facts hindi shorts"
-      ],
-      "video_url": "https://www.youtube.com/watch?v=UImCs02-rgo",
-      "views": 538,
-      "likes": 0,
-      "comments": 1,
-      "age_hours": 2.23,
-      "views_per_hour_estimate": 241.0,
-      "engagement_rate_estimate": 0.00186,
-      "duration": "PT41S",
-      "trend_score": 55.08,
+      "trend_score": 55.88,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -873,14 +664,223 @@
         "history facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=U56cqUn-t1E",
-      "views": 644,
-      "likes": 6,
+      "views": 737,
+      "likes": 9,
       "comments": 0,
-      "age_hours": 2.97,
-      "views_per_hour_estimate": 216.7,
-      "engagement_rate_estimate": 0.00932,
+      "age_hours": 3.16,
+      "views_per_hour_estimate": 233.5,
+      "engagement_rate_estimate": 0.01221,
       "duration": "PT37S",
-      "trend_score": 54.76,
+      "trend_score": 55.79,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "CqxejwXYnTs",
+      "title": "Antariksh Me Rona Aaye To AANSU Kahan Jate Hain? 😢 Astronaut Ka Ajeeb Sach | Space Facts Hindi",
+      "channel_title": "Galaxy Univexa",
+      "published_at": "2026-12-28T12:31:22Z",
+      "matched_queries": [
+        "space facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=CqxejwXYnTs",
+      "views": 907,
+      "likes": 26,
+      "comments": 0,
+      "age_hours": 4.63,
+      "views_per_hour_estimate": 195.7,
+      "engagement_rate_estimate": 0.02867,
+      "duration": "PT42S",
+      "trend_score": 55.68,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "Y7eRjI6k65U",
+      "title": "Neutron Star पर खड़े हुए तो क्या होगा? 😱 #shorts",
+      "channel_title": "CRAZY SCIENCE 821",
+      "published_at": "2026-12-28T12:30:11Z",
+      "matched_queries": [
+        "space facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=Y7eRjI6k65U",
+      "views": 1182,
+      "likes": 0,
+      "comments": 3,
+      "age_hours": 4.65,
+      "views_per_hour_estimate": 254.0,
+      "engagement_rate_estimate": 0.00254,
+      "duration": "PT32S",
+      "trend_score": 55.67,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "WDffW637ntk",
+      "title": "Tumhari zodiac sign? Aasman kuch aur kehta hai 😳 #shorts",
+      "channel_title": "AsquareFacts",
+      "published_at": "2026-12-28T14:30:39Z",
+      "matched_queries": [
+        "space facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=WDffW637ntk",
+      "views": 576,
+      "likes": 10,
+      "comments": 0,
+      "age_hours": 2.65,
+      "views_per_hour_estimate": 217.7,
+      "engagement_rate_estimate": 0.01736,
+      "duration": "PT54S",
+      "trend_score": 55.61,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "JYdXZ_SNSyA",
+      "title": "2 ATOM BOMBS… PHIR BHI ZINDA! 😳💔#Shorts #HistoryFacts #FactsHindi #Hiroshima #Nagasaki #WorldWar2",
+      "channel_title": "Parthvisuals",
+      "published_at": "2026-12-28T16:13:36Z",
+      "matched_queries": [
+        "history facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=JYdXZ_SNSyA",
+      "views": 240,
+      "likes": 0,
+      "comments": 0,
+      "age_hours": 0.93,
+      "views_per_hour_estimate": 258.0,
+      "engagement_rate_estimate": 0.0,
+      "duration": "PT42S",
+      "trend_score": 55.57,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "ojK2L5Px74Y",
+      "title": "Amazing Facts About Food 🍒 | Mind Blowing Facts in Hindi #shorts #facts",
+      "channel_title": "👑 Jatav King Yash",
+      "published_at": "2026-12-28T11:36:56Z",
+      "matched_queries": [
+        "technology facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=ojK2L5Px74Y",
+      "views": 1231,
+      "likes": 18,
+      "comments": 0,
+      "age_hours": 5.54,
+      "views_per_hour_estimate": 222.2,
+      "engagement_rate_estimate": 0.01462,
+      "duration": "PT22S",
+      "trend_score": 55.54,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "UImCs02-rgo",
+      "title": "दुश्मन की मिसाइल कैसे गिरती है? 🚀🇮🇳 S-400 #shorts",
+      "channel_title": "Kx shotgun",
+      "published_at": "2026-12-28T14:44:24Z",
+      "matched_queries": [
+        "amazing facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=UImCs02-rgo",
+      "views": 611,
+      "likes": 0,
+      "comments": 1,
+      "age_hours": 2.42,
+      "views_per_hour_estimate": 252.8,
+      "engagement_rate_estimate": 0.00164,
+      "duration": "PT41S",
+      "trend_score": 55.53,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "0rzs9v4v70k",
+      "title": "Samundar Ki Gehraai Mein Submarine Kaise Bachti Hai? 😱🌊#shorts #shortsfeed #amazingfacts",
+      "channel_title": "Amazing Facts 360",
+      "published_at": "2026-12-28T15:23:52Z",
+      "matched_queries": [
+        "technology facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=0rzs9v4v70k",
+      "views": 233,
+      "likes": 15,
+      "comments": 0,
+      "age_hours": 1.76,
+      "views_per_hour_estimate": 132.5,
+      "engagement_rate_estimate": 0.06438,
+      "duration": "PT51S",
+      "trend_score": 55.38,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "yjM57CjAxyo",
+      "title": "कोयले जैसा काला कार्बन कैसे बनता है चमकता हीरा? 😱💎 #shorts #shortsfeed #hindifacts #science",
+      "channel_title": "FactScope Hindi",
+      "published_at": "2026-12-28T12:38:55Z",
+      "matched_queries": [
+        "technology facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=yjM57CjAxyo",
+      "views": 1127,
+      "likes": 0,
+      "comments": 0,
+      "age_hours": 4.51,
+      "views_per_hour_estimate": 250.0,
+      "engagement_rate_estimate": 0.0,
+      "duration": "PT2M22S",
+      "trend_score": 55.25,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "JPMlxju2tgk",
+      "title": "vilupt janwaro ki real awaaz 🦖 #factsvisible #facts #viral #viralshorts",
+      "channel_title": "Facts Visible",
+      "published_at": "2026-12-28T12:02:58Z",
+      "matched_queries": [
+        "technology facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=JPMlxju2tgk",
+      "views": 1233,
+      "likes": 0,
+      "comments": 3,
+      "age_hours": 5.11,
+      "views_per_hour_estimate": 241.4,
+      "engagement_rate_estimate": 0.00243,
+      "duration": "PT30S",
+      "trend_score": 55.15,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "07N9KlzvQ3g",
+      "title": "1. मकड़ी अपने ही चिपचिपे जाल में क्यों नहीं फँसती? 🕷️ #shorts #Faktika #SpiderFacts",
+      "channel_title": "Faktika",
+      "published_at": "2026-12-28T13:44:15Z",
+      "matched_queries": [
+        "science facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=07N9KlzvQ3g",
+      "views": 835,
+      "likes": 1,
+      "comments": 0,
+      "age_hours": 3.42,
+      "views_per_hour_estimate": 244.2,
+      "engagement_rate_estimate": 0.0012,
+      "duration": "PT36S",
+      "trend_score": 55.14,
+      "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
+    },
+    {
+      "video_id": "0EjtgpniyP4",
+      "title": "Top 3 AMAZING FACTS 👏 🤩  . #shorts #facts #amazingfacts",
+      "channel_title": "NS World",
+      "published_at": "2026-12-28T13:59:16Z",
+      "matched_queries": [
+        "amazing facts hindi shorts"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=0EjtgpniyP4",
+      "views": 694,
+      "likes": 0,
+      "comments": 0,
+      "age_hours": 3.17,
+      "views_per_hour_estimate": 219.0,
+      "engagement_rate_estimate": 0.0,
+      "duration": "PT56S",
+      "trend_score": 53.94,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -892,14 +892,14 @@
         "amazing facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=xSfTcUFGQF8",
-      "views": 642,
+      "views": 667,
       "likes": 16,
       "comments": 0,
-      "age_hours": 3.71,
-      "views_per_hour_estimate": 172.9,
-      "engagement_rate_estimate": 0.02492,
+      "age_hours": 3.9,
+      "views_per_hour_estimate": 171.1,
+      "engagement_rate_estimate": 0.02399,
       "duration": "PT57S",
-      "trend_score": 54.07,
+      "trend_score": 53.88,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -911,33 +911,33 @@
         "history facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=dO-c1lO8Cqc",
-      "views": 530,
+      "views": 547,
       "likes": 7,
       "comments": 1,
-      "age_hours": 2.78,
-      "views_per_hour_estimate": 190.5,
-      "engagement_rate_estimate": 0.01509,
+      "age_hours": 2.97,
+      "views_per_hour_estimate": 184.4,
+      "engagement_rate_estimate": 0.01463,
       "duration": "PT44S",
-      "trend_score": 54.06,
+      "trend_score": 53.69,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
-      "video_id": "GKgkSoAqZ8g",
-      "title": "4500 Saal Pehle Gujarat Me Tha Bandargah! 😱 #shorts | Gayab Sheher Ep.3",
-      "channel_title": "The last ",
-      "published_at": "2026-12-28T13:22:35Z",
+      "video_id": "4pdRezO6ZWA",
+      "title": "Eiffel Tower Garmi Me Badh Jata Hai?! France ka Sach #shorts",
+      "channel_title": "Documentary World",
+      "published_at": "2026-12-28T13:30:10Z",
       "matched_queries": [
-        "history facts hindi shorts"
+        "amazing facts hindi shorts"
       ],
-      "video_url": "https://www.youtube.com/watch?v=GKgkSoAqZ8g",
-      "views": 684,
-      "likes": 6,
-      "comments": 2,
-      "age_hours": 3.6,
-      "views_per_hour_estimate": 190.2,
-      "engagement_rate_estimate": 0.0117,
-      "duration": "PT42S",
-      "trend_score": 53.7,
+      "video_url": "https://www.youtube.com/watch?v=4pdRezO6ZWA",
+      "views": 655,
+      "likes": 9,
+      "comments": 0,
+      "age_hours": 3.65,
+      "views_per_hour_estimate": 179.3,
+      "engagement_rate_estimate": 0.01374,
+      "duration": "PT35S",
+      "trend_score": 53.32,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     },
     {
@@ -949,14 +949,14 @@
         "amazing facts hindi shorts"
       ],
       "video_url": "https://www.youtube.com/watch?v=HpxYZqaS6z8",
-      "views": 664,
+      "views": 673,
       "likes": 1,
       "comments": 1,
-      "age_hours": 3.21,
-      "views_per_hour_estimate": 206.8,
-      "engagement_rate_estimate": 0.00301,
+      "age_hours": 3.4,
+      "views_per_hour_estimate": 198.2,
+      "engagement_rate_estimate": 0.00297,
       "duration": "PT32S",
-      "trend_score": 53.67,
+      "trend_score": 53.24,
       "signal_note": "Recent-video discovery signal only; not a prediction of future virality."
     }
   ]
