@@ -5,15 +5,28 @@ A free-first Hindi/Hinglish short-video production pipeline for **YouTube Shorts
 ## Implemented
 
 - Daily source scout reads public RSS feeds from NASA, NOAA and ESA and saves new source-linked leads to `research-inbox/`.
-- The scout records the source title, feed summary, URL and publication date; it does not claim that the source has been fully read or that a fact has been verified.
+- **YouTube trend scout** searches recent India/Hindi YouTube videos across science, space, amazing facts, technology and history topics. It estimates views per hour and engagement, ranks candidates, and saves a daily JSON snapshot plus `trend-inbox/latest-report.md`.
+- The YouTube trend scout reuses the existing YouTube OAuth client ID, client secret and refresh token; no separate API key or paid trend service is required. The five daily search queries use YouTube Data API quota (typically 500 search units per run, plus low-cost statistics lookups).
+- Trend ranking is a discovery signal, not a guarantee of future virality. Lifetime views divided by age is only an estimate; YouTube's public search API cannot identify Shorts perfectly, and the short-duration filter may include regular videos under four minutes.
+- The scout records source titles, video URLs, channels, publish dates, view counts, likes, comments and estimated trend signals. A trending video is **not** a factual source.
 - A separate human-reviewed `content-queue/` brief is still required before a research lead becomes a video.
-- Daily queue: one pending JSON brief is selected per scheduled run.
 - Optional multi-model editorial review: ChatGPT/OpenAI, Gemini, Claude and hosted Meta Llama. Providers are skipped unless credentials are configured; API use may be paid or rate-limited.
 - Hindi voiceover: **Azure AI Speech neural voice** when its key and region are configured; otherwise it automatically falls back to Microsoft Edge TTS.
 - Default Hindi voice: `hi-IN-MadhurNeural`; change with repository variable `AZURE_SPEECH_VOICE`.
 - Vertical MP4 rendering at 1080×1920 with captions.
 - Structural/media checks: brief fields, scene timing, source URL format, MP4 dimensions and audio-track presence.
 - Review package artifacts and a human approval checkpoint before public publishing.
+
+## YouTube trend research
+
+The daily workflow runs `tools/youtube_trend_scout.py` after the official RSS scout. It searches the previous 72 hours using five Hindi-oriented queries and writes:
+
+- `trend-inbox/YYYY-MM-DD.json`: ranked video records and metrics.
+- `trend-inbox/latest-report.md`: readable Top 30 report with links.
+
+Ranking combines estimated views/hour with a capped likes-and-comments per view signal. The report is a shortlist for topic discovery—not proof that a video will go viral. Use the topic as inspiration, then independently verify claims with primary/reliable sources and write an original script. Never copy another creator's script, footage or distinctive presentation.
+
+The scanner uses these existing GitHub Actions secrets: `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, and `YOUTUBE_REFRESH_TOKEN`. If they are missing or the API is temporarily unavailable, the scanner logs the issue and the rest of the daily workflow continues. YouTube Data API quota and terms apply.
 
 ## Azure AI Speech setup (optional)
 
@@ -31,10 +44,11 @@ The workflow uses Azure only when both secrets are present. If Azure is unavaila
 ## Daily workflow
 
 1. At 09:00 IST (03:30 UTC), the source scout checks the configured official RSS feeds and saves unseen leads in `research-inbox/`.
-2. Open each lead's source URL and verify the original material, date, context and exact claim. RSS snippets alone are not sufficient evidence.
-3. Convert an approved topic into a JSON brief in `content-queue/` with `"queue_status": "pending"`.
-4. The same scheduled workflow builds one pending brief into a review-ready short and marks it generated only after successful checks.
-5. Download the `factxgalaxy-daily-review` artifact, watch/listen to the complete MP4, check captions and approve the exact video yourself.
+2. The YouTube trend scout checks recent India/Hindi videos and saves the ranked trend report in `trend-inbox/`.
+3. Open promising video topics, then independently verify the underlying claims with reliable primary sources. YouTube popularity is not evidence that a claim is true.
+4. Convert an approved topic into a JSON brief in `content-queue/` with `"queue_status": "pending"`.
+5. The same scheduled workflow builds one pending brief into a review-ready short and marks it generated only after successful checks.
+6. Download the `factxgalaxy-daily-review` artifact, watch/listen to the complete MP4, check captions and approve the exact video yourself.
 
 Run manually from **GitHub → Actions → Fact.xGalaxy Daily Content Factory → Run workflow**. An optional brief path can be supplied.
 
@@ -51,9 +65,8 @@ Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROV
 
 ## Not automated
 
-- Social trend ranking, competitor analytics and viral-score prediction: no social analytics provider is connected.
-- Full article fact verification: the scout captures RSS leads only; it does not prove the article supports every claim. The quality checker does not verify factual truth.
-- Automatic conversion of research leads into publishable scripts: human source review and a reviewed brief are required.
+- Full article fact verification: the scout captures RSS leads only; it does not prove that the article supports every claim. The quality checker does not verify factual truth.
+- Automatic conversion of trending-video leads into publishable scripts: independent source review and a reviewed brief are required.
 - Google Flow visual stage: generate/export one vertical MP4 per storyboard scene and place them under `flow-clips/<brief-filename-without-json>/scene-01.mp4`, etc. Flow generation/export remains manual; after all clips for one brief are uploaded in a single commit, **Fact.xGalaxy Flow Clip Auto-Render** automatically creates a review MP4 with Hindi captions, branding and voiceover. See [tools/FLOW_WORKFLOW.md](tools/FLOW_WORKFLOW.md).
 - Public publishing: YouTube upload credentials have been configured and a scheduled approval checker is present. Every video still requires a human to review the exact final MP4 and explicitly approve it. Instagram additionally requires its own Meta credentials and a public video URL.
 
@@ -66,11 +79,9 @@ Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROV
 - Target cadence: one review-ready video per day
 - Budget: free-first; external services may have changing limits or costs
 
-
 ## AI research draft stage
 
 After RSS discovery, `tools/draft_research.py` opens up to five unseen source pages from the approved NASA/NOAA/ESA domains, extracts readable article text, and asks a configured OpenAI or Gemini model to prepare a Hindi/Hinglish draft with source URL, caveats, storyboard and claims-to-check. Drafts are stored in `research-drafts/` with `queue_status: draft_only`; they are **never** sent to video generation automatically. A human must open the source, verify every claim, edit the draft and deliberately promote an approved JSON brief into `content-queue/`. Without a working OpenAI or Gemini API key, draft creation is skipped; RSS discovery still works. API usage may incur charges or rate limits.
-
 
 ## Optional approved publishing (manual trigger, per-video confirmation)
 
