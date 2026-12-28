@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:09:27.431709+00:00",
+  "generated_at": "2026-12-28T17:22:28.583179+00:00",
   "channel_id": "UCBaf6aV6yOTuagQ04X4cmGg",
   "videos": [
     {
@@ -93,7 +93,9 @@
       "comments": 0
     }
   ],
-  "metrics_scope": "public_only",
-  "analytics_private_metrics_available": false,
-  "comments_text_available": false
+  "analytics_28d": [],
+  "analytics_status": "unavailable: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 219717643486 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?pr",
+  "latest_comments": [],
+  "comments_status": "unavailable: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n  ",
+  "metrics_scope": "public_plus_analytics_when_authorized"
 }

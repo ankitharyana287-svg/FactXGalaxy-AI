@@ -1,0 +1,64 @@
+{
+  "title": "Elevator Fall Myth vs Physics: Kya Bach Sakte Ho?",
+  "hook": "Elevator girne lage toh jump karna chahiye? Roko! Yeh aapki jaan le sakta hai!",
+  "voiceover": "Socho aap elevator mein ho aur woh achanak niche girne lage. Aap kya karoge? Kayi log kehte hain ki bottom par pahunchne se ek second pehle jump kar lo. Par kya yeh sach hai? Physics kehti hai ki elevator ke andar aapki speed wahi hoti hai jo lift ki hai. Agar aap jump karoge, toh aap ceiling se takra kar aur buri tarah injury pa sakte ho. Sahi tarika kya hai? Apni peeth aur sar ko lift ki back wall par flat laga kar let jao ya ghutne bend karke floor par let jao taaki weight poori body par barabar bat jaye. Par kya yeh trick har case mein kaam karti hai?",
+  "key_points": [
+    "Jumping just before impact is a dangerous myth and won't save you.",
+    "Lying flat on your back distributes the impact force across the whole body.",
+    "Modern elevators have multiple safety brakes designed to prevent free-falls entirely."
+  ],
+  "caveat": "Elevator safety mechanisms and survival dynamics are complex and depend heavily on the specific mechanical failure and type of elevator.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Elevator falling animation",
+      "visual_type": "3D Animation",
+      "visual": "A 3D model of an elevator shaft showing a cabin dropping rapidly."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "The Jumping Myth",
+      "visual_type": "Motion Graphics",
+      "visual": "Animation showing a stick figure jumping inside a falling elevator and hitting the ceiling."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The Correct Posture",
+      "visual_type": "Instructional Animation",
+      "visual": "A 3D character lying flat on the floor of the elevator with knees bent to absorb shock."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Safety Brakes",
+      "visual_type": "Technical 3D",
+      "visual": "Close-up of heavy mechanical brakes gripping the elevator rails to stop a fall."
+    }
+  ],
+  "description": "Don't fall for elevator myths! Discover the actual physics and survival techniques if an elevator drops, and why modern safety brakes are your real safeguard.",
+  "hashtags": [
+    "#ElevatorSafety",
+    "#PhysicsMyth",
+    "#DidYouKnow",
+    "#ScienceFacts",
+    "#HinglishEducation"
+  ],
+  "claims_to_check": [
+    "Does lying flat on the floor of a falling elevator statistically improve survival rates?",
+    "Are modern elevator brakes physically capable of stopping a total free-fall under all loaded conditions?"
+  ],
+  "sources": [
+    "https://www.youtube.com/watch?v=QuZbWraqsR4"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/watch?v=QuZbWraqsR4"
+  ],
+  "trend_reference_title": "How To Actually Survive A Falling  Elevator | 3d Animation #shorts",
+  "trend_reference_channel": "DOMOSAPIENS EXPLAINED ",
+  "trend_score_at_discovery": 67.15,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-QuZbWraqsR4",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+}
