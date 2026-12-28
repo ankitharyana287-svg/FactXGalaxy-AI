@@ -21,6 +21,7 @@ on:
       - "tools/FLOW_WORKFLOW.md"
       - "tools/research_scout.py"
       - "tools/youtube_trend_scout.py"
+      - "tools/growth_manager.py"
       - "tools/draft_trend_topics.py"
       - "tools/draft_research.py"
       - "content-queue/*.json"
@@ -68,6 +69,14 @@ jobs:
           TREND_WINDOW_HOURS: "72"
           TREND_RESULTS_PER_QUERY: "20"
         run: python tools/youtube_trend_scout.py
+
+      - name: Build first-party Growth Manager report
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          FACTXGALAXY_CHANNEL_ID: UCBaf6aV6yOTuagQ04X4cmGg
+        run: python tools/growth_manager.py
 
       - name: Create original drafts from trending topics
         env:
