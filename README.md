@@ -17,6 +17,10 @@ A free-first Hindi/Hinglish short-video production pipeline for **YouTube Shorts
 - Structural/media checks: brief fields, scene timing, source URL format, MP4 dimensions and audio-track presence.
 - Review package artifacts and a human approval checkpoint before public publishing.
 
+## Trend-to-draft stage
+
+After scanning, `tools/draft_trend_topics.py` asks a configured OpenAI or Gemini model to create up to five **original, unverified** Shorts concepts from the highest-ranked trend topics. It does not copy source scripts or footage. These drafts are saved in `research-drafts/` as `draft_only`, marked `UNVERIFIED`, and explicitly blocked from publication. When there is no pending production brief, the existing factory may render one as a review-only preview. Verify every factual claim against independent primary sources before promoting anything into `content-queue/`. AI provider credentials are optional; without them, trend discovery still runs but trend-based draft writing is skipped.
+
 ## YouTube trend research
 
 The daily workflow runs `tools/youtube_trend_scout.py` after the official RSS scout. It searches the previous 72 hours using five Hindi-oriented queries and writes:
