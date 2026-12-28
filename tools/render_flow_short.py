@@ -8,7 +8,11 @@ import tempfile
 from pathlib import Path
 
 from PIL import Image, ImageDraw
-from render_short import W, H, FPS, WHITE, CYAN, load_font, wrap, draw_text, centered
+from render_short import WHITE, CYAN, load_font, wrap, draw_text, centered
+
+# Flow export compositor uses true Full HD vertical output, independent of the
+# lightweight built-in renderer's 540x960 / 12 fps preview canvas.
+W, H, FPS = 1080, 1920, 30
 
 
 def run(cmd):
