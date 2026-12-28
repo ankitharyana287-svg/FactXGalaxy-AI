@@ -1,0 +1,60 @@
+{
+  "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "hook": "NASA is using commercial satellite data to monitor Earth, but how do they make sure it's actually accurate?",
+  "voiceover": "NASA's Commercial Satellite Data Acquisition Program brings in commercial Earth observation data to monitor our dynamic planet. But before scientists can use it, the data must pass rigorous tests. Evaluated by experts using a collaborative framework with the European Space Agency, commercial data is checked against five key criteria, including metadata completeness, user support, and technical quality. Providers must submit products for detailed documentation reviews and validation checks assessing radiometric and geometric performance. By ensuring transparency and high scientific standards, this process turns commercial satellite imagery into trusted resources for Earth system science.",
+  "key_points": [
+    "The CSDA Program provides licensed access to commercial Earth observation data to augment NASA's research.",
+    "Data must meet five criteria: accessibility, metadata accuracy, data quality, user support, and scientific usefulness.",
+    "Evaluations include documentation reviews and detailed validation of radiometric and geometric attributes.",
+    "NASA collaborates with the European Space Agency via a Joint Earth Observation Mission Quality Assessment Framework."
+  ],
+  "caveat": "The specific evaluation elements depend entirely on the type of data being assessed, such as non-optical GNSS sensors versus optical imagers.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "NASA's CSDA Program",
+      "visual_type": "science",
+      "visual": "A graphic showing commercial satellite imagery augmenting NASA's Earth-observing fleet."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Five Core Evaluation Criteria",
+      "visual_type": "science",
+      "visual": "An animation highlighting the five criteria like data quality, accessibility, and metadata."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Documentation & Validation Reviews",
+      "visual_type": "science",
+      "visual": "Charts and technical data streams displaying radiometric and geometric calibration checks."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "NASA & ESA Collaboration",
+      "visual_type": "science",
+      "visual": "Graphics representing the joint quality assessment framework between NASA and the European Space Agency."
+    }
+  ],
+  "description": "Discover how NASA's CSDA Program evaluates commercial satellite data through rigorous documentation reviews, calibration, and validation to ensure scientific integrity.",
+  "hashtags": [
+    "#NASA",
+    "#EarthScience",
+    "#SatelliteData",
+    "#SpaceTech",
+    "#ScienceResearch"
+  ],
+  "claims_to_check": [
+    "The CSDA Program has awarded contracts to 23 commercial satellite data providers.",
+    "The program uses a Joint Earth Observation Mission Quality Assessment Framework with the European Space Agency."
+  ],
+  "sources": [
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+  ],
+  "source_name": "NASA",
+  "source_title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "54a1067bace6",
+  "draft_id": "2ad4a638f448"
+}

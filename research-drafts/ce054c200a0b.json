@@ -1,0 +1,61 @@
+{
+  "title": "Webb Telescope Brings Hidden Stars to Light",
+  "hook": "NASA's James Webb Space Telescope has captured a stunning new look at hidden stars!",
+  "voiceover": "NASA's James Webb Space Telescope brings hidden stars to light in NGC 602, a star cluster in the Small Magellanic Cloud. According to the source, this star-formation journey likely began 8 million years ago when two shells of hydrogen gas crashed into one another. The first stars here started to shine 4 or 5 million years ago, with another burst of new stars appearing 2 million years ago. This incredible view comes from ESA, NASA, and CSA, showing details captured by researchers like P. Zeidler, E. Sabbi, and A. Nota.",
+  "key_points": [
+    "Webb Telescope highlights NGC 602 in the Small Magellanic Cloud.",
+    "Star formation journey likely began 8 million years ago from colliding hydrogen gas shells.",
+    "First stars began shining 4 or 5 million years ago.",
+    "Another burst of new stars occurred 2 million years ago."
+  ],
+  "caveat": "This draft is unverified and based solely on the provided text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Webb Telescope brings hidden stars to light",
+      "visual_type": "science",
+      "visual": "Graphic text showing the title with space backdrop imagery."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "NGC 602 in the Small Magellanic Cloud",
+      "visual_type": "science",
+      "visual": "Displaying text and details about the NGC 602 star cluster region."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Hydrogen gas shells crashed 8 million years ago",
+      "visual_type": "science",
+      "visual": "Showing timeline text regarding the start of the star-formation journey."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "First stars shined 4 to 5 million years ago",
+      "visual_type": "science",
+      "visual": "Highlighting key dates when the first stars began to shine."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Another burst of new stars 2 million years ago",
+      "visual_type": "science",
+      "visual": "Closing screen mentioning credit to ESA/Webb, NASA & CSA."
+    }
+  ],
+  "description": "Discover how NASA's James Webb Space Telescope brings hidden stars to light in the NGC 602 star cluster, based on official NASA data.",
+  "hashtags": "#NASA #WebbTelescope #Space #Astronomy #Science #Stars",
+  "claims_to_check": [
+    "NGC 602 star cluster began its star-formation journey 8 million years ago.",
+    "First stars began to shine 4 or 5 million years ago.",
+    "Another burst of new stars occurred 2 million years ago."
+  ],
+  "sources": [
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+  ],
+  "source_name": "NASA",
+  "source_title": "Webb Telescope Brings Hidden Stars to Light",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "ce054c200a0b",
+  "draft_id": "99cf1bd87c63"
+}
