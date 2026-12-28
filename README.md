@@ -4,6 +4,10 @@ A free-first Hindi/Hinglish short-video production pipeline for **YouTube Shorts
 
 ## First-party Growth Manager
 
+The daily workflow runs `tools/growth_manager.py` and saves `growth-reports/latest-report.md` plus a JSON snapshot. It reviews the latest 20 public channel uploads, attempts 28-day YouTube Analytics metrics (impressions CTR and average percentage viewed), and drafts friendly replies for the latest channel comments. It also provides a weekly topic mix and three title-refresh ideas. Replies and title changes are draft-only; nothing is posted or changed automatically.
+
+**OAuth setup:** the existing refresh token must be re-authorized with `youtube.readonly` and `yt-analytics.readonly` scopes. Follow [tools/YOUTUBE_ANALYTICS_AUTH.md](tools/YOUTUBE_ANALYTICS_AUTH.md) once, then replace the existing `YOUTUBE_REFRESH_TOKEN` GitHub Actions secret. The old token cannot acquire new scopes automatically. If access is missing, the report clearly marks those metrics unavailable rather than fabricating them.
+
 The daily workflow runs `tools/growth_manager.py` and saves `growth-reports/latest-report.md` plus a JSON snapshot. It reviews the latest 20 public channel uploads and their public views, likes and comment counts, then includes the current trend shortlist and a weekly topic mix. It does not rely on vidIQ or Uplika.
 
 **Limits:** public YouTube Data API statistics do not include CTR or audience retention; those require YouTube Analytics read access and an approved OAuth scope. The manager does not read private comment text or post replies. No public upload, schedule or comment reply happens without explicit human approval.
