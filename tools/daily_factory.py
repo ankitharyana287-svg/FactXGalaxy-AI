@@ -71,6 +71,13 @@ def main():
     # If Flow exports exist for this brief, use them for the final visuals.
     # Folder name is the queue/draft JSON filename without its extension.
     flow_dir = Path("flow-clips") / brief_path.stem
+    flow_required = brief.get("visual_source") == "google_flow"
+    if flow_required and not flow_dir.is_dir():
+        raise SystemExit(
+            f"This brief requires Google Flow footage, but {flow_dir} is missing. "
+            "Export every storyboard scene as scene-01.mp4, scene-02.mp4, etc. "
+            "and add them to the matching flow-clips folder before building."
+        )
     if flow_dir.is_dir():
         print(f"Using Google Flow scene exports from: {flow_dir}")
         run([sys.executable, "tools/render_flow_short.py", str(working_brief),
