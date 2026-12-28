@@ -9,10 +9,24 @@ A free-first Hindi/Hinglish short-video production pipeline for **YouTube Shorts
 - A separate human-reviewed `content-queue/` brief is still required before a research lead becomes a video.
 - Daily queue: one pending JSON brief is selected per scheduled run.
 - Optional multi-model editorial review: ChatGPT/OpenAI, Gemini, Claude and hosted Meta Llama. Providers are skipped unless credentials are configured; API use may be paid or rate-limited.
-- Hindi voiceover generation through the Edge TTS endpoint (availability and limits can change).
+- Hindi voiceover: **Azure AI Speech neural voice** when its key and region are configured; otherwise it automatically falls back to Microsoft Edge TTS.
+- Default Hindi voice: `hi-IN-MadhurNeural`; change with repository variable `AZURE_SPEECH_VOICE`.
 - Vertical MP4 rendering at 1080×1920 with captions.
 - Structural/media checks: brief fields, scene timing, source URL format, MP4 dimensions and audio-track presence.
 - Review package artifacts and a human approval checkpoint before public publishing.
+
+## Azure AI Speech setup (optional)
+
+The pipeline remains free-first and does not require Azure. To use Azure's neural voice instead of Edge TTS, create an Azure AI Speech resource on the **Free (F0)** tier where available, then add these GitHub Actions repository secrets:
+
+- `AZURE_SPEECH_KEY`
+- `AZURE_SPEECH_REGION` (the resource region, e.g. `eastus`; use the exact region shown in Azure)
+
+Optional repository variable:
+
+- `AZURE_SPEECH_VOICE` (default: `hi-IN-MadhurNeural`)
+
+The workflow uses Azure only when both secrets are present. If Azure is unavailable or fails, it falls back to Edge TTS. Check Azure's current regional pricing, F0 eligibility, quotas and terms before use; do not enable a paid tier. Never commit keys or paste them into chat.
 
 ## Daily workflow
 
