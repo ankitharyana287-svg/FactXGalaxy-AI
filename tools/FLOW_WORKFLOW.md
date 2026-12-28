@@ -15,8 +15,9 @@ Google Flow is a visual-generation stage for Fact.xGalaxy. Flow generation/expor
    `flow-clips/<brief-stem>/scene-03.mp4`
 
    Continue numbering for every scene in the brief. Example: for `content-queue/002-venus-day-year.json`, use `flow-clips/002-venus-day-year/scene-01.mp4`, etc.
-6. In GitHub Actions, open **Fact.xGalaxy Daily Content Factory → Run workflow** and enter the exact JSON path in the optional `brief` field (for example `content-queue/002-venus-day-year.json`). The workflow will use Flow clips when the matching folder exists. If a folder exists but any numbered scene clip is missing, rendering fails instead of silently substituting graphics.
-7. Download and watch the complete final MP4. Approve only that exact reviewed video for publishing.
+6. Upload all scene MP4 files together in one commit to the matching `flow-clips/<brief-stem>/` folder. The **Fact.xGalaxy Flow Clip Auto-Render** workflow starts automatically, finds the matching `content-queue/<brief-stem>.json`, and builds a review package. Upload clips for exactly one brief folder per commit. If any numbered scene is missing, rendering fails instead of silently substituting graphics.
+7. Open GitHub → Actions → **Fact.xGalaxy Flow Clip Auto-Render**, open the latest successful run, and download the `factxgalaxy-flow-review` artifact. Watch the complete final MP4. This workflow only creates a review video; it does not publish it.
+8. Approve only that exact reviewed video for publishing through the existing approval process.
 
 ## Prompt template
 
