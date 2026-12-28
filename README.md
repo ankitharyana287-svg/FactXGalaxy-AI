@@ -40,7 +40,7 @@ Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROV
 - Social trend ranking, competitor analytics and viral-score prediction: no social analytics provider is connected.
 - Full article fact verification: the scout captures RSS leads only; it does not prove the article supports every claim. The quality checker does not verify factual truth.
 - Automatic conversion of research leads into publishable scripts: human source review and a reviewed brief are required.
-- Google Flow generation: Flow clips must be generated/exported manually; see [tools/FLOW_WORKFLOW.md](tools/FLOW_WORKFLOW.md).
+- Google Flow visual stage: use Flow to generate and export vertical scene clips manually; see [tools/FLOW_WORKFLOW.md](tools/FLOW_WORKFLOW.md). The current renderer does not yet ingest Flow MP4s, so do not claim they are part of the final render until clip compositing is implemented.
 - Public YouTube/Instagram publishing: not connected. No video is posted automatically; platform OAuth/app permissions and separate explicit approval are required.
 
 ## Brand defaults
