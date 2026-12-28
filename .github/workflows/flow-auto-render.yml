@@ -1,0 +1,91 @@
+name: Fact.xGalaxy Flow Clip Auto-Render
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "flow-clips/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: factxgalaxy-flow-auto-render
+  cancel-in-progress: false
+
+jobs:
+  render-flow-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Identify the uploaded Flow brief
+        id: brief
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE="${{ github.event.before }}"
+          AFTER="${{ github.sha }}"
+          if [[ "$BEFORE" =~ ^0+$ ]]; then
+            CHANGED="$(git ls-tree -r --name-only "$AFTER" -- flow-clips/)"
+          else
+            CHANGED="$(git diff --name-only "$BEFORE" "$AFTER" -- flow-clips/)"
+          fi
+          STEMS="$(printf '%s\n' "$CHANGED" | awk -F/ 'NF >= 3 && $1 == "flow-clips" {print $2}' | sort -u)"
+          COUNT="$(printf '%s\n' "$STEMS" | sed '/^$/d' | wc -l)"
+          if [ "$COUNT" -ne 1 ]; then
+            echo "Upload Flow clips for exactly one brief folder per commit."
+            printf '%s\n' "$STEMS"
+            exit 1
+          fi
+          STEM="$(printf '%s\n' "$STEMS" | head -n1)"
+          BRIEF="content-queue/$STEM.json"
+          test -f "$BRIEF" || { echo "Matching brief not found: $BRIEF"; exit 1; }
+          echo "path=$BRIEF" >> "$GITHUB_OUTPUT"
+          echo "Selected brief: $BRIEF"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and Hindi fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Build Flow-based review video
+        env:
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          FACTXGALAXY_GEMINI_KEY: ${{ secrets.FACTXGALAXY_GEMINI_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          LLAMA_API_KEY: ${{ secrets.LLAMA_API_KEY }}
+          LLAMA_BASE_URL: ${{ vars.LLAMA_BASE_URL }}
+          LLAMA_MODEL: ${{ vars.LLAMA_MODEL }}
+        run: python tools/daily_factory.py --brief "$BRIEF_PATH"
+
+      - name: Upload final review package
+        uses: actions/upload-artifact@v4
+        with:
+          name: factxgalaxy-flow-review
+          path: |
+            output/*.mp4
+            output/voiceover.mp3
+            output/selected-brief.json
+            output/ai-team-review.md
+            output/preflight-report.md
+            output/quality-report.md
+          if-no-files-found: error
+          retention-days: 7
