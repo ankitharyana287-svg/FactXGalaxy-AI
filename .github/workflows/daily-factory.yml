@@ -20,6 +20,7 @@ on:
       - "tools/render_flow_short.py"
       - "tools/FLOW_WORKFLOW.md"
       - "tools/research_scout.py"
+      - "tools/youtube_trend_scout.py"
       - "tools/draft_research.py"
       - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
@@ -52,11 +53,20 @@ jobs:
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
 
-      - name: Validate Flow renderer Python syntax
-        run: python -m py_compile tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
+      - name: Validate Python syntax
+        run: python -m py_compile tools/youtube_trend_scout.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
 
       - name: Discover source-linked research leads
         run: python tools/research_scout.py
+
+      - name: Scan recent YouTube trend candidates
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          TREND_WINDOW_HOURS: "72"
+          TREND_RESULTS_PER_QUERY: "20"
+        run: python tools/youtube_trend_scout.py
 
       - name: Create source-grounded AI research drafts
         env:
@@ -95,16 +105,16 @@ jobs:
           set -euxo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p content-queue research-inbox research-drafts
-          git add -A -- content-queue research-inbox research-drafts
+          mkdir -p content-queue research-inbox research-drafts trend-inbox
+          git add -A -- content-queue research-inbox research-drafts trend-inbox
           git status --short
           if ! git diff --cached --quiet; then
-            git commit -m "Save research leads and daily content status"
+            git commit -m "Save research leads, YouTube trends and daily content status"
             git fetch origin "$GITHUB_REF_NAME"
             git rebase "origin/$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           else
-            echo "No tracked research or queue changes to save."
+            echo "No tracked research, trend or queue changes to save."
           fi
 
       - name: Upload review package
