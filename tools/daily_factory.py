@@ -35,13 +35,17 @@ def main():
         else:
             # Research drafts may be rendered as review previews, never production-approved.
             drafts = []
-            for path in sorted(Path(args.drafts).glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+            draft_candidates = []
+            for path in Path(args.drafts).glob("*.json"):
                 try:
                     data = json.loads(path.read_text(encoding="utf-8"))
                 except (OSError, json.JSONDecodeError):
                     continue
                 if data.get("queue_status") == "draft_only" and data.get("fact_status", "").startswith("UNVERIFIED"):
-                    drafts.append(path)
+                    # Prefer topics discovered by the YouTube trend scanner, then newest drafts.
+                    trend_priority = 1 if data.get("trend_reference_urls") else 0
+                    draft_candidates.append((trend_priority, path.stat().st_mtime, path))
+            drafts = [item[2] for item in sorted(draft_candidates, reverse=True)]
             if not drafts:
                 raise SystemExit("No pending briefs or eligible research drafts. Nothing to render today.")
             brief_path = drafts[0]
