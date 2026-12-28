@@ -68,8 +68,17 @@ def main():
          "--output", str(output / "ai-team-review.md")])
     run([sys.executable, "tools/generate_voiceover.py", str(working_brief),
          "--output", str(audio)])
-    run([sys.executable, "tools/render_short.py", str(working_brief),
-         "--audio", str(audio), "--output", str(video)])
+    # If Flow exports exist for this brief, use them for the final visuals.
+    # Folder name is the queue/draft JSON filename without its extension.
+    flow_dir = Path("flow-clips") / brief_path.stem
+    if flow_dir.is_dir():
+        print(f"Using Google Flow scene exports from: {flow_dir}")
+        run([sys.executable, "tools/render_flow_short.py", str(working_brief),
+             "--clips-dir", str(flow_dir), "--audio", str(audio), "--output", str(video)])
+    else:
+        print("No Flow export folder found; using the built-in motion-graphics renderer.")
+        run([sys.executable, "tools/render_short.py", str(working_brief),
+             "--audio", str(audio), "--output", str(video)])
     run([sys.executable, "tools/quality_check.py", str(working_brief),
          "--video", str(video), "--output", str(output / "quality-report.md")])
 
