@@ -1,0 +1,54 @@
+{
+  "title": "APOD: Moon Corona, Halo, and Arcs over Manitoba",
+  "hook": "Kya aapne kabhi Chand ke chaaro taraf aise magical rings dekhe hain?",
+  "voiceover": "Kya aapne kabhi Chand ke chaaro taraf aise ajeeb aur khubsurat rings dekhe hain? Canada ke Manitoba mein ek thandi subah, photographer jab kaam par jaane ki taiyari kar raha tha, tab yeh amazing nazara dikha. Yeh koi jaadu nahi, balki moonlight ki wajeh se hua! Jab chand ki roshni girte hue ice crystals se refract, reflect aur diffract hoti hai, toh ajeeb-o-garib halos aur arcs bante hain. Isme colorful rings ek corona hain jo water ya ice drops ki diffraction se bante hain. Sath hi 22-degree halo, moon dogs, aur tangent arcs bhi bane. Kuch hi minutes baad sab gayab ho gaya!",
+  "key_points": [
+    "Captured in Manitoba, Canada on a cold winter morning using three combined exposures.",
+    "Moonlight interacted with millions of falling ice crystals and water drops.",
+    "Features a corona, a 22-degree halo, moon dogs, and upper/lower tangent arcs caused by refraction, reflection, and diffraction.",
+    "The phenomenon disappeared just a few minutes later, leaving only a faint moon dog."
+  ],
+  "caveat": "This short is based on an unverified APOD text dated December 28, 2026, describing a 2020 photograph.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Moon Halo over Manitoba",
+      "visual_type": "science",
+      "visual": "Stunning image of the Moon surrounded by glowing halos, arcs, and colorful rings over a snowy landscape in Manitoba."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Ice Crystals in Action",
+      "visual_type": "science",
+      "visual": "Close-up graphic simulation of moonlight refracting and diffracting through falling ice crystals and water drops."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Corona and Moon Dogs",
+      "visual_type": "science",
+      "visual": "Zoomed view of the colorful corona rings near the Moon and bright moon dogs shining on the sides."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Tangent Arcs & Disappearance",
+      "visual_type": "science",
+      "visual": "Highlighting upper and lower tangent arcs on the halo, transitioning to a normal sky with a faint moon dog."
+    }
+  ],
+  "description": "Explore the astronomy picture of the day featuring a stunning Moon corona, halo, and arcs captured over Manitoba, Canada through ice crystals and moonlight diffraction!",
+  "hashtags": "#APOD #MoonHalo #SpaceScience #Astronomy #Manitoba #NASA",
+  "claims_to_check": [
+    "Moonlight refraction, reflection, and diffraction through ice crystals create halos and arcs.",
+    "The featured scene was captured in 2020 in Manitoba, Canada by photographer Brent McKean."
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+  ],
+  "source_name": "NASA",
+  "source_title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "285409cb3a1a",
+  "draft_id": "cf53edfd8d7f"
+}

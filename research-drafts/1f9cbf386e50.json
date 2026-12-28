@@ -1,0 +1,55 @@
+{
+  "title": "Counting Down to 2027: Four",
+  "hook": "NASA satellite sees a giant number 4 carved by nature from space!",
+  "voiceover": "Counting down to 2027! NASA's Landsat 9 satellite captured a fascinating view along the Utah-Wyoming border. The Bear River valley makes sharp bends and merges with tributaries to resemble the number four! Acquired on September 25, 2026, using the Operational Land Imager, this false-color image shows bright green vegetation and light brown bare rock. The upper Bear River weaves around state borders, tracing an unusual course. Volcanic eruptions around 55,000 years ago diverted the river into a large U-shaped bend. Today, it remains the longest continuously flowing river in North America that does not reach an ocean.",
+  "key_points": [
+    "Landsat 9 captured a valley shaped like the number 4 along the Utah-Wyoming border.",
+    "Image acquired on September 25, 2026, using OLI false-color bands 7-5-4.",
+    "Volcanic lava flows diverted the Bear River around 55,000 years ago.",
+    "It is the longest continuously flowing river in North America that does not reach an ocean."
+  ],
+  "caveat": "Based on a NASA Earth Observatory article and image dated December 28, 2026.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Counting Down to 2027: Four",
+      "visual_type": "science",
+      "visual": "NASA Earth Observatory satellite view showing the Bear River valley shaped like the number 4."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Captured by Landsat 9",
+      "visual_type": "science",
+      "visual": "False-color image acquired by Landsat 9 OLI on September 25, 2026, highlighting green vegetation and brown land."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The Unusual Bear River",
+      "visual_type": "science",
+      "visual": "Map view or satellite zoom of the Bear River crossing state borders between Utah, Wyoming, and Idaho."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Shaped by Ancient Volcanoes",
+      "visual_type": "science",
+      "visual": "Graphics or satellite imagery showing the U-shaped bend created by prehistoric lava flows."
+    }
+  ],
+  "description": "NASA's Earth Observatory counts down to 2027 with satellite images shaped like numbers. Landsat 9 captured the Bear River valley resembling the number four.",
+  "hashtags": "#NASA #Landsat #EarthScience #Space #Geography #BearRiver",
+  "claims_to_check": [
+    "The Bear River valley resembles the number 4 along the Utah-Wyoming border.",
+    "Lava flows diverted the Bear River around 55,000 years ago.",
+    "It is the longest continuously flowing river in North America that does not reach an ocean."
+  ],
+  "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+  ],
+  "source_name": "NASA",
+  "source_title": "Counting Down to 2027: Four",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "1f9cbf386e50",
+  "draft_id": "bd0cb691e0fd"
+}
