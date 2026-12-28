@@ -2,6 +2,12 @@
 
 A free-first Hindi/Hinglish short-video production pipeline for **YouTube Shorts + Instagram Reels**.
 
+## First-party Growth Manager
+
+The daily workflow runs `tools/growth_manager.py` and saves `growth-reports/latest-report.md` plus a JSON snapshot. It reviews the latest 20 public channel uploads and their public views, likes and comment counts, then includes the current trend shortlist and a weekly topic mix. It does not rely on vidIQ or Uplika.
+
+**Limits:** public YouTube Data API statistics do not include CTR or audience retention; those require YouTube Analytics read access and an approved OAuth scope. The manager does not read private comment text or post replies. No public upload, schedule or comment reply happens without explicit human approval.
+
 ## Implemented
 
 - Daily source scout reads public RSS feeds from NASA, NOAA and ESA and saves new source-linked leads to `research-inbox/`.
