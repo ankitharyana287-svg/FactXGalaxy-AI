@@ -130,7 +130,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Save research leads, YouTube trends and daily content status"
             git fetch origin "$GITHUB_REF_NAME"
-            git rebase "origin/$GITHUB_REF_NAME"
+            git rebase -X theirs "origin/$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           else
             echo "No tracked research, trend or queue changes to save."
