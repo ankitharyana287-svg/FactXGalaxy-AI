@@ -31,7 +31,7 @@ def main():
             "name": "Researcher Agent",
             "status": "implemented_basic" if exists("tools/research_scout.py", "tools/draft_research.py", "tools/crosscheck_research.py") else "missing",
             "does": "Collects NASA/NOAA/ESA source leads, scans viral short-form candidates through the connected trend finder, and prepares source-linked research drafts when an AI provider is configured.",
-            "limits": ["RSS discovery is not full-web research.", "Each generated draft records source provenance and can receive an AI-assisted comparison against up to two independent-domain source leads.", "The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources."]
+            "limits": ["RSS discovery is not full-web research.", "Each generated draft records source provenance and can receive an AI-assisted comparison against up to two different approved publishers; subdomains of the same publisher are not counted as independent.", "The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources."]
         },
         {
             "id": "viral_shorts_finder",
