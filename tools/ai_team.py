@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Optional multi-model editorial team for Fact.xGalaxy.
+"""Gemini-primary, OpenAI-backup multi-model editorial team for Fact.xGalaxy.
 
 Configure API keys as environment variables / GitHub Actions secrets.
 No key is required for the existing offline renderer.
@@ -130,9 +130,9 @@ def main():
         ensure_ascii=False, indent=2
     )
     jobs = [
-        ("ChatGPT — topic/script draft", call_openai,
+        ("OpenAI — backup script/editorial review", call_openai,
          "You are the Hindi science Shorts scriptwriter. Improve the hook and narration for clarity and retention. Keep claims cautious. Return a revised Hindi/Hinglish script and list any claims needing sources.\n\n" + context),
-        ("Gemini — research review", call_gemini,
+        ("Gemini — primary research review", call_gemini,
          "Review this Hindi science short for factual accuracy. Do not invent sources. Identify each claim that needs verification and suggest trustworthy primary sources. Clearly label uncertainty.\n\n" + context),
         ("Claude — editorial review", call_claude,
          "Act as a strict Hindi/Hinglish short-form editor. Improve clarity, pacing and natural spoken language. Flag unsupported claims; do not silently turn uncertainty into fact.\n\n" + context),
