@@ -42,13 +42,10 @@ class Extractor(HTMLParser):
             self.parts.append(data.strip())
 
 def domain(url):
-    """Return the registered allow-listed publisher domain, not a subdomain.
-
-    For example, science.nasa.gov and www.nasa.gov both resolve to nasa.gov.
-    This prevents two pages on the same publisher from being mislabeled as
-    independent corroboration.
-    """
+    """Return an allow-listed publisher domain; Google News links are redirect wrappers only."""
     host = (urlparse(url).hostname or "").lower().rstrip(".")
+    if host in {"news.google.com", "news.googleusercontent.com"}:
+        return "google-news-wrapper"
     for registered in ALLOWED:
         if host == registered or host.endswith("." + registered):
             return registered
@@ -56,7 +53,9 @@ def domain(url):
 
 def fetch(url):
     host = domain(url)
-    req = urllib.request.Request(url, headers={"User-Agent": "FactXGalaxyCrossCheck/1.0"})
+    if host == "google-news-wrapper" and not urlparse(url).path.startswith("/rss/articles/"):
+        raise ValueError("Unapproved Google News URL path")
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 FactXGalaxyCrossCheck/1.0"})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=20) as response:
@@ -118,18 +117,27 @@ def main():
             if isinstance(draft.get("claims_to_check"), list):
                 wanted |= terms(" ".join(str(x) for x in draft["claims_to_check"]))
             candidates = []
+            draft_source_domains = set()
+            for source_url in draft.get("sources", []):
+                try:
+                    draft_source_domains.add(domain(source_url))
+                except Exception:
+                    pass
             for lead_path in INBOX.glob("*.json"):
                 try:
                     lead = json.loads(lead_path.read_text(encoding="utf-8"))
                     url = lead.get("source_url", "")
-                    host = domain(url)
-                    if url in draft.get("sources", []) or host in {
-                        domain(u) for u in draft.get("sources", []) if u
-                    }:
+                    host = (lead.get("publisher_domain") or "").lower()
+                    if not host:
+                        host = domain(url)
+                    else:
+                        host = domain("https://" + host)
+                    if url in draft.get("sources", []) or host in draft_source_domains:
                         continue
                     overlap = len(wanted & terms(lead.get("title", "") + " " + lead.get("feed_summary", "")))
-                    if overlap >= 2:
-                        candidates.append((overlap, lead))
+                    directly_linked = lead.get("related_draft") == path.name
+                    if overlap >= 2 or directly_linked:
+                        candidates.append((overlap + (100 if directly_linked else 0), lead))
                 except Exception:
                     continue
             candidates.sort(key=lambda item: item[0], reverse=True)
@@ -139,7 +147,16 @@ def main():
                 if len(evidence) >= 3:
                     break
                 try:
-                    host, body = fetch(lead["source_url"])
+                    try:
+                        host, body = fetch(lead["source_url"])
+                        source_type = "independent_publisher_article"
+                    except Exception as fetch_exc:
+                        body = re.sub(r"\\s+", " ", str(lead.get("feed_summary", ""))).strip()
+                        if len(body) < 120:
+                            raise fetch_exc
+                        host = domain("https://" + str(lead.get("publisher_domain", "")))
+                        source_type = "publisher_rss_excerpt"
+                        print("Using publisher RSS excerpt after article fetch failed:", host)
                     if host in seen_domains:
                         continue
                     seen_domains.add(host)
@@ -148,6 +165,7 @@ def main():
                         "title": lead.get("title", ""),
                         "url": lead["source_url"],
                         "domain": host,
+                        "source_type": source_type,
                         "text_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
                         "excerpt": body[:1600],
                         "text_for_review": body,
