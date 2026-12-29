@@ -13,7 +13,11 @@ def main():
             try:
                 draft = json.loads(path.read_text(encoding="utf-8"))
                 review = draft.get("cross_source_review") or {}
-                if not review.get("claim_checks") and review.get("status") != "CORROBORATED":
+                claims = draft.get("claims_to_check", [])
+                checks = review.get("claim_checks", [])
+                reviewed = {str(x.get("claim", "")).strip() for x in checks if isinstance(x, dict)}
+                expected = {str(x).strip() for x in claims if str(x).strip()} if isinstance(claims, list) else set()
+                if not expected or not expected.issubset(reviewed):
                     unresolved += 1
             except Exception:
                 unresolved += 1
