@@ -104,7 +104,12 @@ def main():
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
-            if draft.get("cross_source_review") and draft["cross_source_review"].get("status") != "NO_INDEPENDENT_MATCH_FOUND" and draft["cross_source_review"].get("claim_checks"):
+            prior = draft.get("cross_source_review") or {}
+            expected_prior = {str(x).strip() for x in (draft.get("claims_to_check") or draft.get("key_points") or []) if str(x).strip()}
+            prior_checks = {str(x.get("claim", "")).strip(): x for x in prior.get("claim_checks", []) if isinstance(x, dict)}
+            if (prior.get("status") == "CORROBORATED" and expected_prior
+                    and expected_prior.issubset(prior_checks)
+                    and all(prior_checks[x].get("status") == "supported" and prior_checks[x].get("exact_quote") for x in expected_prior)):
                 continue
             primary = (draft.get("source_title", "") + " " + draft.get("hook", "") + " " +
                        " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
@@ -144,6 +149,7 @@ def main():
                         "domain": host,
                         "text_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
                         "excerpt": body[:1600],
+                        "text_for_review": body,
                     })
                 except Exception as exc:
                     print("Could not fetch candidate source:", str(exc)[:160])
@@ -161,7 +167,7 @@ def main():
                         "url": url, "domain": host,
                         "source_type": candidate.get("source_type", "primary_source_candidate"),
                         "text_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
-                        "excerpt": body[:1600], "claim_passages": passages
+                        "excerpt": body[:1600], "text_for_review": body, "claim_passages": passages
                     })
                 except Exception as exc:
                     print("Could not fetch primary-source candidate:", str(exc)[:160])
@@ -175,11 +181,16 @@ def main():
                 path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 checked += 1
                 continue
+            topic_context = " ".join([
+                str(draft.get("title", "")), str(draft.get("source_title", "")),
+                str(draft.get("trend_reference_title", "")),
+                " ".join(str(x) for x in (draft.get("key_points") or []) if x)
+            ])
             passage_candidates = [
                 {"claim": claim, "sources": [
                     {"url": item["url"], "domain": item["domain"],
                      "source_type": item.get("source_type", "independent_secondary_source"),
-                     "exact_passages": retrieve_passages(claim, item["excerpt"])}
+                     "exact_passages": retrieve_passages(str(claim) + " " + topic_context, item.get("text_for_review", item["excerpt"]))}
                     for item in evidence + primary_evidence
                 ]} for claim in claims_for_review
             ]
@@ -204,8 +215,8 @@ def main():
                 "status": review["overall_status"],
                 "review_model": used,
                 "checked_at": datetime.now(timezone.utc).isoformat(),
-                "independent_sources": evidence,
-                "primary_sources_reviewed": primary_evidence,
+                "independent_sources": [{k: v for k, v in item.items() if k != "text_for_review"} for item in evidence],
+                "primary_sources_reviewed": [{k: v for k, v in item.items() if k != "text_for_review"} for item in primary_evidence],
                 "claim_checks": review.get("claim_checks", []),
                 "retrieved_passages_by_claim": passage_candidates,
                 "limitations": review.get("limitations", []),
