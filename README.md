@@ -105,7 +105,7 @@ stop the rest of the content workflow. The report never exposes secret values.
 - Full article fact verification: the scout captures RSS leads only; it does not prove that the article supports every claim. The quality checker does not verify factual truth.
 - Automatic conversion of trending-video leads into publishable scripts: independent source review and a reviewed brief are required.
 - Google Flow visual stage: generate/export one vertical MP4 per storyboard scene and place them under `flow-clips/<brief-filename-without-json>/scene-01.mp4`, etc. Flow generation/export remains manual; after all clips for one brief are uploaded in a single commit, **Fact.xGalaxy Flow Clip Auto-Render** automatically creates a review MP4 with Hindi captions, branding and voiceover. See [tools/FLOW_WORKFLOW.md](tools/FLOW_WORKFLOW.md).
-- Public publishing: YouTube upload credentials have been configured and a scheduled approval checker is present. Every video still requires a human to review the exact final MP4 and explicitly approve it. Instagram additionally requires its own Meta credentials and a public video URL.
+- Public publishing: the publisher is event-triggered (no 5-minute polling). Every upload requires a human to review the exact final MP4 and provide the exact approval phrase `Haan, daal do` in the workflow confirmation. Instagram additionally requires its own Meta credentials and a public video URL.
 
 ## Brand defaults
 
@@ -131,7 +131,7 @@ The repository includes `.github/workflows/publish-approved.yml` and `tools/publ
 }
 ```
 
-The brief must also contain a title and source URLs. After watching the complete rendered video and checking every claim/caption, edit the brief to mark it approved. Then open **Actions → Fact.xGalaxy Approved Publisher → Run workflow**, provide the brief path, and type exactly `PUBLISH`. This authorizes one public upload for that run.
+The brief must also contain a title and source URLs. After watching the complete rendered video and checking every claim/caption, edit the brief to mark it approved. Then open **Actions → Fact.xGalaxy Approved Publisher → Run workflow**, and enter exactly `Haan, daal do` in the confirmation field. This authorizes the workflow to process one already-approved queue item for that run.
 
 ### YouTube setup
 
