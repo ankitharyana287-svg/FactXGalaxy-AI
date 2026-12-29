@@ -32,7 +32,7 @@ def main():
                 "has_source_links": bool(valid_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
                 "has_independent_review": bool((draft.get("cross_source_review") or {}).get("independent_sources")),
-                "has_claim_level_review": bool((draft.get("cross_source_review") or {}).get("claim_checks")),
+                "has_claim_level_review": bool((draft.get("cross_source_review") or {}).get("claim_checks")),\n                "has_exact_passage_retrieval": bool((draft.get("cross_source_review") or {}).get("retrieved_passages_by_claim")),
                 "has_video_generator_handoff": (REPORTS.parent / "research-handoff" / (path.stem + ".json")).is_file(),
                 "not_duplicate_title": not duplicate,
                 "source_fetch_timestamp_present": age_days is not None,
