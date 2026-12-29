@@ -57,12 +57,12 @@ def load_lead_records(path):
 def main():
     OUT.mkdir(exist_ok=True); leads=sorted(INBOX.glob('*.json'),key=lambda p:p.stat().st_mtime,reverse=True); made=0
     for path in leads:
-        if made>=5: break
+        if made>=2: break
         records = load_lead_records(path)
         if not records:
             continue
         for lead in records:
-            if made>=5: break
+            if made>=2: break
             if not isinstance(lead, dict) or not lead.get('source_url') or not lead.get('title'):
                 print('Skipping incomplete lead in', path.name)
                 continue
