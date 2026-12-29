@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "tools/research_*.py"
+      - "tools/ai_team.py"
       - "tests/test_research_*.py"
       - ".github/workflows/research-validation.yml"
   pull_request:
