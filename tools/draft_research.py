@@ -20,7 +20,9 @@ def fetch(url):
     host=(urlparse(url).hostname or '').lower()
     if not any(host==d or host.endswith('.'+d) for d in ALLOWED): raise ValueError('Unapproved source domain')
     req=urllib.request.Request(url,headers={'User-Agent':'FactXGalaxyResearchDraftBot/1.0'})
-    with urllib.request.urlopen(req,timeout=25) as r: raw=r.read(2000000)
+    with urllib.request.urlopen(req,timeout=25) as r:
+        if not any((urlparse(r.geturl()).hostname or "").lower() == d or (urlparse(r.geturl()).hostname or "").lower().endswith("." + d) for d in ALLOWED): raise ValueError("Redirected to an unapproved source domain")
+        raw=r.read(2000000)
     p=Extractor(); p.feed(raw.decode('utf-8',errors='replace')); text=re.sub(r'\s+',' ',' '.join(p.parts)).strip()
     if len(text)<700: raise ValueError('Not enough article text extracted')
     return text[:14000]
@@ -79,7 +81,7 @@ def main():
                 if draft.get('skip'): continue
                 required=['title','hook','voiceover','key_points','caveat','scenes','description','hashtags','claims_to_check']
                 if any(not draft.get(k) for k in required) or not 4<=len(draft['scenes'])<=7: raise ValueError('Incomplete draft schema')
-                draft.update({'sources':[lead['source_url']],'source_name':lead['source_name'],'source_title':lead['title'],'research_model':used,'source_text_sha256':source_hash,'source_fetched_at':source_fetched_at,'source_domain':(urlparse(lead['source_url']).hostname or '').lower(),'source_excerpt':source[:1200],'fact_status':'UNVERIFIED — human review required','queue_status':'draft_only','research_lead_id':lead['id'],'draft_id':hashlib.sha256((lead['id']+used).encode()).hexdigest()[:12]})
+                draft.update({'sources':[lead['source_url']],'source_name':lead['source_name'],'source_title':lead['title'],'research_model':used,'source_text_sha256':source_hash,'source_fetched_at':source_fetched_at,'source_domain':(urlparse(lead['source_url']).hostname or '').lower(),'source_published':lead.get('published',''),'source_excerpt':source[:1200],'fact_status':'UNVERIFIED — human review required','queue_status':'draft_only','research_lead_id':lead['id'],'draft_id':hashlib.sha256((lead['id']+used).encode()).hexdigest()[:12]})
                 target.write_text(json.dumps(draft,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); lead['research_status']='draft_created_needs_human_review'; path.write_text(json.dumps(lead,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); made+=1
                 print('Draft saved:',target,'via',used,'(not production queued)')
             except Exception as e: print('Draft failed for',path.name,':',str(e)[:500])
