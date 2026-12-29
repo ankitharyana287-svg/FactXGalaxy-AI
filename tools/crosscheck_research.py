@@ -151,7 +151,7 @@ def main():
                         host, body = fetch(lead["source_url"])
                         source_type = "independent_publisher_article"
                     except Exception as fetch_exc:
-                        body = re.sub(r"\\s+", " ", str(lead.get("feed_summary", ""))).strip()
+                        body = re.sub(r"\s+", " ", str(lead.get("feed_summary", ""))).strip()
                         if len(body) < 120:
                             raise fetch_exc
                         host = domain("https://" + str(lead.get("publisher_domain", "")))
