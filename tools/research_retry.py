@@ -5,6 +5,7 @@ from pathlib import Path
 
 def main():
     attempts = 2
+    no_match = 0
     for attempt in range(1, attempts + 1):
         print(f"Research cross-check attempt {attempt}/{attempts}", flush=True)
         result = subprocess.run([sys.executable, "tools/crosscheck_research.py"], check=False)
@@ -19,13 +20,14 @@ def main():
                 reviewed = {str(x.get("claim", "")).strip() for x in checks if isinstance(x, dict)}
                 expected = {str(x).strip() for x in claims if str(x).strip()} if isinstance(claims, list) else set()
                 if review.get("status") == "NO_INDEPENDENT_MATCH_FOUND":
+                    no_match += 1
                     continue
                 if not expected or not expected.issubset(reviewed):
                     unresolved += 1
             except Exception:
                 unresolved += 1
         if result.returncode == 0 and unresolved == 0:
-            print("All available drafts have a claim-level review.")
+            print(f"All available drafts have an evidence assessment; {no_match} have no independent match and remain UNVERIFIED.")
             return 0
         if attempt < attempts:
             print(f"{unresolved} draft(s) still need review; retrying after backoff.", flush=True)
