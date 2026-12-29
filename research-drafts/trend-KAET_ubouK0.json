@@ -1,0 +1,80 @@
+{
+  "title": "Black Hole Ki Khinch: Aapka Kya Hoga?",
+  "hook": "Socho agar aap ek black hole ke andar chale gaye, toh pehle kya tutegea—aapka haath ya aapke sapne?",
+  "voiceover": "Agar koi black hole ke event horizon ko cross kar le, toh wahan gravity ka khaufnaak khel shuru hota hai. Is process ko spaghettification kehte hain, jahan extreme tidal forces ki wajah se cheezein lambi aur patli ho jati hain jaise ki ek patli noodle! Lekin sawaal yeh hai ki kya koi observer bahar se yeh dekh paega, ya aapki yaadein hamesha ke liye andar hi gayab ho jayengi? Physics ke rules ke mutabiq, andar kya hota hai yeh aaj bhi ek raaz hai. Kya black hole ke andar koi doosri duniya hai, ya sirf andhera?",
+  "key_points": [
+    "Event horizon ke baad gravity ka extreme asar hota hai.",
+    "Spaghettification process mein object noodle ki tarah khinch sakta hai.",
+    "Bahar ke observer ko kya dikhega, yeh relativity par nirbhar karta hai.",
+    "Black hole ke andar ki exact sthiti par aaj bhi debate jari hai."
+  ],
+  "caveat": "Yeh saari baatein theoretical physics aur Einstein ki general relativity par adharit hain, kyunki black hole ke andar jaakar wapas aana aur data lana filhal asambhav hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Black hole ka khaufnaak gravity zone",
+      "visual_type": "Animation",
+      "visual": "A dramatic 3D animation of a glowing black hole in deep space with a swirling accretion disk."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Event Horizon cross karte hi...",
+      "visual_type": "Graphic",
+      "visual": "An astronaut icon crossing a dotted boundary line representing the event horizon."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Spaghettification: Noodle jaisa khinchav",
+      "visual_type": "Animation",
+      "visual": "An object stretching vertically into a long thin thread against a starry background."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Bahar wale observer ka nazariya",
+      "visual_type": "Graphic",
+      "visual": "Split screen showing a slowed-down fading figure on one side and a question mark on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Andar ka raaz abhi bhi unread",
+      "visual_type": "Text Motion",
+      "visual": "Dynamic Hindi text appearing on screen: 'Kya andar sach mein kuch hai?' with a pulsing black hole."
+    }
+  ],
+  "description": "Kya aapne kabhi socha hai ki agar koi black hole ke andar gir jaye toh kya hoga? Aaiye jaanein iske peeche ki science aur spaghettification ke concept ko is short mein. Yaad rakhein, yeh sabhi theories par adharit hai!",
+  "hashtags": [
+    "#BlackHole",
+    "#SpaceScience",
+    "#PhysicsFacts",
+    "#HinglishEducation",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Kya black hole ke andar jaane par object sach mein noodle ki tarah (spaghettification) khinch jata hai?",
+    "Kya event horizon ke andar ki exact bhautik sthiti (physical state) ko aaj tak koi bhi pramanit roop se jaan paya hai?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/KAET_ubouK0"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/KAET_ubouK0"
+  ],
+  "trend_reference_title": "Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole",
+  "trend_reference_channel": "Animated Explained",
+  "trend_score_at_discovery": 62.14,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-KAET_ubouK0",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-29T16:56:34.732151+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T16:57:00.243281+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "skip": false,
+  "reason": null,
+  "title": "Stanford Scientists Discovered Surprising Seafood That May Reverse Aging!",
+  "hook": "Kya ek ajeeb sa samundari jeev aapki umar ko ulta ghuma sakta hai? Stanford scientists ka kuch aisa hi kehna hai!",
+  "voiceover": "Kya ek ajeeb samundari jeev umar ko ulta ghuma sakta hai? Stanford scientists ne discover kiya hai ki sea squirts yaani samundari fawware mein kuch khaas compounds hote hain. Purane mice par kiye gaye experiments mein yeh dekha gaya ki in compounds ne memory ko improve kiya, brain ki inflammation ko kam kiya, aur yahan tak ki ghane, kaale baal ugane mein bhi madad ki! Yeh compounds plasmalogens kehlate hain jo brain cells ke liye bohot zaroori hain. Halanki yeh sabhi tests abhi animals par aur chhote human trials par hain, toh human aging par iske pakke asar ke liye abhi aur badi research ki zaroorat hai.",
+  "key_points": [
+    "Stanford scientists found plasmalogens in sea squirts may reverse aging signs.",
+    "Experiments in older mice showed improved memory and reduced brain inflammation.",
+    "Supplemented mice also grew thicker, darker hair.",
+    "Recent small human trials showed some improvements in verbal memory."
+  ],
+  "caveat": "Yeh research abhi mainly mice par hai aur human trials chhote hain; yeh prove nahi hota ki yeh aam insano mein aging ya grey hair ko puri tarah reverse kar sakta hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kya samundari khana umar rokh sakta hai?",
+      "visual_type": "science",
+      "visual": "Close-up of a strange sea creature underwater with bold question mark graphics."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Stanford Scientists ki nayi khoj!",
+      "visual_type": "science",
+      "visual": "Lab setting with scientists analyzing data on screens, highlighting Stanford University logo."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Sea Squirts aur Plasmalogens ka kamaal",
+      "visual_type": "science",
+      "visual": "Animation of fatty molecule membranes inside the brain showing cellular communication."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Mice par hue experiments ke hairaan karne wale nateeje",
+      "visual_type": "science",
+      "visual": "Split screen showing lab mice and brain synaptic connections glowing with activity."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Human trials mein bhi mile shuruwati positive signs",
+      "visual_type": "science",
+      "visual": "Graph showing verbal memory test score improvements in human trial participants."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Lekin kya yeh insano ke liye magic pill hai?",
+      "visual_type": "science",
+      "visual": "A warning icon over a supplement bottle with a large question mark."
+    }
+  ],
+  "description": "Stanford scientists discover that compounds from sea squirts may help reverse signs of aging, improve memory, and boost brain health in mice and early human trials.",
+  "hashtags": [
+    "#ScienceNews",
+    "#AntiAging",
+    "#Stanford",
+    "#BrainHealth",
+    "#HealthFacts"
+  ],
+  "claims_to_check": [
+    "Plasmalogens from sea squirts reversed aging signs in mice.",
+    "Recent 2026 human trials showed verbal memory improvements in adults."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+  "research_model": "Gemini",
+  "source_text_sha256": "0490f28b2bfd3db9cd32dc16a91a9eb248059058fb542eec87fbca6898ad4549",
+  "source_fetched_at": "2026-12-29T16:56:22.297339+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-22T15:37:12+00:00",
+  "source_excerpt": "Stanford scientists discover a surprising seafood that may reverse signs of aging | ScienceDaily Science News from research organizations Stanford scientists discover a surprising seafood that may reverse signs of aging Date: December 22, 2026 Source: ScienceDaily.com Summary: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Compounds found in sea squirts reversed several signs of aging in mice, improving memory, rejuvenating brain connections, and stimulating the growth of thicker, darker hair. Credit: Shutterstock An unusual sea creature prized as a delicacy in parts of Asia could help scientists uncover new ways to combat aging. Experiments in older mice have shown that naturally occurring compounds extracted from sea squirts can improve memory, repair deteriorating connections between brain cells, reduce brain inflammation, and even stimulate the growth of thicker, darker hair. More recently, r",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "2e89f005e6ec",
+  "draft_id": "4526f1778558",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-29T16:56:34.526612+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T16:57:00.245387+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

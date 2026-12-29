@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-ccQ2EcsdPik",
-  "created_at": "2026-12-29T16:45:37.944139+00:00",
+  "created_at": "2026-12-29T16:57:00.287668+00:00",
   "destination": "Video Generator Agent",
   "topic": "Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?",
   "hook": "Bade cargo ships samandar ke beech bina ruke mahino kaise chalte hain? Kya aapne kabhi socha hai?",
@@ -57,6 +57,8 @@
     "text_sha256": ""
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",

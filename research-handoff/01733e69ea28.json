@@ -1,6 +1,6 @@
 {
   "handoff_id": "01733e69ea28",
-  "created_at": "2026-12-29T16:45:37.962706+00:00",
+  "created_at": "2026-12-29T16:57:00.369224+00:00",
   "destination": "Video Generator Agent",
   "topic": "NASA Artemis Accords: Lunar Exploration Momentum",
   "hook": "NASA और दुनिया भर के देश चांद की खोज के लिए कैसे बना रहे हैं इतिहास? आइए जानते हैं!",
@@ -65,6 +65,8 @@
       "excerpt": "See the data behind our investigation of deaths at the border | MIT Technology Review Skip to Content Dying on Camera View all stories Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF's records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff's offices in Texas, a state where migrant deaths ha"
     }
   ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Did total signatories reach 79 by the end of 2026?",

@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-9AqqIPN_Pvg",
-  "created_at": "2026-12-29T16:45:37.945203+00:00",
+  "created_at": "2026-12-29T16:57:00.305510+00:00",
   "destination": "Video Generator Agent",
   "topic": "Ghar Ke Samaan Se 3 Crazy Science Tricks!",
   "hook": "Kitchen mein rakhi in cheezon se aap aisi cheezein kar sakte ho jo dekh kar sabhi shock ho jayenge!",
@@ -62,6 +62,8 @@
     "text_sha256": ""
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Does a water-filled balloon completely resist bursting when exposed to an open flame under normal conditions?",

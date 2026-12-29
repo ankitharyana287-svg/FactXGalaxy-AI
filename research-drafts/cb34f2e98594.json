@@ -171,5 +171,8 @@
     "limitations": "None of the claims can be verified because the retrieved passages lack any mention of 'Little Red Dots'.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
-  "publication_allowed": false
+  "publication_allowed": false,
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-29T16:56:34.837107+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

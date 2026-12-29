@@ -1,51 +1,58 @@
 {
   "handoff_id": "cd74f4a96f72",
-  "created_at": "2026-12-29T16:45:37.947403+00:00",
+  "created_at": "2026-12-29T16:57:00.304869+00:00",
   "destination": "Video Generator Agent",
-  "topic": "The Earth didn’t just crack, it curved. And it was caught on camera",
-  "hook": "Kya earth sach mein straight line mein crack hoti hai? CCTV footage ne sab kuch badal diya!",
-  "voiceover": "Kya aapko pata hai ki earthquakes mein zameen sirf seedhi nahi, balki curve mein bhi move ho sakti hai? Myanmar ke 2025 ke 7.7 magnitude earthquake ke dauran ek security camera ne history ka sabse extraordinary nazara record kiya. Geophysicists ne frame-by-frame analysis karke dekha ki fault line ek curved path par slippi hui thi! Sirf 1.3 seconds mein zameen 8 feet se zyada shift ho gayi. Isse scientists ko pata chala ki earthquake stresses kaise rocks ko temporarily bend karte hain. Yeh pehli baar hai jab direct visual evidence mila hai. Is discovery se future seismic risks aur earthquake models ko behtar banane mein bohot madad milegi!",
+  "topic": "Earthquake Mein Zameen Curved Path Par Fisli: Myanmar Footage Analysis",
+  "hook": "Kya earthquake ke dauran zameen hamesha ek seedhi line mein hi crack hoti hai?",
+  "voiceover": "Kya earthquake mein zameen hamesha seedhi line mein split hoti hai? Myanmar ke is video ne scientists ko hairan kar diya! March 2025 ke magnitude 7.7 Myanmar earthquake ke ek CCTV footage ne pehli baar direct visual evidence diya hai ki fault slip curved path par move ho sakta hai. Geophysicist Jesse Kearse aur Yoshihiro Kaneko ne paya ki Sagaing Fault par zameen seedhi move karne ke bajaye pehle ek downward curved path par fisli. Pixel analysis se pata chala ki ground sirf 1.3 seconds mein lagbhag 2.5 meters shift hua, jiski speed 3.2 meters per second thi. Dynamic stresses ne shuruat mein fault path ko mod diya!",
   "key_points": [
-    "Myanmar's 2025 magnitude 7.7 earthquake caught on a CCTV camera.",
-    "First direct visual evidence of curved fault slip instead of a straight line.",
-    "Ground shifted over 8 feet (2.5 meters) in just 1.3 seconds.",
-    "Discovery confirms long-standing theories and helps improve computer earthquake models."
+    "March 28, 2025 ko Myanmar mein aaye magnitude 7.7 earthquake ka CCTV footage analyze kiya gaya.",
+    "Researchers Jesse Kearse aur Yoshihiro Kaneko ne curved fault slip ka pehla direct visual evidence record kiya.",
+    "Sagaing Fault par zameen ne initial acceleration ke dauran downward curved path follow kiya.",
+    "Pixel cross-correlation analysis ke anusaar ground lagbhag 1.3 seconds mein 2.5 meters (8 feet se zyada) shift hua."
   ],
-  "caveat": "The findings are based on a single security camera video analysis of the 2025 Myanmar earthquake and require further integration into global seismic models.",
+  "caveat": "Yeh curved movement shuruati acceleration ke dauran transient dynamic stresses ke karan hua tha; maximum speed par pahunchne ke baad fault straight path par move hua.",
   "scenes": [
     {
       "duration_seconds": 6,
-      "caption": "Earthquake ka shocking CCTV footage!",
+      "caption": "Earthquake mein curved movement?",
       "visual_type": "science",
-      "visual": "A security camera view showing the ground suddenly shaking and shifting violently."
+      "visual": "A diagrammatic animation showing a ground surface splitting along a curved fault trajectory instead of a straight line."
     },
     {
       "duration_seconds": 7,
-      "caption": "Zameen seedhi nahi, curve hui!",
+      "caption": "Magnitude 7.7 Myanmar Earthquake Footage",
       "visual_type": "science",
-      "visual": "Animation overlay on the fault line illustrating a curved path of motion instead of a straight line."
-    },
-    {
-      "duration_seconds": 8,
-      "caption": "8 feet shift in 1.3 seconds!",
-      "visual_type": "science",
-      "visual": "Fast-paced pixel cross-correlation graphics tracking displacement over time during the 2025 Myanmar quake."
+      "visual": "Map schematic showing the Sagaing Fault rupture in Myanmar, highlighting the camera position 20 meters east of the fault line."
     },
     {
       "duration_seconds": 7,
-      "caption": "Transient stresses push faults off course",
+      "caption": "Pehla direct visual evidence",
       "visual_type": "science",
-      "visual": "Geological diagram showing stress forces acting on rock layers near Earth's surface."
+      "visual": "Scientific visual representing fault slip with a downward convex curvature trajectory traced alongside rock surface slickenlines."
     },
     {
       "duration_seconds": 7,
-      "caption": "Future earthquake models will change",
+      "caption": "1.3 seconds mein 2.5 meters shift",
       "visual_type": "science",
-      "visual": "Scientists analyzing computer simulations of fault lines and seismic activity."
+      "visual": "Pixel cross-correlation tracking graphic displaying ground displacement vectors measuring 2.5 meters at a peak velocity of 3.2 meters per second."
+    },
+    {
+      "duration_seconds": 5,
+      "caption": "Transient dynamic stresses ka asar",
+      "visual_type": "science",
+      "visual": "3D stress vector model illustrating dynamic earthquake forces temporarily deflecting the fault path before it straightens."
     }
   ],
-  "description": "Scientists analyzing Myanmar's 2025 earthquake footage discovered the first direct visual evidence that earthquake faults can slip along curved paths. Learn how this changes our understanding of seismic risks.",
-  "hashtags": "#Earthquake #ScienceNews #MyanmarQuake #Geology #Tech #Facts",
+  "description": "Myanmar ke March 2025 earthquake ke CCTV footage analysis se pata chala hai ki faults seedhi line ke bajaye curved path par bhi slip ho sakte hain. Janein The Seismic Record mein published nayi study ke details.",
+  "hashtags": [
+    "#Earthquake",
+    "#Geology",
+    "#ScienceNews",
+    "#Myanmar",
+    "#FaultSlip",
+    "#Shorts"
+  ],
   "primary_sources": [
     "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
   ],
@@ -53,7 +60,7 @@
     "publisher": "ScienceDaily",
     "publisher_title": "The Earth didn’t just crack, it curved. And it was caught on camera",
     "published_at": "2026-12-29T12:31:37+00:00",
-    "fetched_at": "2026-12-29T16:44:06.614128+00:00",
+    "fetched_at": "2026-12-29T16:53:52.381836+00:00",
     "text_sha256": "751952cb277041bee54c196cf0d00e5afb1f904939d0323fc38216fbfbabe083"
   },
   "independent_evidence": [
@@ -74,57 +81,115 @@
       "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
     }
   ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
-      "claim": "Did a CCTV camera in Myanmar capture a curved fault slip during a 2025 earthquake?",
+      "claim": "Myanmar magnitude 7.7 earthquake occurred on March 28, 2025 along the Sagaing Fault.",
       "ai_review": {
-        "claim": "Did a CCTV camera in Myanmar capture a curved fault slip during a 2025 earthquake?",
+        "claim": "Myanmar magnitude 7.7 earthquake occurred on March 28, 2025 along the Sagaing Fault.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not contain any information about a CCTV camera in Myanmar, a curved fault slip, or a 2025 earthquake.",
-        "limitations": "The retrieved sources do not mention the events described in the claim."
+        "explanation": "The retrieved passages do not mention this claim."
       }
     },
     {
-      "claim": "Did the ground shift over 8 feet in 1.3 seconds?",
+      "claim": "Security camera was located 20 meters east of the fault and 120 km from the hypocenter.",
       "ai_review": {
-        "claim": "Did the ground shift over 8 feet in 1.3 seconds?",
+        "claim": "Security camera was located 20 meters east of the fault and 120 km from the hypocenter.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not contain any information regarding ground shifting over 8 feet in 1.3 seconds.",
-        "limitations": "The retrieved sources do not mention the events described in the claim."
+        "explanation": "The retrieved passages do not mention this claim."
+      }
+    },
+    {
+      "claim": "Analysis conducted by Jesse Kearse and Yoshihiro Kaneko published in The Seismic Record.",
+      "ai_review": {
+        "claim": "Analysis conducted by Jesse Kearse and Yoshihiro Kaneko published in The Seismic Record.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention this claim."
+      }
+    },
+    {
+      "claim": "Fault displacement was approximately 2.5 meters in roughly 1.3 seconds, reaching 3.2 meters per second.",
+      "ai_review": {
+        "claim": "Fault displacement was approximately 2.5 meters in roughly 1.3 seconds, reaching 3.2 meters per second.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention this claim."
       }
     }
   ],
   "retrieved_passages_by_claim": [
     {
-      "claim": "Did a CCTV camera in Myanmar capture a curved fault slip during a 2025 earthquake?",
+      "claim": "Myanmar magnitude 7.7 earthquake occurred on March 28, 2025 along the Sagaing Fault.",
       "sources": [
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
           "exact_passages": []
         },
         {
           "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
           "domain": "technologyreview.com",
+          "source_type": "independent_secondary_source",
           "exact_passages": []
         }
       ]
     },
     {
-      "claim": "Did the ground shift over 8 feet in 1.3 seconds?",
+      "claim": "Security camera was located 20 meters east of the fault and 120 km from the hypocenter.",
       "sources": [
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
           "exact_passages": []
         },
         {
           "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
           "domain": "technologyreview.com",
+          "source_type": "independent_secondary_source",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Analysis conducted by Jesse Kearse and Yoshihiro Kaneko published in The Seismic Record.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_secondary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_secondary_source",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Fault displacement was approximately 2.5 meters in roughly 1.3 seconds, reaching 3.2 meters per second.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_secondary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_secondary_source",
           "exact_passages": []
         }
       ]

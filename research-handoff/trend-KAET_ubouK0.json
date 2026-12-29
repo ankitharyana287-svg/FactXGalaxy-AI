@@ -1,0 +1,90 @@
+{
+  "handoff_id": "trend-KAET_ubouK0",
+  "created_at": "2026-12-29T16:57:00.286109+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Black Hole Ki Khinch: Aapka Kya Hoga?",
+  "hook": "Socho agar aap ek black hole ke andar chale gaye, toh pehle kya tutegea—aapka haath ya aapke sapne?",
+  "voiceover": "Agar koi black hole ke event horizon ko cross kar le, toh wahan gravity ka khaufnaak khel shuru hota hai. Is process ko spaghettification kehte hain, jahan extreme tidal forces ki wajah se cheezein lambi aur patli ho jati hain jaise ki ek patli noodle! Lekin sawaal yeh hai ki kya koi observer bahar se yeh dekh paega, ya aapki yaadein hamesha ke liye andar hi gayab ho jayengi? Physics ke rules ke mutabiq, andar kya hota hai yeh aaj bhi ek raaz hai. Kya black hole ke andar koi doosri duniya hai, ya sirf andhera?",
+  "key_points": [
+    "Event horizon ke baad gravity ka extreme asar hota hai.",
+    "Spaghettification process mein object noodle ki tarah khinch sakta hai.",
+    "Bahar ke observer ko kya dikhega, yeh relativity par nirbhar karta hai.",
+    "Black hole ke andar ki exact sthiti par aaj bhi debate jari hai."
+  ],
+  "caveat": "Yeh saari baatein theoretical physics aur Einstein ki general relativity par adharit hain, kyunki black hole ke andar jaakar wapas aana aur data lana filhal asambhav hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Black hole ka khaufnaak gravity zone",
+      "visual_type": "Animation",
+      "visual": "A dramatic 3D animation of a glowing black hole in deep space with a swirling accretion disk."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Event Horizon cross karte hi...",
+      "visual_type": "Graphic",
+      "visual": "An astronaut icon crossing a dotted boundary line representing the event horizon."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Spaghettification: Noodle jaisa khinchav",
+      "visual_type": "Animation",
+      "visual": "An object stretching vertically into a long thin thread against a starry background."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Bahar wale observer ka nazariya",
+      "visual_type": "Graphic",
+      "visual": "Split screen showing a slowed-down fading figure on one side and a question mark on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Andar ka raaz abhi bhi unread",
+      "visual_type": "Text Motion",
+      "visual": "Dynamic Hindi text appearing on screen: 'Kya andar sach mein kuch hai?' with a pulsing black hole."
+    }
+  ],
+  "description": "Kya aapne kabhi socha hai ki agar koi black hole ke andar gir jaye toh kya hoga? Aaiye jaanein iske peeche ki science aur spaghettification ke concept ko is short mein. Yaad rakhein, yeh sabhi theories par adharit hai!",
+  "hashtags": [
+    "#BlackHole",
+    "#SpaceScience",
+    "#PhysicsFacts",
+    "#HinglishEducation",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/KAET_ubouK0"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Kya black hole ke andar jaane par object sach mein noodle ki tarah (spaghettification) khinch jata hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Kya event horizon ke andar ki exact bhautik sthiti (physical state) ko aaj tak koi bhi pramanit roop se jaan paya hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-02VCj8eCfxY",
-  "created_at": "2026-12-29T16:45:37.943094+00:00",
+  "created_at": "2026-12-29T16:57:00.309566+00:00",
   "destination": "Video Generator Agent",
   "topic": "Screen Time Fix? Simple Physics You Can Try at Home!",
   "hook": "Kids glued to screens all day? Yeh simple ghar ka experiment unhe phone se door kar sakta hai!",
@@ -56,6 +56,8 @@
     "text_sha256": ""
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Do hands-on science experiments measurably reduce children's daily screen time compared to other offline activities?",

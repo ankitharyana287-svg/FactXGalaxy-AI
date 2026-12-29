@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-QuZbWraqsR4",
-  "created_at": "2026-12-29T16:45:37.943446+00:00",
+  "created_at": "2026-12-29T16:57:00.307564+00:00",
   "destination": "Video Generator Agent",
   "topic": "Elevator Fall Myth vs Physics: Kya Bach Sakte Ho?",
   "hook": "Elevator girne lage toh jump karna chahiye? Roko! Yeh aapki jaan le sakta hai!",
@@ -56,6 +56,8 @@
     "text_sha256": ""
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Does lying flat on the floor of a falling elevator statistically improve survival rates?",

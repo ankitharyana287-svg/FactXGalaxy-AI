@@ -1,44 +1,45 @@
 {
   "handoff_id": "d59606c37cba",
-  "created_at": "2026-12-29T16:45:37.947766+00:00",
+  "created_at": "2026-12-29T16:57:00.304385+00:00",
   "destination": "Video Generator Agent",
-  "topic": "Dramatic, Colorful Scene in Orion A",
-  "hook": "NASA ke is dramatic scene mein dekho Orion A ka colourful aur spectacular nazara!",
-  "voiceover": "NASA ne Orion A ka ek dramatic aur colourful scene feature kiya hai! Orion A ek star-forming region hai jo icicles jaisa dikhta hai. Ye ek giant cloud of interstellar gas aur dust hai. Chandra X-ray Observatory aur ESA ke XMM-Newton ke X-rays pink aur purple colors mein young stars dikhate hain jo strong winds aur X-rays bhejte hain. Wahi NASA ke James Webb Space Telescope ke red, green, cyan aur blue colors gas ki spectacular structure dikhate hain, jo future generations of stars ke liye raw material banti hai!",
+  "topic": "Orion A Mein Dramatic, Colorful Scene!",
+  "hook": "Kya aapne dekha hai Orion A ka yeh dramatic aur colorful scene?",
+  "voiceover": "NASA ne Orion A ki ek dramatic aur colorful scene image share ki hai! Orion A ek star-forming region hai jo icicles jaisa dikhta hai. Yeh ek giant cloud hai interstellar gas aur dust ka, jo star formation ke liye ideal locations hain. Chandra X-ray Observatory aur ESA ke XMM-Newton ke X-rays pink aur purple colors mein young stars ko dikhate hain jo X-rays aur strong winds bhejte hain. NASA ka James Webb Space Telescope red, green, cyan aur blue colors mein gas ki spectacular structure dikhata hai jo future generations of stars ke liye raw material banta hai!",
   "key_points": [
-    "Orion A is a star-forming region that resembles icicles and is a giant cloud of interstellar gas and dust.",
-    "Chandra X-ray Observatory and ESA's XMM-Newton reveal young stars sending X-rays and strong winds.",
-    "NASA's James Webb Space Telescope shows the spectacular structure of the gas serving as raw material for future stars."
+    "Orion A is a giant cloud of interstellar gas and dust resembling icicles.",
+    "It is an ideal location for star formation.",
+    "Chandra X-ray Observatory and XMM-Newton reveal young stars sending X-rays and strong winds.",
+    "James Webb Space Telescope shows the spectacular structure of the gas serving as raw material for future stars."
   ],
-  "caveat": "Based solely on NASA text published on December 29, 2026/December 16, 2026.",
+  "caveat": "Based strictly on NASA's text published on Dec 29, 2026.",
   "scenes": [
     {
       "duration_seconds": 6,
       "caption": "Dramatic, Colorful Scene in Orion A",
       "visual_type": "science",
-      "visual": "NASA title and header for Orion A article showing celestial clouds."
+      "visual": "NASA title graphic and introductory image of Orion A cloud."
     },
     {
       "duration_seconds": 8,
-      "caption": "Orion A Cloud Resembles Icicles",
+      "caption": "Icicle-like Star-Forming Region",
       "visual_type": "science",
-      "visual": "A giant cloud of interstellar gas and dust shaped like icicles."
+      "visual": "Colorful nebula clouds resembling icicles in interstellar space."
     },
     {
       "duration_seconds": 8,
-      "caption": "Chandra and XMM-Newton X-rays",
+      "caption": "Chandra & XMM-Newton X-rays",
       "visual_type": "science",
-      "visual": "Pink and purple X-ray data showing young stars and winds in the cloud complex."
+      "visual": "Pink and purple highlights showing young stars emitting X-rays and strong winds."
     },
     {
       "duration_seconds": 8,
       "caption": "James Webb Space Telescope View",
       "visual_type": "science",
-      "visual": "Infrared view in red, green, cyan, and blue displaying gas structure."
+      "visual": "Red, green, cyan, and blue detailed structures of gas forming future stars."
     }
   ],
-  "description": "Explore the dramatic and colorful scene in Orion A featuring star formation data from NASA's Chandra, XMM-Newton, and James Webb Space Telescope.",
-  "hashtags": "#OrionA #NASA #Space #JamesWebb #ChandraXray #Astronomy #StarFormation",
+  "description": "Explore the dramatic, colorful scene in Orion A featuring star formation data from NASA's Chandra, XMM-Newton, and James Webb Space Telescope.",
+  "hashtags": "#NASA #OrionA #Space #Astronomy #JamesWebb #Chandra #Science",
   "primary_sources": [
     "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
   ],
@@ -46,7 +47,7 @@
     "publisher": "NASA",
     "publisher_title": "Dramatic, Colorful Scene in Orion A",
     "published_at": "2026-12-29T15:23:02+00:00",
-    "fetched_at": "2026-12-29T16:44:14.856055+00:00",
+    "fetched_at": "2026-12-29T16:54:50.033585+00:00",
     "text_sha256": "0d42f2abfab1c79dab7477530a9b6e220d49c826c72e152cfbafc263ce76d782"
   },
   "independent_evidence": [
@@ -59,71 +60,352 @@
       "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
     }
   ],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://plus.nasa.gov/series/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/social-media/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/events",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "url": "https://www.nasa.gov/event-type/launch-schedule/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "3210643583b18fdb6170b058bf0d25c962adb1ca2461cdb50307ac3c37197c1b",
+      "excerpt": "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Airc",
+      "claim_passages": [
+        {
+          "claim": "Orion A is a star-forming region that resembles icicles",
+          "exact_passages": [
+            "Download about 2027 NASA Science Calendar NASA Science Discover More Hubble Space Telescope Citizen Science Projects Earth Observatory James Webb Space Telescope Today Image Of The Day Dramatic, Colorful Scene in Orion A Orion A is a star-forming region that resembles icicles."
+          ]
+        },
+        {
+          "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
+          "exact_passages": [
+            "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam"
+          ]
+        },
+        {
+          "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
+          "exact_passages": [
+            "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam",
+            "Download about 2027 NASA Science Calendar NASA Science Discover More Hubble Space Telescope Citizen Science Projects Earth Observatory James Webb Space Telescope Today Image Of The Day Dramatic, Colorful Scene in Orion A Orion A is a star-forming region that resembles icicles.",
+            "Browse Image Archive Today Image Of The Day View full image page More NASA Images Great Observatories: Hubble Space Telescope Gallery 422 Images Great Observatories: James Webb Space Telescope Gallery 59 Images Great Observatories: Chandra X-ray Observatory Gallery 24 Images Explore the Universe from your Inbox Stay up-to-date on the latest news from NASA–from Earth to the Moon, the Solar System and beyond."
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/news/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "5d39c80d663d29f4fd3a9a387107b0e82e19a6908c71122c5ee661fdc1c71331",
+      "excerpt": "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA",
+      "claim_passages": [
+        {
+          "claim": "Orion A is a star-forming region that resembles icicles",
+          "exact_passages": []
+        },
+        {
+          "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
+          "exact_passages": [
+            "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+          ]
+        },
+        {
+          "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
+          "exact_passages": [
+            "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "656adc9af07e4bf827a918174bb840701161a683a98413b5213c56730ae96bbc",
+      "excerpt": "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science",
+      "claim_passages": [
+        {
+          "claim": "Orion A is a star-forming region that resembles icicles",
+          "exact_passages": []
+        },
+        {
+          "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
+          "exact_passages": [
+            "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with"
+          ]
+        },
+        {
+          "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
+          "exact_passages": [
+            "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "c7359ea75b54742e724ab2a61cd0e5c7e867b33f7b7f8fd88cdcd81f848760ea",
+      "excerpt": "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in t",
+      "claim_passages": [
+        {
+          "claim": "Orion A is a star-forming region that resembles icicles",
+          "exact_passages": [
+            "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas… Image Article Artemis III SLS Short Stack Rolls to Pad for Tanking Test 2 min read NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft, began rolling to Launch Pad 39B shortly after 6 a.m."
+          ]
+        },
+        {
+          "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
+          "exact_passages": [
+            "X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton… Image Article Spacewalk Begins to Complete Pump Module Installation on Station 1 min read NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:06 a.m.",
+            "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Miss"
+          ]
+        },
+        {
+          "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
+          "exact_passages": [
+            "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Miss",
+            "18 image from NASA’s James Webb Space Telescope.",
+            "December 28, 2026 Article Webb Telescope Brings Hidden Stars to Light 1 min read NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec."
+          ]
+        }
+      ]
+    }
+  ],
   "claim_checks": [
     {
-      "claim": "Orion A is a star-forming region that resembles icicles.",
+      "claim": "Orion A is a star-forming region that resembles icicles",
       "ai_review": {
-        "claim": "Orion A is a star-forming region that resembles icicles.",
+        "claim": "Orion A is a star-forming region that resembles icicles",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages contain no mention of Orion A or icicles.",
-        "source_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+        "explanation": "The provided passages do not mention Orion A or resemble icicles."
       }
     },
     {
-      "claim": "Chandra and XMM-Newton show pink and purple X-ray data of young stars.",
+      "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
       "ai_review": {
-        "claim": "Chandra and XMM-Newton show pink and purple X-ray data of young stars.",
+        "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages contain no mention of Chandra, XMM-Newton, pink/purple X-ray data, or young stars in this context.",
-        "source_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+        "explanation": "The provided passages do not contain any information about Chandra, XMM-Newton, or pink and purple X-rays."
       }
     },
     {
-      "claim": "James Webb shows red, green, cyan, and blue infrared structure.",
+      "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
       "ai_review": {
-        "claim": "James Webb shows red, green, cyan, and blue infrared structure.",
+        "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "Although James Webb is mentioned in the passages, there is no mention of specific colors like red, green, cyan, and blue infrared structure.",
-        "source_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+        "explanation": "While the James Webb Space Telescope is mentioned in the passages, there is no mention of gas structures shown in red, green, cyan, and blue."
       }
     }
   ],
   "retrieved_passages_by_claim": [
     {
-      "claim": "Orion A is a star-forming region that resembles icicles.",
+      "claim": "Orion A is a star-forming region that resembles icicles",
       "sources": [
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/news/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/2026-news-releases/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
           "exact_passages": []
         }
       ]
     },
     {
-      "claim": "Chandra and XMM-Newton show pink and purple X-ray data of young stars.",
+      "claim": "Chandra and XMM-Newton reveal young stars with pink and purple X-rays",
       "sources": [
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/news/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/2026-news-releases/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
           "exact_passages": []
         }
       ]
     },
     {
-      "claim": "James Webb shows red, green, cyan, and blue infrared structure.",
+      "claim": "James Webb Space Telescope shows gas structure in red, green, cyan, and blue",
       "sources": [
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
           "exact_passages": [
             "For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
             "Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/2026-news-releases/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Miss"
           ]
         }
       ]

@@ -1,0 +1,135 @@
+{
+  "title": "2027 में Cybersecurity के 4 बड़े खतरे",
+  "hook": "2026 में हुए साइबर हमलों और outages के बाद, क्या आप जानते हैं कि 2027 में Cybersecurity का क्या हाल होगा?",
+  "voiceover": "2026 में सॉफ्टवेयर अपडेट्स और AI से जुड़े हमलों ने माइक्रोसॉफ्ट और अमेज़ॅन जैसे दिग्गजों को हिला दिया था। एमआईटी टेक्नोलॉजी रिव्यू के अनुसार, 2027 के लिए चार बड़ी भविष्यवाणियां सामने आई हैं। पहला, पैचिंग की इस रेस में और भी ज्यादा सिस्टम आउटेज हो सकते हैं। दूसरा, वाटर यूटिलिटीज और ग्रिड जैसी क्रिटिकल इंफ्रास्ट्रक्चर छुपा नहीं सकतीं क्योंकि एआई हर पुरानी कमजोरी ढूंढ रहा है। तीसरा, एआई स्कैम्स और डीपफेक हमारी समझ से परे होते जा रहे हैं। और चौथा, सॉफ्टवेयर डेवलपर्स की जिम्मेदारी को लेकर बहस तेज होगी। सुरक्षा के लिए हमें सिस्टम को बेहतर ढंग से डिजाइन करना होगा।",
+  "key_points": [
+    "AI से प्रेरित और तेज हमलों के कारण 2027 में सिस्टम पैचिंग से और अधिक आउटेज हो सकते हैं।",
+    "वाटर सिस्टम और ग्रिड जैसे क्रिटिकल इंफ्रास्ट्रक्चर के लिए छुपना मुश्किल होगा क्योंकि AI पुरानी कमजोरियों को उजागर कर रहा है।",
+    "AI डीपफेक और वॉइस क्लोनिंग स्कैम तेजी से बढ़ रहे हैं।",
+    "सॉफ्टवेयर कंपनियों और डेवलपर्स की कानूनी जिम्मेदारी को लेकर बहस गर्म हो रही है।"
+  ],
+  "caveat": "यह जानकारी केवल MIT Technology Review के लेख पर आधारित है।",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "2026: Cyber Attacks & Outages",
+      "visual_type": "science",
+      "visual": "A digital graphic showing server outage alerts flashing across global screens."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "1. The Race to Patch",
+      "visual_type": "science",
+      "visual": "Fast-moving lines of code representing rushed software updates causing system crashes."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "2. Critical Infrastructure Exposed",
+      "visual_type": "science",
+      "visual": "An industrial water treatment plant interface with warning lights blinking."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "3. AI Scams & Deepfakes",
+      "visual_type": "science",
+      "visual": "An audio wave graphic turning into a digital face silhouette representing voice cloning."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "4. Developer Responsibility",
+      "visual_type": "science",
+      "visual": "A scale weighing software code security against developer accountability."
+    }
+  ],
+  "description": "जानें 2027 में cybersecurity के चार बड़े प्रिडिक्शंस, जो AI हमलों, सिस्टम आउटेज और क्रिटिकल इंफ्रास्ट्रक्चर के खतरों पर आधारित हैं।",
+  "hashtags": "#Cybersecurity #AI #TechNews #FutureTrends #InformationSecurity",
+  "claims_to_check": [
+    "AI-assisted vulnerability discovery doubled newly disclosed bugs from 2025 to 2026.",
+    "Americans lost nearly $893 million to AI-related scams in 2025."
+  ],
+  "sources": [
+    "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+  ],
+  "source_name": "MIT Technology Review",
+  "source_title": "Four predictions for cybersecurity in 2027",
+  "research_model": "Gemini",
+  "source_text_sha256": "5b4be52254ff260cfb7f1759fa0579b34ae9ab726583b8a97a95ab9c7517ece1",
+  "source_fetched_at": "2026-12-29T16:56:03.115535+00:00",
+  "source_domain": "www.technologyreview.com",
+  "source_published": "2026-12-29T10:00:00+00:00",
+  "source_excerpt": "Four predictions for cybersecurity in 2027 | MIT Technology Review Skip to Content In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide. In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries appear to involve a widely used encryption technique , OpenAI and Anthropic assert these don’t pose any imminent danger.) And just a few days later, we learned of AI attacks on at least 17 states’ unemployment systems and a reported breach at US Cyber Command, the military's own cyber force. Related Story AI’s cryptography scare exposed a communication problem that isn’t going away Read next Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed about what they sign",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "97c8a3f9b57a",
+  "draft_id": "d3a30354c2af",
+  "primary_source_candidates": [
+    {
+      "url": "https://www.cdc.gov/water-emergency/hcp/toolkit/index.html",
+      "domain": "www.cdc.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    }
+  ],
+  "primary_source_scan_at": "2026-12-29T16:56:34.572120+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T16:56:54.079570+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+        "domain": "sciencedaily.com",
+        "text_sha256": "1ba5653e432022ecc21f483c032991cf946b216de9f4d3214ad5f3085daf2fd9",
+        "excerpt": "Boosting one protein helps the brain clear its own Alzheimer’s plaques | ScienceDaily Science News from research organizations Boosting one protein helps the brain clear its own Alzheimer’s plaques Date: December 21, 2026 Source: ScienceDaily.com Summary: Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have discovered how to activate the brain’s natural cleanup system to remove Alzheimer’s-related plaques and protect memory function in mice. Credit: Shutterstock The brain has a built-in cleanup system that may hold untapped potential for fighting Alzheimer's disease. Research from Baylor College of Medicine has revealed that increasing the production of a single protein can help brain cells remove existing amyloid plaques and preserve cognitive function in mice. Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease. The Baylor researchers focused on astrocytes, star-shaped cells that perform a wide range of essential functions in the brain. By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease. The findings, first published in November 2025 in Nature Neur"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "AI-assisted vulnerability discovery doubled newly disclosed bugs from 2025 to 2026.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passage contains no exact text or mention regarding AI-assisted vulnerability discovery doubling newly disclosed bugs from 2025 to 2026."
+      },
+      {
+        "claim": "Americans lost nearly $893 million to AI-related scams in 2025.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passage contains no exact text or mention regarding Americans losing nearly $893 million to AI-related scams in 2025."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "AI-assisted vulnerability discovery doubled newly disclosed bugs from 2025 to 2026.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_secondary_source",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Americans lost nearly $893 million to AI-related scams in 2025.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_secondary_source",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided sources contain no exact passages or text to evaluate the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

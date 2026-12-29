@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-phg0VPD62w4",
-  "created_at": "2026-12-29T16:45:37.944485+00:00",
+  "created_at": "2026-12-29T16:57:00.287377+00:00",
   "destination": "Video Generator Agent",
   "topic": "Lift Free Fall Myth: Jump Karke Bach Jaoge?",
   "hook": "Log kehte hain lift girne par jump karlo toh jaan bach jayegi. Sach kya hai?",
@@ -55,6 +55,8 @@
     "text_sha256": ""
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Does jumping right before impact in a free-falling elevator theoretically reduce relative landing velocity if timed with absolute precision?",

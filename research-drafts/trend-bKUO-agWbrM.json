@@ -1,0 +1,74 @@
+{
+  "title": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
+  "hook": "Kya Jupiter ka yeh famous laal daag sach mein 350 saal se chal raha hai, ya kahani kuch aur hai?",
+  "voiceover": "Jupiter ka Great Red Spot ek aisa toofan hai jo Earth se bhi bada hai. Hum bachpan se sunte aa rahe hain ki yeh 350 saalo se lagataar chal raha hai. Lekin space science mein, har purani kahani par sawaal uthana zaroori hai! Kuch historical records dikhate hain ki 17th century mein ek dark spot dekha gaya tha, par kya wohi aaj ka Red Spot hai? Scientists abhi bhi debate kar rahe hain ki yeh ek hi continuous toofan hai, ya beech mein naye toofano ne purane wale ko replace kiya ho. Jab tak solid data nahi milta, iski exact age ek mystery bani hui hai.",
+  "key_points": [
+    "Great Red Spot Earth ke size se bhi bada ek massive storm hai.",
+    "Popular claim kehta hai ki yeh 350+ years se active hai.",
+    "Historians aur scientists ke beech iski continuous existence par debate hai.",
+    "Kya yeh ek hi toofan hai ya alag-alag toofano ka cycle, yeh abhi bhi uncertain hai."
+  ],
+  "caveat": "The exact continuity and age of the Great Red Spot compared to 17th-century observations remain unverified by absolute historical continuity proof.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Jupiter ka giant view",
+      "visual_type": "Stock Footage",
+      "visual": "A cinematic rotating view of Jupiter highlighting the reddish storm spot."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Earth vs Great Red Spot size comparison",
+      "visual_type": "Animation",
+      "visual": "Graphic showing planet Earth easily fitting inside the swirling red storm."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Historical telescope sketches",
+      "visual_type": "Archival Image",
+      "visual": "Old 17th-century style astronomy sketches and parchment maps of planets."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Scientists debating over data",
+      "visual_type": "Motion Graphics",
+      "visual": "A split screen showing modern space probes and question mark symbols over Jupiter."
+    }
+  ],
+  "description": "Jupiter ke Great Red Spot ki age aur history par ek naya nazariya. Kya yeh sach mein centuries purana ek hi toofan hai? Let's explore the space mystery! Note: This draft is unverified and requires primary source checking.",
+  "hashtags": [
+    "#Jupiter",
+    "#SpaceFacts",
+    "#GreatRedSpot",
+    "#Astronomy",
+    "#MindBlown"
+  ],
+  "claims_to_check": [
+    "Whether the spot observed in the 17th century is physically the exact same continuous storm as today's Great Red Spot.",
+    "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini."
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/bKUO-agWbrM"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/bKUO-agWbrM"
+  ],
+  "trend_reference_title": "Jupiter Ka Great Red Spot: 350 Saal Se Chal Raha Hai Yeh Toofan! 😱 | Space Facts",
+  "trend_reference_channel": "🇮🇳 MindBlown Bharat",
+  "trend_score_at_discovery": 63.36,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-bKUO-agWbrM",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-29T16:56:34.732516+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T16:57:00.241736+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

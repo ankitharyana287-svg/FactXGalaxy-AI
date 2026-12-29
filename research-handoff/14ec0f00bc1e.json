@@ -1,6 +1,6 @@
 {
   "handoff_id": "14ec0f00bc1e",
-  "created_at": "2026-12-29T16:45:37.942195+00:00",
+  "created_at": "2026-12-29T16:57:00.369633+00:00",
   "destination": "Video Generator Agent",
   "topic": "Do Baboons Love Learning Just Like Humans?",
   "hook": "Kya baboons bhi humans ki tarah sirf seekhne ke mazey ke liye difficult tasks chunte hain?",
@@ -64,6 +64,8 @@
     "text_sha256": "53008ae8b077e79be63f622690f8e5e9c13e523c5be2496a1711ffba1df9e0d4"
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Did two baboons named Mako and Lome choose harder tasks over easy food?",

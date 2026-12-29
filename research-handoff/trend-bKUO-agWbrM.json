@@ -1,0 +1,84 @@
+{
+  "handoff_id": "trend-bKUO-agWbrM",
+  "created_at": "2026-12-29T16:57:00.286280+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
+  "hook": "Kya Jupiter ka yeh famous laal daag sach mein 350 saal se chal raha hai, ya kahani kuch aur hai?",
+  "voiceover": "Jupiter ka Great Red Spot ek aisa toofan hai jo Earth se bhi bada hai. Hum bachpan se sunte aa rahe hain ki yeh 350 saalo se lagataar chal raha hai. Lekin space science mein, har purani kahani par sawaal uthana zaroori hai! Kuch historical records dikhate hain ki 17th century mein ek dark spot dekha gaya tha, par kya wohi aaj ka Red Spot hai? Scientists abhi bhi debate kar rahe hain ki yeh ek hi continuous toofan hai, ya beech mein naye toofano ne purane wale ko replace kiya ho. Jab tak solid data nahi milta, iski exact age ek mystery bani hui hai.",
+  "key_points": [
+    "Great Red Spot Earth ke size se bhi bada ek massive storm hai.",
+    "Popular claim kehta hai ki yeh 350+ years se active hai.",
+    "Historians aur scientists ke beech iski continuous existence par debate hai.",
+    "Kya yeh ek hi toofan hai ya alag-alag toofano ka cycle, yeh abhi bhi uncertain hai."
+  ],
+  "caveat": "The exact continuity and age of the Great Red Spot compared to 17th-century observations remain unverified by absolute historical continuity proof.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Jupiter ka giant view",
+      "visual_type": "Stock Footage",
+      "visual": "A cinematic rotating view of Jupiter highlighting the reddish storm spot."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Earth vs Great Red Spot size comparison",
+      "visual_type": "Animation",
+      "visual": "Graphic showing planet Earth easily fitting inside the swirling red storm."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Historical telescope sketches",
+      "visual_type": "Archival Image",
+      "visual": "Old 17th-century style astronomy sketches and parchment maps of planets."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Scientists debating over data",
+      "visual_type": "Motion Graphics",
+      "visual": "A split screen showing modern space probes and question mark symbols over Jupiter."
+    }
+  ],
+  "description": "Jupiter ke Great Red Spot ki age aur history par ek naya nazariya. Kya yeh sach mein centuries purana ek hi toofan hai? Let's explore the space mystery! Note: This draft is unverified and requires primary source checking.",
+  "hashtags": [
+    "#Jupiter",
+    "#SpaceFacts",
+    "#GreatRedSpot",
+    "#Astronomy",
+    "#MindBlown"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/bKUO-agWbrM"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Whether the spot observed in the 17th century is physically the exact same continuous storm as today's Great Red Spot.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
