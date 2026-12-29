@@ -99,8 +99,8 @@ def call_gemini(prompt):
         return None
     configured = os.getenv("GEMINI_MODEL")
     models = [configured] if configured else [
-        "gemini-3.5-flash-lite",
         "gemini-3.8-flash",
+        "gemini-3.5-flash-lite",
     ]
     payload = {"contents": [{"parts": [{"text": prompt}]}]}
     errors = []
