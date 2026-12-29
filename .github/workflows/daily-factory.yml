@@ -72,6 +72,8 @@ jobs:
         run: python tools/research_scout.py
 
       - name: Discover broader web research leads
+        continue-on-error: true
+        timeout-minutes: 2
         run: python tools/research_web_discovery.py
 
       - name: Find fast-rising viral Shorts candidates
@@ -115,9 +117,13 @@ jobs:
         run: python tools/draft_research.py
 
       - name: Discover topic-specific independent research sources
+        continue-on-error: true
+        timeout-minutes: 4
         run: python tools/research_topic_sources.py
 
       - name: Find original studies, datasets and official records
+        continue-on-error: true
+        timeout-minutes: 4
         run: python tools/research_primary_sources.py
 
       - name: Cross-check claims against independent and primary source passages
