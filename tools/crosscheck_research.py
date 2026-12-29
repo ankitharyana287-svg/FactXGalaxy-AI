@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -19,7 +20,7 @@ from ai_team import call_openai, call_gemini
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
-ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com"}
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com"}
 STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
         "first", "from", "have", "into", "more", "most", "other", "over", "same",
         "some", "than", "that", "their", "there", "these", "this", "those", "through",
@@ -56,10 +57,17 @@ def domain(url):
 def fetch(url):
     host = domain(url)
     req = urllib.request.Request(url, headers={"User-Agent": "FactXGalaxyCrossCheck/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as response:
-        if domain(response.geturl()) != host:
-            raise ValueError("Redirected to a different publisher domain")
-        raw = response.read(1_500_000)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as response:
+                if domain(response.geturl()) != host:
+                    raise ValueError("Redirected to a different publisher domain")
+                raw = response.read(1_500_000)
+            break
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
     parser = Extractor()
     parser.feed(raw.decode("utf-8", errors="replace"))
     body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
