@@ -26,6 +26,8 @@ def main():
                 item for item in review.get("independent_sources", [])
                 if safe_url(item.get("url"))
             ]
+            primary_candidates = [item for item in draft.get("primary_source_candidates", []) if safe_url(item.get("url"))]
+            primary_evidence = [item for item in review.get("primary_sources_reviewed", []) if safe_url(item.get("url"))]
             claims = draft.get("claims_to_check", [])
             checks = review.get("claim_checks", [])
             checks_by_claim = {
@@ -41,9 +43,8 @@ def main():
                         "explanation": "No exact claim-level review was returned."
                     })
                 })
-            enough_evidence = bool(sources and evidence and claim_rows and
-                                   len(claim_rows) == len(checks) and
-                                   all(row["ai_review"].get("status") == "supported"
+            enough_evidence = bool(sources and (evidence or primary_evidence) and claim_rows and
+                                   all(row["ai_review"].get("status") == "supported" and row["ai_review"].get("exact_quote")
                                        for row in claim_rows))
             package = {
                 "handoff_id": path.stem,
@@ -66,6 +67,8 @@ def main():
                     "text_sha256": draft.get("source_text_sha256", "")
                 },
                 "independent_evidence": evidence,
+                "primary_source_candidates": primary_candidates,
+                "primary_sources_reviewed": primary_evidence,
                 "claim_checks": claim_rows,
                 "retrieved_passages_by_claim": review.get("retrieved_passages_by_claim", []),
                 "cross_source_status": review.get("status", "NOT_REVIEWED"),
