@@ -61,7 +61,7 @@ def main():
                 continue
             for item in data.get("articles", []):
                 url = item.get("url", "")
-                found_title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
+                found_title = re.sub(r"\s+", " ", item.get("title", "")).strip()
                 if not found_title or not allowed(url) or url in seen: continue
                 overlap = len(set(query_terms) & set(terms(found_title)))
                 if overlap < 2: continue
@@ -77,7 +77,7 @@ def main():
                     "research_status": "needs_human_source_review",
                     "note": "Topic-specific GDELT result; discovery only, not evidence. Publisher text and exact claim passages must be checked."
                 }
-                (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+                (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 seen.add(url); saved += 1
         except Exception as exc:
             print("Topic discovery failed:", path.name, str(exc)[:160])
