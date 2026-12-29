@@ -28,6 +28,7 @@ on:
       - "tools/crosscheck_research.py"
       - "tools/research_quality.py"
       - "tools/research_handoff.py"
+      - "tools/research_retry.py"
       - "tools/research_intelligence.py"
       - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
