@@ -14,7 +14,7 @@ OUT = Path("research-drafts")
 
 
 def ask(prompt):
-    for name, fn in (("OpenAI", call_openai), ("Gemini", call_gemini)):
+    for name, fn in (("Gemini", call_gemini), ("OpenAI", call_openai)):
         try:
             result = fn(prompt)
             if result:
