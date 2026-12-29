@@ -89,6 +89,16 @@ def model(prompt):
             print(name, "unavailable:", str(exc)[:200])
     return None, None
 
+def retrieve_passages(claim, source_text, limit=4):
+    words = {w for w in re.findall(r"[a-z0-9]{4,}", claim.lower()) if w not in STOP}
+    ranked = []
+    for sentence in re.split(r"(?<=[.!?])\\s+", source_text):
+        sentence_words = set(re.findall(r"[a-z0-9]{4,}", sentence.lower()))
+        score = len(words & sentence_words)
+        if score >= 2:
+            ranked.append((score, sentence.strip()[:700]))
+    ranked.sort(key=lambda item: item[0], reverse=True)
+    return [sentence for _, sentence in ranked[:limit]]
 def main():
     checked = 0
     for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
@@ -171,6 +181,14 @@ def main():
                 "checked_at": datetime.now(timezone.utc).isoformat(),
                 "independent_sources": evidence,
                 "claim_checks": review.get("claim_checks", []),
+                "retrieved_passages_by_claim": [
+                    {"claim": claim, "sources": [
+                        {"url": item["url"], "domain": item["domain"],
+                         "exact_passages": retrieve_passages(claim, item["excerpt"])}
+                        for item in evidence
+                    ]}
+                    for claim in draft.get("key_points", [])
+                ],
                 "limitations": review.get("limitations", []),
                 "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
             }
