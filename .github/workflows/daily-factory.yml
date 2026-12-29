@@ -28,6 +28,7 @@ on:
       - "tools/crosscheck_research.py"
       - "tools/research_quality.py"
       - "tools/research_handoff.py"
+      - "tools/research_intelligence.py"
       - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
 
@@ -60,7 +61,7 @@ jobs:
         run: python -m pip install -r requirements.txt
 
       - name: Validate Python syntax
-        run: python -m py_compile tools/agent_team.py tools/research_scout.py tools/research_web_discovery.py tools/research_retry.py tools/draft_research.py tools/crosscheck_research.py tools/research_quality.py tools/research_handoff.py tools/youtube_trend_scout.py tools/growth_manager.py tools/draft_trend_topics.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
+        run: python -m py_compile tools/agent_team.py tools/research_scout.py tools/research_web_discovery.py tools/research_retry.py tools/draft_research.py tools/crosscheck_research.py tools/research_quality.py tools/research_handoff.py tools/research_intelligence.py tools/youtube_trend_scout.py tools/growth_manager.py tools/draft_trend_topics.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
 
       - name: Discover source-linked research leads
         run: python tools/research_scout.py
@@ -85,6 +86,10 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           FACTXGALAXY_CHANNEL_ID: UCBaf6aV6yOTuagQ04X4cmGg
         run: python tools/growth_manager.py
+
+      - name: Build Researcher topic memory and performance feedback
+        if: always()
+        run: python tools/research_intelligence.py
 
       - name: Create original drafts from trending topics
         env:
@@ -153,8 +158,8 @@ jobs:
           set -euxo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p content-queue research-inbox research-drafts research-handoff research-reports trend-inbox growth-reports agent-reports
-          git add -A -- content-queue research-inbox research-drafts research-reports trend-inbox growth-reports agent-reports
+          mkdir -p content-queue research-inbox research-drafts research-handoff research-reports research-memory research-intelligence trend-inbox growth-reports agent-reports
+          git add -A -- content-queue research-inbox research-drafts research-handoff research-reports research-memory research-intelligence trend-inbox growth-reports agent-reports
           git status --short
           if ! git diff --cached --quiet; then
             git commit -m "Save research leads, YouTube trends and daily content status"
