@@ -14,7 +14,7 @@ The daily workflow runs `tools/growth_manager.py` and saves `growth-reports/late
 
 ## Implemented
 
-- Daily source scout reads public RSS feeds from NASA, NOAA and ESA and saves new source-linked leads to `research-inbox/`.
+- Daily source scout reads public RSS feeds from NASA, NOAA, ESA, MIT Technology Review, Nature and ScienceDaily and saves new source-linked leads to `research-inbox/`.
 - **Viral Shorts Finder** searches recent India/Hindi Shorts-oriented videos across facts, science, AI tools and technology. It filters short-form candidates by duration, estimates views per hour and engagement, ranks candidates, and saves a daily JSON snapshot plus `trend-inbox/latest-report.md`.
 - The YouTube trend scout reuses the existing YouTube OAuth client ID, client secret and refresh token; no separate API key or paid trend service is required. The five daily search queries use YouTube Data API quota (typically 500 search units per run, plus low-cost statistics lookups).
 - Trend ranking is a discovery signal, not a guarantee of future virality. Lifetime views divided by age is only an estimate; YouTube's public search API cannot identify Shorts perfectly, and the short-duration filter may include regular videos under four minutes.
@@ -115,6 +115,12 @@ stop the rest of the content workflow. The report never exposes secret values.
 - Platforms: YouTube Shorts + Instagram Reels
 - Target cadence: one review-ready video per day
 - Budget: free-first; external services may have changing limits or costs
+
+## Researcher → Video Generator evidence handoff
+
+After source discovery and draft creation, `tools/crosscheck_research.py` compares individual claims against up to two matching independent publishers already present in `research-inbox/`. `tools/research_handoff.py` then creates `research-handoff/<id>.json` for the Video Generator, containing the script/storyboard, primary source provenance, independent evidence excerpts, claim-level review results and explicit caveats. The handoff is review-only: `evidence_attached_human_review_required` means evidence was attached, not that the facts are certified. Missing or weak evidence is marked `needs_more_evidence_or_human_review`. The quality report audits whether the handoff exists.
+
+This is not yet exhaustive web discovery: independent evidence is currently limited to matching leads from the configured RSS feeds. If no working OpenAI/Gemini key is configured, AI draft writing and claim comparison are skipped; no model credentials or paid services are assumed.
 
 ## AI research draft stage
 
