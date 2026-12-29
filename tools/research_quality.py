@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Score research-draft completeness and flag stale/duplicate items; never certify truth."""
 import hashlib, json, re
+from difflib import SequenceMatcher
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -20,7 +21,8 @@ def main():
             urls = draft.get("sources", []) if isinstance(draft.get("sources"), list) else []
             valid_urls = [u for u in urls if urlparse(u).scheme == "https" and urlparse(u).hostname]
             title_key = re.sub(r"[^a-z0-9]+", "", str(draft.get("title", "")).lower())
-            duplicate = title_key in seen if title_key else False
+            duplicate_match = max((SequenceMatcher(None, title_key, old).ratio() for old in seen), default=0)
+            duplicate = bool(title_key and (title_key in seen or duplicate_match >= 0.82))
             if title_key and not duplicate: seen[title_key] = path.name
             try:
                 fetched = datetime.fromisoformat(str(draft.get("source_published") or draft.get("source_fetched_at", "")).replace("Z", "+00:00"))
@@ -32,13 +34,18 @@ def main():
             checked_claims = {str(x.get("claim", "")).strip() for x in claim_checks if isinstance(x, dict)}
             expected_claims = {str(x).strip() for x in claims if str(x).strip()}
             passage_rows = review.get("retrieved_passages_by_claim", [])
-            passage_claims = {str(x.get("claim", "")).strip() for x in passage_rows if isinstance(x, dict) and x.get("passages")}
+            passage_claims = {str(x.get("claim", "")).strip() for x in passage_rows if isinstance(x, dict) and any(s.get("exact_passages") for s in x.get("sources", []) if isinstance(s, dict))}
+            primary_candidates = draft.get("primary_source_candidates", [])
+            primary_reviewed = review.get("primary_sources_reviewed", [])
             checks = {
                 "complete_schema": not missing,
                 "has_source_links": bool(valid_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
                 "has_independent_review": bool((draft.get("cross_source_review") or {}).get("independent_sources")),
+                "has_primary_source_candidate": bool(primary_candidates),
+                "has_primary_source_reviewed": bool(primary_reviewed),
                 "every_claim_reviewed": bool(expected_claims) and expected_claims.issubset(checked_claims),
+                "every_claim_supported_by_ai_review": bool(expected_claims) and all(any(isinstance(x, dict) and str(x.get("claim", "")).strip() == claim and x.get("status") == "supported" and x.get("exact_quote") for x in claim_checks) for claim in expected_claims),
                 "every_claim_has_retrieved_passage": bool(expected_claims) and expected_claims.issubset(passage_claims),
                 "has_video_generator_handoff": (REPORTS.parent / "research-handoff" / (path.stem + ".json")).is_file(),
                 "not_duplicate_title": not duplicate,
@@ -52,6 +59,8 @@ def main():
                    "cross_source_status": review.get("status", "NOT_REVIEWED"),
                    "claims_expected": len(expected_claims), "claims_reviewed": len(expected_claims & checked_claims),
                    "claims_with_passages": len(expected_claims & passage_claims),
+                   "primary_source_candidates": len(primary_candidates),
+                   "primary_sources_reviewed": len(primary_reviewed),
                    "fact_status": "UNVERIFIED — human source review required"}
             rows.append(row)
         except Exception as exc:
@@ -67,6 +76,7 @@ def main():
     for row in rows:
         lines += [f"## {row.get('title') or row['file']}", f"- Completeness: {row.get('quality_score', 0)}/100",
                   f"- Independent review: {row.get('cross_source_status', 'not available')}",
+                  f"- Primary-source candidates/reviewed: {row.get('primary_source_candidates', 0)}/{row.get('primary_sources_reviewed', 0)}",
                   f"- Missing fields: {', '.join(row.get('missing_fields', [])) or 'none'}",
                   f"- Fact status: {row.get('fact_status', 'needs inspection')}", ""]
     (REPORTS / "latest-quality-report.md").write_text("\n".join(lines), encoding="utf-8")
