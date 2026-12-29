@@ -60,5 +60,11 @@
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-Xs0msf_zYWk",
-  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T10:27:13.213928+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
 }

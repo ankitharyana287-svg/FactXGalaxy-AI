@@ -55,8 +55,73 @@
   "source_name": "NASA",
   "source_title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "c1b642f09203",
-  "draft_id": "daa353eb6338"
+  "draft_id": "daa353eb6338",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:11.809065+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+        "domain": "science.nasa.gov",
+        "text_sha256": "9982e263292a80898dd8bb23bd473635408a59d86bc098d183254f9067e938aa",
+        "excerpt": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials A"
+      },
+      {
+        "source_name": "ESA",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "domain": "www.esa.int",
+        "text_sha256": "796a7eb2ada394faecc2d106e09deb5f1004fba350ce5b224bded40a4dcbee7a",
+        "excerpt": "BepiColombo orbiters to separate on 9–10 December Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Operations ] BepiColombo orbiters to separate on 9–10 December 04 DEC. 2026 publication date After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time. BepiColombo’s arrival is one of the most operationally challenging sequences ever attempted by ESA. Following the separation of the Mercury Transfer Module on 3 September, the remaining spacecraft stack entered orbit around the little planet on 21 November 2026. BepiColombo is the second mission ever to orbit around Mercury, one of the least explored planets in the Solar System. Since 21 November, the composite spacecraft has been steering itself closer to the surface through a series of manoeuvres. On 9 December, they will have reached Mio’s science orbit. At just the right moment, the power and data links between the spacecraft will disconnect, a blade will cut the wires holding them together, and a spring mechanism will push MPO and Mio apart. The separation of MPO and Mio will be the final"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "MoonFall mission includes a trio of propulsive drones taking shape at JPL.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided sources do not mention a MoonFall mission, propulsive drones, or work taking shape at JPL."
+      },
+      {
+        "claim": "Inspired by Ingenuity Mars Helicopter, scheduled to launch by the end of 2028.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided sources contain no information regarding the Ingenuity Mars Helicopter or a 2028 launch schedule for MoonFall."
+      },
+      {
+        "claim": "Will scout the Moon's South Pole region for Moon Base.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The sources do not mention scouting the Moon's South Pole or a Moon Base in relation to this mission."
+      },
+      {
+        "claim": "Weighing 550 pounds each, powered by six small rocket engines using hydrazine monopropellant.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The sources contain no details regarding weight, rocket engines, or hydrazine monopropellant."
+      },
+      {
+        "claim": "Equipped with Lunar Dashcam, Neutron Spectrometer, and other science instruments.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The sources do not mention Lunar Dashcam, Neutron Spectrometer, or any specific science instruments for this mission."
+      }
+    ],
+    "limitations": [
+      {
+        "limitation": "The primary source URL provided in the prompt (https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/) was not included in the supplied independent source excerpts, leaving no text available from that URL to verify the claims."
+      },
+      {
+        "limitation": "The supplied source excerpts only discuss APOD (Astronomy Picture of the Day) and the ESA/JAXA BepiColombo mission, which are completely unrelated to the draft claims about the MoonFall mission."
+      }
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

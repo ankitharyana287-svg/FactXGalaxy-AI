@@ -58,8 +58,56 @@
   "source_name": "NASA",
   "source_title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "0d6532f1a7a8",
-  "draft_id": "78d136649d93"
+  "draft_id": "78d136649d93",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:03.457622+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "domain": "www.nasa.gov",
+        "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+        "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      },
+      {
+        "source_name": "ESA",
+        "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "domain": "www.esa.int",
+        "text_sha256": "8b8d794664d746cc2fe462d501382ae2495744a2e781b58cd63ce9829cc14a49",
+        "excerpt": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Science ] Arrival: BepiColombo becomes first two-spacecraft mission at Mercury 10 DEC. 2026 publication date One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026. “Space exploration is never easy, and BepiColombo's journey to Mercury has tested us in many ways. But today, we can celebrate an extraordinary achievement: two spacecraft reaching one of the most challenging destinations in our Solar System,” says ESA Director General Josef Aschbacher. “This milestone is a testament to the dedication and ingenuity of teams across Europe and to our enduring partnership with JAXA. It shows what we can achieve when we combine our expertise, determination and ambition.” \"BepiColombo is a symbol of the trust and cooperation that Japan and Europe have built over many years. As someone who was involved in the mission from its earliest planning stages, I am deeply moved to witness this historic milestone: the arrival at Mercury and the successful separati"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Starry Night painting painted by French artist Jean-François Millet around 1850.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention a painting titled Starry Night, Jean-François Millet, or any artwork from around 1850."
+      },
+      {
+        "claim": "Features shooting stars, bright star Sirius, and stars of Orion.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts contain no information regarding shooting stars, Sirius, or Orion in relation to the draft claims."
+      },
+      {
+        "claim": "Painted in Barbizon, away from 19th-century Paris light pollution.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention Barbizon or 19th-century Paris light pollution."
+      }
+    ],
+    "limitations": [
+      "None of the provided source excerpts contain information about the painting Starry Night by Jean-François Millet, its contents, or the location where it was painted. The primary source URL provided in the prompt returned content unrelated to the specific claims."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

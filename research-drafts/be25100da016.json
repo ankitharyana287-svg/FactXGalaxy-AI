@@ -58,8 +58,48 @@
   "source_name": "ESA",
   "source_title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "be25100da016",
-  "draft_id": "40c57779158a"
+  "draft_id": "40c57779158a",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:30.938676+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "domain": "www.nasa.gov",
+        "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+        "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Gaia Data Release 4 is the mission's first principal data release.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention Gaia Data Release 4 or its status as a principal data release."
+      },
+      {
+        "claim": "It is based on half the observations gathered over an 11-year lifetime.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not contain any information about Gaia's observations, lifetime, or data release basis."
+      },
+      {
+        "claim": "Gaia surveyed the sky mapping over two billion stars.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention Gaia surveying the sky or mapping two billion stars."
+      }
+    ],
+    "limitations": [
+      "The provided source excerpt is from a NASA page about the Webb Telescope and contains no information regarding the Gaia mission or its data releases."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

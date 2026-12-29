@@ -48,8 +48,62 @@
   "source_name": "NASA",
   "source_title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "0092c554ba20",
-  "draft_id": "4434c736ba96"
+  "draft_id": "4434c736ba96",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:29:20.853310+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "domain": "www.nasa.gov",
+        "text_sha256": "7d9b6aca994f021209bc27e700617cd64d1fcee727f506cfcd10590b9859df06",
+        "excerpt": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Resea"
+      },
+      {
+        "source_name": "ESA",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "domain": "www.esa.int",
+        "text_sha256": "796a7eb2ada394faecc2d106e09deb5f1004fba350ce5b224bded40a4dcbee7a",
+        "excerpt": "BepiColombo orbiters to separate on 9–10 December Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Operations ] BepiColombo orbiters to separate on 9–10 December 04 DEC. 2026 publication date After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time. BepiColombo’s arrival is one of the most operationally challenging sequences ever attempted by ESA. Following the separation of the Mercury Transfer Module on 3 September, the remaining spacecraft stack entered orbit around the little planet on 21 November 2026. BepiColombo is the second mission ever to orbit around Mercury, one of the least explored planets in the Solar System. Since 21 November, the composite spacecraft has been steering itself closer to the surface through a series of manoeuvres. On 9 December, they will have reached Mio’s science orbit. At just the right moment, the power and data links between the spacecraft will disconnect, a blade will cut the wires holding them together, and a spring mechanism will push MPO and Mio apart. The separation of MPO and Mio will be the final"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Curiosity will become the longest-running spacecraft on the surface of another world on sol 5112.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The primary source text and independent source excerpts do not contain any information about sol 5112 or Curiosity becoming the longest-running spacecraft on that specific sol."
+      },
+      {
+        "claim": "The title was previously held by the Opportunity Mars Exploration Rover.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided text does not mention the Opportunity Mars Exploration Rover or who previously held the title."
+      },
+      {
+        "claim": "Curiosity is planning 14 sols of holiday activities and science observations in Gale crater.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided text does not mention 14 sols of holiday activities or science observations in Gale crater."
+      },
+      {
+        "claim": "Milestones include 15 years since launch, 14 years roving, and 49 rock samples drilled.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided text does not contain these specific numerical milestones regarding launch years, roving years, or rock samples drilled."
+      }
+    ],
+    "limitations": [
+      "The primary source URL returned generic site navigation text and did not contain the actual article content regarding Curiosity's specific sol activities or milestones."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

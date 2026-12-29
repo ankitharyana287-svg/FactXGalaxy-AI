@@ -53,8 +53,62 @@
   "source_name": "NASA",
   "source_title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "7980afe341d9",
-  "draft_id": "c205fcef3ae5"
+  "draft_id": "c205fcef3ae5",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:26:59.543465+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+        "domain": "science.nasa.gov",
+        "text_sha256": "8c937f4ba0d3f142fb318952d6fd60699c6e1afbfaad3355961decc960231446",
+        "excerpt": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 6 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeron"
+      },
+      {
+        "source_name": "ESA",
+        "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "domain": "www.esa.int",
+        "text_sha256": "8b8d794664d746cc2fe462d501382ae2495744a2e781b58cd63ce9829cc14a49",
+        "excerpt": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Science ] Arrival: BepiColombo becomes first two-spacecraft mission at Mercury 10 DEC. 2026 publication date One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026. “Space exploration is never easy, and BepiColombo's journey to Mercury has tested us in many ways. But today, we can celebrate an extraordinary achievement: two spacecraft reaching one of the most challenging destinations in our Solar System,” says ESA Director General Josef Aschbacher. “This milestone is a testament to the dedication and ingenuity of teams across Europe and to our enduring partnership with JAXA. It shows what we can achieve when we combine our expertise, determination and ambition.” \"BepiColombo is a symbol of the trust and cooperation that Japan and Europe have built over many years. As someone who was involved in the mission from its earliest planning stages, I am deeply moved to witness this historic milestone: the arrival at Mercury and the successful separati"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Curiosity rover reached 5,112 Martian days (sols), becoming the longest-operating surface mission on Mars.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The text mentions a blog for 'Sols 5111-5124' and the title 'NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission', but does not explicitly state that it reached 5,112 Martian days."
+      },
+      {
+        "claim": "It surpassed the operating record of NASA's Opportunity rover.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided excerpts do not mention Opportunity or its operating record."
+      },
+      {
+        "claim": "The rover captured a new selfie using its MAHLI camera on a 7-foot robotic arm in 'Valle Grande'.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided excerpts do not mention a selfie, MAHLI camera, robotic arm, or Valle Grande."
+      },
+      {
+        "claim": "It has been exploring Gale Crater and ascending Mount Sharp since landing in 2012.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided excerpts do not mention Gale Crater, Mount Sharp, or the landing year 2012."
+      }
+    ],
+    "limitations": [
+      "The primary source URL text was not included in the excerpt body beyond title-like references, and the provided excerpts lacked detailed content about the Curiosity rover's specific mission metrics, camera usage, or landing history."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

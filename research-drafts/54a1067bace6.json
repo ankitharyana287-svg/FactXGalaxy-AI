@@ -53,8 +53,63 @@
   "source_name": "NASA",
   "source_title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "54a1067bace6",
-  "draft_id": "2ad4a638f448"
+  "draft_id": "2ad4a638f448",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:22.493008+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "domain": "www.esa.int",
+        "text_sha256": "796a7eb2ada394faecc2d106e09deb5f1004fba350ce5b224bded40a4dcbee7a",
+        "excerpt": "BepiColombo orbiters to separate on 9–10 December Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Operations ] BepiColombo orbiters to separate on 9–10 December 04 DEC. 2026 publication date After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time. BepiColombo’s arrival is one of the most operationally challenging sequences ever attempted by ESA. Following the separation of the Mercury Transfer Module on 3 September, the remaining spacecraft stack entered orbit around the little planet on 21 November 2026. BepiColombo is the second mission ever to orbit around Mercury, one of the least explored planets in the Solar System. Since 21 November, the composite spacecraft has been steering itself closer to the surface through a series of manoeuvres. On 9 December, they will have reached Mio’s science orbit. At just the right moment, the power and data links between the spacecraft will disconnect, a blade will cut the wires holding them together, and a spring mechanism will push MPO and Mio apart. The separation of MPO and Mio will be the final"
+      },
+      {
+        "source_name": "NASA",
+        "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "domain": "www.nasa.gov",
+        "text_sha256": "b38c53356e1fbe9c1b7b3f355beaa869c4c471fa8451d0e306a67bf32244eb5f",
+        "excerpt": "NASA’s MoonFall Lunar Drones Taking Shape at JPL - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Trave"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "The CSDA Program provides licensed access to commercial Earth observation data to augment NASA's research.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention the CSDA Program, commercial Earth observation data, or its role in augmenting NASA's research."
+      },
+      {
+        "claim": "Data must meet five criteria: accessibility, metadata accuracy, data quality, user support, and scientific usefulness.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts contain no information regarding criteria for data quality or evaluation."
+      },
+      {
+        "claim": "Evaluations include documentation reviews and detailed validation of radiometric and geometric attributes.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention evaluations, documentation reviews, or radiometric and geometric attributes."
+      },
+      {
+        "claim": "NASA collaborates with the European Space Agency via a Joint Earth Observation Mission Quality Assessment Framework.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention any collaboration between NASA and the European Space Agency regarding an Earth Observation Mission Quality Assessment Framework."
+      }
+    ],
+    "limitations": [
+      "None of the provided source excerpts contain information about the CSDA Program, its evaluation criteria, or collaborations related to Earth observation data quality assessment.",
+      "The primary source URL was not included in the provided excerpts, meaning its content could not be used for verification."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

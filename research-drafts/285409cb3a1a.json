@@ -47,8 +47,54 @@
   "source_name": "NASA",
   "source_title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "285409cb3a1a",
-  "draft_id": "cf53edfd8d7f"
+  "draft_id": "cf53edfd8d7f",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:46.583514+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "www.esa.int",
+        "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Captured in Manitoba, Canada on a cold winter morning using three combined exposures.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information about Manitoba, Canada, cold winter mornings, or image capture methods."
+      },
+      {
+        "claim": "Moonlight interacted with millions of falling ice crystals and water drops.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention moonlight interacting with ice crystals or water drops."
+      },
+      {
+        "claim": "Features a corona, a 22-degree halo, moon dogs, and upper/lower tangent arcs caused by refraction, reflection, and diffraction.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention a corona, 22-degree halo, moon dogs, tangent arcs, or optical phenomena caused by refraction, reflection, and diffraction."
+      },
+      {
+        "claim": "The phenomenon disappeared just a few minutes later, leaving only a faint moon dog.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information regarding the disappearance of a phenomenon or a faint moon dog."
+      }
+    ],
+    "limitations": [
+      "The provided source excerpt is entirely unrelated to the draft claims (discussing James Webb Space Telescope findings regarding early stars instead of an atmospheric optical phenomenon over Manitoba)."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

@@ -53,8 +53,63 @@
   "source_name": "ESA",
   "source_title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "9bc90a2da729",
-  "draft_id": "626ad6a270a2"
+  "draft_id": "626ad6a270a2",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:01.761095+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+        "domain": "science.nasa.gov",
+        "text_sha256": "6bf3f1aefabd072957e180ed08820a084ccef989e330319f00263a51b0d19c33",
+        "excerpt": "APOD: 2026 December 26 - Starry Night by Jean-François Millet - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Res"
+      },
+      {
+        "source_name": "NASA",
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "domain": "www.nasa.gov",
+        "text_sha256": "1590211fcad654b95d691d54c3186d38cab03b5ef7e3df2575c5e967488597ce",
+        "excerpt": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Researc"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "ESA and JAXA's BepiColombo is the first mission to orbit Mercury with two spacecraft at the same time.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information about ESA, JAXA, or the BepiColombo mission."
+      },
+      {
+        "claim": "The European MPO and Japan's Mio orbiters successfully separated on the night of 9 December 2026.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information about the separation of the MPO and Mio orbiters."
+      },
+      {
+        "claim": "Taking measurements from two different locations will provide a complete picture of Mercury.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not discuss measurements taken from two different locations regarding Mercury."
+      },
+      {
+        "claim": "Science operations for both orbiters are scheduled to begin in April 2027.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information about the schedule for science operations of the orbiters."
+      }
+    ],
+    "limitations": [
+      "The primary source URL returned no excerpt content or was unavailable.",
+      "The independent source excerpts only contain general NASA website navigation and menu text, with no content relevant to the draft claims."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

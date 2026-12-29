@@ -54,8 +54,54 @@
   "source_name": "ESA",
   "source_title": "BepiColombo orbiters to separate on 9–10 December",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "43b2c7991dff",
-  "draft_id": "35fbad316bd6"
+  "draft_id": "35fbad316bd6",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:29.842199+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "domain": "www.nasa.gov",
+        "text_sha256": "1590211fcad654b95d691d54c3186d38cab03b5ef7e3df2575c5e967488597ce",
+        "excerpt": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Researc"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "ESA and JAXA BepiColombo orbiters MPO and Mio are separating on 9–10 December.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not contain any information about the BepiColombo mission, MPO, Mio, or their separation dates."
+      },
+      {
+        "claim": "First mission ever to orbit Mercury with two spacecraft simultaneously.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not contain any information about the BepiColombo mission or orbiting Mercury with two spacecraft."
+      },
+      {
+        "claim": "Separation involves cutting wires with a blade and pushing apart with a spring mechanism.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention the separation mechanism of BepiColombo."
+      },
+      {
+        "claim": "Signals expected include Doppler signal, Mio wake-up signal, and MPO 'I'm awake' signal.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention any expected signals related to the BepiColombo separation."
+      }
+    ],
+    "limitations": [
+      "The primary source text was not provided in the excerpts; only an unrelated NASA article was supplied."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

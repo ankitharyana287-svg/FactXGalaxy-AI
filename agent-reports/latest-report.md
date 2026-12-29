@@ -1,24 +1,25 @@
 # Fact.xGalaxy — Six-Agent Team Status
 
-- Generated: 2026-12-29T10:01:24.471274+00:00
+- Generated: 2026-12-29T10:33:14.772988+00:00
 - This is a capability report, not a claim that six autonomous agents are running 24/7.
 
 ## Researcher Agent
 **Status:** Basic implementation
 
-Collects NASA/NOAA/ESA source leads and prepares source-linked research drafts when an AI provider is configured.
+Collects NASA/NOAA/ESA source leads, scans viral short-form candidates through the connected trend finder, and prepares source-linked research drafts when an AI provider is configured.
 
 **Limits / next work:**
 - RSS discovery is not full-web research.
-- Draft claims remain unverified until a person checks primary sources.
+- Each generated draft records source provenance and can receive an AI-assisted comparison against up to two independent-domain source leads.
+- The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources.
 
-## Competitor Analysis Agent
+## Viral Shorts Finder Agent
 **Status:** Partial
 
-Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.
+Finds individual recent India/Hindi short-form video candidates and ranks estimated momentum; it does not monitor competitor channels.
 
 **Limits / next work:**
-- Per-channel watchlist requires channel IDs in repository variable COMPETITOR_CHANNEL_IDS.
+- YouTube Data API does not expose a definitive Shorts flag, so some ordinary short videos may appear.
 - Trend scores are discovery signals, not viral predictions.
 
 ## Video Generator Agent

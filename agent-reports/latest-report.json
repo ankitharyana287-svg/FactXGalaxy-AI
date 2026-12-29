@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:01:24.471274+00:00",
+  "generated_at": "2026-12-29T10:33:14.772988+00:00",
   "project": "Fact.xGalaxy AI Content Factory",
   "mode": "free_first",
   "agents": [
@@ -7,19 +7,20 @@
       "id": "researcher",
       "name": "Researcher Agent",
       "status": "implemented_basic",
-      "does": "Collects NASA/NOAA/ESA source leads and prepares source-linked research drafts when an AI provider is configured.",
+      "does": "Collects NASA/NOAA/ESA source leads, scans viral short-form candidates through the connected trend finder, and prepares source-linked research drafts when an AI provider is configured.",
       "limits": [
         "RSS discovery is not full-web research.",
-        "Draft claims remain unverified until a person checks primary sources."
+        "Each generated draft records source provenance and can receive an AI-assisted comparison against up to two independent-domain source leads.",
+        "The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources."
       ]
     },
     {
-      "id": "competitor_analysis",
-      "name": "Competitor Analysis Agent",
+      "id": "viral_shorts_finder",
+      "name": "Viral Shorts Finder Agent",
       "status": "partial",
-      "does": "Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.",
+      "does": "Finds individual recent India/Hindi short-form video candidates and ranks estimated momentum; it does not monitor competitor channels.",
       "limits": [
-        "Per-channel watchlist requires channel IDs in repository variable COMPETITOR_CHANNEL_IDS.",
+        "YouTube Data API does not expose a definitive Shorts flag, so some ordinary short videos may appear.",
         "Trend scores are discovery signals, not viral predictions."
       ]
     },

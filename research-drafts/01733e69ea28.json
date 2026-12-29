@@ -55,5 +55,11 @@
   "fact_status": "UNVERIFIED — human review required",
   "queue_status": "draft_only",
   "research_lead_id": "01733e69ea28",
-  "draft_id": "eb05a74e053d"
+  "draft_id": "eb05a74e053d",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T10:27:20.298962+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
 }

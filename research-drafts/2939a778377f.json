@@ -59,8 +59,54 @@
   "source_name": "ESA",
   "source_title": "How did a secret dust help blindly test BepiColombo’s instruments?",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "2939a778377f",
-  "draft_id": "b57d8bd773f8"
+  "draft_id": "b57d8bd773f8",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:27:42.621980+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+        "domain": "science.nasa.gov",
+        "text_sha256": "0a62e5cddc288e21231c8f0de2580b52cc808d2a43ac80c68db4cfe3fa5bd32b",
+        "excerpt": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 6 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeron"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Mercury Y is a secret simulant dust created in Germany by DLR and the University of Münster.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt is from a NASA blog about the Curiosity rover on Mars and contains no mention of Mercury Y, DLR, or the University of Münster."
+      },
+      {
+        "claim": "Scientists posted grams of the confidential dust to teams working on five BepiColombo instruments for blind testing.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no information about BepiColombo instruments or confidential dust being posted for blind testing."
+      },
+      {
+        "claim": "The dust mimics Mercury's expected low iron content and volatile elements.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no mention of dust mimicking Mercury's iron content or volatile elements."
+      },
+      {
+        "claim": "Combining data from multiple instruments showed the most accurate analysis, giving scientists confidence for real data.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no information regarding the combination of data from multiple instruments or scientists' confidence."
+      }
+    ],
+    "limitations": [
+      "The supplied source excerpts do not contain the primary article referenced by the primary source URL; instead, they contain an unrelated NASA blog post about the Curiosity rover."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }
