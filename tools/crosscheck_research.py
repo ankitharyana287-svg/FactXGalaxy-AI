@@ -41,10 +41,17 @@ class Extractor(HTMLParser):
             self.parts.append(data.strip())
 
 def domain(url):
-    host = (urlparse(url).hostname or "").lower()
-    if not any(host == d or host.endswith("." + d) for d in ALLOWED):
-        raise ValueError("Unapproved source domain")
-    return host
+    """Return the registered allow-listed publisher domain, not a subdomain.
+
+    For example, science.nasa.gov and www.nasa.gov both resolve to nasa.gov.
+    This prevents two pages on the same publisher from being mislabeled as
+    independent corroboration.
+    """
+    host = (urlparse(url).hostname or "").lower().rstrip(".")
+    for registered in ALLOWED:
+        if host == registered or host.endswith("." + registered):
+            return registered
+    raise ValueError("Unapproved source domain")
 
 def fetch(url):
     host = domain(url)
