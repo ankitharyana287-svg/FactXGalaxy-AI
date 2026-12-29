@@ -34,9 +34,9 @@ def allowed(url):
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "FactXGalaxyResearchDiscovery/1.0"})
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            with urllib.request.urlopen(req, timeout=25) as response:
+            with urllib.request.urlopen(req, timeout=12) as response:
                 return json.loads(response.read(2_000_000).decode("utf-8", errors="replace"))
         except Exception as exc:
             last = exc
@@ -57,7 +57,7 @@ def main():
     for query in QUERIES:
         params = urllib.parse.urlencode({
             "query": query, "mode": "ArtList", "format": "json",
-            "maxrecords": 50, "timespan": "7d", "sort": "HybridRel"
+            "maxrecords": 25, "timespan": "7d", "sort": "HybridRel"
         })
         try:
             data = get_json("https://api.gdeltproject.org/api/v2/doc/doc?" + params)
