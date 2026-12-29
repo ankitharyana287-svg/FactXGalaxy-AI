@@ -77,6 +77,29 @@ Add keys only in GitHub repository Settings → Secrets and variables → Action
 
 Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROVIDERS.md). If credentials are absent, those reviewers are skipped.
 
+## Six-Agent team
+
+The daily workflow now generates `agent-reports/latest-report.md` and JSON through
+`tools/agent_team.py`. The six roles are:
+
+1. Researcher — official-feed discovery and source-linked draft preparation.
+2. Competitor Analysis — recent YouTube topic/trend discovery; a named competitor
+   watchlist and per-channel monitoring still need to be configured.
+3. Video Generator — creates shorts from reviewed briefs with the existing renderer
+   and voice workflow; a persistent AI-avatar video provider is not integrated.
+4. Video Editing — vertical rendering, captions/branding, audio and structural checks.
+5. Approval — human approval gate; the exact finished video and its sources must be
+   reviewed before publishing.
+6. Auto Upload — current publisher supports YouTube and Instagram when credentials
+   and platform prerequisites are configured. TikTok, LinkedIn, X and Facebook are
+   not implemented yet.
+
+This is a staged automation system, not six autonomous agents operating 24/7.
+Research, generation and editing can run in GitHub Actions; external services,
+credentials, API eligibility and manual Google Flow exports remain dependencies.
+The Growth Manager analytics step is non-blocking so a Google OAuth error does not
+stop the rest of the content workflow. The report never exposes secret values.
+
 ## Not automated
 
 - Full article fact verification: the scout captures RSS leads only; it does not prove that the article supports every claim. The quality checker does not verify factual truth.
