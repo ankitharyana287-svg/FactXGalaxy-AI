@@ -26,6 +26,7 @@ on:
       - "tools/draft_trend_topics.py"
       - "tools/draft_research.py"
       - "tools/crosscheck_research.py"
+      - "tools/research_quality.py"
       - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
 
@@ -145,7 +146,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p content-queue research-inbox research-drafts research-reports trend-inbox growth-reports agent-reports
-          git add -A -- content-queue research-inbox research-drafts trend-inbox growth-reports agent-reports
+          git add -A -- content-queue research-inbox research-drafts research-reports trend-inbox growth-reports agent-reports
           git status --short
           if ! git diff --cached --quiet; then
             git commit -m "Save research leads, YouTube trends and daily content status"
