@@ -54,8 +54,55 @@
   "source_name": "ESA",
   "source_title": "Evidence stacks up: Webb details some of first stars to form",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "238cb74c0cb7",
-  "draft_id": "61990b01c4f1"
+  "draft_id": "61990b01c4f1",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:54:37.429403+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "domain": "nasa.gov",
+        "text_sha256": "363a92483804999a7f66a877b6ce924e3444f32a5e277a692dfff4c285d9a3e9",
+        "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "James Webb Space Telescope found evidence of Population III stars in galaxy Hebe.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention Population III stars, the galaxy Hebe, or findings by the James Webb Space Telescope regarding them."
+      },
+      {
+        "claim": "Hebe existed when the universe was 440 million years old.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains only navigation and menu text related to NASA missions and topics, with no mention of Hebe or the age of the universe."
+      },
+      {
+        "claim": "These stars consist primarily of hydrogen and helium with no heavy elements.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no information regarding the chemical composition of stars."
+      },
+      {
+        "claim": "Analyses suggest these stars may exceed 100 times the mass of our Sun.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no information regarding star masses."
+      }
+    ],
+    "limitations": [
+      "The primary source URL (esa.int) was not provided in the source excerpts text array, only a NASA excerpt was provided.",
+      "The provided source excerpt contains only general website navigation and menu text, lacking any substantive article content to verify the draft's claims."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

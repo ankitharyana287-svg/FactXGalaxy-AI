@@ -47,8 +47,55 @@
   "source_name": "ESA",
   "source_title": "Gaia unveils two-billion-star map of our galaxy and beyond",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "0125f8261794",
-  "draft_id": "9288af52f325"
+  "draft_id": "9288af52f325",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:56:11.324575+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "domain": "nasa.gov",
+        "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+        "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Gaia Data Release 4 covers nearly two billion stars in our galaxy and beyond.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not contain any information about Gaia Data Release 4 or the number of stars it covers."
+      },
+      {
+        "claim": "Discovered 23 new dormant black holes by tracking stellar 'wobbles'.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention the discovery of dormant black holes or tracking stellar wobbles."
+      },
+      {
+        "claim": "Includes the most massive dormant black hole (37 Suns) and closest one (650 light-years away).",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no details regarding the mass or distance of dormant black holes."
+      },
+      {
+        "claim": "Revealed thousands of possible temperate giant exoplanets.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention temperate giant exoplanets."
+      }
+    ],
+    "limitations": [
+      "The primary source URL content was not retrieved or provided in the excerpts.",
+      "The only supplied excerpt is a NASA webpage about the Webb Telescope and general NASA topics, which contains no information pertaining to Gaia Data Release 4, black holes, or exoplanets."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

@@ -61,8 +61,60 @@
   "source_name": "ESA",
   "source_title": "First images from Roman space telescope unveiled",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "c4a137dd54a8",
-  "draft_id": "dd90678c0f52"
+  "draft_id": "dd90678c0f52",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T10:56:13.273929+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "domain": "nasa.gov",
+        "text_sha256": "363a92483804999a7f66a877b6ce924e3444f32a5e277a692dfff4c285d9a3e9",
+        "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Nancy Grace Roman Space Telescope unveiled its first seven views and high-resolution images.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not contain any information regarding the Nancy Grace Roman Space Telescope or its first images."
+      },
+      {
+        "claim": "Designed to study dark energy, dark matter, and discover exoplanets at massive speed.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt mentions 'Dark Energy' and 'Dark Matter' as generic topics on the website, but does not state that the Roman Space Telescope is designed to study them or discover exoplanets."
+      },
+      {
+        "claim": "Images include the Carina Nebula Complex, Milky Way core, and Fornax A galaxy.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention the Carina Nebula Complex, Milky Way core, or Fornax A galaxy."
+      },
+      {
+        "claim": "ESA contributed star trackers, batteries, and detectors for the coronagraph instrument.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt contains no details regarding ESA contributions or components for the Roman Space Telescope."
+      },
+      {
+        "claim": "Full science operations are expected to begin by 1 January 2027.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention any operational start dates for the telescope."
+      }
+    ],
+    "limitations": [
+      "The primary source excerpt provided does not contain the specific content related to the Roman Space Telescope article referenced by the URL."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }
