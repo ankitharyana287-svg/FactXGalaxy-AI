@@ -130,10 +130,10 @@ def main():
         ensure_ascii=False, indent=2
     )
     jobs = [
-        ("OpenAI — backup script/editorial review", call_openai,
-         "You are the Hindi science Shorts scriptwriter. Improve the hook and narration for clarity and retention. Keep claims cautious. Return a revised Hindi/Hinglish script and list any claims needing sources.\n\n" + context),
         ("Gemini — primary research review", call_gemini,
          "Review this Hindi science short for factual accuracy. Do not invent sources. Identify each claim that needs verification and suggest trustworthy primary sources. Clearly label uncertainty.\n\n" + context),
+        ("OpenAI — backup script/editorial review", call_openai,
+         "You are the Hindi science Shorts scriptwriter. Improve the hook and narration for clarity and retention. Keep claims cautious. Return a revised Hindi/Hinglish script and list any claims needing sources.\n\n" + context),
         ("Claude — editorial review", call_claude,
          "Act as a strict Hindi/Hinglish short-form editor. Improve clarity, pacing and natural spoken language. Flag unsupported claims; do not silently turn uncertainty into fact.\n\n" + context),
         ("Meta Llama — independent second opinion", call_llama,
