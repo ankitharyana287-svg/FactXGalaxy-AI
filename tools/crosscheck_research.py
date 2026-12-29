@@ -20,7 +20,7 @@ from ai_team import call_openai, call_gemini
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
-ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com"}
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov"}
 STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
         "first", "from", "have", "into", "more", "most", "other", "over", "same",
         "some", "than", "that", "their", "there", "these", "this", "those", "through",
@@ -109,6 +109,8 @@ def main():
             primary = (draft.get("source_title", "") + " " + draft.get("hook", "") + " " +
                        " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
             wanted = terms(primary)
+            if isinstance(draft.get("claims_to_check"), list):
+                wanted |= terms(" ".join(str(x) for x in draft["claims_to_check"]))
             candidates = []
             for lead_path in INBOX.glob("*.json"):
                 try:
@@ -145,7 +147,25 @@ def main():
                     })
                 except Exception as exc:
                     print("Could not fetch candidate source:", str(exc)[:160])
-            if not evidence:
+            claims_for_review = draft.get("claims_to_check") or draft.get("key_points", [])
+            primary_evidence = []
+            for candidate in draft.get("primary_source_candidates", [])[:4]:
+                try:
+                    url = candidate.get("url", "")
+                    host, body = fetch(url)
+                    passages = []
+                    for claim in claims_for_review if isinstance(claims_for_review, list) else []:
+                        passages.append({"claim": str(claim), "exact_passages": retrieve_passages(str(claim), body)})
+                    primary_evidence.append({
+                        "source_name": candidate.get("link_text") or host,
+                        "url": url, "domain": host,
+                        "source_type": candidate.get("source_type", "primary_source_candidate"),
+                        "text_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+                        "excerpt": body[:1600], "claim_passages": passages
+                    })
+                except Exception as exc:
+                    print("Could not fetch primary-source candidate:", str(exc)[:160])
+            if not evidence and not primary_evidence:
                 draft["cross_source_review"] = {
                     "status": "NO_INDEPENDENT_MATCH_FOUND",
                     "checked_at": datetime.now(timezone.utc).isoformat(),
@@ -155,16 +175,16 @@ def main():
                 path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 checked += 1
                 continue
-            claims_for_review = draft.get("claims_to_check") or draft.get("key_points", [])
             passage_candidates = [
                 {"claim": claim, "sources": [
                     {"url": item["url"], "domain": item["domain"],
+                     "source_type": item.get("source_type", "independent_secondary_source"),
                      "exact_passages": retrieve_passages(claim, item["excerpt"])}
-                    for item in evidence
+                    for item in evidence + primary_evidence
                 ]} for claim in claims_for_review
             ]
             prompt = (
-                "Compare each claim ONLY with the exact retrieved passages below. Do not use outside knowledge. "
+                "Compare each claim ONLY with the exact retrieved passages below. Give priority to original studies, datasets and official records when relevant. Do not use outside knowledge. "
                 "Return JSON only: overall_status (CORROBORATED, MIXED, CONFLICTING, INSUFFICIENT), "
                 "claim_checks (claim, status supported/contradicted/not_mentioned, supporting_source_urls, "
                 "exact_quote copied verbatim from a supplied passage or empty string, explanation), limitations. "
@@ -185,6 +205,7 @@ def main():
                 "review_model": used,
                 "checked_at": datetime.now(timezone.utc).isoformat(),
                 "independent_sources": evidence,
+                "primary_sources_reviewed": primary_evidence,
                 "claim_checks": review.get("claim_checks", []),
                 "retrieved_passages_by_claim": passage_candidates,
                 "limitations": review.get("limitations", []),
