@@ -39,7 +39,7 @@ def main():
         candidates = [v for v in candidates
                       if not novelty.get(v.get("title", "").strip().lower(), {}).get("duplicate_or_near_duplicate", False)]
         print("Research Intelligence removed repeated/near-duplicate trend candidates.")
-    candidates = candidates[:5]
+    candidates = candidates[:3]
     if not candidates:
         print("No trend candidates found; skipping trend-inspired drafts.")
         return
