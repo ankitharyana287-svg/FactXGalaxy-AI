@@ -60,12 +60,12 @@ jobs:
         run: python -m pip install -r requirements.txt
 
       - name: Validate Python syntax
-        run: python -m py_compile tools/agent_team.py tools/research_scout.py tools/draft_research.py tools/crosscheck_research.py tools/research_quality.py tools/research_handoff.py tools/youtube_trend_scout.py tools/growth_manager.py tools/draft_trend_topics.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
+        run: python -m py_compile tools/agent_team.py tools/research_scout.py tools/research_web_discovery.py tools/research_retry.py tools/draft_research.py tools/crosscheck_research.py tools/research_quality.py tools/research_handoff.py tools/youtube_trend_scout.py tools/growth_manager.py tools/draft_trend_topics.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
 
       - name: Discover source-linked research leads
         run: python tools/research_scout.py
 
-      - name: Find fast-rising viral Shorts candidates
+      - name: Discover broader web research leads\n        run: python tools/research_web_discovery.py\n\n      - name: Find fast-rising viral Shorts candidates
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -108,7 +108,7 @@ jobs:
           FACTXGALAXY_GEMINI_KEY: ${{ secrets.FACTXGALAXY_GEMINI_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python tools/crosscheck_research.py
+        run: python tools/research_retry.py
 
       - name: Package sourced briefs for Video Generator
         if: always()
