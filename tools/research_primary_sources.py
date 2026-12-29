@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Find links to original studies, datasets and official records from source articles.
+
+This is link discovery only. A linked paper or government page is not treated as
+proof until its contents are fetched and each claim is checked against passages.
+"""
+import json, re, time, urllib.request
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+from datetime import datetime, timezone
+
+DRAFTS = Path("research-drafts")
+ALLOWED_ARTICLE = {
+    "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com",
+    "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
+    "arstechnica.com", "phys.org", "livescience.com", "space.com",
+    "scientificamerican.com", "newscientist.com", "sciencedaily.com",
+    "nasa.gov", "noaa.gov", "esa.int"
+}
+PRIMARY_DOMAINS = {
+    "doi.org": "doi_record", "arxiv.org": "preprint",
+    "pubmed.ncbi.nlm.nih.gov": "research_index", "pmc.ncbi.nlm.nih.gov": "full_text_research",
+    "ncbi.nlm.nih.gov": "research_database", "nasa.gov": "official_agency",
+    "noaa.gov": "official_agency", "esa.int": "official_agency",
+    "nist.gov": "official_standard", "nsf.gov": "research_funder",
+    "usgs.gov": "official_dataset", "data.gov": "government_dataset",
+    "nature.com": "journal_or_research", "science.org": "journal_or_research",
+    "sciencemag.org": "journal_or_research", "cell.com": "journal_or_research",
+    "pnas.org": "journal_or_research", "royalsocietypublishing.org": "journal_or_research",
+    "ieee.org": "technical_research", "acm.org": "technical_research",
+    "who.int": "official_agency", "cdc.gov": "official_agency"
+}
+
+def host_ok(host, domains):
+    host = (host or "").lower().rstrip(".")
+    return any(host == d or host.endswith("." + d) for d in domains)
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.items = []
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a":
+            a = dict(attrs)
+            href = a.get("href", "")
+            if href:
+                self.items.append((href, a.get("title", "")))
+
+def main():
+    found = 0
+    for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+        try:
+            draft = json.loads(path.read_text(encoding="utf-8"))
+            if draft.get("primary_source_scan_at"):
+                continue
+            candidates, seen = [], set()
+            for source_url in (draft.get("sources") or [])[:3]:
+                p = urlparse(str(source_url))
+                if p.scheme != "https" or not host_ok(p.hostname, ALLOWED_ARTICLE):
+                    continue
+                req = urllib.request.Request(source_url, headers={"User-Agent": "FactXGalaxyPrimarySourceScout/1.0"})
+                try:
+                    with urllib.request.urlopen(req, timeout=18) as response:
+                        final_url = response.geturl()
+                        if not host_ok(urlparse(final_url).hostname, ALLOWED_ARTICLE):
+                            continue
+                        raw = response.read(1_500_000).decode("utf-8", "replace")
+                    parser = Links()
+                    parser.feed(raw)
+                    for href, label in parser.items:
+                        target = urljoin(final_url, href).split("#")[0]
+                        tp = urlparse(target)
+                        if tp.scheme != "https" or not tp.hostname:
+                            continue
+                        kind = next((v for d, v in PRIMARY_DOMAINS.items() if host_ok(tp.hostname, {d})), None)
+                        if not kind or target in seen or target == final_url:
+                            continue
+                        # Avoid generic homepage/navigation links; prefer persistent records.
+                        if kind == "doi_record" and not re.search(r"/10\\.\\d{4,9}/", tp.path):
+                            continue
+                        seen.add(target)
+                        candidates.append({
+                            "url": target, "domain": tp.hostname.lower(),
+                            "source_type": kind, "link_text": re.sub(r"\\s+", " ", label)[:180],
+                            "discovered_from": final_url
+                        })
+                except Exception as exc:
+                    print("Primary-source page unavailable:", path.name, type(exc).__name__)
+            draft["primary_source_candidates"] = candidates[:12]
+            draft["primary_source_scan_at"] = datetime.now(timezone.utc).isoformat()
+            draft["primary_source_scan_note"] = (
+                "Links are candidate original evidence only. They are not verified until the page is fetched, "
+                "its methodology/context is read, and exact claim support is checked."
+            )
+            path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            found += len(candidates[:12])
+        except Exception as exc:
+            print("Primary-source scan failed:", path.name, str(exc)[:180])
+    print("Primary-source link scan complete; candidate links discovered:", found)
+
+if __name__ == "__main__":
+    main()
