@@ -67,7 +67,8 @@ def main():
                     pass
             for source_url in list(dict.fromkeys(source_urls))[:5]:
                 p = urlparse(str(source_url))
-                if p.scheme != "https" or not host_ok(p.hostname, ALLOWED_ARTICLE):
+                google_news_wrapper = (p.hostname or "").lower() == "news.google.com" and p.path.startswith("/rss/articles/")
+                if p.scheme != "https" or not (host_ok(p.hostname, ALLOWED_ARTICLE) or google_news_wrapper):
                     continue
                 req = urllib.request.Request(source_url, headers={"User-Agent": "FactXGalaxyPrimarySourceScout/1.0"})
                 try:
