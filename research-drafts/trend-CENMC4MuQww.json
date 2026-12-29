@@ -1,0 +1,69 @@
+{
+  "title": "Apple ne iPhone 2 aur 9 kyun skip kiya?",
+  "hook": "Socho, iPhone 1 ke baad seedha iPhone 3 kaise aa gaya? Aur 8 ke baad 9 kahan gaya?",
+  "voiceover": "Apple duniya ki sabse badi tech companies mein se ek hai, par inke naming pattern mein kuch ajeeb anomalies hain. Jab pehla iPhone launch hua, toh uska agla major model 'iPhone 3G' rakha gaya, jisse iPhone 2 naam ki cheez market mein aayi hi nahi. Kuch saalon baad, iPhone 8 ke turant baad Apple ne iPhone X yaani 10 launch kar diya, aur iPhone 9 ko bhi skip kar diya gaya. Iske peeche kya marketing strategy thi, ya bas confusion avoid karna tha? Tech historians aur fans aaj bhi is par alag-alag theories dete hain. Kya yeh sirf ek coincidence hai ya koi bada design decision?",
+  "key_points": [
+    "Apple skipped the official release of a device named 'iPhone 2'.",
+    "iPhone 9 was also bypassed, moving straight from iPhone 8 to iPhone X.",
+    "Naming conventions in major tech brands often avoid certain numbers for marketing or branding reasons."
+  ],
+  "caveat": "The exact internal corporate reasoning for skipping these specific numbers has not been explicitly detailed in official Apple design documents, leaving room for speculation.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "iPhone naming mystery",
+      "visual_type": "B-roll",
+      "visual": "A vintage smartphone mockup fading into a question mark graphic on a dark background."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Where is iPhone 2?",
+      "visual_type": "Animation",
+      "visual": "Text on screen showing 'iPhone 1' jumping directly to 'iPhone 3G' with a loading effect."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Skipping number 9",
+      "visual_type": "Graphic",
+      "visual": "A numerical sequence '7, 8, X' highlighting the missing number 9 in glowing red."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Marketing strategies",
+      "visual_type": "Stock Footage",
+      "visual": "A person looking thoughtfully at a modern smartphone screen in a dimly lit room."
+    }
+  ],
+  "description": "Have you ever noticed the missing numbers in Apple's iPhone lineup? Let's look at why iPhone 2 and iPhone 9 never officially existed in the market.",
+  "hashtags": [
+    "#Apple",
+    "#iPhoneHistory",
+    "#TechFacts",
+    "#DidYouKnow"
+  ],
+  "claims_to_check": [
+    "Did Apple release any product internally or officially named 'iPhone 2'?",
+    "Did Apple ever officially comment on why the number 9 was skipped in favor of iPhone X?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/CENMC4MuQww"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/CENMC4MuQww"
+  ],
+  "trend_reference_title": "Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone",
+  "trend_reference_channel": "fact by rixhu",
+  "trend_score_at_discovery": 73.06,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-CENMC4MuQww",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T16:45:37.846167+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

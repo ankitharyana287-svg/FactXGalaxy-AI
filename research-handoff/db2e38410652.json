@@ -1,0 +1,142 @@
+{
+  "handoff_id": "db2e38410652",
+  "created_at": "2026-12-29T16:45:37.950691+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Have We Finally Found Alien Life?",
+  "hook": "Are we alone in the universe? Scientists have spent decades hunting for alien life, but the search is full of false alarms!",
+  "voiceover": "Are we alone in the universe? For fifty years, space probes like Viking and rovers on Mars have hunted for alien life, finding intriguing hints like organic compounds and atmospheric gases. From phosphine on Venus to mysterious signals on distant exoplanet K2-18b, many discoveries sparked massive media hype. But none are definitive proof! To stop this endless cycle of hype, scientists created rating systems like the CoLD scale to measure certainty. Right now, no suspected biosignature has made it past the lower levels. Finding real alien life is messy, and we still haven't found hard evidence yet.",
+  "key_points": [
+    "Viking landers in the 1970s searched Mars for life, sparking 50 years of debate.",
+    "Claims of biosignatures like methane, phosphine, and DMS on Mars, Venus, and K2-18b lack definitive proof.",
+    "Scientists developed scales like CoLD to systematically rate the certainty of finding life."
+  ],
+  "caveat": "No observed biosignature to date is hard proof of extraterrestrial life; all remain ambiguous or unverified.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Searching for life beyond Earth",
+      "visual_type": "science",
+      "visual": "A futuristic CGI render of a spacecraft exploring a barren alien planet landscape."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "The Viking lander experiments",
+      "visual_type": "science",
+      "visual": "Archival or simulation footage of the Viking 1 lander arm scooping up Martian soil."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hyped signals in space",
+      "visual_type": "science",
+      "visual": "Glowing atmospheric gas simulations around planets like Venus and distant exoplanets."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The CoLD scale for certainty",
+      "visual_type": "science",
+      "visual": "A graphic showing a 1 to 7 rating meter for detecting extraterrestrial life."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "No definitive proof yet",
+      "visual_type": "science",
+      "visual": "An Earth view from space fading into a starry cosmic background."
+    }
+  ],
+  "description": "Are we truly alone? Explore how scientists are separating real alien life evidence from decades of media hype using new classification scales.",
+  "hashtags": [
+    "#Astrobiology",
+    "#AlienLife",
+    "#SpaceDiscovery",
+    "#ScienceNews"
+  ],
+  "primary_sources": [
+    "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+  ],
+  "source_provenance": {
+    "publisher": "MIT Technology Review",
+    "publisher_title": "How will we know when we’ve found life beyond Earth?",
+    "published_at": "2026-12-29T10:00:00+00:00",
+    "fetched_at": "2026-12-29T12:44:53.568608+00:00",
+    "text_sha256": "587e484c60c22635b34c4fd51ff0e489557c33205514a6855b6a5b3b02acb6ba"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "domain": "sciencedaily.com",
+      "text_sha256": "a8f14ab1de037dbb7999bf5f7eb64a83fc7cf40eddf320729e490ce66d746d5f",
+      "excerpt": "Strange distortions in cosmic light could unmask dark matter | ScienceDaily Science News from research organizations Strange distortions in cosmic light could unmask dark matter Date: December 28, 2026 Source: The University of Hong Kong Summary: Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Artist’s impression illustrating how wave-like density patterns produced by ultralight dark matter could warp space and alter the path of light from a distant source. As the light travels past the lensing object on its way to Earth, it follows a distorted path shaped by the surrounding mass distribution. The reflective sphere symbolizes the still-unknown nature of dark matter. The image was created using 3D computer graphics software. Credit: Amruth Alfred Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects. For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predict"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Viking lander experiments found radioactive carbon dioxide in 1970s Mars tests.",
+      "ai_review": {
+        "claim": "Viking lander experiments found radioactive carbon dioxide in 1970s Mars tests.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no text mentioning Viking lander experiments or radioactive carbon dioxide.",
+        "limitations": "The retrieved passages are empty for this domain."
+      }
+    },
+    {
+      "claim": "The CoLD scale rates life detection certainty from 1 to 7.",
+      "ai_review": {
+        "claim": "The CoLD scale rates life detection certainty from 1 to 7.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no text mentioning the CoLD scale or its rating system.",
+        "limitations": "The retrieved passages are empty for this domain."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Viking lander experiments found radioactive carbon dioxide in 1970s Mars tests.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "The CoLD scale rates life detection certainty from 1 to 7.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

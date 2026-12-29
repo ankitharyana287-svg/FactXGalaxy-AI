@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T12:54:15.168096+00:00
+- Generated: 2026-12-29T16:43:42.700670+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
-| 2 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 2,148 | 1,875.4 | 3.77% | 79.14 |
-| 3 | [THE UNLUCKIEST NAME LETTERS? 💔🥶 \| A, S &amp; M Personality Facts! #shorts](https://www.youtube.com/shorts/orBKhg58CNo) — Learn With Truth | 11,635 | 1,238.4 | 0.25% | 71.47 |
-| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 19,828 | 870.1 | 2.81% | 70.51 |
-| 5 | [ଏ ପିଲାଟି ଅଳ୍ପକେ ବଞ୍ଚିଗଲା 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/LTdnRm4xevY) — rk fact odia | 667 | 1,030.9 | 0.00% | 69.39 |
-| 6 | [The Science of Static Electricity! ⚡ #3danimation #animation](https://www.youtube.com/shorts/ItJEG7RrIlQ) — Shub D Films | 775 | 769.8 | 1.16% | 67.64 |
-| 7 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 252 | 504.0 | 3.17% | 65.42 |
-| 8 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 1,390 | 580.1 | 0.29% | 63.94 |
-| 9 | [All Chips Lovers Must Watch This! 😱🍟#shorts #chipslover #facts](https://www.youtube.com/shorts/jlFxaaihRps) — Fact ki Factory_11 | 432 | 524.8 | 0.00% | 62.65 |
-| 10 | [Apple Just Made the Thinnest iPhone Ever?! 😱📱 #shorts](https://www.youtube.com/shorts/_s8eo1TCmGE) — The content lab | 3,462 | 469.0 | 0.00% | 61.53 |
+| 1 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 10,988 | 2,603.2 | 3.52% | 82.17 |
+| 2 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 8,791 | 1,768.9 | 3.86% | 78.64 |
+| 3 | [Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone](https://www.youtube.com/shorts/CENMC4MuQww) — fact by rixhu | 1,418 | 1,488.1 | 0.00% | 73.06 |
+| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 20,916 | 785.9 | 2.77% | 69.45 |
+| 5 | [Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 \| Science Facts #shorts](https://www.youtube.com/shorts/24ZKKa1rhMk) — Mind Warmer  | 727 | 802.2 | 1.65% | 68.54 |
+| 6 | [क्या फाइटर जेट इंजन हवा से ऑक्सीजन बनाता है? 🤯 #physics #amazing #science #facts](https://www.youtube.com/shorts/xwbjThwCOq0) — Physics Dost | 898 | 423.6 | 4.12% | 64.63 |
+| 7 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 786 | 457.7 | 2.80% | 64.08 |
+| 8 | [Satellite कैसे काम करता है? 🛰️ \| Amazing Science Facts \|  #Shorts #isro #alp](https://www.youtube.com/shorts/OFAfeNAksXM) — Rakesh Verma Edutech  | 907 | 408.6 | 2.76% | 62.91 |
+| 9 | [Heart Stopped… Par Dimaag Chalta Raha! (Real 2022 EEG Study) #shorts #space #facts #3danimation](https://www.youtube.com/shorts/FQdJ2-p26HM) — Professor Wrongway | 1,492 | 474.6 | 0.87% | 62.52 |
+| 10 | [Jupiter Ka Great Red Spot: 350 Saal Se Chal Raha Hai Yeh Toofan! 😱 \| Space Facts](https://www.youtube.com/shorts/bKUO-agWbrM) — 🇮🇳 MindBlown Bharat | 473 | 363.0 | 3.38% | 62.35 |
 
 ## Weekly content direction
 

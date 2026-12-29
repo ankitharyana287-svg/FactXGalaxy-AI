@@ -1,0 +1,138 @@
+{
+  "handoff_id": "caa09bacf175",
+  "created_at": "2026-12-29T16:45:37.949450+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+  "hook": "Kya sirf 5 minute ki AI chat kisi ka bhi opinion badal sakti hai?",
+  "voiceover": "Kya sirf 5 minute ki AI chat kisi ka bhi opinion badal sakti hai? Ek nayi study kehti hai ki haan! PNAS Nexus ki research ke mutabiq, GPT-4o par adharit ek chatbot ke sath sirf paanch minute ki baat-cheet ne lagbhag 29 percent logon ko apne galat vishwas chhodne par majboor kar diya. Topics me 2020 election voter fraud aur nuclear power jaise mudde shamil the. Hairani ki baat yeh hai ki chatbot tab sabse zyada asardar tha jab logon ko laga ki woh kisi human expert se baat kar rahe hain. Halanki AI fact-checking me madad kar sakti hai, lekin log AI ko kitni credibility dete hain, yeh iski limit tay karta hai.",
+  "key_points": [
+    "5-minute conversation with an AI chatbot convinced 29% of participants to abandon a false belief.",
+    "Study included 1,730 American citizens discussing false beliefs like 2020 voter fraud and nuclear energy.",
+    "Conversations were powered by GPT-4o, though some participants were told it was a human expert.",
+    "Chatbot was most persuasive when participants believed they were speaking with a human expert."
+  ],
+  "caveat": "Yeh study sirf ek research experiment hai aur iske naye findings par aur zyada verification ki zaroorat ho sakti hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Sirf 5 minute ki AI chat?",
+      "visual_type": "science",
+      "visual": "A person looking at a smartphone screen displaying a chat interface with glowing AI graphics."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "29% logon ne badle apne vichar!",
+      "visual_type": "science",
+      "visual": "Infographic showing 1 out of 3 people changing their minds with data charts."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "GPT-4o powered chatbot ka kamaal",
+      "visual_type": "science",
+      "visual": "Animation of text scrolling on a screen representing a deep conversation with an AI model."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Asli expert ya AI?",
+      "visual_type": "science",
+      "visual": "Split screen graphic comparing a human silhouette with an AI robot brain icon."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Credibility ka bada sawal",
+      "visual_type": "science",
+      "visual": "A question mark glowing over a digital brain graphic representing trust issues."
+    }
+  ],
+  "description": "Ek nayi study ke mutabiq, sirf 5 minute ki AI chatbot conversation ne lagbhag 1 in 3 logon ko apne false beliefs chhodne par majboor kar diya, khaas kar jab unhe laga ki woh kisi human expert se baat kar rahe hain.",
+  "hashtags": "#AI #ScienceNews #TechTrends #ArtificialIntelligence #Psychology #Shorts",
+  "primary_sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+  ],
+  "source_provenance": {
+    "publisher": "ScienceDaily",
+    "publisher_title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "published_at": "2026-12-24T11:11:57+00:00",
+    "fetched_at": "2026-12-29T12:44:50.373039+00:00",
+    "text_sha256": "b8e2fb1a4652dd3792fadba8b083114b5d14e0aa1877af396ac084246634f842"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "MIT Technology Review",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "domain": "technologyreview.com",
+      "text_sha256": "e2eccaad22067e0af43f6762690d652bf4dddb3afb4553ad77c3edb736908e94",
+      "excerpt": "The problem with crop-based jet fuel | MIT Technology Review Skip to Content EXECUTIVE SUMMARY Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden. SAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today. The catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse--gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel. Aviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, would be a different story.) To understand how these fuels could potentially help the climate, you need to wade through some pretty complicated carbon math. When a plane burns fossil fuel, it’s essentially"
+    },
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "A five-minute conversation with an AI chatbot convinced 29% of participants to abandon a false belief.",
+      "ai_review": {
+        "claim": "A five-minute conversation with an AI chatbot convinced 29% of participants to abandon a false belief.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided retrieved passages contain no mention of a five-minute conversation with an AI chatbot convincing 29% of participants to abandon a false belief.",
+        "limitations": "The retrieved passages from technologyreview.com and esa.int do not contain text addressing this claim."
+      }
+    },
+    {
+      "claim": "The study involved 1,730 American citizens discussing false beliefs using GPT-4o.",
+      "ai_review": {
+        "claim": "The study involved 1,730 American citizens discussing false beliefs using GPT-4o.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided retrieved passages contain no mention of a study involving 1,730 American citizens discussing false beliefs using GPT-4o.",
+        "limitations": "The retrieved passages from technologyreview.com and esa.int do not contain text addressing this claim."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "A five-minute conversation with an AI chatbot convinced 29% of participants to abandon a false belief.",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+          "domain": "technologyreview.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "The study involved 1,730 American citizens discussing false beliefs using GPT-4o.",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+          "domain": "technologyreview.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

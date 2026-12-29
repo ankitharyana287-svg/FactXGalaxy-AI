@@ -1,7 +1,7 @@
 # Research Quality Report
 
-- Drafts checked: 48
-- Average completeness score: 66/100
+- Drafts checked: 58
+- Average completeness score: 68/100
 - Scores measure metadata/completeness only, not factual accuracy.
 - Publication allowed: NO
 
@@ -19,6 +19,18 @@
 
 ## NASA Artemis Accords: Lunar Exploration Momentum
 - Completeness: 70/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## A Bizarre Contagious Cancer Is Spreading From Fish To Fish
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Cosmic Light Distortions Could Unmask Dark Matter!
+- Completeness: 90/100
 - Independent review: INSUFFICIENT
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
@@ -155,6 +167,12 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
+## AI is giving people an extreme case of future shock
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
 ## Hardly anyone uses this surprisingly simple way to lower blood pressure
 - Completeness: 80/100
 - Independent review: INSUFFICIENT
@@ -185,7 +203,19 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
+## Just 5 minutes with AI changed nearly 1 in 3 people’s minds
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
 ## 2026 was the year of the JWST Little Red Dots
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## The Earth didn’t just crack, it curved. And it was caught on camera
 - Completeness: 90/100
 - Independent review: INSUFFICIENT
 - Missing fields: none
@@ -204,6 +234,24 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## A common eye health supplement could supercharge cancer treatments
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## داستان واقعی سنگ جادو؛ افسانه‌ای دو هزار ساله که علم را تغییر داد
+- Completeness: 70/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Dramatic, Colorful Scene in Orion A
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Have We Finally Found Alien Life?
 - Completeness: 90/100
 - Independent review: INSUFFICIENT
 - Missing fields: none
@@ -234,6 +282,18 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## Ghar Ke Samaan Se 3 Crazy Science Tricks!
+- Completeness: 50/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Apple ne iPhone 2 aur 9 kyun skip kiya?
+- Completeness: 50/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!
 - Completeness: 50/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Missing fields: none

@@ -1,0 +1,87 @@
+{
+  "handoff_id": "trend-HdtJ-N5-P5w",
+  "created_at": "2026-12-29T16:45:37.946580+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!",
+  "hook": "Kya aapko pata hai ki duniya ke ek desh mein raste par kachra fekna illegal nahi hai, par kuch aur ajeeb hi chizein hoti hain?",
+  "voiceover": "Japan apni unique technology aur lifestyle ke liye jana jata hai, lekin wahan ke kuch social rules baaki duniya se bilkul alag hain. Wahan public transport mein zorr se baat karna ya phone par call sunna rude maana jata hai. Kuch reports kehti hain ki office culture mein bhi wahan extra hours kaam karna ek common habit hai. Iske alawa, wahan bina driver ke chalne wali public transport services par bhi tezi se kaam chal raha hai. Kya aap aise desh mein rehna pasand karenge jahan itne strict social codes ho? Comment mein batao!",
+  "key_points": [
+    "Japan mein public transport mein phone par baat karna ya shor machana anuchit maana jata hai.",
+    "Wahan ke corporate culture mein lambe working hours ek common practice batayi jati hai.",
+    "Autonomous yaani driverless public transport par wahan kafi experiment ho rahe hain."
+  ],
+  "caveat": "Yeh sabhi baatein general observations aur media reports par aadharit hain, har Japanese citizen ya city par yeh same rule laagu ho yeh zaroori nahi.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Japan ki ek busy street ya subway ka shot",
+      "visual_type": "Stock Video",
+      "visual": "Tokyo ki shant subah ya subway station ka wide angle shot jahan log chupchaap chal rahe hain."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Public transport etiquette",
+      "visual_type": "Stock Animation",
+      "visual": "Ek phone icon par cross ka sign aur ek shant vyakti ka animated icon."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Office culture",
+      "visual_type": "Stock Video",
+      "visual": "Office desk par laptop ke sath kaam karte hue log, rat ke samay roshni mein."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Future tech and transport",
+      "visual_type": "Stock Video",
+      "visual": "Ek futuristic train ya automated bus sadak par chalti hui."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Aapki kya rai hai?",
+      "visual_type": "Text Motion Graphics",
+      "visual": "Bold text on screen: 'Would you live here?' with comment icon flashing."
+    }
+  ],
+  "description": "Japan ke kuch unique social norms aur futuristic technologies ke baare mein jaaniye is short video mein. Yeh draft unverified hai aur iski satyata ki pushti primary sources se karni zaroori hai.",
+  "hashtags": [
+    "#JapanCulture",
+    "#TechFacts",
+    "#HinglishShorts",
+    "#DidYouKnow",
+    "#WorldFacts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/HdtJ-N5-P5w"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,0 +1,164 @@
+{
+  "handoff_id": "aacc14d8104b",
+  "created_at": "2026-12-29T16:45:37.957197+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "AI is giving people an extreme case of future shock",
+  "hook": "Are we changing our lives faster than society can handle, or is this just history repeating itself?",
+  "voiceover": "Are you feeling overwhelmed by AI? You are not alone. In the 1960s, futurist Alvin Toffler coined the term 'future shock' for the distress caused by rapid technological changes. Today, AI tools like Claude and OpenAI are transforming work and life at breakneck speed. While some enjoy autonomy and leisure, others warn of self-improving superintelligence or becoming a 'reverse centaur'—a human forced to act as an assistant to a machine. History shows that political systems and regulations take time to catch up. From cultural lags to the double movement of economic change, we are only in the first stage of this cycle.",
+  "key_points": [
+    "AI is causing an extreme case of 'future shock', a term created by Alvin Toffler in the 1960s to describe distress from rapid technological changes.",
+    "While some users like Louis Hyman and Cory Doctorow use AI to gain leisure and efficiency, others warn of intense work degradation or 'reverse centaur' jobs.",
+    "Experts point out that technological change always outpaces creaky political systems and regulations, a recurring historical cycle."
+  ],
+  "caveat": "The text notes that there is no objective measure to rank the AI era against past upheavals like electrification and computers, and the ultimate economic and social effects take decades to emerge.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Are you feeling extreme future shock?",
+      "visual_type": "science",
+      "visual": "A person looking overwhelmed in front of glowing digital screens displaying AI code and chat prompts."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "From Future Shock to AI",
+      "visual_type": "science",
+      "visual": "Historical archive style text transitioning into modern computer graphics showing the evolution of technology."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The Reverse Centaur Dilemma",
+      "visual_type": "science",
+      "visual": "An animation contrasting a human using a tool versus a human trapped assisting a machine."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Regulations Take Time",
+      "visual_type": "science",
+      "visual": "A split screen showing old industrial factories alongside modern server data centers."
+    }
+  ],
+  "description": "Explore how AI is triggering a modern wave of future shock, transforming work, and why history shows regulation takes time.",
+  "hashtags": [
+    "#ArtificialIntelligence",
+    "#FutureShock",
+    "#TechTrends",
+    "#AIethics"
+  ],
+  "primary_sources": [
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  ],
+  "source_provenance": {
+    "publisher": "MIT Technology Review",
+    "publisher_title": "AI is giving people an extreme case of future shock",
+    "published_at": "2026-12-24T10:00:00+00:00",
+    "fetched_at": "2026-12-29T12:45:11.287830+00:00",
+    "text_sha256": "8da7a5fc233687c75e09451cf1bdc161cf081cd7ac6e2aeb3435ea9608bd6b4a"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "domain": "sciencedaily.com",
+      "text_sha256": "590ddf6f9219d7c006e015a391191d9322c92273123989ff85e8f06982a24183",
+      "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
+    },
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Alvin Toffler coined the term future shock in the 1960s and published a best-selling book in 1970.",
+      "ai_review": {
+        "claim": "Alvin Toffler coined the term future shock in the 1960s and published a best-selling book in 1970.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding Alvin Toffler or the term future shock.",
+        "limitations": "The provided passages lack any text about this claim."
+      }
+    },
+    {
+      "claim": "William Fielding Ogburn coined the term cultural lag in the 1920s.",
+      "ai_review": {
+        "claim": "William Fielding Ogburn coined the term cultural lag in the 1920s.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding William Fielding Ogburn or the term cultural lag.",
+        "limitations": "The provided passages lack any text about this claim."
+      }
+    },
+    {
+      "claim": "Heatmap estimated at least $260 billion worth of data center projects were canceled in the United States in 2026.",
+      "ai_review": {
+        "claim": "Heatmap estimated at least $260 billion worth of data center projects were canceled in the United States in 2026.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention Heatmap or data center project cancellations, discussing only high blood pressure statistics in the United States.",
+        "limitations": "The provided passages lack any text about this claim."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Alvin Toffler coined the term future shock in the 1960s and published a best-selling book in 1970.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "William Fielding Ogburn coined the term cultural lag in the 1920s.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Heatmap estimated at least $260 billion worth of data center projects were canceled in the United States in 2026.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": [
+            "Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure."
+          ]
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

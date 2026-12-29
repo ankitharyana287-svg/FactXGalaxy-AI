@@ -1,0 +1,138 @@
+{
+  "title": "Dramatic, Colorful Scene in Orion A",
+  "hook": "NASA ke is dramatic scene mein dekho Orion A ka colourful aur spectacular nazara!",
+  "voiceover": "NASA ne Orion A ka ek dramatic aur colourful scene feature kiya hai! Orion A ek star-forming region hai jo icicles jaisa dikhta hai. Ye ek giant cloud of interstellar gas aur dust hai. Chandra X-ray Observatory aur ESA ke XMM-Newton ke X-rays pink aur purple colors mein young stars dikhate hain jo strong winds aur X-rays bhejte hain. Wahi NASA ke James Webb Space Telescope ke red, green, cyan aur blue colors gas ki spectacular structure dikhate hain, jo future generations of stars ke liye raw material banti hai!",
+  "key_points": [
+    "Orion A is a star-forming region that resembles icicles and is a giant cloud of interstellar gas and dust.",
+    "Chandra X-ray Observatory and ESA's XMM-Newton reveal young stars sending X-rays and strong winds.",
+    "NASA's James Webb Space Telescope shows the spectacular structure of the gas serving as raw material for future stars."
+  ],
+  "caveat": "Based solely on NASA text published on December 29, 2026/December 16, 2026.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Dramatic, Colorful Scene in Orion A",
+      "visual_type": "science",
+      "visual": "NASA title and header for Orion A article showing celestial clouds."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Orion A Cloud Resembles Icicles",
+      "visual_type": "science",
+      "visual": "A giant cloud of interstellar gas and dust shaped like icicles."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Chandra and XMM-Newton X-rays",
+      "visual_type": "science",
+      "visual": "Pink and purple X-ray data showing young stars and winds in the cloud complex."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "James Webb Space Telescope View",
+      "visual_type": "science",
+      "visual": "Infrared view in red, green, cyan, and blue displaying gas structure."
+    }
+  ],
+  "description": "Explore the dramatic and colorful scene in Orion A featuring star formation data from NASA's Chandra, XMM-Newton, and James Webb Space Telescope.",
+  "hashtags": "#OrionA #NASA #Space #JamesWebb #ChandraXray #Astronomy #StarFormation",
+  "claims_to_check": [
+    "Orion A is a star-forming region that resembles icicles.",
+    "Chandra and XMM-Newton show pink and purple X-ray data of young stars.",
+    "James Webb shows red, green, cyan, and blue infrared structure."
+  ],
+  "sources": [
+    "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+  ],
+  "source_name": "NASA",
+  "source_title": "Dramatic, Colorful Scene in Orion A",
+  "research_model": "Gemini",
+  "source_text_sha256": "0d42f2abfab1c79dab7477530a9b6e220d49c826c72e152cfbafc263ce76d782",
+  "source_fetched_at": "2026-12-29T16:44:14.856055+00:00",
+  "source_domain": "www.nasa.gov",
+  "source_published": "2026-12-29T15:23:02+00:00",
+  "source_excerpt": "Dramatic, Colorful Scene in Orion A - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Com",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "d59606c37cba",
+  "draft_id": "d71e03cfaf40",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T16:45:28.607595+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Orion A is a star-forming region that resembles icicles.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no mention of Orion A or icicles.",
+        "source_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+      },
+      {
+        "claim": "Chandra and XMM-Newton show pink and purple X-ray data of young stars.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no mention of Chandra, XMM-Newton, pink/purple X-ray data, or young stars in this context.",
+        "source_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+      },
+      {
+        "claim": "James Webb shows red, green, cyan, and blue infrared structure.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "Although James Webb is mentioned in the passages, there is no mention of specific colors like red, green, cyan, and blue infrared structure.",
+        "source_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Orion A is a star-forming region that resembles icicles.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Chandra and XMM-Newton show pink and purple X-ray data of young stars.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "James Webb shows red, green, cyan, and blue infrared structure.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "exact_passages": [
+              "For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
+              "Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages from the ESA website do not contain any information addressing the claims about Orion A, Chandra, XMM-Newton, or the specific color descriptions of the James Webb telescope observations.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

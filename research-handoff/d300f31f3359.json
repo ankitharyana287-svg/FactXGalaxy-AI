@@ -1,0 +1,89 @@
+{
+  "handoff_id": "d300f31f3359",
+  "created_at": "2026-12-29T16:45:37.947103+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "داستان واقعی سنگ جادو؛ افسانه‌ای دو هزار ساله که علم را تغییر داد",
+  "hook": "کیا فکر کردن سنگ جادوی هری پاتر فقط یه افسانه تخیلیه؟ حقیقتش اینه که این سنگ دو هزار ساله وجود خارجی داشته!",
+  "voiceover": "آیا سنگ جادوی هری پاتر واقعاً وجود داشته؟ افسانه سنگ فلاسفه دو هزار ساله و خیلی فراتر از کتاب‌های جی‌کی رولینگ است. جست‌وجو برای این ماده اسرارآمیز روی تاریخ علم تأثیر گذاشته و به کشفیات واقعی منجر شده. کیمیاگران قرن‌ها تلاش کردند با آسیاب کردن و حرارت دادن مواد، سنگ جادو را بسازند تا سرب را به طلا تبدیل کنند و زندگی جاودانه ببخشند. هرچند طلا ساخته نشد، اما این آزمایش‌ها پیشگام شیمی مدرن شدند و حتی به کشف فسفر انجامیدند! حتی نیکولا و پرنل فلامل هم افرادی واقعی در پاریس بودند، هرچند کیمیاگر نبودند.",
+  "key_points": [
+    "افسانه سنگ جادو یا سنگ فلاسفه دو هزار سال سابقه دارد.",
+    "کیمیاگران با روش‌های عملی مانند حرارت دادن و آسیاب کردن مواد به دنبال ساخت سنگ بودند.",
+    "این جست‌وجوها طلا تولید نکرد، اما پیشگام شیمی مدرن شد و به کشف عناصر مهمی مثل فسفر انجامید.",
+    "نیکولا و پرنل فلامل افراد واقعی در پاریس بودند اما کیمیاگر نبودند."
+  ],
+  "caveat": "اطلاعات این ویدیو برگرفته از گزارش بی‌بی‌سی فارسی درباره تاریخچه کیمیاگری و سنگ جادو است.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "سنگ جادوی هری پاتر واقعی است؟",
+      "visual_type": "science",
+      "visual": "تصویری از فیلم هری پاتر و سنگ جادو در کنار متون کهن باستانی"
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "تاریخچه‌ای دو هزار ساله",
+      "visual_type": "science",
+      "visual": "تصویر آرشیوی از متون فلسفی باستان در خاورمیانه"
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "تلاش کیمیاگران برای ساخت طلا",
+      "visual_type": "science",
+      "visual": "نقاشی قدیمی از یک کیمیاگر در آزمایشگاه با ظروف شیشه‌ای و هاون"
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "کشف فسفر و پیشگامی شیمی",
+      "visual_type": "science",
+      "visual": "تصویر شعله‌ور شدن مایع و مواد شیمیایی در آزمایشگاه"
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "نیکولا فلامل واقعی چه کسی بود؟",
+      "visual_type": "science",
+      "visual": "نمایی از شهر پاریس در قرون وسطی و کتاب‌های خطی قدیمی"
+    }
+  ],
+  "description": "داستان واقعی سنگ جادو و سنگ فلاسفه چیست؟ در این ویدیو به بررسی حقیقت‌های تاریخی و تأثیر کیمیاگری بر علم شیمی بر اساس گزارش بی‌بی‌سی فارسی می‌پردازیم.",
+  "hashtags": "#سنگ_جادو #هری_پاتر #کیمیاگری #تاریخ_علم #حقیقت_جالب",
+  "primary_sources": [
+    "https://www.bbc.com/persian/articles/c6jrr2d00vy3o"
+  ],
+  "source_provenance": {
+    "publisher": "www.bbc.com",
+    "publisher_title": "داستان واقعی سنگ جادو ؛ افسانه‌ای دو هزار ساله که علم را تغییر داد",
+    "published_at": "20261228T050000Z",
+    "fetched_at": "2026-12-29T16:44:38.595382+00:00",
+    "text_sha256": "e54d93fa7b8422027f5570f2b34ebf8aab598f76b7de3a334734bd3ac65d78f8"
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "جست‌وجو برای سنگ جادو از متون فلسفی در خاورمیانه باستان آغاز شد.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "آزمایش‌های کیمیاگران به کشف فسفر توسط هنیگ براند منجر شد.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "نیکولا و پرنل فلامل زوجی واقعی و از ثروتمندان پاریس بودند که کیمیاگر نبودند.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

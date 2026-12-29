@@ -1,0 +1,178 @@
+{
+  "title": "A Bizarre Contagious Cancer Is Spreading From Fish To Fish",
+  "hook": "Kya cancer ek machhli se doosri machhli mein kisi parasite ki tarah phail sakta hai?",
+  "voiceover": "Scientists ne ek behad ajeeb cancer discover kiya hai jo seedhe catfish ke beech phail raha hai. Yeh koi aam tumor nahi hai, balki iske living cells ek infectious parasite ki tarah behave karte hain. Yeh pehli baar hai jab kisi freshwater animal mein transmissible cancer dekha gaya hai, aur poori duniya mein yeh sirf chautha aisa case hai. Vermont ke Lake Memphremagog mein brown bullhead catfish ke upar black lesions dekhe gaye. DNA sequencing se pata chala ki yeh melanoma skin cancer hai jo spawning ya direct physical contact se ek se doosri machhli mein pass ho raha hai. Researchers yeh bhi pata laga rahe hain ki kya Henry David Thoreau ne 1852 mein apne journals mein is same disease ko dekha tha.",
+  "key_points": [
+    "Scientists discovered a transmissible melanoma skin cancer spreading directly between brown bullhead catfish.",
+    "Tumor cells behave like infectious parasites, passing from one fish to another.",
+    "First known transmissible cancer in a freshwater animal and only the fourth in any animal.",
+    "Genetic analysis shows tumors from different fish share high similarity, ruling out independent origin.",
+    "Historical journals from Henry David Thoreau in 1852 may contain early descriptions of this disease."
+  ],
+  "caveat": "While researchers found high concentrations of naturally occurring arsenic in tumor cells, they emphasize that the cancer poses no known danger to humans and cannot infect other species.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Mysterious black lesions found on catfish",
+      "visual_type": "science",
+      "visual": "Close-up cinematic shot of a brown bullhead catfish showing raised black skin lesions in clear lake water."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Living tumor cells act like parasites",
+      "visual_type": "science",
+      "visual": "Animated medical 3D graphic showing cancer cells detaching and transmitting directly between fish."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "First freshwater transmissible cancer discovered",
+      "visual_type": "science",
+      "visual": "Map graphic zooming into Lake Memphremagog on the Vermont and Quebec border."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "DNA sequencing reveals shared genetics",
+      "visual_type": "science",
+      "visual": "Scientist in a laboratory analyzing whole-genome sequencing data on glowing computer monitors."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Spawning behavior or arsenic linked?",
+      "visual_type": "science",
+      "visual": "Underwater footage of catfish gathering closely in shallow water during spawning season."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Spotted by Henry David Thoreau in 1852?",
+      "visual_type": "science",
+      "visual": "Vintage historical journal pages with old sketches of fish alongside modern research papers."
+    }
+  ],
+  "description": "Scientists have discovered a rare and bizarre contagious melanoma skin cancer spreading directly between catfish in lakes across New England and Canada, behaving just like an infectious parasite.",
+  "hashtags": [
+    "#ScienceNews",
+    "#MarineBiology",
+    "#CancerResearch",
+    "#FishScience",
+    "#Hinglish"
+  ],
+  "claims_to_check": [
+    "Contagious melanoma cancer spreads directly between catfish like a parasite.",
+    "This is the first transmissible cancer found in a freshwater animal.",
+    "Henry David Thoreau's 1852 journals possibly described the same disease."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "A bizarre contagious cancer is spreading from fish to fish",
+  "research_model": "Gemini",
+  "source_text_sha256": "a40db30fc2a1b4dd091c4c5b99d75d07ee3cf4d93713d8f1fc71bf20e1212db9",
+  "source_fetched_at": "2026-12-29T16:44:56.623184+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-22T18:40:30+00:00",
+  "source_excerpt": "A bizarre contagious cancer is spreading from fish to fish | ScienceDaily Science News from research organizations A bizarre contagious cancer is spreading from fish to fish Date: December 22, 2026 Source: University of Vermont Summary: Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists in Vermont have been studying catfish with mysterious black lesions—like this one. They were surprised to learn that the lesions are melanoma skin cancer and more surprised to discover that the cancer is transmissible, moving from fish to fish like a parasite. This is the first time a transmissible cancer has been found in a freshwater animal and only the fourth time in any animal. The diseased fish were first found in Lake Memphremagog on the Vermont/Quebec border, but now the team has found fish with this cancer in other lakes in New England and Canada. Credit: Vermont Fish & Wildlife A my",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "026c5adf432d",
+  "draft_id": "ae1aa963a11a",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T16:45:20.432406+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "Four predictions for cybersecurity in 2027",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "domain": "technologyreview.com",
+        "text_sha256": "dbb18b99b381b2b680d1a61423f08e86cce3d55ca0209a5b4da8ad03822d3167",
+        "excerpt": "Four predictions for cybersecurity in 2027 | MIT Technology Review Skip to Content In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide. In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries appear to involve a widely used encryption technique , OpenAI and Anthropic assert these don’t pose any imminent danger.) And just a few days later, we learned of AI attacks on at least 17 states’ unemployment systems and a reported breach at US Cyber Command, the military's own cyber force. Related Story AI’s cryptography scare exposed a communication problem that isn’t going away Read next Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed about what they signal. AI is progressing fast, and cybersecurity firms have their hands full responding to automated and AI-assisted attacks. Existing AI models like Anthropic’s Mythos are already “an amalgamation of every hacker, every security researcher that’s ever existed,” Chris Krebs, the former head of CISA, the US government’s cybersecurity agency, said on the PBS News Hour in November. “It doesn’t sleep, it"
+      },
+      {
+        "source_name": "ESA",
+        "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "domain": "esa.int",
+        "text_sha256": "8b8d794664d746cc2fe462d501382ae2495744a2e781b58cd63ce9829cc14a49",
+        "excerpt": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Science ] Arrival: BepiColombo becomes first two-spacecraft mission at Mercury 10 DEC. 2026 publication date One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026. “Space exploration is never easy, and BepiColombo's journey to Mercury has tested us in many ways. But today, we can celebrate an extraordinary achievement: two spacecraft reaching one of the most challenging destinations in our Solar System,” says ESA Director General Josef Aschbacher. “This milestone is a testament to the dedication and ingenuity of teams across Europe and to our enduring partnership with JAXA. It shows what we can achieve when we combine our expertise, determination and ambition.” \"BepiColombo is a symbol of the trust and cooperation that Japan and Europe have built over many years. As someone who was involved in the mission from its earliest planning stages, I am deeply moved to witness this historic milestone: the arrival at Mercury and the successful separati"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Contagious melanoma cancer spreads directly between catfish like a parasite.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no mention of contagious melanoma, catfish, or parasites.",
+        "limitations": "None of the provided passages contain information about this claim."
+      },
+      {
+        "claim": "This is the first transmissible cancer found in a freshwater animal.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no mention of transmissible cancer or freshwater animals.",
+        "limitations": "None of the provided passages contain information about this claim."
+      },
+      {
+        "claim": "Henry David Thoreau's 1852 journals possibly described the same disease.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages contain no mention of Henry David Thoreau or his journals.",
+        "limitations": "None of the provided passages contain information about this claim."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Contagious melanoma cancer spreads directly between catfish like a parasite.",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "This is the first transmissible cancer found in a freshwater animal.",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Henry David Thoreau's 1852 journals possibly described the same disease.",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The retrieved passages provided for the claims are completely unrelated (covering cybersecurity and space missions) and do not contain any information to evaluate the truth or falsity of the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

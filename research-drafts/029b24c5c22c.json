@@ -1,0 +1,149 @@
+{
+  "title": "Cosmic Light Distortions Could Unmask Dark Matter!",
+  "hook": "Kya cosmic light ki strange distortions solve kar dengi universe ka sabse bada mystery?",
+  "voiceover": "Kya dark matter waves ki tarah behave karta hai? University of Hong Kong aur Beijing Normal University ke astrophysicists ne groundbreaking 3D simulations banaye hain! Yeh simulations dikhate hain ki ultralight yaani fuzzy dark matter space ko warp kar sakta hai aur distant cosmic objects ki light ki path ko alter kar sakta hai. Einstein ke gravitational lensing effect ko use karte hue, researchers ne ek well-studied quasar ke multiple images ki positions ko accurately predict kiya hai. Halanki yeh establish nahi karta ki dark matter ultralight particles hi hain, par yeh gravitational lensing ko test karne ka ek powerful naya rasta kholta hai!",
+  "key_points": [
+    "Astrophysicists used 3D simulations to show how wave-like dark matter warps space.",
+    "Ultralight or fuzzy dark matter creates hidden fingerprints in light from distant objects.",
+    "Simulations predicted lensed quasar image positions more accurately than standard models.",
+    "Findings suggest gravitational lensing is a powerful tool to test the nature of dark matter."
+  ],
+  "caveat": "The results do not definitively establish that dark matter consists of ultralight particles.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Strange distortions in cosmic light",
+      "visual_type": "science",
+      "visual": "3D computer graphics showing warped space and cosmic light bending around an invisible mass."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Wave-like dark matter simulations",
+      "visual_type": "science",
+      "visual": "Animation representing density patterns produced by ultralight fuzzy dark matter waves."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Gravitational lensing in action",
+      "visual_type": "science",
+      "visual": "Diagram illustrating how gravity acts like a cosmic lens, producing multiple images of a distant quasar."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "New avenues in astrophysics",
+      "visual_type": "science",
+      "visual": "Researchers analyzing data charts and computer simulations in a modern university astronomy lab."
+    }
+  ],
+  "description": "New 3D simulations by astrophysicists from HKU and BNU reveal how wave-like fuzzy dark matter could leave hidden fingerprints in cosmic light through gravitational lensing.",
+  "hashtags": [
+    "#DarkMatter",
+    "#Astrophysics",
+    "#SpaceScience",
+    "#GravitationalLensing",
+    "#Cosmology"
+  ],
+  "claims_to_check": [
+    "Simulations of fuzzy dark matter predicted lensed quasar image positions more accurately.",
+    "Dark matter accounts for roughly 85 percent of all matter in the universe."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Strange distortions in cosmic light could unmask dark matter",
+  "research_model": "Gemini",
+  "source_text_sha256": "8837b9cdfea6860eb302141f583a9fd79162c86e2352c6fb9dbf086809cf376b",
+  "source_fetched_at": "2026-12-29T16:45:00.691789+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-28T16:53:48+00:00",
+  "source_excerpt": "Strange distortions in cosmic light could unmask dark matter | ScienceDaily Science News from research organizations Strange distortions in cosmic light could unmask dark matter Date: December 28, 2026 Source: The University of Hong Kong Summary: Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Artist’s impression illustrating how wave-like density patterns produced by ultralight dark matter could warp space and alter the path of light from a distant source. As the light travels past the lensing object on its way to Earth, it follows a distorted path shaped by the surrounding mass distribution. The reflective sphere symbolizes the still-unknown nature of dark matter. The image was created using 3D computer graphics software. Credit: Amruth Alfred Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "029b24c5c22c",
+  "draft_id": "0b87dc74a9b6",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T16:45:12.668240+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "First images from Roman space telescope unveiled",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+        "domain": "esa.int",
+        "text_sha256": "cb2d9c08e144e89388603b19d9f7a12c6efea08e9b218346485e40416b71bf33",
+        "excerpt": "First images from Roman space telescope unveiled Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Science ] [ Universe ] First images from Roman space telescope unveiled 08 DEC. 2026 publication date Seven new views from the NASA-led Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System. Media modal copy url 0 favorites publication date 0 Views Roman in a nutshell Explore infographic (Opens in a new window) Roman launched on 30 August , beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed. Roman is a NASA-led mission to which the European Space Agency (ESA) contributed star trackers, batteries, and detectors for the coronagraph instrument. ESA also provides communications support through its deep-space ground station network, and enables data download using its 35-metre antenna in New Norcia, Australia. Roman’s first images, the largest of which contains more than 10 billion pixels, show how seeing the bigger picture with Roman offers cosmic context in ways that have never been possible before. These first images were unveiled on Monday 7 December at the American Geophysical Union Annual Meeting in San Francisco, USA. \"We are witnessing a revolution in astrophysics, driven by missions tra"
+      },
+      {
+        "source_name": "NASA",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "domain": "nasa.gov",
+        "text_sha256": "aaa1ec13342adb6fd06630b1f0690c4e5ee95f04ea17b442fd2339fea572bf94",
+        "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Simulations of fuzzy dark matter predicted lensed quasar image positions more accurately.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not mention fuzzy dark matter, lensed quasars, or image position predictions.",
+        "limitations": "None"
+      },
+      {
+        "claim": "Dark matter accounts for roughly 85 percent of all matter in the universe.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages mention that dark matter is being explored by the Roman mission, but they do not state that it accounts for 85 percent of all matter.",
+        "limitations": "None"
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Simulations of fuzzy dark matter predicted lensed quasar image positions more accurately.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+            "domain": "esa.int",
+            "exact_passages": [
+              "Media modal copy url 0 favorites publication date 0 Views Roman in a nutshell Explore infographic (Opens in a new window) Roman launched on 30 August , beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+            "domain": "nasa.gov",
+            "exact_passages": [
+              "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R"
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Dark matter accounts for roughly 85 percent of all matter in the universe.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+            "domain": "esa.int",
+            "exact_passages": [
+              "Media modal copy url 0 favorites publication date 0 Views Roman in a nutshell Explore infographic (Opens in a new window) Roman launched on 30 August , beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+            "domain": "nasa.gov",
+            "exact_passages": [
+              "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R"
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages do not contain information to verify either claim.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}
