@@ -65,7 +65,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T12:45:34.293031+00:00",
+    "checked_at": "2026-12-29T17:11:07.980379+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -84,22 +84,23 @@
         "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
       }
     ],
+    "primary_sources_reviewed": [],
     "claim_checks": [
       {
         "claim": "A five-minute conversation with an AI chatbot convinced 29% of participants to abandon a false belief.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no mention of a five-minute conversation with an AI chatbot convincing 29% of participants to abandon a false belief.",
-        "limitations": "The retrieved passages from technologyreview.com and esa.int do not contain text addressing this claim."
+        "explanation": "None of the provided passages mention a conversation with an AI chatbot or participants abandoning a false belief.",
+        "limitations": "The provided text does not contain information to evaluate this claim."
       },
       {
         "claim": "The study involved 1,730 American citizens discussing false beliefs using GPT-4o.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no mention of a study involving 1,730 American citizens discussing false beliefs using GPT-4o.",
-        "limitations": "The retrieved passages from technologyreview.com and esa.int do not contain text addressing this claim."
+        "explanation": "None of the provided passages mention this study, American citizens, false beliefs, or GPT-4o.",
+        "limitations": "The provided text does not contain information to evaluate this claim."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -109,11 +110,15 @@
           {
             "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
             "domain": "technologyreview.com",
-            "exact_passages": []
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "If that target were met entirely with biofuels derived from food crops, it would require a growing area equivalent to nearly 40% of the land dedicated to crops in the country today."
+            ]
           },
           {
             "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
             "domain": "esa.int",
+            "source_type": "independent_secondary_source",
             "exact_passages": []
           }
         ]
@@ -124,18 +129,25 @@
           {
             "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
             "domain": "technologyreview.com",
-            "exact_passages": []
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "If that target were met entirely with biofuels derived from food crops, it would require a growing area equivalent to nearly 40% of the land dedicated to crops in the country today."
+            ]
           },
           {
             "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
             "domain": "esa.int",
+            "source_type": "independent_secondary_source",
             "exact_passages": []
           }
         ]
       }
     ],
-    "limitations": "None of the provided retrieved passages contain information regarding the claims.",
+    "limitations": "The retrieved passages are completely unrelated to the claims provided (discussing crop-based jet fuel and Webb telescope findings).",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
-  "publication_allowed": false
+  "publication_allowed": false,
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-29T17:09:06.864739+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

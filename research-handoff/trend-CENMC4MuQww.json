@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-CENMC4MuQww",
-  "created_at": "2026-12-29T16:45:37.946845+00:00",
+  "created_at": "2026-12-29T17:11:21.517341+00:00",
   "destination": "Video Generator Agent",
   "topic": "Apple ne iPhone 2 aur 9 kyun skip kiya?",
   "hook": "Socho, iPhone 1 ke baad seedha iPhone 3 kaise aa gaya? Aur 8 ke baad 9 kahan gaya?",
@@ -55,6 +55,8 @@
     "text_sha256": ""
   },
   "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Did Apple release any product internally or officially named 'iPhone 2'?",

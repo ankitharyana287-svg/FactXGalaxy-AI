@@ -1,6 +1,6 @@
 {
   "handoff_id": "caa09bacf175",
-  "created_at": "2026-12-29T16:57:00.305809+00:00",
+  "created_at": "2026-12-29T17:11:21.516249+00:00",
   "destination": "Video Generator Agent",
   "topic": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "hook": "Kya sirf 5 minute ki AI chat kisi ka bhi opinion badal sakti hai?",
@@ -84,8 +84,8 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no mention of a five-minute conversation with an AI chatbot convincing 29% of participants to abandon a false belief.",
-        "limitations": "The retrieved passages from technologyreview.com and esa.int do not contain text addressing this claim."
+        "explanation": "None of the provided passages mention a conversation with an AI chatbot or participants abandoning a false belief.",
+        "limitations": "The provided text does not contain information to evaluate this claim."
       }
     },
     {
@@ -95,8 +95,8 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no mention of a study involving 1,730 American citizens discussing false beliefs using GPT-4o.",
-        "limitations": "The retrieved passages from technologyreview.com and esa.int do not contain text addressing this claim."
+        "explanation": "None of the provided passages mention this study, American citizens, false beliefs, or GPT-4o.",
+        "limitations": "The provided text does not contain information to evaluate this claim."
       }
     }
   ],
@@ -107,11 +107,15 @@
         {
           "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
           "domain": "technologyreview.com",
-          "exact_passages": []
+          "source_type": "independent_secondary_source",
+          "exact_passages": [
+            "If that target were met entirely with biofuels derived from food crops, it would require a growing area equivalent to nearly 40% of the land dedicated to crops in the country today."
+          ]
         },
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
           "exact_passages": []
         }
       ]
@@ -122,11 +126,15 @@
         {
           "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
           "domain": "technologyreview.com",
-          "exact_passages": []
+          "source_type": "independent_secondary_source",
+          "exact_passages": [
+            "If that target were met entirely with biofuels derived from food crops, it would require a growing area equivalent to nearly 40% of the land dedicated to crops in the country today."
+          ]
         },
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
+          "source_type": "independent_secondary_source",
           "exact_passages": []
         }
       ]

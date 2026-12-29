@@ -71,7 +71,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T12:55:22.699976+00:00",
+    "checked_at": "2026-12-29T17:11:12.541555+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -86,34 +86,40 @@
         "title": "Webb Telescope Brings Hidden Stars to Light",
         "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
         "domain": "nasa.gov",
-        "text_sha256": "94a577533d4a58d0015235be1a932e986cda67fcd77a027fe4782add86bad85d",
+        "text_sha256": "e7dfb856062cfed3d88a974518b77f5905fcf1238deec949100fda77ac5d9b21",
         "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "domain": "technologyreview.com",
+        "text_sha256": "40de41ec594aa710f46fdcf31729c18102b2255b01ede6b604db2febf853e15f",
+        "excerpt": "Tiny trackers are unlocking the lives of insects | MIT Technology Review Skip to Content In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico. Related Story What do jumping spiders find sexy? How DIY tech is offering insights into the animal mind. Read next Daniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions. Although radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho , which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois. Building out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days"
       }
     ],
+    "primary_sources_reviewed": [],
     "claim_checks": [
       {
         "claim": "JWST sees Little Red Dots as they existed 13.2 billion years ago, just 600 million years after the Big Bang.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention 'Little Red Dots' or this specific timeframe regarding them.",
-        "limitations": "The provided text contains no information about Little Red Dots."
+        "explanation": "The retrieved passages mention JWST and a galaxy from more than 13 billion years ago, but do not mention 'Little Red Dots' or this specific timeframe."
       },
       {
         "claim": "Little Red Dots are compact with spectral lines suggesting gas moving rapidly around a central source.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention 'Little Red Dots' or their spectral lines and gas movement.",
-        "limitations": "The provided text contains no information about Little Red Dots."
+        "explanation": "The term 'Little Red Dots' and the associated spectral lines or gas movement are not mentioned in any of the supplied passages."
       },
       {
         "claim": "Some 2026 research suggests Little Red Dots could evolve into globular clusters containing supermassive stars.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention 'Little Red Dots' or their potential evolution into globular clusters.",
-        "limitations": "The provided text contains no information about Little Red Dots."
+        "explanation": "None of the provided passages mention 'Little Red Dots' or research regarding their evolution into globular clusters."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -123,14 +129,28 @@
           {
             "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
             "domain": "esa.int",
+            "source_type": "independent_secondary_source",
             "exact_passages": [
               "For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
-              "2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang."
+              "Hebe existed when the Universe was still cloaked in a dense fog during the Era of Reionisation [1], when the gas between stars and galaxies was mostly neutral, making it opaque when viewed in most types of light.",
+              "Population III stars contain the least amount of metals, lower than 0.0001%, and are thought to be the most massive, which means they may live for only a few million years.",
+              "Notes [1] More than 13 billion years ago, during the Era of Reionisation, the Universe was a very different place."
             ]
           },
           {
             "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
             "domain": "nasa.gov",
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R",
+              "The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.",
+              "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another."
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_secondary_source",
             "exact_passages": []
           }
         ]
@@ -141,12 +161,31 @@
           {
             "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
             "domain": "esa.int",
-            "exact_passages": []
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
+              "Population III stars contain the least amount of metals, lower than 0.0001%, and are thought to be the most massive, which means they may live for only a few million years.",
+              "Notes [1] More than 13 billion years ago, during the Era of Reionisation, the Universe was a very different place.",
+              "2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang."
+            ]
           },
           {
             "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
             "domain": "nasa.gov",
-            "exact_passages": []
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R",
+              "The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.",
+              "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another."
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "Tiny trackers are unlocking the lives of insects | MIT Technology Review Skip to Content In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida."
+            ]
           }
         ]
       },
@@ -156,23 +195,38 @@
           {
             "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
             "domain": "esa.int",
-            "exact_passages": []
+            "source_type": "independent_secondary_source",
+            "exact_passages": [
+              "For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
+              "Population III stars contain the least amount of metals, lower than 0.0001%, and are thought to be the most massive, which means they may live for only a few million years.",
+              "“The more massive they are initially, the more they can increase chemical enrichment in subsequent generations of stars.” The team’s research used data from the JWST Advanced Deep Extragalactic Survey (JADES) and Webb’s Galaxy Assembly with NIRSpec IFS (GA-NIFS) survey.",
+              "Notes [1] More than 13 billion years ago, during the Era of Reionisation, the Universe was a very different place."
+            ]
           },
           {
             "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
             "domain": "nasa.gov",
+            "source_type": "independent_secondary_source",
             "exact_passages": [
-              "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R"
+              "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R",
+              "The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.",
+              "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another."
             ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_secondary_source",
+            "exact_passages": []
           }
         ]
       }
     ],
-    "limitations": "None of the claims can be verified because the retrieved passages lack any mention of 'Little Red Dots'.",
+    "limitations": "The provided retrieved passages do not contain any information regarding 'Little Red Dots', preventing the corroboration or contradiction of the claims based solely on the supplied text.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "publication_allowed": false,
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-29T16:56:34.837107+00:00",
+  "primary_source_scan_at": "2026-12-29T17:09:06.630820+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

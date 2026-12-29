@@ -1,7 +1,7 @@
 # Research Quality Report
 
-- Drafts checked: 58
-- Average completeness score: 52/100
+- Drafts checked: 60
+- Average completeness score: 53/100
 - Scores measure metadata/completeness only, not factual accuracy.
 - Publication allowed: NO
 
@@ -27,14 +27,16 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## A Bizarre Contagious Cancer Is Spreading From Fish To Fish
-- Completeness: 90/100
+- Completeness: 69/100
 - Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
 ## Cosmic Light Distortions Could Unmask Dark Matter!
-- Completeness: 90/100
+- Completeness: 77/100
 - Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -87,9 +89,9 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Stanford Scientists Discovered Surprising Seafood That May Reverse Aging!
-- Completeness: 54/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
+## Human Skin Inspires New Coating That Fights Fire And Repels Water
+- Completeness: 69/100
+- Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
@@ -172,8 +174,8 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## 2027 में Cybersecurity के 4 बड़े खतरे
-- Completeness: 77/100
-- Independent review: INSUFFICIENT
+- Completeness: 62/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 1/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
@@ -213,12 +215,6 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## AI is giving people an extreme case of future shock
-- Completeness: 90/100
-- Independent review: INSUFFICIENT
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
 ## Hardly anyone uses this surprisingly simple way to lower blood pressure
 - Completeness: 62/100
 - Independent review: INSUFFICIENT
@@ -255,35 +251,23 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## Just 5 minutes with AI changed nearly 1 in 3 people’s minds
-- Completeness: 69/100
+- Completeness: 77/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Just 5 minutes with AI changed nearly 1 in 3 people’s minds
-- Completeness: 90/100
-- Independent review: INSUFFICIENT
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
 ## 2026 was the year of the JWST Little Red Dots
-- Completeness: 69/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Earthquake Mein Zameen Curved Path Par Fisli: Myanmar Footage Analysis
-- Completeness: 69/100
+- Completeness: 77/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
 ## The Earth didn’t just crack, it curved. And it was caught on camera
-- Completeness: 90/100
+- Completeness: 69/100
 - Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -308,10 +292,17 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Orion A Mein Dramatic, Colorful Scene!
-- Completeness: 85/100
+## داستان واقعی سنگ جادو؛ افسانه‌ای دو هزار ساله که علم را تغییر داد
+- Completeness: 54/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Dramatic, Colorful Scene in Orion A
+- Completeness: 69/100
 - Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 12/4
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -319,24 +310,6 @@
 - Completeness: 69/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## داستان واقعی سنگ جادو؛ افسانه‌ای دو هزار ساله که علم را تغییر داد
-- Completeness: 70/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Dramatic, Colorful Scene in Orion A
-- Completeness: 90/100
-- Independent review: INSUFFICIENT
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Have We Finally Found Alien Life?
-- Completeness: 90/100
-- Independent review: INSUFFICIENT
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -375,29 +348,17 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!
-- Completeness: 38/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Black Hole Ki Khinch: Aapka Kya Hoga?
-- Completeness: 38/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
 ## Apple ne iPhone 2 aur 9 kyun skip kiya?
-- Completeness: 50/100
+- Completeness: 38/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
 ## Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!
-- Completeness: 50/100
+- Completeness: 38/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -416,13 +377,6 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## Jab Internet Fandoms Takraaye: Ek Naya Sawaal
-- Completeness: 38/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Jupiter Ka Monster Storm: Asli Sach Kya Hai?
 - Completeness: 38/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
