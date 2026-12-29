@@ -127,11 +127,12 @@ The repository includes `.github/workflows/publish-approved.yml` and `tools/publ
 ```json
 {
   "queue_status": "approved",
-  "human_approved": true
+  "human_approved": true,
+  "approved_video_sha256": "PASTE_THE_GENERATED_VIDEO_SHA256_HERE"
 }
 ```
 
-The brief must also contain a title and source URLs. After watching the complete rendered video and checking every claim/caption, edit the brief to mark it approved. Then open **Actions → Fact.xGalaxy Approved Publisher → Run workflow**, and enter exactly `Haan, daal do` in the confirmation field. This authorizes the workflow to process one already-approved queue item for that run.
+The brief must also contain a title, source URLs, and the exact `generated_video_sha256` recorded by the daily build. After watching the complete rendered MP4 and checking every claim/caption, copy that value into `approved_video_sha256`, set `human_approved` to `true` and `queue_status` to `approved`, then commit the brief. The publisher rebuilds the MP4 and blocks upload unless its SHA-256 matches the reviewed file exactly. Then open **Actions → Fact.xGalaxy Approved Publisher → Run workflow**, and enter exactly `Haan, daal do` in the confirmation field. This authorizes one exact-hash-matched upload for that run.
 
 ### YouTube setup
 
