@@ -20,6 +20,8 @@ FEEDS = [
     ("NOAA", "https://www.noaa.gov/rss.xml", {"noaa.gov"}),
     ("ESA", "https://www.esa.int/rssfeed/Our_Activities/Space_Science", {"esa.int"}),
     ("MIT Technology Review", "https://www.technologyreview.com/feed/", {"technologyreview.com"}),
+    ("Nature", "https://www.nature.com/subjects/science.rss", {"nature.com"}),
+    ("ScienceDaily", "https://www.sciencedaily.com/rss/top/science.xml", {"sciencedaily.com"}),
 ]
 OUT = Path("research-inbox")
 MAX_PER_FEED = 12
@@ -107,14 +109,26 @@ def parse_feed(source, url, domains):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     total = 0
+    seen_titles = set()
+    for old_path in OUT.glob("*.json"):
+        try:
+            old = json.loads(old_path.read_text(encoding="utf-8"))
+            key = re.sub(r"[^a-z0-9]+", "", str(old.get("title", "")).lower())
+            if key: seen_titles.add(key)
+        except Exception:
+            continue
     for source, url, domains in FEEDS:
         try:
             leads = parse_feed(source, url, domains)
             for lead in leads:
+                title_key = re.sub(r"[^a-z0-9]+", "", lead["title"].lower())
+                if title_key in seen_titles:
+                    continue
                 path = OUT / f"{lead['id']}.json"
                 if not path.exists():
                     path.write_text(json.dumps(lead, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                     total += 1
+                    seen_titles.add(title_key)
             print(f"{source}: discovered {len(leads)} entries")
         except Exception as exc:
             print(f"{source}: feed unavailable ({type(exc).__name__}: {exc})")
