@@ -168,9 +168,9 @@ def main():
                 "Return JSON only: overall_status (CORROBORATED, MIXED, CONFLICTING, INSUFFICIENT), "
                 "claim_checks (claim, status supported/contradicted/not_mentioned, supporting_source_urls, "
                 "exact_quote copied verbatim from a supplied passage or empty string, explanation), limitations. "
-                "A claim is supported only if a passage explicitly states it. Never infer from topic similarity.\\n"
-                "CLAIMS AND RETRIEVED PASSAGES:\\n" + json.dumps(passage_candidates, ensure_ascii=False) +
-                "\\nPRIMARY SOURCE URL:\\n" + str((draft.get("sources") or [""])[0])
+                "A claim is supported only if a passage explicitly states it. Never infer from topic similarity.\n"
+                "CLAIMS AND RETRIEVED PASSAGES:\n" + json.dumps(passage_candidates, ensure_ascii=False) +
+                "\nPRIMARY SOURCE URL:\n" + str((draft.get("sources") or [""])[0])
             )
             used, answer = model(prompt)
             if not answer:
