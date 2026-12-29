@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Find recent Hindi/India YouTube videos gaining views quickly.
+"""Discover fast-rising India/Hindi short-form YouTube videos for topic inspiration.
 
-Uses the repository's existing YouTube OAuth refresh-token secrets. Search
-results are trend leads, not guarantees of virality and not factual sources.
+YouTube's API does not expose a definitive Shorts flag. This script searches
+Shorts-oriented queries and keeps videos up to 180 seconds as short-form
+candidates; the report clearly labels them as candidates, not verified Shorts.
 """
 import json
 import math
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -17,13 +19,16 @@ API = "https://www.googleapis.com/youtube/v3"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 OUT = Path("trend-inbox")
 WINDOW_HOURS = int(os.getenv("TREND_WINDOW_HOURS", "72"))
-PER_QUERY = int(os.getenv("TREND_RESULTS_PER_QUERY", "20"))
+PER_QUERY = int(os.getenv("TREND_RESULTS_PER_QUERY", "25"))
+MAX_DURATION_SECONDS = int(os.getenv("TREND_MAX_DURATION_SECONDS", "180"))
 QUERIES = [
-    "science facts hindi shorts",
-    "space facts hindi shorts",
-    "amazing facts hindi shorts",
-    "technology facts hindi shorts",
-    "history facts hindi shorts",
+    "viral facts shorts hindi",
+    "amazing science facts shorts",
+    "AI tools tutorial shorts hindi",
+    "new AI technology shorts",
+    "interesting technology facts shorts",
+    "space facts shorts hindi",
+    "tech hacks shorts India",
 ]
 
 
@@ -55,6 +60,14 @@ def api_get(path, token, params):
     return request_json(url, headers={"Authorization": "Bearer " + token})
 
 
+def duration_seconds(value):
+    match = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", value or "")
+    if not match:
+        return 0
+    hours, minutes, seconds = (int(x or 0) for x in match.groups())
+    return hours * 3600 + minutes * 60 + seconds
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     token = access_token()
@@ -79,7 +92,7 @@ def main():
                     "channel_title": item.get("snippet", {}).get("channelTitle", ""),
                     "published_at": item.get("snippet", {}).get("publishedAt", ""),
                     "matched_queries": [],
-                    "video_url": "https://www.youtube.com/watch?v=" + vid,
+                    "video_url": "https://www.youtube.com/shorts/" + vid,
                 })
                 entry["matched_queries"].append(query)
         except Exception as exc:
@@ -97,6 +110,10 @@ def main():
             views = int(s.get("viewCount", 0) or 0)
             likes = int(s.get("likeCount", 0) or 0)
             comments = int(s.get("commentCount", 0) or 0)
+            seconds = duration_seconds(item.get("contentDetails", {}).get("duration", ""))
+            if seconds > MAX_DURATION_SECONDS:
+                row["excluded_reason"] = "longer_than_short_form_limit"
+                continue
             try:
                 published = datetime.fromisoformat(row["published_at"].replace("Z", "+00:00"))
                 age_hours = max((now - published).total_seconds() / 3600, 0.5)
@@ -106,54 +123,65 @@ def main():
             engagement = (likes + comments) / max(views, 1)
             row.update({
                 "views": views, "likes": likes, "comments": comments,
+                "duration_seconds": seconds,
                 "age_hours": round(age_hours, 2),
                 "views_per_hour_estimate": round(vph, 1),
                 "engagement_rate_estimate": round(engagement, 5),
-                "duration": item.get("contentDetails", {}).get("duration", ""),
                 "trend_score": round(math.log1p(vph) * 10 + min(engagement * 100, 10), 2),
-                "signal_note": "Recent-video discovery signal only; not a prediction of future virality.",
+                "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking.",
             })
 
-    ranked = sorted(found.values(), key=lambda x: (x.get("trend_score", 0), x.get("views_per_hour_estimate", 0)), reverse=True)
+    ranked = sorted(
+        (row for row in found.values() if "views" in row),
+        key=lambda x: (x.get("trend_score", 0), x.get("views_per_hour_estimate", 0)),
+        reverse=True,
+    )
     stamp = now.strftime("%Y-%m-%d")
     payload = {
         "generated_at": now.isoformat(),
         "window_hours": WINDOW_HOURS,
         "region": "IN",
-        "language_hint": "hi",
+        "language_hint": "Hindi/India search relevance",
         "query_count": len(QUERIES),
-        "video_count": len(ranked),
-        "ranking_method": "Estimated views/hour plus a capped likes-and-comments per view signal; not a guaranteed viral predictor.",
+        "candidate_count": len(ranked),
+        "max_duration_seconds": MAX_DURATION_SECONDS,
+        "ranking_method": "Estimated views/hour plus capped likes-and-comments per view; not a guarantee of virality.",
+        "shorts_detection_note": "YouTube Data API has no definitive Shorts flag. These are Shorts-oriented search results up to the configured duration and may include ordinary short videos.",
         "videos": ranked[:50],
     }
     (OUT / (stamp + ".json")).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     lines = [
-        "# Fact.xGalaxy — YouTube trend leads",
+        "# Fact.xGalaxy — Viral Shorts Finder",
         "",
         f"- Scanned: {now.isoformat()}",
-        f"- Region/language: India / Hindi search hint",
-        f"- Recent window: {WINDOW_HOURS} hours",
-        f"- Unique videos: {len(ranked)}",
+        "- Region: India | Search focus: Hindi/Hinglish Facts, AI Tools, Science and Tech",
+        f"- Recent upload window: {WINDOW_HOURS} hours",
+        f"- Maximum candidate duration: {MAX_DURATION_SECONDS} seconds",
+        f"- Short-form candidates: {len(ranked)}",
         "",
-        "These are discovery candidates, not guaranteed viral picks. View velocity is an estimate from lifetime views divided by video age. YouTube search does not identify Shorts perfectly; short-duration results may include regular videos.",
+        "Ranked by estimated views/hour plus a capped engagement signal. This is a discovery shortlist, not a guaranteed viral ranking. YouTube's API does not expose a definitive Shorts flag, so some ordinary short videos may appear.",
         "",
-        "| Rank | Video | Views | Est. views/hour | Engagement | Score |",
+        "| Rank | Short-form candidate | Views | Est. views/hour | Engagement | Score |",
         "|---:|---|---:|---:|---:|---:|",
     ]
     for i, row in enumerate(ranked[:30], 1):
         title = row.get("title", "").replace("|", "\\|").replace("\n", " ")
         lines.append(f"| {i} | [{title}]({row['video_url']}) — {row.get('channel_title','')} | {row.get('views',0):,} | {row.get('views_per_hour_estimate',0):,} | {row.get('engagement_rate_estimate',0):.2%} | {row.get('trend_score',0):.2f} |")
-    lines += ["", "## Next step", "", "Use the topics as inspiration only. Research the underlying claims with reliable primary sources, then write an original script. Do not copy another creator's footage, script, or distinctive presentation."]
-    (OUT / "latest-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Saved {len(ranked)} YouTube trend leads to {OUT}/{stamp}.json")
+    lines += [
+        "", "## How the factory uses these results", "",
+        "Use winning topics and hook patterns as inspiration only. Write an original script, independently verify factual claims with reliable sources, and do not copy another creator's script, footage, voice, or distinctive presentation.",
+        "",
+    ]
+    (OUT / "latest-report.md").write_text("\n".join(lines), encoding="utf-8")
+    print(f"Saved {len(ranked)} short-form trend candidates to {OUT}/{stamp}.json")
     print(f"Top candidates report: {OUT}/latest-report.md")
     if not ranked:
-        print("No matching videos found in the selected window.")
+        print("No matching short-form candidates found in the selected window.")
 
 
 if __name__ == "__main__":
     try:
         main()
     except Exception as exc:
-        print("YouTube trend scan unavailable:", type(exc).__name__, str(exc)[:500])
+        print("Viral Shorts scan unavailable:", type(exc).__name__, str(exc)[:500])
         sys.exit(0)
