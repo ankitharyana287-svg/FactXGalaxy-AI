@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Find topic-specific allowlisted reporting for drafts that only cite trend videos.
+"""Discover topic-specific reporting from GDELT and Google News RSS.
 
-GDELT is used only to discover candidate pages. It is not evidence or fact-checking.
+Search results are leads only. Publisher excerpts are not treated as complete
+articles; claim support requires exact matching text and human verification.
 """
-import hashlib, json, re, time, urllib.parse, urllib.request
+import hashlib
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -18,26 +25,85 @@ ALLOWED = {
     "nasa.gov", "noaa.gov", "esa.int", "nist.gov", "nsf.gov", "usgs.gov",
     "data.gov", "who.int", "cdc.gov", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov"
 }
-STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them this that".split())
+STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them".split())
 
-def allowed(url):
+def publisher_domain(url):
     host = (urlparse(url).hostname or "").lower().rstrip(".")
-    return any(host == d or host.endswith("." + d) for d in ALLOWED)
+    for d in ALLOWED:
+        if host == d or host.endswith("." + d):
+            return d
+    return ""
 
 def terms(value):
-    return [w for w in re.findall(r"[a-z][a-z0-9-]{2,}", str(value or "").lower()) if w not in STOP and not w.isdigit()]
+    return [w for w in re.findall(r"[a-z][a-z0-9-]{2,}", str(value or "").lower())
+            if w not in STOP and not w.isdigit()]
 
-def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "FactXGalaxyTopicResearch/1.0"})
-    with urllib.request.urlopen(req, timeout=15) as response:
-        return json.loads(response.read(1_500_000).decode("utf-8", "replace"))
+def get_text(url, limit=1_500_000):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 FactXGalaxyResearch/1.0"})
+    with urllib.request.urlopen(req, timeout=12) as response:
+        return response.read(limit)
+
+def get_gdelt(query):
+    params = urllib.parse.urlencode({
+        "query": query, "mode": "ArtList", "format": "json",
+        "maxrecords": 10, "timespan": "30d", "sort": "HybridRel"
+    })
+    return json.loads(get_text("https://api.gdeltproject.org/api/v2/doc/doc?" + params).decode("utf-8", "replace"))
+
+def get_google_news(query):
+    params = urllib.parse.urlencode({
+        "q": query, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"
+    })
+    raw = get_text("https://news.google.com/rss/search?" + params)
+    root = ET.fromstring(raw)
+    rows = []
+    for item in root.findall(".//item")[:10]:
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        summary = re.sub(r"<[^>]+>", " ", item.findtext("description") or "")
+        summary = re.sub(r"\\s+", " ", summary).strip()
+        source = item.find("source")
+        source_url = source.attrib.get("url", "") if source is not None else ""
+        host = publisher_domain(source_url)
+        if title and link.startswith("https://news.google.com/rss/articles/") and host:
+            rows.append({
+                "title": title, "url": link, "summary": summary[:1400],
+                "publisher_domain": host,
+                "source_name": (source.text or host).strip() if source is not None else host,
+                "published": item.findtext("pubDate") or ""
+            })
+    return rows
+
+def save_candidate(item, related_draft, overlap, seen):
+    url = item.get("url") or item.get("source_url", "")
+    title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
+    host = item.get("publisher_domain") or publisher_domain(url)
+    if not title or not url or not host or url in seen:
+        return False
+    ident = hashlib.sha256(url.encode()).hexdigest()[:12]
+    record = {
+        "id": ident, "source_name": item.get("source_name", host),
+        "title": title, "feed_summary": item.get("summary") or item.get("feed_summary", ""),
+        "source_url": url, "published": item.get("published", ""),
+        "publisher_domain": host, "discovery_quality": "topic_specific_candidate",
+        "related_draft": related_draft, "topic_overlap": overlap,
+        "discovered_at": datetime.now(timezone.utc).isoformat(),
+        "research_status": "needs_human_source_review",
+        "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+    }
+    (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    seen.add(url)
+    return True
 
 def main():
-    DRAFTS.mkdir(parents=True, exist_ok=True); INBOX.mkdir(parents=True, exist_ok=True)
+    DRAFTS.mkdir(parents=True, exist_ok=True)
+    INBOX.mkdir(parents=True, exist_ok=True)
     seen = set()
     for p in INBOX.glob("*.json"):
-        try: seen.add(json.loads(p.read_text(encoding="utf-8")).get("source_url", ""))
-        except Exception: pass
+        try:
+            seen.add(json.loads(p.read_text(encoding="utf-8")).get("source_url", ""))
+        except Exception:
+            pass
     saved = 0
     recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
     for path in recent:
@@ -45,43 +111,36 @@ def main():
             draft = json.loads(path.read_text(encoding="utf-8"))
             title = draft.get("source_title") or draft.get("trend_reference_title") or draft.get("title", "")
             claims = draft.get("claims_to_check", [])
-            query_terms = terms(title + " " + " ".join(str(x) for x in claims[:3]))
-            # Keep query narrow enough for GDELT relevance; use highest-signal terms.
-            query_terms = list(dict.fromkeys(query_terms))[:8]
-            if len(query_terms) < 2: continue
-            query = " ".join(query_terms[:6])
-            params = urllib.parse.urlencode({
-                "query": query, "mode": "ArtList", "format": "json",
-                "maxrecords": 12, "timespan": "30d", "sort": "HybridRel"
-            })
-            try:
-                data = get_json("https://api.gdeltproject.org/api/v2/doc/doc?" + params)
-            except Exception as exc:
-                print("Topic source discovery unavailable:", path.name, type(exc).__name__)
+            query_terms = list(dict.fromkeys(terms(title + " " + " ".join(str(x) for x in claims[:3]))))[:8]
+            if len(query_terms) < 2:
                 continue
-            for item in data.get("articles", []):
-                url = item.get("url", "")
-                found_title = re.sub(r"\s+", " ", item.get("title", "")).strip()
-                if not found_title or not allowed(url) or url in seen: continue
-                overlap = len(set(query_terms) & set(terms(found_title)))
-                if overlap < 2: continue
-                host = (urlparse(url).hostname or "").lower()
-                ident = hashlib.sha256(url.encode()).hexdigest()[:12]
-                record = {
-                    "id": ident, "source_name": host, "title": found_title,
-                    "feed_summary": "", "source_url": url,
-                    "published": item.get("seendate", ""),
-                    "publisher_domain": host, "discovery_quality": "topic_specific_gdelt_candidate",
-                    "related_draft": path.name, "topic_overlap": overlap,
-                    "discovered_at": datetime.now(timezone.utc).isoformat(),
-                    "research_status": "needs_human_source_review",
-                    "note": "Topic-specific GDELT result; discovery only, not evidence. Publisher text and exact claim passages must be checked."
-                }
-                (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-                seen.add(url); saved += 1
+            query = " ".join(query_terms[:6])
+            found = []
+            try:
+                gdelt = get_gdelt(query)
+                for item in gdelt.get("articles", []):
+                    url = item.get("url", "")
+                    host = publisher_domain(url)
+                    found_title = item.get("title", "")
+                    if host and found_title:
+                        found.append({
+                            "title": found_title, "url": url, "publisher_domain": host,
+                            "source_name": host, "published": item.get("seendate", "")
+                        })
+            except Exception as exc:
+                print("GDELT discovery unavailable:", path.name, type(exc).__name__)
+            if not found:
+                try:
+                    found = get_google_news(query)
+                except Exception as exc:
+                    print("Google News RSS discovery unavailable:", path.name, type(exc).__name__)
+            for item in found:
+                overlap = len(set(query_terms) & set(terms(item.get("title", "") + " " + item.get("summary", ""))))
+                if overlap >= 1 and save_candidate(item, path.name, overlap, seen):
+                    saved += 1
         except Exception as exc:
             print("Topic discovery failed:", path.name, str(exc)[:160])
-        time.sleep(0.3)
+        time.sleep(0.35)
     print("Topic-specific research discovery saved", saved, "allowlisted candidates.")
 
 if __name__ == "__main__":
