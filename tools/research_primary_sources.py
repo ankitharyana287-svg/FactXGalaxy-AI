@@ -11,6 +11,7 @@ from urllib.parse import urljoin, urlparse
 from datetime import datetime, timezone
 
 DRAFTS = Path("research-drafts")
+INBOX = Path("research-inbox")
 ALLOWED_ARTICLE = {
     "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com",
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
@@ -53,10 +54,18 @@ def main():
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
-            if draft.get("primary_source_scan_at"):
+            if draft.get("primary_source_scan_at") and draft.get("primary_source_candidates"):
                 continue
             candidates, seen = [], set()
-            for source_url in (draft.get("sources") or [])[:3]:
+            source_urls = list((draft.get("sources") or [])[:3])
+            for lead_path in INBOX.glob("*.json"):
+                try:
+                    lead = json.loads(lead_path.read_text(encoding="utf-8"))
+                    if lead.get("related_draft") == path.name and lead.get("source_url"):
+                        source_urls.append(lead["source_url"])
+                except Exception:
+                    pass
+            for source_url in list(dict.fromkeys(source_urls))[:5]:
                 p = urlparse(str(source_url))
                 if p.scheme != "https" or not host_ok(p.hostname, ALLOWED_ARTICLE):
                     continue
