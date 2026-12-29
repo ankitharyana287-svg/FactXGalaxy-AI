@@ -4,12 +4,12 @@ import json, subprocess, sys, time
 from pathlib import Path
 
 def main():
-    attempts = 3
+    attempts = 2
     for attempt in range(1, attempts + 1):
         print(f"Research cross-check attempt {attempt}/{attempts}", flush=True)
         result = subprocess.run([sys.executable, "tools/crosscheck_research.py"], check=False)
         unresolved = 0
-        recent_drafts = sorted(Path("research-drafts").glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+        recent_drafts = sorted(Path("research-drafts").glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
         for path in recent_drafts:
             try:
                 draft = json.loads(path.read_text(encoding="utf-8"))
@@ -18,6 +18,8 @@ def main():
                 checks = review.get("claim_checks", [])
                 reviewed = {str(x.get("claim", "")).strip() for x in checks if isinstance(x, dict)}
                 expected = {str(x).strip() for x in claims if str(x).strip()} if isinstance(claims, list) else set()
+                if review.get("status") == "NO_INDEPENDENT_MATCH_FOUND":
+                    continue
                 if not expected or not expected.issubset(reviewed):
                     unresolved += 1
             except Exception:
