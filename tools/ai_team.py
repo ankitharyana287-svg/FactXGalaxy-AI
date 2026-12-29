@@ -12,29 +12,44 @@ import os
 import urllib.request
 import urllib.error
 import urllib.parse
+import time
 from pathlib import Path
 
 
 def post(url, headers, payload):
     data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(
-        url, data=data,
-        headers={**headers, "Content-Type": "application/json"}
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=90) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
+    for attempt in range(3):
+        req = urllib.request.Request(
+            url, data=data,
+            headers={**headers, "Content-Type": "application/json"}
+        )
         try:
-            parsed = json.loads(detail)
-            detail = parsed.get("error", {}).get("message", detail)
-        except (ValueError, AttributeError):
-            pass
-        reason = getattr(exc, "reason", "request failed")
-        raise RuntimeError(
-            f"HTTP {exc.code} ({reason}): {detail[:1200] or 'Provider returned no error body.'}"
-        ) from None
+            with urllib.request.urlopen(req, timeout=90) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")
+            try:
+                parsed = json.loads(detail)
+                detail = parsed.get("error", {}).get("message", detail)
+            except (ValueError, AttributeError):
+                pass
+            if exc.code in {429, 500, 502, 503, 504} and attempt < 2:
+                delay = 2 ** (attempt + 1)
+                print(f"Transient provider HTTP {exc.code}; retrying in {delay}s.")
+                time.sleep(delay)
+                continue
+            reason = getattr(exc, "reason", "request failed")
+            raise RuntimeError(
+                f"HTTP {exc.code} ({reason}): {detail[:1200] or 'Provider returned no error body.'}"
+            ) from None
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt < 2:
+                delay = 2 ** (attempt + 1)
+                print(f"Transient provider network error; retrying in {delay}s.")
+                time.sleep(delay)
+                continue
+            raise RuntimeError(f"Provider network request failed: {exc}") from None
+    raise RuntimeError("Provider request failed after retries.")
 
 
 def openai_compatible(base, key, model, prompt):
