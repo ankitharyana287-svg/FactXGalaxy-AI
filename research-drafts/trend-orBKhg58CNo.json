@@ -63,18 +63,100 @@
   "trend_reference_channel": "Learn With Truth",
   "trend_score_at_discovery": 71.3,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-orBKhg58CNo",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-29T17:11:12.558850+00:00",
-    "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T17:39:00.052772+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "d51f0738ecd1dedd922289c7c8c81d7b48f0bc5d41ad6608a4435f4c03f7c6f8",
+        "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "The problem with crop-based jet fuel",
+        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "e2eccaad22067e0af43f6762690d652bf4dddb3afb4553ad77c3edb736908e94",
+        "excerpt": "The problem with crop-based jet fuel | MIT Technology Review Skip to Content EXECUTIVE SUMMARY Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden. SAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today. The catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse--gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel. Aviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, would be a different story.) To understand how these fuels could potentially help the climate, you need to wade through some pretty complicated carbon math. When a plane burns fossil fuel, it’s essentially"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention name initials or any correlation between them and core personality traits."
+      },
+      {
+        "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention the Barnum effect or alphabet-based personality readings."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "16, 2022  Productivity gurus claim that the best time of day to perform different types of cognitive tasks varies substantially based on the body's biological clock, but a new study led by sleep ...",
+              "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "16, 2022  Productivity gurus claim that the best time of day to perform different types of cognitive tasks varies substantially based on the body's biological clock, but a new study led by sleep ...",
+              "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
+              "Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+              "Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert."
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages contain no information regarding name initials, core personality traits, the Barnum effect, or alphabet-based personality readings. Consequently, all claims are evaluated as not mentioned.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-29T17:09:06.437692+00:00",
+  "primary_source_scan_at": "2026-12-29T17:38:36.359692+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

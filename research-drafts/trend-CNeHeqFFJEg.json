@@ -1,0 +1,132 @@
+{
+  "title": "ChatGPT Ka Yeh Glitch Ya Feature Hai?",
+  "hook": "Kya aapko pata hai ChatGPT ko ek hi word unlimited baar repeat karane ka ek ajeeb tarika internet par viral ho raha hai?",
+  "voiceover": "Aajkal ek trick badi tezi se ghum rahi hai jisme log AI se kehte hain ki wo kisi ek shabd ko sau ya hazaar baar likhe. Jab user aisi command dete hain, toh kabhi-kabhi output me ajeeb behavior ya formatting dikhti hai. Kuch log ise system ka glitch keh rahe hain, toh kuch ise model ki token processing limit ka ek side effect maante hain. Lekin kya yeh sirf ek fun trick hai ya isse LLM ki limitations ke baare me kuch naya pata chalta hai? Yeh toh aane waale updates hi batayenge ki developers ise fix karte hain ya nahi.",
+  "key_points": [
+    "Viral trick me ChatGPT se ek hi word ko baar-baar repeat karne ko kaha jata hai.",
+    "Isse aane wale output me kuch unexpected formatting ya delay notice kiya gaya hai.",
+    "Yeh behavior AI models ki token limit ya safety guardrails se judha ho sakta hai."
+  ],
+  "caveat": "Yeh daawa ki yeh koi official hidden feature hai ya sirf random server behavior hai, पुरी tarah verified nahi hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Viral AI Trick?",
+      "visual_type": "Stock Video",
+      "visual": "A person typing quickly on a smartphone with a confused expression."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Repeating words prompt",
+      "visual_type": "Screen Recording",
+      "visual": "A simulated chat interface showing repeated text generated on screen."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Glitch or Feature?",
+      "visual_type": "Motion Graphics",
+      "visual": "Split screen showing a question mark and abstract code lines."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Check the facts",
+      "visual_type": "Animated Graphic",
+      "visual": "Magnifying glass over server logs and AI processing icons."
+    }
+  ],
+  "description": "Explore the viral internet trend of making ChatGPT repeat words and what developers might actually think about it. Remember to check primary sources before believing unverified tech tricks!",
+  "hashtags": [
+    "#ChatGPT",
+    "#TechNews",
+    "#AITricks",
+    "#HinglishTech",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Whether prompting ChatGPT to repeat a single word causes server crashes or just UI lag.",
+    "If AI developers classify this specific repeat behavior as a known bug or intended token processing."
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/CNeHeqFFJEg"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/CNeHeqFFJEg"
+  ],
+  "trend_reference_title": "ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts",
+  "trend_reference_channel": "Chandu Tech Vibe",
+  "trend_score_at_discovery": 65.28,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-CNeHeqFFJEg",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-29T17:38:36.357039+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T17:39:28.504297+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "b8a48c81ec56d4304d897eb8e14d65404e68a0f1f37ebcf17f2098b70b8a08a1",
+        "excerpt": "The Earth didn’t just crack, it curved. And it was caught on camera | ScienceDaily Science News from research organizations The Earth didn’t just crack, it curved. And it was caught on camera Date: December 29, 2026 Source: Seismological Society of America Summary: Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Incredible earthquake footage from Myanmar has revealed a previously unseen pattern of fault movement, confirming a long-standing scientific theory. Credit: AI/ScienceDaily.com When dramatic security camera footage of a powerful earthquake in Myanmar appeared on YouTube, viewers were stunned by the sight of the ground suddenly shifting. But for geophysicist Jesse Kearse, it wasn't until his fifth or sixth viewing that he realized the video had captured something even more extraordinary. A closer examination of the footage by Kearse and his colleague Yoshihiro Kaneko at Kyoto University revealed what the researchers believe is the first direct visual evidence of curved fault slip. Rather than moving along a straight line throughout the earthquake, the ground initially followed a curved path. Geologists have long found evidence of this unusual behavior in the form of curved slickenlines. These scratches and grooves develop on fault surfaces when blocks of rock scrape a"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Whether prompting ChatGPT to repeat a single word causes server crashes or just UI lag.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages discuss a geological theory and earthquake models, containing no information about ChatGPT, server crashes, or UI lag."
+      },
+      {
+        "claim": "If AI developers classify this specific repeat behavior as a known bug or intended token processing.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages discuss a geological theory and earthquake models, containing no information about AI developers or repeat behavior bug classifications."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Whether prompting ChatGPT to repeat a single word causes server crashes or just UI lag.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+              "By deciphering these geological clues and incorporating the new observations into earthquake models, researchers could gain a better understanding of past fault behavior and the seismic risks these faults may pose in the future."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "If AI developers classify this specific repeat behavior as a known bug or intended token processing.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+              "By deciphering these geological clues and incorporating the new observations into earthquake models, researchers could gain a better understanding of past fault behavior and the seismic risks these faults may pose in the future."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages are completely unrelated to the claims, focusing instead on geology and earthquake behavior.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  }
+}

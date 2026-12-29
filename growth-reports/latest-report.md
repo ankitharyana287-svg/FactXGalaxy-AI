@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T17:03:39.408405+00:00
+- Generated: 2026-12-29T17:36:42.399593+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 12,576 | 2,762.1 | 3.15% | 82.39 |
-| 2 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 9,460 | 1,784.2 | 3.67% | 78.54 |
-| 3 | [Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone](https://www.youtube.com/shorts/CENMC4MuQww) — fact by rixhu | 1,618 | 1,259.1 | 0.00% | 71.39 |
-| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 20,977 | 778.5 | 2.76% | 69.34 |
-| 5 | [Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 \| Science Facts #shorts](https://www.youtube.com/shorts/24ZKKa1rhMk) — Mind Warmer  | 930 | 751.0 | 1.50% | 67.73 |
-| 6 | [Jupiter Ka Great Red Spot: 350 Saal Se Chal Raha Hai Yeh Toofan! 😱 \| Space Facts](https://www.youtube.com/shorts/bKUO-agWbrM) — 🇮🇳 MindBlown Bharat | 677 | 414.0 | 3.99% | 64.27 |
-| 7 | [Entry Level Tech Jobs AI Isn&#39;t Shrinking Yet #techjobs #ai #shorts](https://www.youtube.com/shorts/uHEre4WCHYo) — Hired Before Lunch | 639 | 491.5 | 0.63% | 62.62 |
-| 8 | [Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole](https://www.youtube.com/shorts/KAET_ubouK0) — Animated Explained | 249 | 445.1 | 1.61% | 62.61 |
-| 9 | [Hand Grenade Kaise Phatta Hai? (3D) #shorts #viral #3danimation](https://www.youtube.com/shorts/8OuUjY2r6gE) — FileZero India | 789 | 509.4 | 0.00% | 62.35 |
-| 10 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 786 | 383.5 | 2.80% | 62.32 |
+| 1 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 14,979 | 2,934.7 | 2.77% | 82.62 |
+| 2 | [Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone](https://www.youtube.com/shorts/CENMC4MuQww) — fact by rixhu | 1,767 | 962.4 | 0.00% | 68.70 |
+| 3 | [ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts](https://www.youtube.com/shorts/CNeHeqFFJEg) — Chandu Tech Vibe | 532 | 683.3 | 0.00% | 65.28 |
+| 4 | [Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 \| Science Facts #shorts](https://www.youtube.com/shorts/24ZKKa1rhMk) — Mind Warmer  | 917 | 512.5 | 1.64% | 64.05 |
+| 5 | [Entry Level Tech Jobs AI Isn&#39;t Shrinking Yet #techjobs #ai #shorts](https://www.youtube.com/shorts/uHEre4WCHYo) — Hired Before Lunch | 842 | 454.9 | 0.47% | 61.70 |
+| 6 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 859 | 330.3 | 2.91% | 60.94 |
+| 7 | [Heart Stopped… Par Dimaag Chalta Raha! (Real 2022 EEG Study) #shorts #space #facts #3danimation](https://www.youtube.com/shorts/FQdJ2-p26HM) — Professor Wrongway | 1,492 | 370.5 | 0.80% | 59.98 |
+| 8 | [दिन में चाँद?! 🌙 #shorts #space #facts](https://www.youtube.com/shorts/UWYSBtjZ_WY) — Intelligent Brain | 1,586 | 381.4 | 0.00% | 59.46 |
+| 9 | [amazing technology in Europe 🌍#shorts #facts](https://www.youtube.com/shorts/UloDWBwa9Vk) — To Know | 1,123 | 361.3 | 0.00% | 58.92 |
+| 10 | [🚀 Rocket Space Tak Kaise Pahunchta Hai? 😱 #shorts #shorts #viral #facts #youtubeshorts](https://www.youtube.com/shorts/UVXfsdNyQdc) — Kya Hoga Agar? 3D | 1,085 | 356.2 | 0.09% | 58.88 |
 
 ## Weekly content direction
 
