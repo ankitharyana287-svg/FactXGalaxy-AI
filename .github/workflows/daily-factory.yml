@@ -71,6 +71,7 @@ jobs:
         run: python tools/youtube_trend_scout.py
 
       - name: Build first-party Growth Manager report
+        continue-on-error: true
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -117,6 +118,10 @@ jobs:
             python tools/daily_factory.py
           fi
 
+      - name: Generate six-agent team status report
+        if: always()
+        run: python tools/agent_team.py
+
       - name: Save generated queue status and research leads
         env:
           GH_TOKEN: ${{ github.token }}
@@ -124,8 +129,8 @@ jobs:
           set -euxo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p content-queue research-inbox research-drafts trend-inbox growth-reports growth-reports
-          git add -A -- content-queue research-inbox research-drafts trend-inbox growth-reports growth-reports
+          mkdir -p content-queue research-inbox research-drafts trend-inbox growth-reports agent-reports
+          git add -A -- content-queue research-inbox research-drafts trend-inbox growth-reports agent-reports
           git status --short
           if ! git diff --cached --quiet; then
             git commit -m "Save research leads, YouTube trends and daily content status"
