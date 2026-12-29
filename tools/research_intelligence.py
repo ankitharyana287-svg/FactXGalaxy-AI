@@ -20,9 +20,9 @@ STOP |= set("aur hai hain tha thi the ka ki ke ko se mein me par ek yeh ye is us
 
 def normalize(value):
     value = unicodedata.normalize("NFKC", str(value or "")).lower()
-    value = re.sub(r"https?://\\S+", " ", value)
-    value = re.sub(r"[^a-z0-9\\u0900-\\u097f]+", " ", value)
-    return re.sub(r"\\s+", " ", value).strip()
+    value = re.sub(r"https?://\S+", " ", value)
+    value = re.sub(r"[^a-z0-9\u0900-\u097f]+", " ", value)
+    return re.sub(r"\s+", " ", value).strip()
 
 def tokens(value):
     return {w for w in normalize(value).split() if len(w) > 1 and w not in STOP and not w.isdigit()}
