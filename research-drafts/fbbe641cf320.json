@@ -55,7 +55,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T10:54:34.916848+00:00",
+    "checked_at": "2026-12-29T10:59:27.353373+00:00",
     "independent_sources": [
       {
         "source_name": "NASA",
@@ -77,23 +77,24 @@
         "claim": "Joint mission by ESA and JAXA utilizing two simultaneous orbiters: MPO and Mio.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information about ESA, JAXA, MPO, Mio, or the BepiColombo mission configuration."
+        "explanation": "The provided source excerpts contain no information regarding ESA, JAXA, MPO, or Mio."
       },
       {
         "claim": "Successfully entered Mercury orbit in November 2026 using weak stability capture.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information regarding BepiColombo entering Mercury orbit in November 2026 or using weak stability capture."
+        "explanation": "The provided source excerpts contain no information regarding BepiColombo entering Mercury orbit or the methods used."
       },
       {
         "claim": "MPO and Mio successfully separated in December 2026, preparing for the science phase.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information about the separation of MPO and Mio in December 2026."
+        "explanation": "The provided source excerpts contain no information about the separation of MPO and Mio."
       }
     ],
     "limitations": [
-      "The primary source URL and independent source excerpts provided do not contain any content about BepiColombo, as the excerpt discusses NASA's Curiosity Mars Rover."
+      "The primary source URL content was not provided in the excerpts.",
+      "The supplied source excerpt is about NASA's Curiosity Mars Rover and contains no information relevant to BepiColombo."
     ],
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },

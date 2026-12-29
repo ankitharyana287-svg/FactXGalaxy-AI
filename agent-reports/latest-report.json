@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:58:23.840683+00:00",
+  "generated_at": "2026-12-29T11:02:31.282346+00:00",
   "project": "Fact.xGalaxy AI Content Factory",
   "mode": "free_first",
   "agents": [
@@ -10,7 +10,7 @@
       "does": "Collects NASA/NOAA/ESA source leads, scans viral short-form candidates through the connected trend finder, and prepares source-linked research drafts when an AI provider is configured.",
       "limits": [
         "RSS discovery is not full-web research.",
-        "Each generated draft records source provenance and can receive an AI-assisted comparison against up to two independent-domain source leads.",
+        "Each generated draft records source provenance and can receive an AI-assisted comparison against up to two different approved publishers; subdomains of the same publisher are not counted as independent.",
         "The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources."
       ]
     },

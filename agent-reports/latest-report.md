@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Six-Agent Team Status
 
-- Generated: 2026-12-29T10:58:23.840683+00:00
+- Generated: 2026-12-29T11:02:31.282346+00:00
 - This is a capability report, not a claim that six autonomous agents are running 24/7.
 
 ## Researcher Agent
@@ -10,7 +10,7 @@ Collects NASA/NOAA/ESA source leads, scans viral short-form candidates through t
 
 **Limits / next work:**
 - RSS discovery is not full-web research.
-- Each generated draft records source provenance and can receive an AI-assisted comparison against up to two independent-domain source leads.
+- Each generated draft records source provenance and can receive an AI-assisted comparison against up to two different approved publishers; subdomains of the same publisher are not counted as independent.
 - The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources.
 
 ## Viral Shorts Finder Agent

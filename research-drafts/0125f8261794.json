@@ -54,7 +54,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T10:56:11.324575+00:00",
+    "checked_at": "2026-12-29T10:59:25.296418+00:00",
     "independent_sources": [
       {
         "source_name": "NASA",
@@ -70,30 +70,30 @@
         "claim": "Gaia Data Release 4 covers nearly two billion stars in our galaxy and beyond.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt does not contain any information about Gaia Data Release 4 or the number of stars it covers."
+        "explanation": "The provided source excerpt from NASA does not mention Gaia Data Release 4 or the number of stars it covers."
       },
       {
         "claim": "Discovered 23 new dormant black holes by tracking stellar 'wobbles'.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt does not mention the discovery of dormant black holes or tracking stellar wobbles."
+        "explanation": "The provided source excerpt contains no information regarding the discovery of dormant black holes or stellar wobbles."
       },
       {
         "claim": "Includes the most massive dormant black hole (37 Suns) and closest one (650 light-years away).",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt contains no details regarding the mass or distance of dormant black holes."
+        "explanation": "The provided source excerpt does not mention massive dormant black holes or distances to black holes."
       },
       {
         "claim": "Revealed thousands of possible temperate giant exoplanets.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt does not mention temperate giant exoplanets."
+        "explanation": "The provided source excerpt contains no mention of temperate giant exoplanets."
       }
     ],
     "limitations": [
-      "The primary source URL content was not retrieved or provided in the excerpts.",
-      "The only supplied excerpt is a NASA webpage about the Webb Telescope and general NASA topics, which contains no information pertaining to Gaia Data Release 4, black holes, or exoplanets."
+      "The primary source URL was not fetched or provided in the excerpts.",
+      "The only supplied source excerpt is from NASA and discusses unrelated topics (Webb Telescope, mission lists, etc.), providing no text about Gaia Data Release 4."
     ],
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
