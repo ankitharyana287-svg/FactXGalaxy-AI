@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Create source-grounded draft briefs; never auto-add them to production queue."""
 import hashlib, json, re, sys, urllib.request
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
@@ -68,6 +69,8 @@ def main():
             if target.exists(): continue
             try:
                 source=fetch(lead['source_url'])
+                source_hash=hashlib.sha256(source.encode('utf-8')).hexdigest()
+                source_fetched_at=datetime.now(timezone.utc).isoformat()
                 prompt=('Use ONLY this source text; do not invent facts. Create an UNVERIFIED Hindi/Hinglish Shorts draft. Return JSON only with keys title, hook, voiceover (80-115 words), key_points, caveat, scenes (4-7 items each duration_seconds 5-12, caption, visual_type science, visual), description, hashtags, claims_to_check. If unsuitable return {"skip":true,"reason":"..."}.\nTITLE: '+lead['title']+'\nURL: '+lead['source_url']+'\nSOURCE TEXT:\n'+source)
                 used,answer=model(prompt)
                 if not answer: print('No configured working OpenAI/Gemini key.'); break
@@ -76,7 +79,7 @@ def main():
                 if draft.get('skip'): continue
                 required=['title','hook','voiceover','key_points','caveat','scenes','description','hashtags','claims_to_check']
                 if any(not draft.get(k) for k in required) or not 4<=len(draft['scenes'])<=7: raise ValueError('Incomplete draft schema')
-                draft.update({'sources':[lead['source_url']],'source_name':lead['source_name'],'source_title':lead['title'],'research_model':used,'fact_status':'UNVERIFIED — human review required','queue_status':'draft_only','research_lead_id':lead['id'],'draft_id':hashlib.sha256((lead['id']+used).encode()).hexdigest()[:12]})
+                draft.update({'sources':[lead['source_url']],'source_name':lead['source_name'],'source_title':lead['title'],'research_model':used,'source_text_sha256':source_hash,'source_fetched_at':source_fetched_at,'source_domain':(urlparse(lead['source_url']).hostname or '').lower(),'source_excerpt':source[:1200],'fact_status':'UNVERIFIED — human review required','queue_status':'draft_only','research_lead_id':lead['id'],'draft_id':hashlib.sha256((lead['id']+used).encode()).hexdigest()[:12]})
                 target.write_text(json.dumps(draft,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); lead['research_status']='draft_created_needs_human_review'; path.write_text(json.dumps(lead,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); made+=1
                 print('Draft saved:',target,'via',used,'(not production queued)')
             except Exception as e: print('Draft failed for',path.name,':',str(e)[:500])
