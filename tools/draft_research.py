@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ai_team import call_openai, call_gemini
-INBOX=Path('research-inbox'); OUT=Path('research-drafts'); ALLOWED={'nasa.gov','noaa.gov','esa.int','technologyreview.com','nature.com','sciencedaily.com'}
+INBOX=Path('research-inbox'); OUT=Path('research-drafts'); ALLOWED={'nasa.gov','noaa.gov','esa.int','technologyreview.com','nature.com','sciencedaily.com','reuters.com','apnews.com','bbc.com','bbc.co.uk','theguardian.com','science.org','sciencemag.org','arstechnica.com','phys.org','livescience.com','space.com','scientificamerican.com','newscientist.com'}
 class Extractor(HTMLParser):
     def __init__(self): super().__init__(); self.parts=[]; self.skip=0
     def handle_starttag(self,tag,attrs):
