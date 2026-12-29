@@ -38,14 +38,14 @@ def main():
             "name": "Competitor Analysis Agent",
             "status": "partial" if exists("tools/youtube_trend_scout.py") else "missing",
             "does": "Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.",
-            "limits": ["A curated competitor-channel list and per-channel monitoring are not configured.", "Trend scores are discovery signals, not viral predictions."]
+            "limits": ["Per-channel watchlist requires channel IDs in repository variable COMPETITOR_CHANNEL_IDS.", "Trend scores are discovery signals, not viral predictions."]
         },
         {
             "id": "video_generator",
             "name": "Video Generator Agent",
             "status": "partial" if exists("tools/daily_factory.py", "tools/generate_voiceover.py") else "missing",
             "does": "Builds a vertical short from an approved brief and generates Hindi narration using the configured free-first voice path.",
-            "limits": ["A persistent AI avatar video provider is not integrated.", "Google Flow clips still require manual export and placement in the repository."]
+            "limits": ["A persistent AI-avatar provider is not integrated; free-first renderer remains the fallback.", "Google Flow clips still require manual export and placement in the repository."]
         },
         {
             "id": "video_editor",
