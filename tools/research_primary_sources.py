@@ -77,12 +77,12 @@ def main():
                         if not kind or target in seen or target == final_url:
                             continue
                         # Avoid generic homepage/navigation links; prefer persistent records.
-                        if kind == "doi_record" and not re.search(r"/10\\.\\d{4,9}/", tp.path):
+                        if kind == "doi_record" and not re.search(r"/10\.\d{4,9}/", tp.path):
                             continue
                         seen.add(target)
                         candidates.append({
                             "url": target, "domain": tp.hostname.lower(),
-                            "source_type": kind, "link_text": re.sub(r"\\s+", " ", label)[:180],
+                            "source_type": kind, "link_text": re.sub(r"\s+", " ", label)[:180],
                             "discovered_from": final_url
                         })
                 except Exception as exc:
