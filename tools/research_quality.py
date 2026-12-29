@@ -23,7 +23,7 @@ def main():
             duplicate = title_key in seen if title_key else False
             if title_key and not duplicate: seen[title_key] = path.name
             try:
-                fetched = datetime.fromisoformat(str(draft.get("source_fetched_at", "")).replace("Z", "+00:00"))
+                fetched = datetime.fromisoformat(str(draft.get("source_published") or draft.get("source_fetched_at", "")).replace("Z", "+00:00"))
                 age_days = max(0, (datetime.now(timezone.utc) - fetched).total_seconds() / 86400)
             except Exception:
                 age_days = None
@@ -38,7 +38,7 @@ def main():
             }
             score = round(100 * sum(checks.values()) / len(checks))
             row = {"file": str(path), "title": draft.get("title", ""), "quality_score": score,
-                   "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,
+                   "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,\n                   "source_date_basis": "publisher publication date" if draft.get("source_published") else "fetch date fallback",
                    "cross_source_status": (draft.get("cross_source_review") or {}).get("status", "NOT_REVIEWED"),
                    "fact_status": "UNVERIFIED — human source review required"}
             rows.append(row)
