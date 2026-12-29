@@ -4,7 +4,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_intelligence import similarity, video_id, normalize
-from research_topic_sources import terms, allowed
+from research_topic_sources import terms, publisher_domain
+from crosscheck_research import domain
 from crosscheck_research import retrieve_passages
 
 
@@ -26,8 +27,11 @@ class ResearchIntelligenceTests(unittest.TestCase):
         self.assertNotIn("about", terms("NASA telescope discovery about space"))
 
     def test_publisher_allowlist(self):
-        self.assertTrue(allowed("https://www.nasa.gov/news/example"))
-        self.assertFalse(allowed("https://example.com/news"))
+        self.assertEqual(publisher_domain("https://www.nasa.gov/news/example"), "nasa.gov")
+        self.assertEqual(publisher_domain("https://example.com/news"), "")
+
+    def test_google_news_wrapper_is_not_treated_as_publisher(self):
+        self.assertEqual(domain("https://news.google.com/rss/articles/example"), "google-news-wrapper")
 
     def test_retrieves_exact_matching_source_sentence(self):
         text = "A telescope discovered a new planet around a distant star. Researchers published the study this week."
