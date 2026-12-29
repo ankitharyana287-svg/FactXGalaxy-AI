@@ -109,7 +109,10 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python tools/draft_research.py
 
-      - name: Find original studies, datasets and official records\n        run: python tools/research_primary_sources.py\n\n      - name: Cross-check research drafts against independent and primary sources
+      - name: Find original studies, datasets and official records
+        run: python tools/research_primary_sources.py
+
+      - name: Cross-check research drafts against independent and primary sources
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
