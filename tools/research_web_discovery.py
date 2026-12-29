@@ -79,7 +79,7 @@ def main():
                     "note": "GDELT discovery result only. Open the publisher page and verify its content."
                 }
                 (OUT / (ident + ".json")).write_text(
-                    json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+                    json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 seen.add(url); saved += 1
         except Exception as exc:
             print("GDELT query unavailable:", query, type(exc).__name__, str(exc)[:180])
