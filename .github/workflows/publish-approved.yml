@@ -46,7 +46,7 @@ jobs:
                   brief = json.loads(path.read_text(encoding="utf-8"))
               except (OSError, json.JSONDecodeError):
                   continue
-              if brief.get("human_approved") is True and brief.get("queue_status") == "approved" and brief.get("sources") and brief.get("title"):
+              if brief.get("human_approved") is True and brief.get("queue_status") == "approved" and brief.get("sources") and brief.get("title") and brief.get("generated_video_sha256") and brief.get("approved_video_sha256") == brief.get("generated_video_sha256"):
                   approved.append(path)
           if not approved:
               print("No chat-approved brief is waiting to publish.")
@@ -88,6 +88,26 @@ jobs:
           if not b.get("sources") or not b.get("title"): raise SystemExit("Title and sources are required.")
           PY
           python tools/daily_factory.py --brief "$BRIEF_PATH"
+      - name: Verify the rendered file is the exact approved video
+        if: steps.brief.outputs.found == 'true'
+        env:
+          BRIEF_PATH: ${{ steps.brief.outputs.path }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          p=Path(os.environ["BRIEF_PATH"])
+          b=json.loads(p.read_text(encoding="utf-8"))
+          slug="".join(c.lower() if c.isalnum() else "-" for c in b.get("title","short")).strip("-")[:48] or "short"
+          video=Path("output")/(slug+".mp4")
+          if not video.is_file():
+              raise SystemExit("BLOCKED: rendered video is missing.")
+          actual=hashlib.sha256(video.read_bytes()).hexdigest()
+          expected=b.get("approved_video_sha256")
+          if not expected or actual != expected or actual != b.get("generated_video_sha256"):
+              raise SystemExit("BLOCKED: rendered MP4 does not match the exact reviewed video hash.")
+          print("Exact approved video hash verified:", actual)
+          PY
       - name: Claim this approval to prevent duplicate uploads
         if: steps.brief.outputs.found == 'true'
         env:
