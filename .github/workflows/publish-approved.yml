@@ -2,6 +2,11 @@ name: Fact.xGalaxy Approved Publisher
 
 on:
   workflow_dispatch:
+    inputs:
+      confirm_publish:
+        description: 'Type exactly "Haan, daal do" after reviewing this exact video'
+        required: true
+        type: string
   repository_dispatch:
     types: [publish_approved]
 
@@ -24,10 +29,17 @@ jobs:
       - name: Select the next chat-approved brief
         id: brief
         shell: bash
+        env:
+          CONFIRM_PUBLISH: ${{ inputs.confirm_publish || github.event.client_payload.confirm_publish }}
         run: |
           python - <<'PY'
           import json, os
           from pathlib import Path
+          if os.environ.get("CONFIRM_PUBLISH", "").strip() != "Haan, daal do":
+              print("Blocked: exact per-video approval phrase is required.")
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+                  output.write("found=false\\n")
+              raise SystemExit(0)
           approved = []
           for path in sorted(Path("content-queue").glob("*.json")):
               try:
