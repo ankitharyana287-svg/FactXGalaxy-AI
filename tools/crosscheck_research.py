@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Attach an independent-source evidence review to research drafts.
+
+This is an AI-assisted cross-check, not a factual certification. Drafts stay
+UNVERIFIED and outside the production queue until a human checks every source.
+"""
+import hashlib
+import json
+import re
+import sys
+import urllib.request
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ai_team import call_openai, call_gemini
+
+INBOX = Path("research-inbox")
+DRAFTS = Path("research-drafts")
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int"}
+STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
+        "first", "from", "have", "into", "more", "most", "other", "over", "same",
+        "some", "than", "that", "their", "there", "these", "this", "those", "through",
+        "under", "using", "what", "when", "where", "which", "while", "with", "would",
+        "your", "nasa", "noaa", "esa", "news", "science", "space", "the", "and", "for"}
+
+class Extractor(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts, self.skip = [], 0
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() in {"script", "style", "nav", "footer", "header", "noscript", "svg"}:
+            self.skip += 1
+    def handle_endtag(self, tag):
+        if tag.lower() in {"script", "style", "nav", "footer", "header", "noscript", "svg"} and self.skip:
+            self.skip -= 1
+    def handle_data(self, data):
+        if not self.skip and data.strip():
+            self.parts.append(data.strip())
+
+def domain(url):
+    host = (urlparse(url).hostname or "").lower()
+    if not any(host == d or host.endswith("." + d) for d in ALLOWED):
+        raise ValueError("Unapproved source domain")
+    return host
+
+def fetch(url):
+    host = domain(url)
+    req = urllib.request.Request(url, headers={"User-Agent": "FactXGalaxyCrossCheck/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as response:
+        raw = response.read(1_500_000)
+    parser = Extractor()
+    parser.feed(raw.decode("utf-8", errors="replace"))
+    body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
+    if len(body) < 500:
+        raise ValueError("Insufficient source text")
+    return host, body[:9000]
+
+def terms(value):
+    words = re.findall(r"[a-z0-9]{3,}", value.lower())
+    return {w for w in words if w not in STOP and not w.isdigit()}
+
+def model(prompt):
+    for name, fn in (("OpenAI", call_openai), ("Gemini", call_gemini)):
+        try:
+            answer = fn(prompt)
+            if answer:
+                return name, answer
+        except Exception as exc:
+            print(name, "unavailable:", str(exc)[:200])
+    return None, None
+
+def main():
+    checked = 0
+    for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+        try:
+            draft = json.loads(path.read_text(encoding="utf-8"))
+            if draft.get("cross_source_review"):
+                continue
+            primary = (draft.get("source_title", "") + " " + draft.get("hook", "") + " " +
+                       " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
+            wanted = terms(primary)
+            candidates = []
+            for lead_path in INBOX.glob("*.json"):
+                try:
+                    lead = json.loads(lead_path.read_text(encoding="utf-8"))
+                    url = lead.get("source_url", "")
+                    host = domain(url)
+                    if url in draft.get("sources", []) or host in {
+                        domain(u) for u in draft.get("sources", []) if u
+                    }:
+                        continue
+                    overlap = len(wanted & terms(lead.get("title", "") + " " + lead.get("feed_summary", "")))
+                    if overlap >= 2:
+                        candidates.append((overlap, lead))
+                except Exception:
+                    continue
+            candidates.sort(key=lambda item: item[0], reverse=True)
+            evidence = []
+            seen_domains = set()
+            for _, lead in candidates:
+                if len(evidence) >= 2:
+                    break
+                try:
+                    host, body = fetch(lead["source_url"])
+                    if host in seen_domains:
+                        continue
+                    seen_domains.add(host)
+                    evidence.append({
+                        "source_name": lead.get("source_name", host),
+                        "title": lead.get("title", ""),
+                        "url": lead["source_url"],
+                        "domain": host,
+                        "text_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+                        "excerpt": body[:1600],
+                    })
+                except Exception as exc:
+                    print("Could not fetch candidate source:", str(exc)[:160])
+            if not evidence:
+                draft["cross_source_review"] = {
+                    "status": "NO_INDEPENDENT_MATCH_FOUND",
+                    "checked_at": datetime.now(timezone.utc).isoformat(),
+                    "independent_sources": [],
+                    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+                }
+                path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                checked += 1
+                continue
+            prompt = (
+                "You are an evidence-comparison assistant. Compare the draft's key factual claims "
+                "only against the supplied source excerpts. Do not use outside knowledge. "
+                "For each claim classify supported, contradicted, or not_mentioned. Distinguish "
+                "independent corroboration from repeated wording. Never infer support from topic similarity. "
+                "Return JSON only with keys overall_status (CORROBORATED, MIXED, CONFLICTING, or INSUFFICIENT), "
+                "claim_checks (array of objects with claim, status, supporting_source_urls, explanation), "
+                "limitations (array). If a source does not clearly state the claim, mark not_mentioned.\n"
+                "DRAFT CLAIMS:\n" + json.dumps(draft.get("key_points", []), ensure_ascii=False) +
+                "\nPRIMARY SOURCE URL:\n" + str((draft.get("sources") or [""])[0]) +
+                "\nINDEPENDENT SOURCE EXCERPTS:\n" + json.dumps(evidence, ensure_ascii=False)
+            )
+            used, answer = model(prompt)
+            if not answer:
+                print("No configured AI provider; cross-source review skipped for", path.name)
+                continue
+            start, end = answer.find("{"), answer.rfind("}")
+            review = json.loads(answer[start:end + 1])
+            if review.get("overall_status") not in {"CORROBORATED", "MIXED", "CONFLICTING", "INSUFFICIENT"}:
+                raise ValueError("Invalid review status")
+            draft["cross_source_review"] = {
+                "status": review["overall_status"],
+                "review_model": used,
+                "checked_at": datetime.now(timezone.utc).isoformat(),
+                "independent_sources": evidence,
+                "claim_checks": review.get("claim_checks", []),
+                "limitations": review.get("limitations", []),
+                "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+            }
+            draft["fact_status"] = "UNVERIFIED — independent-source review attached; human verification required"
+            draft["queue_status"] = "draft_only"
+            draft["publication_allowed"] = False
+            path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            checked += 1
+            print("Cross-source review attached:", path.name, review["overall_status"])
+        except Exception as exc:
+            print("Cross-source review failed for", path.name, ":", str(exc)[:300])
+    print("Cross-source review processed", checked, "draft(s); none were approved for publication.")
+
+if __name__ == "__main__":
+    main()
