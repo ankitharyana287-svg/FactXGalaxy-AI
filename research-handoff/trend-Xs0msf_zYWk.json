@@ -1,0 +1,81 @@
+{
+  "handoff_id": "trend-Xs0msf_zYWk",
+  "created_at": "2026-12-29T12:55:28.882533+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Jab Internet Fandoms Takraaye: Ek Naya Sawaal",
+  "hook": "Kya ek global streamer aur ek massive music fandom ka milna sirf ek coincidence tha, ya iske peeche koi aur hi strategy hai?",
+  "voiceover": "Socho, jab duniya ke sabse loud internet creators mein se ek, achanak se ek alag hi music culture ke massive fan base ke sath screen share karta hai, toh kya hota hai? Social media algorithms ekdum se pagal ho jaate hain! Fans kehte hain yeh sab pehle se plan tha, jabki kuch log maante hain ki yeh sirf ek random encounter tha. Lekin sach kya hai? Kya yeh dono alag-alag digital worlds ka aapas mein judna sirf views ke liye tha, ya digital culture mein kuch bada badlav aa raha hai? Is par aapka kya kehna hai, comments mein batao!",
+  "key_points": [
+    "Internet creators aur global music fandoms ka crossover",
+    "Digital algorithms aur viral moments ka role",
+    "Fandom reactions aur media coverage ke beech ka antar"
+  ],
+  "caveat": "Yeh daawa ki yeh mulakat puri tarah se pre-planned thi ya sirf ek sanyog tha, iske pakke saboot abhi public domain mein available nahi hain.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Jab do alag duniya aane lagi saamne",
+      "visual_type": "stock",
+      "visual": "A split screen showing glowing social media like buttons on one side and a live stream chat moving fast on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya yeh sirf ek coincidence tha?",
+      "visual_type": "animation",
+      "visual": "An animated question mark glowing in neon purple and gold colors over a dark background."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Algorithms aur viral culture ki duniya",
+      "visual_type": "stock",
+      "visual": "A close-up of a smartphone screen scrolling rapidly through trending online posts and notifications."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Aapki kya rai hai is par?",
+      "visual_type": "graphics",
+      "visual": "A clean graphic showing a comment box icon pulsing with vibrant colors."
+    }
+  ],
+  "description": "Kya internet fandoms ka aapas mein milna sirf ek viral trick hai ya kuch naya? Let's discuss this interesting digital phenomenon in Hindi/Hinglish. Remember to check the primary sources yourself!",
+  "hashtags": [
+    "#DigitalCulture",
+    "#InternetTrends",
+    "#FandomLife",
+    "#Hinglish",
+    "#ShortsAnalysis"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/watch?v=Xs0msf_zYWk"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Kya is mulakat ke peechhe kisi PR agency ka haath hone ka koi official saboot hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Kya is event ke baad dono taraf ke metrics mein koi permanent spike dekhi gayi?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

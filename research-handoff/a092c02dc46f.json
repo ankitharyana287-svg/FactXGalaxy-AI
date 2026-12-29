@@ -1,0 +1,112 @@
+{
+  "handoff_id": "a092c02dc46f",
+  "created_at": "2026-12-29T12:55:28.888277+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Rare 140,000-Year-Old Bone Reveals New Secrets of a Mysterious Human Relative",
+  "hook": "Scientists ne Southwest China ke ek cave se ek aisi rare 140,000 saal purani bone khoji hai jo insaan ke history ka ek bada raaz kholti hai!",
+  "voiceover": "Scientists ne Southwest China ke Bianfu Cave se ek extraordinary discovery ki hai. Yahan unhe pehla confirmed Denisovan forearm bone yaani radius mila hai, jiske sath kuch aur fossils bhi hain. Yeh fossils lagbhag 134,000 se 167,000 saal purane hain. Ancient proteins aur ZooMS technique ka use karke researchers ne confirm kiya ki yeh remains mysterious extinct human relative, Denisovans ke hain. Sabse hairani ki baat yeh hai ki is forearm bone mein Neanderthals aur modern humans dono ke features ka ek surprising blend dikhta hai. Yeh discovery batati hai ki kaise yeh ancient humans ice age ke dauran adaptable the.",
+  "key_points": [
+    "First confirmed Denisovan forearm bone (radius) discovered in Southwest China's Bianfu Cave.",
+    "Fossils dated between approximately 134,000 and 167,000 years ago during Marine Isotope Stage 6.",
+    "Identified using a combined morphological pre-screening and ZooMS (ancient protein analysis) strategy.",
+    "The bone shows a surprising mix of Neanderthal-like and modern human features."
+  ],
+  "caveat": "Based entirely on a recent scientific study published in Nature; physical interpretation of ancient protein data and morphology are ongoing areas of research.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "140,000-Year-Old Fossil Discovered!",
+      "visual_type": "science",
+      "visual": "A 3D rendering or cinematic shot of an ancient cave opening in Southwest China with text overlay."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "First Denisovan Forearm Bone Found",
+      "visual_type": "science",
+      "visual": "Close-up visual simulation of a prehistoric arm bone fragment resting on dark archaeological soil."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Unlocking Secrets with Ancient Proteins",
+      "visual_type": "science",
+      "visual": "Graphical representation of amino acid sequences and protein structures glowing in a lab setting."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "A Surprising Blend of Human Traits",
+      "visual_type": "science",
+      "visual": "Split graphic comparing Neanderthal and modern human anatomical traits merging into a single bone structure."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Surviving the Ice Age",
+      "visual_type": "science",
+      "visual": "Cinematic illustration of ancient human relatives adapting to cold landscapes and glacial environments."
+    }
+  ],
+  "description": "Researchers have discovered the first known Denisovan forearm bone in Southwest China, revealing a surprising mix of Neanderthal and modern human traits preserved through ancient protein analysis.",
+  "hashtags": [
+    "#Denisovans",
+    "#HumanEvolution",
+    "#Archaeology",
+    "#ScienceNews",
+    "#AncientHistory"
+  ],
+  "primary_sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+  ],
+  "source_provenance": {
+    "publisher": "ScienceDaily",
+    "publisher_title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+    "published_at": "2026-12-28T09:53:23+00:00",
+    "fetched_at": "2026-12-29T11:33:33.673498+00:00",
+    "text_sha256": "146e7df4e6d0b580ee9c4bcbb80c8d8d032c4be8aac6bd7138dee17622d5887b"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "domain": "technologyreview.com",
+      "text_sha256": "e2eccaad22067e0af43f6762690d652bf4dddb3afb4553ad77c3edb736908e94",
+      "excerpt": "The problem with crop-based jet fuel | MIT Technology Review Skip to Content EXECUTIVE SUMMARY Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden. SAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today. The catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse--gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel. Aviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, would be a different story.) To understand how these fuels could potentially help the climate, you need to wade through some pretty complicated carbon math. When a plane burns fossil fuel, it’s essentially"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "First confirmed Denisovan radius discovered in Bianfu Cave, China",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Fossils dated between 134,000 and 167,000 years old",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Identified using ZooMS ancient protein analysis",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

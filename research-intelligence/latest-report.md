@@ -1,0 +1,36 @@
+# Research Intelligence
+
+- Candidates analysed: 50
+- New/non-duplicate candidates: 50
+- Performance feedback is a weak title-overlap signal, not causal proof.
+
+- NEW: **8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment** — trend score 79.84; possible channel matches: 0
+- NEW: **எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 | Japan Amazing Technology #fastfactstamil #shorts** — trend score 79.14; possible channel matches: 0
+- NEW: **THE UNLUCKIEST NAME LETTERS? 💔🥶 | A, S &amp; M Personality Facts! #shorts** — trend score 71.47; possible channel matches: 0
+- NEW: **Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia** — trend score 70.51; possible channel matches: 0
+- NEW: **ଏ ପିଲାଟି ଅଳ୍ପକେ ବଞ୍ଚିଗଲା 😳😳😳#viral #fact #shorts #youtubeshorts** — trend score 69.39; possible channel matches: 0
+- NEW: **The Science of Static Electricity! ⚡ #3danimation #animation** — trend score 67.64; possible channel matches: 0
+- NEW: **গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts** — trend score 65.42; possible channel matches: 1
+- NEW: **दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny** — trend score 63.94; possible channel matches: 0
+- NEW: **All Chips Lovers Must Watch This! 😱🍟#shorts #chipslover #facts** — trend score 62.65; possible channel matches: 0
+- NEW: **Apple Just Made the Thinnest iPhone Ever?! 😱📱 #shorts** — trend score 61.53; possible channel matches: 0
+- NEW: **Frozen Bubbles Look Like Magic! 😍** — trend score 61.4; possible channel matches: 0
+- NEW: **Fevicol ka ye science fact 99% log nahi jaante! 😱 #ai  #shorts #facts** — trend score 61.16; possible channel matches: 0
+- NEW: **Pura code Ai khud likhega #aitricks #deepwiki #chatgpt #education #ai #shorts #technology #algorithm** — trend score 59.63; possible channel matches: 0
+- NEW: **🦎 गिरगिट रंग कैसे बदलता है? 😱 | Amazing Science Facts #shorts** — trend score 59.15; possible channel matches: 0
+- NEW: **3 Mind-Blowing Science Facts That Will Shock You! 🤯🐙❄️🍌 | Amazing Facts#shorts  #facts** — trend score 59.13; possible channel matches: 0
+- NEW: **2026 इतनी जल्दी कैसे खत्म हो गया? 😳 | Psychology Facts in Hindi #viralshorts #fyp** — trend score 59.02; possible channel matches: 0
+- NEW: **Aasman Neela Kyun Hota Hai? 😱☀️ | Amazing Science Facts #Shorts #science** — trend score 58.69; possible channel matches: 0
+- NEW: **Technical Gurugi Net worth🤑😱 #shorts #youtubeshorts #technicalguruji #tech #facts #trending #short** — trend score 58.64; possible channel matches: 0
+- NEW: **हल्दी का रंग अचानक कैसे बदल गया? 😱 | Amazing Science Experiment #shorts** — trend score 58.58; possible channel matches: 0
+- NEW: **😱क्या हम Past देख सकते हैं?👀 Full Explained In Hindi. #shorts** — trend score 58.53; possible channel matches: 2
+- NEW: **अंतरिक्ष में बिना स्पेस सूट के क्या होगा? 😱 | Shocking Space Facts #Science #shorts #viral** — trend score 58.53; possible channel matches: 0
+- NEW: **🍟చిప్స్ ప్యాకెట్లలో గాలి ఎందుకు ఉంటుంది? 😱అసలు కారణం ఇదే! | #amazing  #sciencefacts  #shorts** — trend score 58.5; possible channel matches: 1
+- NEW: **क्या आप जानते हैं, भारत चेनाब का पानी पाकिस्तान जाने से रोक सकता है? 😱 #shorts** — trend score 58.08; possible channel matches: 1
+- NEW: **পৃথিবীর সবচেয়ে ছোট পানি সেচের মেশিন #technology #facts #shorts** — trend score 57.74; possible channel matches: 1
+- NEW: **3 Free AI Tools जो आपकी Script को Viral बना देंगे! 🤖 (#3 Is Best) | Day 10/33 #shorts** — trend score 55.66; possible channel matches: 0
+- NEW: **AI वाले चैनल पर Monetization मिलेगा? 2027 की पूरी जानकारी #AIChannel #Monetization... #smartphone** — trend score 55.28; possible channel matches: 0
+- NEW: **Sabse Pehle New Year Kahan Aata Hai? 😱 #shorts #facts** — trend score 55.1; possible channel matches: 0
+- NEW: **Why Do Onions Make You Cry? 😭 | Amazing Science Facts#shorts #facts #nativefact** — trend score 55.01; possible channel matches: 0
+- NEW: **Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India** — trend score 54.37; possible channel matches: 0
+- NEW: **Gemini Ko Parchi Dikhayi, AI Ne Cart Bhar Diya! 🤯 #Shorts** — trend score 53.57; possible channel matches: 0

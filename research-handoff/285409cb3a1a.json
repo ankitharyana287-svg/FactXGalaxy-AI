@@ -1,0 +1,85 @@
+{
+  "handoff_id": "285409cb3a1a",
+  "created_at": "2026-12-29T12:55:28.889129+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "APOD: Moon Corona, Halo, and Arcs over Manitoba",
+  "hook": "Kya aapne kabhi Chand ke chaaro taraf aise magical rings dekhe hain?",
+  "voiceover": "Kya aapne kabhi Chand ke chaaro taraf aise ajeeb aur khubsurat rings dekhe hain? Canada ke Manitoba mein ek thandi subah, photographer jab kaam par jaane ki taiyari kar raha tha, tab yeh amazing nazara dikha. Yeh koi jaadu nahi, balki moonlight ki wajeh se hua! Jab chand ki roshni girte hue ice crystals se refract, reflect aur diffract hoti hai, toh ajeeb-o-garib halos aur arcs bante hain. Isme colorful rings ek corona hain jo water ya ice drops ki diffraction se bante hain. Sath hi 22-degree halo, moon dogs, aur tangent arcs bhi bane. Kuch hi minutes baad sab gayab ho gaya!",
+  "key_points": [
+    "Captured in Manitoba, Canada on a cold winter morning using three combined exposures.",
+    "Moonlight interacted with millions of falling ice crystals and water drops.",
+    "Features a corona, a 22-degree halo, moon dogs, and upper/lower tangent arcs caused by refraction, reflection, and diffraction.",
+    "The phenomenon disappeared just a few minutes later, leaving only a faint moon dog."
+  ],
+  "caveat": "This short is based on an unverified APOD text dated December 28, 2026, describing a 2020 photograph.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Moon Halo over Manitoba",
+      "visual_type": "science",
+      "visual": "Stunning image of the Moon surrounded by glowing halos, arcs, and colorful rings over a snowy landscape in Manitoba."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Ice Crystals in Action",
+      "visual_type": "science",
+      "visual": "Close-up graphic simulation of moonlight refracting and diffracting through falling ice crystals and water drops."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Corona and Moon Dogs",
+      "visual_type": "science",
+      "visual": "Zoomed view of the colorful corona rings near the Moon and bright moon dogs shining on the sides."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Tangent Arcs & Disappearance",
+      "visual_type": "science",
+      "visual": "Highlighting upper and lower tangent arcs on the halo, transitioning to a normal sky with a faint moon dog."
+    }
+  ],
+  "description": "Explore the astronomy picture of the day featuring a stunning Moon corona, halo, and arcs captured over Manitoba, Canada through ice crystals and moonlight diffraction!",
+  "hashtags": "#APOD #MoonHalo #SpaceScience #Astronomy #Manitoba #NASA",
+  "primary_sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "www.esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Moonlight refraction, reflection, and diffraction through ice crystals create halos and arcs.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "The featured scene was captured in 2020 in Manitoba, Canada by photographer Brent McKean.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

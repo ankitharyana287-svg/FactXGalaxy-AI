@@ -1,0 +1,100 @@
+{
+  "handoff_id": "8d0a38846881",
+  "created_at": "2026-12-29T12:55:28.888000+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Celestial Snow Angel: Star Forming Region S106",
+  "hook": "Space mein angel ke wings kaise bante hain? Dekhiye yeh hairatangeez star-forming region!",
+  "voiceover": "Space mein ek angel ke wings kaise bante hain? Iska jawab hai ek star! NASA ki APOD 25 December 2026 ki feature ke mutabiq, Star Forming Region S106 yaani The Celestial Snow Angel ko Hubble Space Telescope aur Subaru Telescope ne capture kiya hai. Iske center mein IRS4 naam ka ek massive star hai, jo hamare sun se 20 times bada hai. Yeh sirf 100,000 years purana hai aur Earth se 2,000 light-years door hai. Is star ki ultraviolet light aas-paas ki gas ko ionize karti hai, jisse yeh emission nebula banta hai aur angel ke wings shape hote hain!",
+  "key_points": [
+    "Star Forming Region S106 is known as The Celestial Snow Angel.",
+    "Imaged by NASA's Hubble Space Telescope and the Subaru Telescope.",
+    "Contains a massive central star named IRS4, about 20 times the mass of our Sun.",
+    "IRS4 is about 100,000 years old and located 2,000 light-years from Earth.",
+    "Ultraviolet light from IRS4 ionizes surrounding gas to shape the nebula wings."
+  ],
+  "caveat": "Unverified draft based strictly on the provided NASA source text date and details.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Space Angel Wings?",
+      "visual_type": "science",
+      "visual": "Astrophotography showing the glowing nebula shaped like wings."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hubble & Subaru View",
+      "visual_type": "science",
+      "visual": "Visible light image of Star Forming Region S106 in red, brown, and blue."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Massive Star IRS4",
+      "visual_type": "science",
+      "visual": "Graphic/zoom-in pointing to the central massive star IRS4."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Ultraviolet Ionization",
+      "visual_type": "science",
+      "visual": "Animation or visual representation of gas glowing around the star."
+    }
+  ],
+  "description": "Discover the Celestial Snow Angel in this NASA APOD feature from December 25, 2026. Learn about star forming region S106 and the massive star IRS4.",
+  "hashtags": [
+    "#NASA",
+    "#Space",
+    "#Astronomy",
+    "#Hubble",
+    "#SnowAngel",
+    "#Science"
+  ],
+  "primary_sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Star forming region S106 date December 25, 2026",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "IRS4 star mass is 20 times the sun",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Distance is approximately 2000 light-years",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

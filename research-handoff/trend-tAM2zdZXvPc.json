@@ -1,0 +1,82 @@
+{
+  "handoff_id": "trend-tAM2zdZXvPc",
+  "created_at": "2026-12-29T12:55:28.883174+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Galti se delete hua data? Stop using this trick!",
+  "hook": "Galti se important file delete ya format kar di? Ruko, pehle yeh jaan lo!",
+  "voiceover": "Agar aapka data galti se format ho gaya hai, toh sabse pehle apne computer par kuch bhi naya download ya install mat karo! Jab hum file delete karte hain, toh data turant gayab nahi hota, bas uska address hat jata hai. Lekin agar aap naya software ya file daaloge, toh purana data overwrite ho sakta hai. Data recover karne ke liye log aksar recovery tools jaise Recuva ka use karte hain, jo drive ko scan karke lost files dhoondhne ki koshish karta hai. Par yaad rahe, iski success rate is baat par nirbhar karti hai ki aapne format ke baad kitna use kiya hai.",
+  "key_points": [
+    "Formatting ke baad computer par kuch bhi naya save na karein.",
+    "Data deletion ka matlab files ka permanent remove hona nahi, balki unka path hide hona hota hai.",
+    "Recuva jaise recovery tools formatted drives ko scan karne ke liye use kiye jaate hain.",
+    "Overwrite hone ke baad data recovery ki sambhavna bahut kam ho jati hai."
+  ],
+  "caveat": "Data recovery software ki safalta ki koi guarantee nahi hoti, aur physical damage hone par yeh tools kaam nahi karte.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Galti se drive format ho gayi?",
+      "visual_type": "Screen Recording / Animation",
+      "visual": "Ek laptop screen par error popup ya formatting dialog box dikh raha hai."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Ruko! Naya data save mat karo",
+      "visual_type": "Stock Footage",
+      "visual": "Ek haath keyboard par type karne se ruk raha hai, warning sign ke sath."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Data kahan jata hai?",
+      "visual_type": "Animated Graphic",
+      "visual": "Hard drive ka ek simple animation jisme files hide hoti dikh rahi hain."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Recovery tool ka use",
+      "visual_type": "Software UI Screen Recording",
+      "visual": "Recuva ya similar recovery software ka interface drive scan karte hue."
+    }
+  ],
+  "description": "Galti se format hui drive se data wapas kaise laayein? Jaaniye is short mein data recovery ke basic rules aur precautions. Note: Yeh draft unverified hai; primary source checking zaroori hai.",
+  "hashtags": [
+    "#TechHacks",
+    "#DataRecovery",
+    "#PCSetup",
+    "#ShortsIndia",
+    "#TechTips"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/tAM2zdZXvPc"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Kya file delete ya format hone ke baad naya data save karne se purana data turant overwrite ho jata hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Kya Recuva jaise free tools sabhi prakar ke formatted drives se 100% data recover kar sakte hain?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

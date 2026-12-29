@@ -1,0 +1,81 @@
+{
+  "handoff_id": "trend-nLgTe6R49ZU",
+  "created_at": "2026-12-29T12:55:28.882112+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Ajeeb Hello! Duniya Ke Alag Greetings 🌍",
+  "hook": "Phone utha kar 'Hello' bolna toh aam baat hai, par socho agar koi phone par 'Ice Cream' ya 'Pig' bole toh?",
+  "voiceover": "Hum sabhi phone uthate hi sabse pehle 'Hello' ya 'Namaste' bolte hain. Par kya aapko pata hai ki duniya ke kuch hisso mein alag hi greetings use hote hain? Jaise Japan mein log phone par 'Moshi Moshi' bolte hain, jiska matlab 'main bol raha hoon' hota hai. Italy mein kuch log 'Pronto' yaani 'ready' bolte hain. Kuch bhashaon mein toh phone par alag tarike se greeting dene ke riwaz bataye jaate hain. Halaanki, kya yeh sare traditional greetings aaj kal har jagah use hote hain ya sirf kuch log hi use karte hain, yeh ek sawal hai. Aap phone utha kar sabse pehle kya bolte hain?",
+  "key_points": [
+    "Duniya bhar mein phone uthane ke alag-alag tareeqe aur shabdh hain.",
+    "Japan mein 'Moshi Moshi' aur Italy mein 'Pronto' ka istemal kiya jata hai.",
+    "Har sanskriti mein aapas mein baat shuru karne ke apne alag riwaz hote hain."
+  ],
+  "caveat": "Yeh daave alag-alag cultural traditions par aadharit hain aur zaroori nahi ki har vyakti ya nayi peedhi inhi shabdo ka istemal karti ho.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Phone uthate hi 'Hello' bolna",
+      "visual_type": "Stock Animation",
+      "visual": "Ek vyakti smartphone kaan par lagakar 'Hello' bol raha hai, background mein question marks hain."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Japan ka greeting style",
+      "visual_type": "Graphic Map",
+      "visual": "Japan ka naksha highlight hota hai aur screen par 'Moshi Moshi' likha hua aata hai."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Italy ka greeting style",
+      "visual_type": "Graphic Map",
+      "visual": "Italy ka naksha dikhta hai aur screen par 'Pronto' shabd ubhar kar aata hai."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Aap kya bolte hain?",
+      "visual_type": "Dynamic Text",
+      "visual": "Screen par alag-alag bhashaon ke greetings ke text ghoomte hain, niche comment box ka icon hai."
+    }
+  ],
+  "description": "Duniya mein phone uthane ke alag-alag tareeqe aur greetings ke baare mein jaaniye is choti si video mein. Video pasand aaye toh like aur subscribe karein!",
+  "hashtags": [
+    "#shorts",
+    "#facts",
+    "#hindi",
+    "#greetings",
+    "#worldcultures"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/watch?v=nLgTe6R49ZU"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Kya Japan mein telephonic conversation shuru karte waqt 'Moshi Moshi' bolna sabse common tareeqa hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Kya Italy mein phone uthate waqt 'Pronto' shabd ka vyapak roop se istemal hota hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

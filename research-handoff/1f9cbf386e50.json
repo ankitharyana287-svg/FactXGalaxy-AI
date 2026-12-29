@@ -1,0 +1,102 @@
+{
+  "handoff_id": "1f9cbf386e50",
+  "created_at": "2026-12-29T12:55:28.887839+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Counting Down to 2027: Four",
+  "hook": "NASA satellite sees a giant number 4 carved by nature from space!",
+  "voiceover": "Counting down to 2027! NASA's Landsat 9 satellite captured a fascinating view along the Utah-Wyoming border. The Bear River valley makes sharp bends and merges with tributaries to resemble the number four! Acquired on September 25, 2026, using the Operational Land Imager, this false-color image shows bright green vegetation and light brown bare rock. The upper Bear River weaves around state borders, tracing an unusual course. Volcanic eruptions around 55,000 years ago diverted the river into a large U-shaped bend. Today, it remains the longest continuously flowing river in North America that does not reach an ocean.",
+  "key_points": [
+    "Landsat 9 captured a valley shaped like the number 4 along the Utah-Wyoming border.",
+    "Image acquired on September 25, 2026, using OLI false-color bands 7-5-4.",
+    "Volcanic lava flows diverted the Bear River around 55,000 years ago.",
+    "It is the longest continuously flowing river in North America that does not reach an ocean."
+  ],
+  "caveat": "Based on a NASA Earth Observatory article and image dated December 28, 2026.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Counting Down to 2027: Four",
+      "visual_type": "science",
+      "visual": "NASA Earth Observatory satellite view showing the Bear River valley shaped like the number 4."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Captured by Landsat 9",
+      "visual_type": "science",
+      "visual": "False-color image acquired by Landsat 9 OLI on September 25, 2026, highlighting green vegetation and brown land."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The Unusual Bear River",
+      "visual_type": "science",
+      "visual": "Map view or satellite zoom of the Bear River crossing state borders between Utah, Wyoming, and Idaho."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Shaped by Ancient Volcanoes",
+      "visual_type": "science",
+      "visual": "Graphics or satellite imagery showing the U-shaped bend created by prehistoric lava flows."
+    }
+  ],
+  "description": "NASA's Earth Observatory counts down to 2027 with satellite images shaped like numbers. Landsat 9 captured the Bear River valley resembling the number four.",
+  "hashtags": "#NASA #Landsat #EarthScience #Space #Geography #BearRiver",
+  "primary_sources": [
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "Counting Down to 2027: Four",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "www.nasa.gov",
+      "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    },
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "www.esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "The Bear River valley resembles the number 4 along the Utah-Wyoming border.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Lava flows diverted the Bear River around 55,000 years ago.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "It is the longest continuously flowing river in North America that does not reach an ocean.",
+      "ai_review": {
+        "claim": "It is the longest continuously flowing river in North America that does not reach an ocean.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided sources do not contain information about the longest continuously flowing river in North America that does not reach an ocean."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,0 +1,80 @@
+{
+  "handoff_id": "trend-phg0VPD62w4",
+  "created_at": "2026-12-29T12:55:28.882773+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Lift Free Fall Myth: Jump Karke Bach Jaoge?",
+  "hook": "Log kehte hain lift girne par jump karlo toh jaan bach jayegi. Sach kya hai?",
+  "voiceover": "Bachpan se yeurban legend sunte aaye hain ki agar lift niche girne lage, toh thik impact se ek second pehle jump kar jao toh bach jaoge. Par physics iski ijaazat nahi deti! Jab lift 50 ki speed se niche aa rahi hai, toh aap bhi usi speed mein travel kar rahe ho. Jump karne ke liye aapko lift ki speed se zyada force lagana hoga, jo ki insaan ke bas ka nahi hai. Ulta, jump karke agar aap roof se takra gaye ya galat angle par land hue, toh chot aur zyada lag sakti hai. Isliye ye theory sirf ek myth lagti hai.",
+  "key_points": [
+    "Lift ke sath aapki speed bhi wahi hoti hai free fall mein",
+    "Insani taaqat se lift ki downward speed ko neutralize karna namumkin hai",
+    "Galat jump se ceiling se takrane ka khatra badh jata hai"
+  ],
+  "caveat": "The physics of free-falling elevators and human jump velocity in extreme scenarios need strict verification from certified mechanical engineers and physics experts.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Lift girne ka dar",
+      "visual_type": "Animation",
+      "visual": "A stylized 3D animation of an elevator dropping fast inside a shaft with a question mark animation."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Jump karne ka popular myth",
+      "visual_type": "Whiteboard graphics",
+      "visual": "A cartoon character jumping inside a falling box, showing a red cross mark over the action."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Physics ka sach",
+      "visual_type": "Stock footage",
+      "visual": "A speedometer graphic shooting up rapidly, representing matching speeds of the person and the elevator."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Real danger of jumping",
+      "visual_type": "Animation",
+      "visual": "Animation showing a character hitting their head on the elevator ceiling due to timing miscalculation."
+    }
+  ],
+  "description": "Kya lift girne par jump karne se jaan bach sakti hai? Janiye is viral internet myth aur physics ke asli sach ke baare mein is short mein.",
+  "hashtags": [
+    "#ElevatorMyth",
+    "#PhysicsFacts",
+    "#ScienceHinglish",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/watch?v=phg0VPD62w4"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Does jumping right before impact in a free-falling elevator theoretically reduce relative landing velocity if timed with absolute precision?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,0 +1,99 @@
+{
+  "handoff_id": "7980afe341d9",
+  "created_at": "2026-12-29T12:55:28.885942+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+  "hook": "NASA ka Curiosity rover ban gaya hai Mars par sabse lamba chalne wala surface mission!",
+  "voiceover": "NASA ka Curiosity Mars rover ab history create kar chuka hai! Isne Mars par 5,112 Martian days yaani sols pure kar liye hain, jo ki Opportunity rover ke record se zyada hain. Gale Crater mein 2012 se land hone ke baad, Curiosity ne yeh milestone achieve kiya aur ek shandar selfie bhi capture ki. Yeh selfie Mars ke 'Valle Grande' valley mein li gayi, jahan rover ne MAHLI camera aur robotic arm ka use kiya. Mount Sharp ke foothills par chadhte hue, Curiosity abhi bhi Mars par valuable science data collect kar raha hai aur space exploration ki nayi misal pesh kar raha hai!",
+  "key_points": [
+    "Curiosity rover reached 5,112 Martian days (sols), becoming the longest-operating surface mission on Mars.",
+    "It surpassed the operating record of NASA's Opportunity rover.",
+    "The rover captured a new selfie using its MAHLI camera on a 7-foot robotic arm in 'Valle Grande'.",
+    "It has been exploring Gale Crater and ascending Mount Sharp since landing in 2012."
+  ],
+  "caveat": "Yeh details NASA ke official article par based hain aur ise independent sources ya peer review ke bina publish kiya ja raha hai.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Curiosity Rover on Mars!",
+      "visual_type": "science",
+      "visual": "NASA's Curiosity rover standing on the dusty surface of Mars with Gale Crater in the background."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Breaking Records!",
+      "visual_type": "science",
+      "visual": "Graphic showing 5,112 Martian days (sols) crossed by the Curiosity rover."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "The New Selfie!",
+      "visual_type": "science",
+      "visual": "Close-up of the dust-covered Curiosity rover showing its robotic arm and mast cameras."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Exploring Mount Sharp",
+      "visual_type": "science",
+      "visual": "Visual representation of Mount Sharp rising from the floor of Gale Crater."
+    }
+  ],
+  "description": "NASA's Curiosity Mars rover has officially broken the record to become the longest-operating surface mission on Mars, completing over 5,112 sols. Watch to know more about its latest selfie and mission milestones!",
+  "hashtags": [
+    "#Mars",
+    "#CuriosityRover",
+    "#NASA",
+    "#SpaceExploration",
+    "#ScienceNews"
+  ],
+  "primary_sources": [
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "domain": "science.nasa.gov",
+      "text_sha256": "8c937f4ba0d3f142fb318952d6fd60699c6e1afbfaad3355961decc960231446",
+      "excerpt": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 6 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeron"
+    },
+    {
+      "source_name": "ESA",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "domain": "www.esa.int",
+      "text_sha256": "8b8d794664d746cc2fe462d501382ae2495744a2e781b58cd63ce9829cc14a49",
+      "excerpt": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Science ] Arrival: BepiColombo becomes first two-spacecraft mission at Mercury 10 DEC. 2026 publication date One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026. “Space exploration is never easy, and BepiColombo's journey to Mercury has tested us in many ways. But today, we can celebrate an extraordinary achievement: two spacecraft reaching one of the most challenging destinations in our Solar System,” says ESA Director General Josef Aschbacher. “This milestone is a testament to the dedication and ingenuity of teams across Europe and to our enduring partnership with JAXA. It shows what we can achieve when we combine our expertise, determination and ambition.” \"BepiColombo is a symbol of the trust and cooperation that Japan and Europe have built over many years. As someone who was involved in the mission from its earliest planning stages, I am deeply moved to witness this historic milestone: the arrival at Mercury and the successful separati"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Curiosity operated for 5,112 Martian days to break the record.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "The selfie was captured using the MAHLI camera on its robotic arm.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

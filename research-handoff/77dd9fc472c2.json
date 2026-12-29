@@ -1,0 +1,112 @@
+{
+  "handoff_id": "77dd9fc472c2",
+  "created_at": "2026-12-29T12:55:28.884295+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Border Deaths: Why Federal Surveillance Video Is Almost Never Reviewed",
+  "hook": "Border par hone wali deaths par billions ke surveillance towers lage hain, lekin local police inhe check hi nahi karti!",
+  "voiceover": "US-Mexico border par hazaaron migrants ki deaths hoti hain. Vahan billions ke kharch se powerful AI surveillance towers lage hain jo har movement record kar sakte hain. Lekin ek investigation se pata chala hai ki local police aur medical examiners zyadatar in federal cameras ki footage ko death investigations mein request hi nahi karte. Yahan tak ki un cases mein bhi nahi jahan bodies naked, charred, ya trauma ke signs ke sath milti hain. Families abhi bhi andhere mein hain ki kya unke apno ki death ke peeche koi crime tha ya nahi.",
+  "key_points": [
+    "Over 800 surveillance towers monitor the US-Mexico border using long-range lenses and AI.",
+    "Local police and medical examiners rarely or never request footage from these towers during migrant death investigations.",
+    "Autopsy reports for over 100 migrants who died near a camera showed no review of surveillance video.",
+    "Even in cases with signs of trauma or unknown causes of death, video requests are largely absent."
+  ],
+  "caveat": "Yeh information sirf provided source text par based hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Border deaths mystery",
+      "visual_type": "science",
+      "visual": "A hill overlooking a border landscape with surveillance monitoring equipment."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Billions invested in towers",
+      "visual_type": "science",
+      "visual": "Close up of an advanced surveillance tower stacked with monitoring equipment."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Local investigators don't look",
+      "visual_type": "science",
+      "visual": "Documents and autopsy reports symbolizing lack of investigation into border deaths."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Missing answers for families",
+      "visual_type": "science",
+      "visual": "Satellite imagery showing proximity of cameras to areas where remains were found."
+    }
+  ],
+  "description": "Yeh Shorts video batati hai kaise US-Mexico border par federal surveillance towers hone ke bavजूद local investigators migrant deaths ki investigation mein footage review nahi karte.",
+  "hashtags": "#BorderSurveillance #InvestigativeJournalism #News #USMexicoBorder #TechReview",
+  "primary_sources": [
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+  ],
+  "source_provenance": {
+    "publisher": "MIT Technology Review",
+    "publisher_title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "published_at": "2026-12-23T17:00:00+00:00",
+    "fetched_at": "2026-12-29T12:54:52.733874+00:00",
+    "text_sha256": "af95b00bf003e6e012609ef971bf5b4cd6bb38e3aa6242adedec2fc7c27ba3cd"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "domain": "sciencedaily.com",
+      "text_sha256": "590ddf6f9219d7c006e015a391191d9322c92273123989ff85e8f06982a24183",
+      "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Over 800 surveillance towers are deployed along the 2,000-mile US-Mexico border.",
+      "ai_review": {
+        "claim": "Over 800 surveillance towers are deployed along the 2,000-mile US-Mexico border.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passage contains no text and provides no information regarding the number of surveillance towers or the length of the US-Mexico border."
+      }
+    },
+    {
+      "claim": "Local policing agencies rarely or never request footage from border surveillance towers during death investigations.",
+      "ai_review": {
+        "claim": "Local policing agencies rarely or never request footage from border surveillance towers during death investigations.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passage contains no text and provides no information regarding local policing agencies requesting footage from surveillance towers."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Over 800 surveillance towers are deployed along the 2,000-mile US-Mexico border.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Local policing agencies rarely or never request footage from border surveillance towers during death investigations.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:45:48.932661+00:00",
+  "generated_at": "2026-12-29T12:55:28.920864+00:00",
   "draft_count": 48,
   "average_quality_score": 66,
   "drafts": [
@@ -354,6 +354,31 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
+      "file": "research-drafts/7053f9c6073a.json",
+      "title": "Science ka Existential AI Crisis!",
+      "quality_score": 90,
+      "checks": {
+        "complete_schema": true,
+        "has_source_links": true,
+        "has_claims_to_check": true,
+        "has_independent_review": true,
+        "every_claim_reviewed": true,
+        "every_claim_has_retrieved_passage": false,
+        "has_video_generator_handoff": true,
+        "not_duplicate_title": true,
+        "source_fetch_timestamp_present": true,
+        "source_not_stale_30d": true
+      },
+      "missing_fields": [],
+      "source_age_days": 6.0,
+      "source_date_basis": "publisher publication date",
+      "cross_source_status": "INSUFFICIENT",
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_with_passages": 0,
+      "fact_status": "UNVERIFIED — human source review required"
+    },
+    {
       "file": "research-drafts/77294fd06894.json",
       "title": "Uranus ke Rings aur Moons: James Webb Space Telescope ka Kamal!",
       "quality_score": 60,
@@ -375,6 +400,31 @@
       "cross_source_status": "INSUFFICIENT",
       "claims_expected": 2,
       "claims_reviewed": 0,
+      "claims_with_passages": 0,
+      "fact_status": "UNVERIFIED — human source review required"
+    },
+    {
+      "file": "research-drafts/77dd9fc472c2.json",
+      "title": "Border Deaths: Why Federal Surveillance Video Is Almost Never Reviewed",
+      "quality_score": 90,
+      "checks": {
+        "complete_schema": true,
+        "has_source_links": true,
+        "has_claims_to_check": true,
+        "has_independent_review": true,
+        "every_claim_reviewed": true,
+        "every_claim_has_retrieved_passage": false,
+        "has_video_generator_handoff": true,
+        "not_duplicate_title": true,
+        "source_fetch_timestamp_present": true,
+        "source_not_stale_30d": true
+      },
+      "missing_fields": [],
+      "source_age_days": 5.8,
+      "source_date_basis": "publisher publication date",
+      "cross_source_status": "INSUFFICIENT",
+      "claims_expected": 2,
+      "claims_reviewed": 2,
       "claims_with_passages": 0,
       "fact_status": "UNVERIFIED — human source review required"
     },
@@ -579,31 +629,6 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
-      "file": "research-drafts/aacc14d8104b.json",
-      "title": "AI is giving people an extreme case of future shock",
-      "quality_score": 90,
-      "checks": {
-        "complete_schema": true,
-        "has_source_links": true,
-        "has_claims_to_check": true,
-        "has_independent_review": true,
-        "every_claim_reviewed": true,
-        "every_claim_has_retrieved_passage": false,
-        "has_video_generator_handoff": true,
-        "not_duplicate_title": true,
-        "source_fetch_timestamp_present": true,
-        "source_not_stale_30d": true
-      },
-      "missing_fields": [],
-      "source_age_days": 5.1,
-      "source_date_basis": "publisher publication date",
-      "cross_source_status": "INSUFFICIENT",
-      "claims_expected": 3,
-      "claims_reviewed": 3,
-      "claims_with_passages": 0,
-      "fact_status": "UNVERIFIED — human source review required"
-    },
-    {
       "file": "research-drafts/ad4b2a0c6d4d.json",
       "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
       "quality_score": 80,
@@ -704,8 +729,8 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
-      "file": "research-drafts/caa09bacf175.json",
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "file": "research-drafts/ca3c38cd6900.json",
+      "title": "What's Next In Space For 2027",
       "quality_score": 90,
       "checks": {
         "complete_schema": true,
@@ -720,11 +745,11 @@
         "source_not_stale_30d": true
       },
       "missing_fields": [],
-      "source_age_days": 5.1,
+      "source_age_days": 1.1,
       "source_date_basis": "publisher publication date",
       "cross_source_status": "INSUFFICIENT",
-      "claims_expected": 2,
-      "claims_reviewed": 2,
+      "claims_expected": 3,
+      "claims_reviewed": 3,
       "claims_with_passages": 0,
       "fact_status": "UNVERIFIED — human source review required"
     },
@@ -821,31 +846,6 @@
       },
       "missing_fields": [],
       "source_age_days": 1.1,
-      "source_date_basis": "publisher publication date",
-      "cross_source_status": "INSUFFICIENT",
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_with_passages": 0,
-      "fact_status": "UNVERIFIED — human source review required"
-    },
-    {
-      "file": "research-drafts/db2e38410652.json",
-      "title": "Have We Finally Found Alien Life?",
-      "quality_score": 90,
-      "checks": {
-        "complete_schema": true,
-        "has_source_links": true,
-        "has_claims_to_check": true,
-        "has_independent_review": true,
-        "every_claim_reviewed": true,
-        "every_claim_has_retrieved_passage": false,
-        "has_video_generator_handoff": true,
-        "not_duplicate_title": true,
-        "source_fetch_timestamp_present": true,
-        "source_not_stale_30d": true
-      },
-      "missing_fields": [],
-      "source_age_days": 0.1,
       "source_date_basis": "publisher publication date",
       "cross_source_status": "INSUFFICIENT",
       "claims_expected": 2,
@@ -979,8 +979,8 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
-      "file": "research-drafts/trend-HdtJ-N5-P5w.json",
-      "title": "Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!",
+      "file": "research-drafts/trend-LTdnRm4xevY.json",
+      "title": "Close Call! Ye Kaisa Accident Tha?",
       "quality_score": 50,
       "checks": {
         "complete_schema": true,

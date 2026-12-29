@@ -1,0 +1,167 @@
+{
+  "handoff_id": "2dc8c439c741",
+  "created_at": "2026-12-29T12:55:28.886095+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "The problem with crop-based jet fuel",
+  "hook": "Kya crop-based jet fuel sach me eco-friendly hai? Ya ye ek bada climate mirage hai?",
+  "voiceover": "Jet fuel ke prices double ho gaye hain, isiliye planes ke liye sustainable aviation fuels yaani SAFs ka use karne ki baat ho rahi hai. Log sochte hain ki corn aur soybeans jaise crops se bana fuel eco-friendly hai kyunki plants carbon absorb karte hain. But yahan ek catch hai! Jab hum crops ke liye land clear karte hain, toh soil aur plants me stored carbon release hota hai. Land-use change ki wajah se, palm oil se bana fuel fossil fuel se bhi zyada emissions create karta hai. Soybean oil ke emissions sirf 27% kam hain. Isiliye EU ne food-crop SAFs ko ban kar diya hai!",
+  "key_points": [
+    "Crop-based sustainable aviation fuels (SAFs) come with a major emissions burden due to land-use change.",
+    "Clearing land for farming releases carbon stored in soil and existing plants.",
+    "Palm oil-based fuel produces more greenhouse gas emissions than burning conventional fossil fuels.",
+    "The EU has banned food-crop-based SAFs from its aviation goals, but US and UK still include them."
+  ],
+  "caveat": "Based strictly on the provided MIT Technology Review article text; unverified claims must be checked against original reporting.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Jet fuel prices have doubled!",
+      "visual_type": "science",
+      "visual": "A graphic showing rising jet fuel prices over the past year."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Crops like corn and soybeans used for SAFs",
+      "visual_type": "science",
+      "visual": "Footage or graphic of corn and soybean plants growing in a field."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Land-use change releases stored carbon",
+      "visual_type": "science",
+      "visual": "Animation depicting land clearing and carbon releasing from soil."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Palm oil fuel can beat fossil fuels in emissions",
+      "visual_type": "science",
+      "visual": "A graphic comparing palm oil emissions to conventional fossil fuels."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "EU bans food-crop SAFs",
+      "visual_type": "science",
+      "visual": "Text graphic showing EU banning food-crop-based SAFs from its targets."
+    }
+  ],
+  "description": "Explore why crop-based jet fuel and biofuels might actually be worse for climate emissions due to land-use changes, according to MIT Technology Review.",
+  "hashtags": [
+    "#SAF",
+    "#JetFuel",
+    "#ClimateChange",
+    "#Biofuels",
+    "#Sustainability"
+  ],
+  "primary_sources": [
+    "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+  ],
+  "source_provenance": {
+    "publisher": "MIT Technology Review",
+    "publisher_title": "The problem with crop-based jet fuel",
+    "published_at": "2026-12-23T17:00:00+00:00",
+    "fetched_at": "2026-12-29T12:06:46.885330+00:00",
+    "text_sha256": "e2eccaad22067e0af43f6762690d652bf4dddb3afb4553ad77c3edb736908e94"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "domain": "sciencedaily.com",
+      "text_sha256": "590ddf6f9219d7c006e015a391191d9322c92273123989ff85e8f06982a24183",
+      "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
+    },
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "nasa.gov",
+      "text_sha256": "363a92483804999a7f66a877b6ce924e3444f32a5e277a692dfff4c285d9a3e9",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Jet fuel prices have doubled over the past year.",
+      "ai_review": {
+        "claim": "Jet fuel prices have doubled over the past year.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the retrieved passages mention jet fuel prices or their change over the past year."
+      }
+    },
+    {
+      "claim": "Palm oil-based jet fuel produces more greenhouse-gas emissions than fossil fuel.",
+      "ai_review": {
+        "claim": "Palm oil-based jet fuel produces more greenhouse-gas emissions than fossil fuel.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the retrieved passages mention greenhouse-gas emissions of palm oil-based jet fuel compared to fossil fuel."
+      }
+    },
+    {
+      "claim": "The EU has banned food-crop-based SAFs from counting toward its aviation sector goals.",
+      "ai_review": {
+        "claim": "The EU has banned food-crop-based SAFs from counting toward its aviation sector goals.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the retrieved passages mention the EU banning food-crop-based SAFs."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Jet fuel prices have doubled over the past year.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "domain": "nasa.gov",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Palm oil-based jet fuel produces more greenhouse-gas emissions than fossil fuel.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "domain": "nasa.gov",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "The EU has banned food-crop-based SAFs from counting toward its aviation sector goals.",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "domain": "nasa.gov",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

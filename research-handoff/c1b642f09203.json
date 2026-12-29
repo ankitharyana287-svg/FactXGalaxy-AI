@@ -1,0 +1,107 @@
+{
+  "handoff_id": "c1b642f09203",
+  "created_at": "2026-12-29T12:55:28.884943+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+  "hook": "NASA ke JPL me ban rahe hain naye MoonFall lunar drones jo Moon ke South Pole ko karenge scout!",
+  "voiceover": "NASA ke Jet Propulsion Laboratory me MoonFall mission ke liye teen propulsive drones par kaam tezi se chal raha hai. Yeh Mars ke Ingenuity helicopter se inspired hain aur inka maqsad Moon Base ke liye lunar surface ki reconnaissance karna hai. 2028 me ye trio drones Blue Origin ke New Glenn rocket se launch honge. Har drone 550 pounds ka hoga aur hydrazine monopropellant se chalne wale six rocket engines ka use karega. Yeh lunar surface par autonomous landing karenge aur Lunar Dashcam ke zariye ultra-HD images aur science data Earth par bhejenge!",
+  "key_points": [
+    "MoonFall mission includes a trio of propulsive drones taking shape at JPL.",
+    "Inspired by Ingenuity Mars Helicopter, scheduled to launch by the end of 2028.",
+    "Will scout the Moon's South Pole region for Moon Base.",
+    "Weighing 550 pounds each, powered by six small rocket engines using hydrazine monopropellant.",
+    "Equipped with Lunar Dashcam, Neutron Spectrometer, and other science instruments."
+  ],
+  "caveat": "All technical specs, mission timelines, and equipment details are directly sourced from NASA's official MoonFall mission release and remain unverified externally.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "NASA's MoonFall Lunar Drones Taking Shape at JPL",
+      "visual_type": "science",
+      "visual": "Artist's concept of three propulsive drones scouting the lunar surface, with one in the foreground."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Inspired by Mars Ingenuity Helicopter",
+      "visual_type": "science",
+      "visual": "Engineers and specialists working on drone design and prototypes at JPL."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Launching in 2028 via Blue Origin New Glenn Rocket",
+      "visual_type": "science",
+      "visual": "Commercial drone test in the Arroyo Seco dry streambed near JPL."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Propelled by Hydrazine Rocket Engines",
+      "visual_type": "science",
+      "visual": "Full-size 3D-printed model of the propulsive lunar drones in the Makerspace at NASA JPL."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Equipped with Lunar Dashcam for High-Def Mapping",
+      "visual_type": "science",
+      "visual": "Close-up view of drone testing with electronics, sensors, cameras, and software."
+    }
+  ],
+  "description": "Discover NASA's MoonFall lunar drones taking shape at JPL, designed to scout the Moon's South Pole for the upcoming Moon Base initiative.",
+  "hashtags": "#NASA #MoonFall #LunarDrones #SpaceExploration #JPL #MoonBase",
+  "primary_sources": [
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "domain": "science.nasa.gov",
+      "text_sha256": "9982e263292a80898dd8bb23bd473635408a59d86bc098d183254f9067e938aa",
+      "excerpt": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials A"
+    },
+    {
+      "source_name": "ESA",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "domain": "www.esa.int",
+      "text_sha256": "796a7eb2ada394faecc2d106e09deb5f1004fba350ce5b224bded40a4dcbee7a",
+      "excerpt": "BepiColombo orbiters to separate on 9–10 December Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Operations ] BepiColombo orbiters to separate on 9–10 December 04 DEC. 2026 publication date After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time. BepiColombo’s arrival is one of the most operationally challenging sequences ever attempted by ESA. Following the separation of the Mercury Transfer Module on 3 September, the remaining spacecraft stack entered orbit around the little planet on 21 November 2026. BepiColombo is the second mission ever to orbit around Mercury, one of the least explored planets in the Solar System. Since 21 November, the composite spacecraft has been steering itself closer to the surface through a series of manoeuvres. On 9 December, they will have reached Mio’s science orbit. At just the right moment, the power and data links between the spacecraft will disconnect, a blade will cut the wires holding them together, and a spring mechanism will push MPO and Mio apart. The separation of MPO and Mio will be the final"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "MoonFall mission consists of three propulsive drones launching in 2028.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Each drone weighs 550 pounds (250 kilograms) and uses six hydrazine monopropellant rocket engines.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Drones feature Lunar Dashcam with 10 ultra-high-definition cameras.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

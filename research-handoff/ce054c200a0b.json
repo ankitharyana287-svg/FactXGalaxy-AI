@@ -1,0 +1,108 @@
+{
+  "handoff_id": "ce054c200a0b",
+  "created_at": "2026-12-29T12:55:28.885776+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Webb Telescope Brings Hidden Stars to Light",
+  "hook": "NASA's James Webb Space Telescope has captured a stunning new look at hidden stars!",
+  "voiceover": "NASA's James Webb Space Telescope brings hidden stars to light in NGC 602, a star cluster in the Small Magellanic Cloud. According to the source, this star-formation journey likely began 8 million years ago when two shells of hydrogen gas crashed into one another. The first stars here started to shine 4 or 5 million years ago, with another burst of new stars appearing 2 million years ago. This incredible view comes from ESA, NASA, and CSA, showing details captured by researchers like P. Zeidler, E. Sabbi, and A. Nota.",
+  "key_points": [
+    "Webb Telescope highlights NGC 602 in the Small Magellanic Cloud.",
+    "Star formation journey likely began 8 million years ago from colliding hydrogen gas shells.",
+    "First stars began shining 4 or 5 million years ago.",
+    "Another burst of new stars occurred 2 million years ago."
+  ],
+  "caveat": "This draft is unverified and based solely on the provided text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Webb Telescope brings hidden stars to light",
+      "visual_type": "science",
+      "visual": "Graphic text showing the title with space backdrop imagery."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "NGC 602 in the Small Magellanic Cloud",
+      "visual_type": "science",
+      "visual": "Displaying text and details about the NGC 602 star cluster region."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Hydrogen gas shells crashed 8 million years ago",
+      "visual_type": "science",
+      "visual": "Showing timeline text regarding the start of the star-formation journey."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "First stars shined 4 to 5 million years ago",
+      "visual_type": "science",
+      "visual": "Highlighting key dates when the first stars began to shine."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Another burst of new stars 2 million years ago",
+      "visual_type": "science",
+      "visual": "Closing screen mentioning credit to ESA/Webb, NASA & CSA."
+    }
+  ],
+  "description": "Discover how NASA's James Webb Space Telescope brings hidden stars to light in the NGC 602 star cluster, based on official NASA data.",
+  "hashtags": "#NASA #WebbTelescope #Space #Astronomy #Science #Stars",
+  "primary_sources": [
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "Webb Telescope Brings Hidden Stars to Light",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "www.esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    },
+    {
+      "source_name": "NASA",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "domain": "science.nasa.gov",
+      "text_sha256": "16bca0e98af66f97a8b586beaa5e4c24af1e11c8a69b0e8162d106aeb2e3a1c7",
+      "excerpt": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeron"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "NGC 602 star cluster began its star-formation journey 8 million years ago.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "First stars began to shine 4 or 5 million years ago.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Another burst of new stars occurred 2 million years ago.",
+      "ai_review": {
+        "claim": "Another burst of new stars occurred 2 million years ago.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information regarding a burst of new stars occurring 2 million years ago."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

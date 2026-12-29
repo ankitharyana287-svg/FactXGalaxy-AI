@@ -1,0 +1,105 @@
+{
+  "handoff_id": "c4a137dd54a8",
+  "created_at": "2026-12-29T12:55:28.885636+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "First images from Roman space telescope unveiled",
+  "hook": "NASA ke Roman Space Telescope ne apne pehle breathtaking images release kar diye hain!",
+  "voiceover": "NASA ke Nancy Grace Roman Space Telescope ne universe ke ab tak ke sabse detailed aur massive views unveiled kiye hain. Yeh telescope dark energy, dark matter, aur hamare Solar System ke baahar planets ko explore karne ke liye launch kiya gaya hai. Iske pehle images mein Carina Nebula, Milky Way galaxy ka core, aur Fornax A galaxy shamil hain, jismein 10 billion pixels tak ki clarity hai. ESA ke contributions se bane is powerful telescope ne apne coronagraph instrument se star ki blinding light ko cancel karke groundbreaking testing bhi prove ki hai. Full science operations 1 January 2027 se start honge!",
+  "key_points": [
+    "Nancy Grace Roman Space Telescope unveiled its first seven views and high-resolution images.",
+    "Designed to study dark energy, dark matter, and discover exoplanets at massive speed.",
+    "Images include the Carina Nebula Complex, Milky Way core, and Fornax A galaxy.",
+    "ESA contributed star trackers, batteries, and detectors for the coronagraph instrument.",
+    "Full science operations are expected to begin by 1 January 2027."
+  ],
+  "caveat": "The claims are based on a published ESA article and represent early mission updates and instrument testing.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Roman Space Telescope pehli images",
+      "visual_type": "science",
+      "visual": "A futuristic CGI or graphic of the Roman Space Telescope in space with text overlay about its first images."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Carina Nebula Complex high resolution",
+      "visual_type": "science",
+      "visual": "Stunning, high-resolution visual of the Carina Nebula showing glowing cosmic gas and stars."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Milky Way Galaxy Core mosaic",
+      "visual_type": "science",
+      "visual": "A dense star-filled mosaic showing millions of stars at the center of the Milky Way galaxy."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Coronagraph instrument starlight cancellation",
+      "visual_type": "science",
+      "visual": "Animation showing a bright star's glare being filtered out to reveal faint orbiting objects."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Fornax A galaxy merger remnants",
+      "visual_type": "science",
+      "visual": "Panoramic image of the Fornax A galaxy highlighting shell-like structures and rings."
+    },
+    {
+      "duration_seconds": 5,
+      "caption": "Full operations starting soon",
+      "visual_type": "science",
+      "visual": "Graphic displaying countdown or launch details towards full science operations by January 1, 2027."
+    }
+  ],
+  "description": "NASA's Nancy Grace Roman Space Telescope has unveiled its first breathtaking high-resolution images of the universe, showcasing cosmic structures, dark matter clues, and advanced coronagraph testing with ESA support.",
+  "hashtags": "#RomanSpaceTelescope #NASA #ESA #SpaceDiscovery #Astronomy #DarkMatter #Universe",
+  "primary_sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+  ],
+  "source_provenance": {
+    "publisher": "ESA",
+    "publisher_title": "First images from Roman space telescope unveiled",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "nasa.gov",
+      "text_sha256": "363a92483804999a7f66a877b6ce924e3444f32a5e277a692dfff4c285d9a3e9",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Roman space telescope launched on 30 August",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "First images unveiled on 7 December at American Geophysical Union Annual Meeting",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Full science operations expected to begin by 1 January 2027",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

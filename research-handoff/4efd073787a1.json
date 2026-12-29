@@ -1,0 +1,107 @@
+{
+  "handoff_id": "4efd073787a1",
+  "created_at": "2026-12-29T12:55:28.888828+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "UNESCO warns that a Mediterranean tsunami is inevitable",
+  "hook": "क्या Mediterranean sea में आने वाली तबाही से कोई नहीं बच सकता? UNESCO ने दी बड़ी चेतावनी!",
+  "voiceover": "UNESCO ने चेतावनी दी है कि Mediterranean region में एक सुनामी आना लगभग तय है! खूबसूरत beaches और शांत पानी के नीचे एक छिपा हुआ खतरा मंडरा रहा है। वैज्ञानिकों का कहना है कि कुछ सुनामी लहरें तो 10 मिनट से भी कम समय में shore पर पहुंच सकती हैं, यानी official warning आने से पहले ही हमला हो सकता है। फ्रेंच रिवेरा जैसे इलाकों में ऐतिहासिक रूप से खतरनाक लहरें आ चुकी हैं। हाल की research में Ligurian fault पर earthquake hazards का पता चला है। हालांकि वैज्ञानिकों के पास exact date नहीं है, लेकिन बढ़ती आबादी और खतरे को देखते हुए Nice और Cannes जैसे शहरों में emergency drills शुरू हो चुकी हैं।",
+  "key_points": [
+    "UNESCO warns a Mediterranean tsunami is almost inevitable within its projected timeframe.",
+    "Some tsunami waves can reach the shore in less than 10 minutes, leaving little time for warnings.",
+    "The Mediterranean basin has the second-highest number of historically recorded tsunamis after the Pacific.",
+    "Recent 2026 research examined earthquake hazards and the Ligurian Fault beneath the region's waters.",
+    "Coastal areas like Nice and Cannes are taking major steps, conducting emergency exercises, and earning 'Tsunami Ready' recognition."
+  ],
+  "caveat": "Based strictly on published UNESCO warnings and scientific research reports; does not predict exact dates for future events.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "UNESCO warns of Mediterranean tsunami",
+      "visual_type": "science",
+      "visual": "Text overlay on footage of calm blue Mediterranean water turning turbulent with a warning alert graphic."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Waves in under 10 minutes",
+      "visual_type": "science",
+      "visual": "Fast-motion computer simulation map showing waves hitting a crowded European beach rapidly."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Second highest tsunami history",
+      "visual_type": "science",
+      "visual": "Archival footage style depiction of historical coastal flooding and seismic wave movement across a basin."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "New research on underwater faults",
+      "visual_type": "science",
+      "visual": "3D geological cross-section animation showing an underwater fault line like the Ligurian Fault rupturing."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Communities taking action",
+      "visual_type": "science",
+      "visual": "Clips of coastal cities like Nice conducting emergency evacuation exercises and setting up refuge signs."
+    }
+  ],
+  "description": "UNESCO warns that a Mediterranean tsunami is inevitable, with research highlighting hidden earthquake hazards and waves that can strike in under 10 minutes.",
+  "hashtags": "#Mediterranean #Tsunami #UNESCO #ScienceNews #EarthquakeHazard #Geology",
+  "primary_sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+  ],
+  "source_provenance": {
+    "publisher": "ScienceDaily",
+    "publisher_title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+    "published_at": "2026-12-24T17:40:53+00:00",
+    "fetched_at": "2026-12-29T11:33:59.022618+00:00",
+    "text_sha256": "50263b5178ee86829f372a11a1ba73416abb6de4d653de4f2e0d94ff11dd3f98"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "MIT Technology Review",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "domain": "technologyreview.com",
+      "text_sha256": "9f7c31ee88fe823f7da158dba5ec49526cd07f582d8151ec9f588462665737ca",
+      "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+    },
+    {
+      "source_name": "NASA",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "domain": "nasa.gov",
+      "text_sha256": "c7785d845b290c4e1a28b69b42c339994f419d8e4ed1f9879621894ba944e4d3",
+      "excerpt": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Resea"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "UNESCO warned the probability of a tsunami wave exceeding one meter in the Mediterranean within 30 years is close to 100%.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Some waves can reach shore in less than 10 minutes.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "A 2026 study in Communications Earth & Environment examined earthquake hazards along the Ligurian Fault.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

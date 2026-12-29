@@ -1,0 +1,126 @@
+{
+  "handoff_id": "d26cb113bd77",
+  "created_at": "2026-12-29T12:55:28.885490+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "A common eye health supplement could supercharge cancer treatments",
+  "hook": "Kya ek aam eye health supplement cancer treatments ko supercharge kar sakta hai?",
+  "voiceover": "Kya ek aam eye health supplement cancer treatments ko supercharge kar sakta hai? University of Chicago ke researchers ne discover kiya hai ki zeaxanthin, ek natural nutrient jo normally eyes ki protection ke liye liya jata hai, immune system ki power ko badha sakta hai. Yeh plant-derived compound killer T cells ko stabilize karta hai, jisse woh cancer cells ko aur acchi tarah destroy kar paate hain. Animal studies mein, jab zeaxanthin ko immunotherapy drugs ke sath diya gaya, toh tumor growth slow ho gayi aur anticancereffects significantly increase ho gaye. Lekin yaad rakhein, yeh benefits abhi human patients mein unproven hain aur clinical trials zaroori hain.",
+  "key_points": [
+    "Zeaxanthin is a natural nutrient normally taken for eye health.",
+    "Researchers found it enhances CD8+ T cells to recognize and destroy cancer cells.",
+    "In mice experiments, pairing zeaxanthin with immunotherapy showed greater anticancer effects.",
+    "The compound is found in spinach, kale, and orange peppers."
+  ],
+  "caveat": "Benefits in human patients remain unproven, and clinical trials are required.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Eye health supplement linked to cancer fighting?",
+      "visual_type": "science",
+      "visual": "A bottle of eye supplements next to scientific graphics of cancer cells."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Discovered by University of Chicago researchers",
+      "visual_type": "science",
+      "visual": "Lab setting with researchers analyzing cellular structures under a microscope."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Zeaxanthin boosts killer T cells",
+      "visual_type": "science",
+      "visual": "3D animation showing immune T cells targeting and attacking a cancer cell."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Stronger results when paired with immunotherapy",
+      "visual_type": "science",
+      "visual": "Chart graphic comparing tumor growth reduction in animal models."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Found in everyday foods like spinach and kale",
+      "visual_type": "science",
+      "visual": "Fresh green vegetables like spinach, kale, and orange peppers on a table."
+    }
+  ],
+  "description": "New research suggests that zeaxanthin, a common eye health supplement and plant nutrient, may enhance cancer immunotherapy by boosting killer T cell activity. However, human trials are still needed.",
+  "hashtags": [
+    "#CancerResearch",
+    "#HealthNews",
+    "#ScienceDaily",
+    "#Immunotherapy",
+    "#Nutrition"
+  ],
+  "primary_sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
+  ],
+  "source_provenance": {
+    "publisher": "ScienceDaily",
+    "publisher_title": "A common eye health supplement could supercharge cancer treatments",
+    "published_at": "2026-12-28T10:42:26+00:00",
+    "fetched_at": "2026-12-29T11:34:05.159576+00:00",
+    "text_sha256": "74b213df5a9f2c70e3e4e242f4f80d923317082b7a04ffb2df926c1c89f91e22"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Zeaxanthin enhances CD8+ T cell function and immunotherapy efficacy in animal/lab models.",
+      "ai_review": {
+        "claim": "Zeaxanthin enhances CD8+ T cell function and immunotherapy efficacy in animal/lab models.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not mention zeaxanthin, CD8+ T cells, or immunotherapy efficacy; the source text is completely empty.",
+        "limitations": "Retrieved passages contain no text or evidence related to the claim."
+      }
+    },
+    {
+      "claim": "Benefits in human patients remain unproven.",
+      "ai_review": {
+        "claim": "Benefits in human patients remain unproven.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not mention human patients or unproven benefits.",
+        "limitations": "Retrieved passages contain no text or evidence related to the claim."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Zeaxanthin enhances CD8+ T cell function and immunotherapy efficacy in animal/lab models.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Benefits in human patients remain unproven.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T12:44:26.698986+00:00
+- Generated: 2026-12-29T12:54:15.168096+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 1,935 | 1,970.6 | 3.62% | 79.48 |
-| 2 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
-| 3 | [THE UNLUCKIEST NAME LETTERS? 💔🥶 \| A, S &amp; M Personality Facts! #shorts](https://www.youtube.com/shorts/orBKhg58CNo) — Learn With Truth | 11,482 | 1,243.7 | 0.24% | 71.51 |
-| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 19,668 | 869.3 | 2.84% | 70.53 |
-| 5 | [ଏ ଲୋକଟି ଯାହା ଦେଖିଲା😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/83pHN8HrWq4) — rk fact odia | 9,968 | 1,132.8 | 0.01% | 70.34 |
-| 6 | [The Science of Static Electricity! ⚡ #3danimation #animation](https://www.youtube.com/shorts/ItJEG7RrIlQ) — Shub D Films | 705 | 836.0 | 0.99% | 68.29 |
-| 7 | [Frozen Bubbles Look Like Magic! 😍](https://www.youtube.com/shorts/lx3aNq-5Ad0) — Facts Visor | 879 | 506.5 | 0.00% | 62.30 |
-| 8 | [All Chips Lovers Must Watch This! 😱🍟#shorts #chipslover #facts](https://www.youtube.com/shorts/jlFxaaihRps) — Fact ki Factory_11 | 324 | 491.1 | 0.00% | 61.99 |
-| 9 | [Apple Just Made the Thinnest iPhone Ever?! 😱📱 #shorts](https://www.youtube.com/shorts/_s8eo1TCmGE) — The content lab | 3,323 | 460.4 | 0.00% | 61.34 |
-| 10 | [Fevicol ka ye science fact 99% log nahi jaante! 😱 #ai  #shorts #facts](https://www.youtube.com/shorts/CGl3uc_xNrc) — Priyal Tech Tips | 291 | 235.3 | 6.19% | 60.83 |
+| 1 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
+| 2 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 2,148 | 1,875.4 | 3.77% | 79.14 |
+| 3 | [THE UNLUCKIEST NAME LETTERS? 💔🥶 \| A, S &amp; M Personality Facts! #shorts](https://www.youtube.com/shorts/orBKhg58CNo) — Learn With Truth | 11,635 | 1,238.4 | 0.25% | 71.47 |
+| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 19,828 | 870.1 | 2.81% | 70.51 |
+| 5 | [ଏ ପିଲାଟି ଅଳ୍ପକେ ବଞ୍ଚିଗଲା 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/LTdnRm4xevY) — rk fact odia | 667 | 1,030.9 | 0.00% | 69.39 |
+| 6 | [The Science of Static Electricity! ⚡ #3danimation #animation](https://www.youtube.com/shorts/ItJEG7RrIlQ) — Shub D Films | 775 | 769.8 | 1.16% | 67.64 |
+| 7 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 252 | 504.0 | 3.17% | 65.42 |
+| 8 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 1,390 | 580.1 | 0.29% | 63.94 |
+| 9 | [All Chips Lovers Must Watch This! 😱🍟#shorts #chipslover #facts](https://www.youtube.com/shorts/jlFxaaihRps) — Fact ki Factory_11 | 432 | 524.8 | 0.00% | 62.65 |
+| 10 | [Apple Just Made the Thinnest iPhone Ever?! 😱📱 #shorts](https://www.youtube.com/shorts/_s8eo1TCmGE) — The content lab | 3,462 | 469.0 | 0.00% | 61.53 |
 
 ## Weekly content direction
 

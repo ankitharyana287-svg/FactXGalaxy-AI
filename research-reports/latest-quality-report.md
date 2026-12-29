@@ -89,8 +89,20 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
+## Science ka Existential AI Crisis!
+- Completeness: 90/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
 ## Uranus ke Rings aur Moons: James Webb Space Telescope ka Kamal!
 - Completeness: 60/100
+- Independent review: INSUFFICIENT
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Border Deaths: Why Federal Surveillance Video Is Almost Never Reviewed
+- Completeness: 90/100
 - Independent review: INSUFFICIENT
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
@@ -143,12 +155,6 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## AI is giving people an extreme case of future shock
-- Completeness: 90/100
-- Independent review: INSUFFICIENT
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
 ## Hardly anyone uses this surprisingly simple way to lower blood pressure
 - Completeness: 80/100
 - Independent review: INSUFFICIENT
@@ -173,7 +179,7 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Just 5 minutes with AI changed nearly 1 in 3 people’s minds
+## What's Next In Space For 2027
 - Completeness: 90/100
 - Independent review: INSUFFICIENT
 - Missing fields: none
@@ -198,12 +204,6 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## A common eye health supplement could supercharge cancer treatments
-- Completeness: 90/100
-- Independent review: INSUFFICIENT
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Have We Finally Found Alien Life?
 - Completeness: 90/100
 - Independent review: INSUFFICIENT
 - Missing fields: none
@@ -239,7 +239,7 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!
+## Close Call! Ye Kaisa Accident Tha?
 - Completeness: 50/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Missing fields: none

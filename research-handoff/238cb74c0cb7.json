@@ -1,0 +1,98 @@
+{
+  "handoff_id": "238cb74c0cb7",
+  "created_at": "2026-12-29T12:55:28.886759+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Webb Details First Stars in Ancient Galaxy Hebe",
+  "hook": "Kya James Webb telescope ne universe ke sabse pehle stars ko dhund liya hai?",
+  "voiceover": "Kya James Webb telescope ne universe ke sabse pehle stars ko dhund liya hai? Astronomers ne ek purani galaxy, Hebe, mein massive Population III stars ke direct evidence discover kiye hain. Yeh galaxy tab exist karti thi jab universe sirf 440 million years purana tha. Hebe ke andar ke stars mein sirf hydrogen aur helium hai, heavy elements bilkul nahi. Research se pata chala hai ki yeh pristine stars sun se 100 times zyada massive ho sakte hain aur clusters mein form hote hain. Yeh discovery astronomy mein ek bada breakthrough hai!",
+  "key_points": [
+    "James Webb Space Telescope found evidence of Population III stars in galaxy Hebe.",
+    "Hebe existed when the universe was 440 million years old.",
+    "These stars consist primarily of hydrogen and helium with no heavy elements.",
+    "Analyses suggest these stars may exceed 100 times the mass of our Sun."
+  ],
+  "caveat": "Findings are based on new research papers and telescope observations, interpreted by scientists as the best fit for the data.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Universe ke sabse pehle stars!",
+      "visual_type": "science",
+      "visual": "Animation of primordial gas clouds in the early universe."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "James Webb Telescope ki nayi khoj",
+      "visual_type": "science",
+      "visual": "Rendering of the James Webb Space Telescope in space."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Pragya galaxy Hebe",
+      "visual_type": "science",
+      "visual": "NIRCam image showing Hebe and surrounding deep field."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Heavy elements ka absence",
+      "visual_type": "science",
+      "visual": "Graphic representation of hydrogen and helium gas composition."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Sun se 100 guna bade stars",
+      "visual_type": "science",
+      "visual": "Comparison graphic of a massive Population III star versus our Sun."
+    }
+  ],
+  "description": "James Webb Space Telescope reveals evidence of some of the earliest Population III stars in the primordial galaxy Hebe, dating back 440 million years after the Big Bang.",
+  "hashtags": "#JWST #Space #Astronomy #Universe #ScienceFacts #Hinglish",
+  "primary_sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+  ],
+  "source_provenance": {
+    "publisher": "ESA",
+    "publisher_title": "Evidence stacks up: Webb details some of first stars to form",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "nasa.gov",
+      "text_sha256": "363a92483804999a7f66a877b6ce924e3444f32a5e277a692dfff4c285d9a3e9",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Hebe existed when the Universe was 440 million years old.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Hebe's stars may exceed 100 times the mass of our Sun.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Population III stars contain no elements heavier than hydrogen and helium.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

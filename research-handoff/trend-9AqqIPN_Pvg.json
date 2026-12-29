@@ -1,0 +1,87 @@
+{
+  "handoff_id": "trend-9AqqIPN_Pvg",
+  "created_at": "2026-12-29T12:55:28.883050+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Ghar Ke Samaan Se 3 Crazy Science Tricks!",
+  "hook": "Kitchen mein rakhi in cheezon se aap aisi cheezein kar sakte ho jo dekh kar sabhi shock ho jayenge!",
+  "voiceover": "Agar aapko lagta hai ki science sirf badi laboratories mein hoti hai, toh yeh dekhiye! Sabse pehle, ek simple glass aur paani ke sath light ka refraction try karke dekhiye ki arrows ki direction kaise ulat jaati hai. Dusra, ek balloon mein thoda paani bhar kar use aag ke upar laane par kya balloon foontega ya nahi? Physics kehta hai ki paani heat ko absorb kar leta hai. Aur teesra, paani aur oil ki density difference se ek chhota sa lava lamp banana. Inmein se kaun sa trick aapne pehle try kiya hai? Comments mein batao aur aise hi interesting experiments ke liye follow karo!",
+  "key_points": [
+    "Refraction illusion using a glass of water and arrows",
+    "Heat absorption property of water using a filled balloon and fire",
+    "Density difference demonstration using oil and water"
+  ],
+  "caveat": "Always perform science experiments involving fire, glass, or liquids under adult supervision and with proper safety gear.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kitchen ke items se science?",
+      "visual_type": "B-roll",
+      "visual": "A person setting up a glass of water on a kitchen table with drawn arrows on paper behind it."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Arrow ki direction magic!",
+      "visual_type": "Demonstration",
+      "visual": "Close-up of arrows pointing right appearing to point left through the water glass due to refraction."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Balloon aur aag ka test",
+      "visual_type": "Demonstration",
+      "visual": "A water-filled balloon held safely close to a lit candle flame without bursting."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Oil aur paani ka layer",
+      "visual_type": "Demonstration",
+      "visual": "Pouring cooking oil into coloured water in a clear bottle, showing distinct separate layers."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Try karo aur batao!",
+      "visual_type": "Text Animation",
+      "visual": "Dynamic text asking viewers to comment their favourite trick with science experiment icons."
+    }
+  ],
+  "description": "Try these 3 amazing science experiments and illusions right at home using everyday household items! Let us know which one amazed you the most in the comments.",
+  "hashtags": [
+    "#shorts",
+    "#scienceexperiments",
+    "#diy",
+    "#sciencehacks",
+    "#learning"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/9AqqIPN_Pvg"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Does a water-filled balloon completely resist bursting when exposed to an open flame under normal conditions?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Does light refraction through a glass of water consistently reverse horizontal arrows regardless of viewing angle and distance?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

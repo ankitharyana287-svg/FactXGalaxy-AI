@@ -1,57 +1,57 @@
 {
   "title": "This invisible light could make indoor air safer",
-  "hook": "Kya ek invisible light indoor air ko germs se safe bana sakti hai?",
-  "voiceover": "Kya ek invisible light indoor air ko germs se safe bana sakti hai? Yeh far-UVC light hai, jo 222 nanometers wavelength ki hoti hai. Purani germicidal UV lights 254 nanometers ki hoti thi jo skin aur eyes ko damage karti thi, lekin far-UVC kam penetrate karti hai. Kuch studies kehti hain ki yeh pathogens ko khatam kar sakti hai, par scientists mein abhi bhi debate hai. Kuch ka kehna hai ki independent testing aur proper airflow ki zaroorat hai, kyunki yeh ozone bhi generate kar sakti hai. Biosecurity firms isme invest kar rahi hain, par experts mante hain ki yeh akele air cleaner ka solution nahi hai.",
+  "hook": "Kya ek invisible light indoor air ko safer bana sakti hai? Let's check out far-UVC!",
+  "voiceover": "Kya ek invisible light indoor air ko safer bana sakti hai? Meet far-UVC, ek 222-nanometer ultraviolet light jo air mein ghoom rahe pathogens ko continuous scrub kar sakti hai. Purane germicidal UV lamps human skin aur eyes ko damage karte the, par filtered far-UVC less deeply penetrate karta hai. Lekin scientists abhi bhi iski safety aur efficacy par disagree karte hain! Kuch studies kehti hain ye viruses ko hata sakti hai, toh kuch researchers ka kehna hai ki optimal lamp placement aur airflow abhi establish hona baaki hai. Iske alawa, ye ozone bhi generate kar sakti hai. So, kya ye ready hai? Watch till the end!",
   "key_points": [
-    "Far-UVC uses 222-nanometer wavelength invisible light to scrub pathogens from indoor air continuously.",
-    "Older germicidal systems used 254-nanometer light which could injure human skin and eyes.",
-    "Scientists disagree on readiness; results from studies have been mixed regarding real-world efficacy.",
-    "Far-UVC lamps can also generate ozone, which can irritate airways and create pollutants."
+    "Far-UVC uses 222-nanometer ultraviolet light to continuously scrub pathogens from indoor air.",
+    "Unlike older 254-nanometer systems, filtered far-UVC penetrates skin and eye tissues less deeply, reducing damage risk.",
+    "Scientists and researchers disagree on widespread readiness, noting mixed study results, airflow challenges, and ozone generation.",
+    "Biosecurity firms are already selling devices ranging from bare bulbs to whole-room systems."
   ],
-  "caveat": "UNVERIFIED: The claims about far-UVC efficacy and safety in everyday indoor spaces are still debated by researchers, and results from preliminary studies are mixed.",
+  "caveat": "UNVERIFIED: Claims are based solely on the provided text draft and require independent scientific verification.",
   "scenes": [
     {
       "duration_seconds": 6,
       "caption": "Invisible light for safer air?",
       "visual_type": "science",
-      "visual": "Animation showing respiratory particles and invisible UV light killing a virus in the air."
+      "visual": "Animation showing microscopic respiratory particles floating in indoor air with an invisible light beam targeting them."
     },
     {
       "duration_seconds": 8,
-      "caption": "What is Far-UVC?",
+      "caption": "What is far-UVC?",
       "visual_type": "science",
-      "visual": "Diagram comparing 222-nanometer far-UVC light with older 254-nanometer germicidal lights."
+      "visual": "Graphic comparing old 254nm UV light with the new 222nm far-UVC wavelength interacting with air."
     },
     {
-      "duration_seconds": 7,
+      "duration_seconds": 8,
       "caption": "Mixed scientific results",
       "visual_type": "science",
-      "visual": "Footage of a lab setting or research facility with text showing mixed test results."
+      "visual": "Split screen showing laboratory test data and researchers discussing air transmission studies."
     },
     {
       "duration_seconds": 8,
-      "caption": "Ozone and safety concerns",
+      "caption": "Ozone and airflow concerns",
       "visual_type": "science",
-      "visual": "Close up of an air purifier or UV lamp device showing chemical byproduct generation icons."
+      "visual": "Diagram illustrating indoor airflow patterns and potential ozone byproduct generation near lamps."
     },
     {
       "duration_seconds": 7,
-      "caption": "Not a one-shot solution",
+      "caption": "Market products available now",
       "visual_type": "science",
-      "visual": "Wide shot of an indoor room with ventilation airflow and text about public standards."
+      "visual": "Footage or mockups of commercial far-UVC devices, portable gadgets, and development kits."
     }
   ],
-  "description": "Yeh video far-UVC invisible light technology ke baare mein baat karti hai jo indoor air ko safer banane ka daava karti hai, lekin iske scientific debates aur safety concerns ko bhi highlight karti hai.",
+  "description": "Explore how far-UVC invisible light lamps are being developed to make indoor air safer, alongside the scientific debates on their efficacy, airflow challenges, and ozone risks.",
   "hashtags": [
     "#FarUVC",
     "#IndoorAir",
     "#ScienceNews",
     "#TechReview",
-    "#AirSafety"
+    "#HealthTech"
   ],
   "claims_to_check": [
-    "Far-UVC light with a 222-nanometer wavelength is less damaging to skin and eyes than 254-nanometer light.",
-    "Far-UVC lamps can continuously scrub pathogens from indoor air.",
+    "Far-UVC uses a 222-nanometer wavelength that penetrates skin and eye tissues less deeply.",
+    "A 2024 study found far-UVC reduced airborne murine norovirus by 99.8% in an animal-care facility room.",
     "Far-UVC lamps can generate ozone which can irritate airways."
   ],
   "sources": [
@@ -61,7 +61,7 @@
   "source_title": "This invisible light could make indoor air safer",
   "research_model": "Gemini",
   "source_text_sha256": "09fbfa1d28227fde035cebd664b08c27b9777a0613ef69f6e3a45a5b7503d6a8",
-  "source_fetched_at": "2026-12-29T12:44:56.017402+00:00",
+  "source_fetched_at": "2026-12-29T12:54:49.660800+00:00",
   "source_domain": "www.technologyreview.com",
   "source_published": "2026-12-28T10:00:00+00:00",
   "source_excerpt": "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air. But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use. Related Story Why we’re watching these climate tech companies Read next Germicidal UV light is nothing new. Hospitals, wastewater plants, and food processing facilities have used it for decades, but those systems employ light with a wavelength of 254 nanometers, which can injure human skin and eyes. That’s why air-disinfection systems typically confine the technology to ducts or aim it above people’s heads. By comparison, far-UVC has a wavelength of 222 nanometers; when filtered, that light penetrates skin and eye tissues less deeply, reducing the risk of damage. That could bring",
@@ -72,78 +72,78 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T12:45:23.517471+00:00",
+    "checked_at": "2026-12-29T12:55:17.835258+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
-        "title": "Strange distortions in cosmic light could unmask dark matter",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+        "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
         "domain": "sciencedaily.com",
-        "text_sha256": "a8f14ab1de037dbb7999bf5f7eb64a83fc7cf40eddf320729e490ce66d746d5f",
-        "excerpt": "Strange distortions in cosmic light could unmask dark matter | ScienceDaily Science News from research organizations Strange distortions in cosmic light could unmask dark matter Date: December 28, 2026 Source: The University of Hong Kong Summary: Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Artist’s impression illustrating how wave-like density patterns produced by ultralight dark matter could warp space and alter the path of light from a distant source. As the light travels past the lensing object on its way to Earth, it follows a distorted path shaped by the surrounding mass distribution. The reflective sphere symbolizes the still-unknown nature of dark matter. The image was created using 3D computer graphics software. Credit: Amruth Alfred Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects. For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predict"
+        "text_sha256": "590ddf6f9219d7c006e015a391191d9322c92273123989ff85e8f06982a24183",
+        "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
       },
       {
-        "source_name": "NASA",
-        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-        "domain": "nasa.gov",
-        "text_sha256": "1157fe12e8368bacc141315c997bf02a5d475ff1b1a1ad3e22743bd9b85dc9f1",
-        "excerpt": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Researc"
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
       }
     ],
     "claim_checks": [
       {
-        "claim": "Far-UVC light with a 222-nanometer wavelength is less damaging to skin and eyes than 254-nanometer light.",
+        "claim": "Far-UVC uses a 222-nanometer wavelength that penetrates skin and eye tissues less deeply.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no exact passages or information regarding this claim.",
-        "limitations": "The retrieved passages are empty for this source."
+        "explanation": "The provided passages do not contain any information about far-UVC wavelengths or their penetration into skin and eye tissues.",
+        "limitations": "The retrieved passages have empty exact_passages arrays and are completely unrelated to the claims."
       },
       {
-        "claim": "Far-UVC lamps can continuously scrub pathogens from indoor air.",
+        "claim": "A 2024 study found far-UVC reduced airborne murine norovirus by 99.8% in an animal-care facility room.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no exact passages or information regarding this claim.",
-        "limitations": "The retrieved passages are empty for this source."
+        "explanation": "The provided passages do not contain any information about a 2024 study or airborne murine norovirus reduction.",
+        "limitations": "The retrieved passages have empty exact_passages arrays and are completely unrelated to the claims."
       },
       {
         "claim": "Far-UVC lamps can generate ozone which can irritate airways.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided retrieved passages contain no exact passages or information regarding this claim.",
-        "limitations": "The retrieved passages are empty for this source."
+        "explanation": "The provided passages do not mention far-UVC lamps generating ozone or airway irritation.",
+        "limitations": "The retrieved passages have empty exact_passages arrays and are completely unrelated to the claims."
       }
     ],
     "retrieved_passages_by_claim": [
       {
-        "claim": "Far-UVC light with a 222-nanometer wavelength is less damaging to skin and eyes than 254-nanometer light.",
+        "claim": "Far-UVC uses a 222-nanometer wavelength that penetrates skin and eye tissues less deeply.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
             "domain": "sciencedaily.com",
             "exact_passages": []
           },
           {
-            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-            "domain": "nasa.gov",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
             "exact_passages": []
           }
         ]
       },
       {
-        "claim": "Far-UVC lamps can continuously scrub pathogens from indoor air.",
+        "claim": "A 2024 study found far-UVC reduced airborne murine norovirus by 99.8% in an animal-care facility room.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
             "domain": "sciencedaily.com",
             "exact_passages": []
           },
           {
-            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-            "domain": "nasa.gov",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
             "exact_passages": []
           }
         ]
@@ -152,19 +152,19 @@
         "claim": "Far-UVC lamps can generate ozone which can irritate airways.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
             "domain": "sciencedaily.com",
             "exact_passages": []
           },
           {
-            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-            "domain": "nasa.gov",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
             "exact_passages": []
           }
         ]
       }
     ],
-    "limitations": "None of the claims are mentioned in the provided retrieved passages.",
+    "limitations": "All retrieved passages are empty ('exact_passages': []) and therefore provide no text to corroborate or contradict any of the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "publication_allowed": false

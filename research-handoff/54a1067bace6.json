@@ -1,0 +1,99 @@
+{
+  "handoff_id": "54a1067bace6",
+  "created_at": "2026-12-29T12:55:28.888433+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "hook": "NASA is using commercial satellite data to monitor Earth, but how do they make sure it's actually accurate?",
+  "voiceover": "NASA's Commercial Satellite Data Acquisition Program brings in commercial Earth observation data to monitor our dynamic planet. But before scientists can use it, the data must pass rigorous tests. Evaluated by experts using a collaborative framework with the European Space Agency, commercial data is checked against five key criteria, including metadata completeness, user support, and technical quality. Providers must submit products for detailed documentation reviews and validation checks assessing radiometric and geometric performance. By ensuring transparency and high scientific standards, this process turns commercial satellite imagery into trusted resources for Earth system science.",
+  "key_points": [
+    "The CSDA Program provides licensed access to commercial Earth observation data to augment NASA's research.",
+    "Data must meet five criteria: accessibility, metadata accuracy, data quality, user support, and scientific usefulness.",
+    "Evaluations include documentation reviews and detailed validation of radiometric and geometric attributes.",
+    "NASA collaborates with the European Space Agency via a Joint Earth Observation Mission Quality Assessment Framework."
+  ],
+  "caveat": "The specific evaluation elements depend entirely on the type of data being assessed, such as non-optical GNSS sensors versus optical imagers.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "NASA's CSDA Program",
+      "visual_type": "science",
+      "visual": "A graphic showing commercial satellite imagery augmenting NASA's Earth-observing fleet."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Five Core Evaluation Criteria",
+      "visual_type": "science",
+      "visual": "An animation highlighting the five criteria like data quality, accessibility, and metadata."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Documentation & Validation Reviews",
+      "visual_type": "science",
+      "visual": "Charts and technical data streams displaying radiometric and geometric calibration checks."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "NASA & ESA Collaboration",
+      "visual_type": "science",
+      "visual": "Graphics representing the joint quality assessment framework between NASA and the European Space Agency."
+    }
+  ],
+  "description": "Discover how NASA's CSDA Program evaluates commercial satellite data through rigorous documentation reviews, calibration, and validation to ensure scientific integrity.",
+  "hashtags": [
+    "#NASA",
+    "#EarthScience",
+    "#SatelliteData",
+    "#SpaceTech",
+    "#ScienceResearch"
+  ],
+  "primary_sources": [
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "domain": "www.esa.int",
+      "text_sha256": "796a7eb2ada394faecc2d106e09deb5f1004fba350ce5b224bded40a4dcbee7a",
+      "excerpt": "BepiColombo orbiters to separate on 9–10 December Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Operations ] BepiColombo orbiters to separate on 9–10 December 04 DEC. 2026 publication date After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time. BepiColombo’s arrival is one of the most operationally challenging sequences ever attempted by ESA. Following the separation of the Mercury Transfer Module on 3 September, the remaining spacecraft stack entered orbit around the little planet on 21 November 2026. BepiColombo is the second mission ever to orbit around Mercury, one of the least explored planets in the Solar System. Since 21 November, the composite spacecraft has been steering itself closer to the surface through a series of manoeuvres. On 9 December, they will have reached Mio’s science orbit. At just the right moment, the power and data links between the spacecraft will disconnect, a blade will cut the wires holding them together, and a spring mechanism will push MPO and Mio apart. The separation of MPO and Mio will be the final"
+    },
+    {
+      "source_name": "NASA",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "domain": "www.nasa.gov",
+      "text_sha256": "b38c53356e1fbe9c1b7b3f355beaa869c4c471fa8451d0e306a67bf32244eb5f",
+      "excerpt": "NASA’s MoonFall Lunar Drones Taking Shape at JPL - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Trave"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "The CSDA Program has awarded contracts to 23 commercial satellite data providers.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "The program uses a Joint Earth Observation Mission Quality Assessment Framework with the European Space Agency.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,0 +1,97 @@
+{
+  "handoff_id": "2939a778377f",
+  "created_at": "2026-12-29T12:55:28.888997+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "How a Secret Dust Blindly Tested BepiColombo's Mercury Instruments!",
+  "hook": "Can a secret artificial dust help scientists blindly test instruments heading to the least explored planet of our inner Solar System? Let's find out!",
+  "voiceover": "Meet Mercury Y, a secret simulant dust created in Germany by Océane Barraud's team at DLR and Iris Weber from the University of Münster. Because we cannot visit Mercury's surface to collect physical samples, scientists crafted this mysterious 40-gram dust combining synthetic and natural materials with low iron content. They posted small grams of this confidential dust to laboratories worldwide. Using replica instruments, teams tested the samples blindly without knowing the composition! After analysis, they compared results, proving that combining multiple instruments gives the most accurate analysis. Now, BepiColombo has arrived at Mercury to start science observations in April!",
+  "key_points": [
+    "Mercury Y is a secret simulant dust created in Germany by DLR and the University of Münster.",
+    "Scientists posted grams of the confidential dust to teams working on five BepiColombo instruments for blind testing.",
+    "The dust mimics Mercury's expected low iron content and volatile elements.",
+    "Combining data from multiple instruments showed the most accurate analysis, giving scientists confidence for real data."
+  ],
+  "caveat": "This draft is unverified and based solely on the provided ESA text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "A secret dust for Mercury!",
+      "visual_type": "science",
+      "visual": "Close-up of dark simulant dust in a laboratory setting representing Mercury Y."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Why build a fake Mercury surface?",
+      "visual_type": "science",
+      "visual": "Graphic or photo showing the cratered, difficult-to-observe surface of planet Mercury."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Crafting Mercury Y in Germany",
+      "visual_type": "science",
+      "visual": "Laboratory setup showing instruments and materials used to combine synthetic and low-iron natural elements."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Blind testing instrument teams",
+      "visual_type": "science",
+      "visual": "Scientists working in a laboratory or cleanroom analyzing samples without knowing the exact composition."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "BepiColombo arrives at Mercury!",
+      "visual_type": "science",
+      "visual": "Animation or graphic of the BepiColombo spacecraft near Mercury."
+    }
+  ],
+  "description": "Discover how scientists used a secret artificial dust called Mercury Y to blindly test BepiColombo's scientific instruments before its observations of Mercury.",
+  "hashtags": [
+    "#BepiColombo",
+    "#Mercury",
+    "#SpaceScience",
+    "#ESA",
+    "#Astronomy"
+  ],
+  "primary_sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments"
+  ],
+  "source_provenance": {
+    "publisher": "ESA",
+    "publisher_title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "domain": "science.nasa.gov",
+      "text_sha256": "0a62e5cddc288e21231c8f0de2580b52cc808d2a43ac80c68db4cfe3fa5bd32b",
+      "excerpt": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 6 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeron"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Mercury Y was created by Océane Barraud's team at DLR in collaboration with Iris Weber from the University of Münster.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "BepiColombo arrived at Mercury and scientific observations are due to start in April.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

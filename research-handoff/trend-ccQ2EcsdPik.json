@@ -1,0 +1,82 @@
+{
+  "handoff_id": "trend-ccQ2EcsdPik",
+  "created_at": "2026-12-29T12:55:28.882658+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?",
+  "hook": "Bade cargo ships samandar ke beech bina ruke mahino kaise chalte hain? Kya aapne kabhi socha hai?",
+  "voiceover": "Samandar mein chalne wale yeh vishal cargo ships kisi floating city jaise hote hain. Inmein aisi kya technology hoti hai jo inhein itna heavy load lekar lambe safar par jaane deti hai? Reports ke mutabiq, inke huge engines aur ballast systems inki stability maintain karte hain. Lekin kya yeh saari systems poori tarah automated hoti hain ya crew members ko manual control rakhna padta hai? Kuch sources kehte hain ki modern ships satellite navigation aur advanced sonar par depend karte hain. Is vishal engineering ke peeche ka asal mechanism kya hai, yeh check karna zaroori hai.",
+  "key_points": [
+    "Cargo ships apne massive size aur weight ke bawajood samandar mein kaise float karte hain",
+    "Ballast system ka use karke ship ki buoyancy aur balance ko kaise control kiya jata hai",
+    "Modern navigation aur engine technology ka role ship ki long-distance travel mein",
+    "Automation aur human crew ke beech ka balance deep ocean voyages ke dauran"
+  ],
+  "caveat": "Yeh daave unverified hain aur inhein primary marine engineering manuals se verify kiya jana chahiye.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Bada cargo ship samandar mein",
+      "visual_type": "Stock Video",
+      "visual": "A massive cargo container ship cruising through deep blue ocean waves."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Ship ka andar ka mechanism",
+      "visual_type": "Animation / Graphic",
+      "visual": "A 3D graphic animation showing the internal engine room and ballast tanks of a ship."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Navigation bridge aur screens",
+      "visual_type": "Stock Footage",
+      "visual": "Ship captain looking at digital radar screens and modern navigation maps on the bridge."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Balance aur stability ka sawal",
+      "visual_type": "Text Graphic",
+      "visual": "A split screen showing rough ocean waves with a question mark graphic on top."
+    }
+  ],
+  "description": "Explore the fascinating engineering and technology behind massive ocean-going cargo ships. Let's look at how these giants navigate deep waters. (Draft unverified, subject to primary source checking.)",
+  "hashtags": [
+    "#ShipTechnology",
+    "#Engineering",
+    "#OceanGiants",
+    "#MarineLife",
+    "#Facts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/ccQ2EcsdPik"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

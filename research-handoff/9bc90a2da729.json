@@ -1,0 +1,99 @@
+{
+  "handoff_id": "9bc90a2da729",
+  "created_at": "2026-12-29T12:55:28.886283+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "BepiColombo Becomes First Two-Spacecraft Mission at Mercury",
+  "hook": "History ban gayi hai! BepiColombo ban gaya hai Mercury par orbit karne wala pehla two-spacecraft mission!",
+  "voiceover": "Space exploration mein ek bada milestone achieve ho gaya hai! ESA aur JAXA ka BepiColombo mission ab successfully Mercury ke orbit mein hai, aur woh bhi do alag-alag spacecraft ke sath. 9 December 2026 ki raat ko, ESA ka Mercury Planetary Orbiter yaani MPO aur JAXA ka Mio orbiter ek dusre se separate ho gaye. Yeh history ka pehla aesa mission hai jo do spacecraft ke sath Mercury ko orbit kar raha hai. Alag-alag locations se measurements lekar yeh mission Mercury ka ek complete picture dega. Science operations April 2027 se start honge, jisse hamare Solar System aur Earth ke evolution ke baare mein aur bhi naye secrets pata chalenge!",
+  "key_points": [
+    "ESA and JAXA's BepiColombo is the first mission to orbit Mercury with two spacecraft at the same time.",
+    "The European MPO and Japan's Mio orbiters successfully separated on the night of 9 December 2026.",
+    "Taking measurements from two different locations will provide a complete picture of Mercury.",
+    "Science operations for both orbiters are scheduled to begin in April 2027."
+  ],
+  "caveat": "Science operations are set to begin in April 2027, and full health checks and orbit adjustments are still ongoing.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "BepiColombo reaches Mercury!",
+      "visual_type": "science",
+      "visual": "Animation showing BepiColombo spacecraft arriving at Mercury in the inner Solar System."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "MPO and Mio separate",
+      "visual_type": "science",
+      "visual": "Simulation of ESA's MPO and JAXA's Mio orbiters separating from each other in space."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Mission Control celebration",
+      "visual_type": "science",
+      "visual": "ESA and JAXA team members at the mission control center overseeing the separation milestone."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "First photo of Mercury",
+      "visual_type": "science",
+      "visual": "The first image of Mercury captured by the SIMBIO-SYS science camera on ESA's MPO."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Groundbreaking science ahead",
+      "visual_type": "science",
+      "visual": "Graphic illustrating the two orbiters studying Mercury's magnetic field and surface structure."
+    }
+  ],
+  "description": "ESA and JAXA's BepiColombo mission achieves a historic milestone by successfully separating its MPO and Mio orbiters at Mercury, becoming the first two-spacecraft mission to orbit the planet.",
+  "hashtags": "#BepiColombo #Mercury #SpaceExploration #ESA #JAXA #Astronomy #ScienceNews",
+  "primary_sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+  ],
+  "source_provenance": {
+    "publisher": "ESA",
+    "publisher_title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "domain": "science.nasa.gov",
+      "text_sha256": "6bf3f1aefabd072957e180ed08820a084ccef989e330319f00263a51b0d19c33",
+      "excerpt": "APOD: 2026 December 26 - Starry Night by Jean-François Millet - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Res"
+    },
+    {
+      "source_name": "NASA",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "domain": "www.nasa.gov",
+      "text_sha256": "1590211fcad654b95d691d54c3186d38cab03b5ef7e3df2575c5e967488597ce",
+      "excerpt": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Researc"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "MPO and Mio separated on 9 December 2026.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Science operations will begin in April 2027.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

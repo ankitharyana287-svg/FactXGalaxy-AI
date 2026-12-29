@@ -1,0 +1,70 @@
+{
+  "title": "Close Call! Ye Kaisa Accident Tha?",
+  "hook": "Ek second ki deri aur sab kuch khatam ho sakta tha! Kya aapko pata hai achanak aisi situations mein hamara dimag kaise kaam karta hai?",
+  "voiceover": "Achanak samne aane wale khatre ko dekhkar hamara brain 'fight or flight' mode mein chala jata hai. Is process mein body adrenaline release karti hai, jisse muscles ko instant energy milti hai aur reaction time badh jata hai. Lekin sawal yeh hai ki kya yeh reflex training se behtar ho sakta hai? Kuch studies yeh claim karti hain ki alertness hone par hum aisi situations se jaldi nikal sakte hain. Kya aap kabhi achanak kisi accident se baal-baal bache hain? Comments mein bataiye.",
+  "key_points": [
+    "Achanak khatre par body 'fight or flight' response activate karti hai.",
+    "Adrenaline release hone se reaction time temporary fast ho jata hai.",
+    "Reflexes aur awareness aisi unexpected moments mein jaan bacha sakte hain."
+  ],
+  "caveat": "Reaction times aur physiological responses vyakti ke physical fitness aur mental alertness par depend karte hain, jiske sabhi ke liye alag parinaam ho sakte hain.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Ek second ki deri!",
+      "visual_type": "Stock Video / Animation",
+      "visual": "A fast-moving blurred background with a sudden stop motion effect, representing a close call."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Dimag aur body ka reaction",
+      "visual_type": "Graphic Animation",
+      "visual": "A simple brain diagram highlighting the nervous system and adrenaline rush concept."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Reflexes kaise kaam karte hain?",
+      "visual_type": "Stock Footage",
+      "visual": "A person quickly stepping back from a sudden obstacle outdoors."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Aapka kya experience hai?",
+      "visual_type": "Text on Screen / B-Roll",
+      "visual": "A clean comment-prompt graphic asking viewers about their close-call experiences."
+    }
+  ],
+  "description": "Ek close call ke baad hamare body mein kya hota hai? Jaaniye adrenaline aur reflexes ke is short video mein. Yeh draft unverified hai aur primary sources se check kiya jana chahiye.",
+  "hashtags": [
+    "#Shorts",
+    "#ScienceFacts",
+    "#HumanBody",
+    "#Reflexes",
+    "#Educational"
+  ],
+  "claims_to_check": [
+    "Kya adrenaline release hone se exact reaction time measurable tarike se improve hota hai?",
+    "Kya 'fight or flight' response har achanak aane wale physical danger mein ek jaise kaam karta hai?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/LTdnRm4xevY"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/LTdnRm4xevY"
+  ],
+  "trend_reference_title": "ଏ ପିଲାଟି ଅଳ୍ପକେ ବଞ୍ଚିଗଲା 😳😳😳#viral #fact #shorts #youtubeshorts",
+  "trend_reference_channel": "rk fact odia",
+  "trend_score_at_discovery": 69.39,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-LTdnRm4xevY",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T12:55:28.826949+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

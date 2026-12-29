@@ -1,0 +1,98 @@
+{
+  "handoff_id": "be25100da016",
+  "created_at": "2026-12-29T12:55:28.885091+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Gaia Releases Largest-Ever Cosmic Data!",
+  "hook": "Kya aapko pata hai ki ESA ka Gaia mission lekar aa raha hai sabse bada cosmic data?",
+  "voiceover": "European Space Agency aur Gaia mission representatives unveil karne wale hain Gaia Data Release 4, jo mission ka pehla principal data release hai. Yeh data based hai half observations par jo gather ki gayi hain mission ke 11-year lifetime ke dauran. Yeh cosmic data ka treasure trove offer karega unprecedented insights hamari Milky Way galaxy aur galactic neighbourhood ke baare mein. ESA ke Gaia ne map kiya hai position, distance, proper motions, brightness aur colour do billion se zyada stars ka. Yeh observations advance karegi hamari understanding ko galaxy ki origin aur evolutionary history par.",
+  "key_points": [
+    "Gaia Data Release 4 is the mission's first principal data release.",
+    "It is based on half the observations gathered over an 11-year lifetime.",
+    "Gaia surveyed the sky mapping over two billion stars."
+  ],
+  "caveat": "This is unverified cosmic data information based solely on the provided ESA text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Gaia releases largest-ever cosmic data!",
+      "visual_type": "science",
+      "visual": "A graphic showing cosmic data release headlines from ESA."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Gaia Data Release 4",
+      "visual_type": "science",
+      "visual": "Animation representing space missions and satellite data collection."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "11 years of observations",
+      "visual_type": "science",
+      "visual": "Visuals depicting the Milky Way galaxy and distant space."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Mapping over two billion stars",
+      "visual_type": "science",
+      "visual": "Graphic stars mapping positions, brightness, and colors."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Understanding galaxy evolution",
+      "visual_type": "science",
+      "visual": "Astrophysics graphics showing the structure and origin of the galaxy."
+    }
+  ],
+  "description": "Watch live as ESA's Gaia mission unveils its largest-ever cosmic data release, offering unprecedented insights into our Milky Way galaxy.",
+  "hashtags": [
+    "#Gaia",
+    "#ESA",
+    "#Space",
+    "#MilkyWay",
+    "#Astronomy"
+  ],
+  "primary_sources": [
+    "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data"
+  ],
+  "source_provenance": {
+    "publisher": "ESA",
+    "publisher_title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "www.nasa.gov",
+      "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Gaia Data Release 4 is the mission's first principal data release.",
+      "ai_review": {
+        "claim": "Gaia Data Release 4 is the mission's first principal data release.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpt does not mention Gaia Data Release 4 or its status as a principal data release."
+      }
+    },
+    {
+      "claim": "Gaia surveyed more than two billion stars.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

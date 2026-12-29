@@ -1,0 +1,89 @@
+{
+  "handoff_id": "14ec0f00bc1e",
+  "created_at": "2026-12-29T12:55:28.881872+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Do Baboons Love Learning Just Like Humans?",
+  "hook": "Kya baboons bhi humans ki tarah sirf seekhne ke mazey ke liye difficult tasks chunte hain?",
+  "voiceover": "Kya animals bhi humans ki tarah learning enjoy karte hain? Ek fascinating study mein, researchers ne 22 Guinea baboons par touchscreens ka use kiya. Yeh monkeys apni marzi se testing booths par aate the. Most baboons ne easy food rewards ko choose kiya, lekin do baboons—jinka naam Mako aur Lome tha—ne easy food chhodkar challenging tasks select kiye! Iska matlab hai ki kuch baboons learning ke process ko inherently rewarding mante hain. Halanki, scientists ka kehna hai ki yeh small captive group tha, aur yeh kehna abhi jaldi hoga ki baboons khud ki progress track kar sakte hain ya nahi.",
+  "key_points": [
+    "22 Guinea baboons were tested using automated touchscreens in France.",
+    "Baboons could choose tasks of varying difficulty and participate voluntarily.",
+    "Most baboons favored easy tasks for guaranteed food rewards.",
+    "Two baboons, Mako and Lome, repeatedly chose more challenging tasks instead of easy food.",
+    "Researchers suggest some monkeys may find learning itself rewarding, similar to human curiosity."
+  ],
+  "caveat": "Scientists caution that the study involved a small group of captive, highly trained baboons, and they have not yet established if baboons actively track their own progress.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Do baboons share a human trait?",
+      "visual_type": "science",
+      "visual": "Footage of Guinea baboons resting in an outdoor enclosure near automated touchscreen booths."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "A voluntary touchscreen experiment",
+      "visual_type": "science",
+      "visual": "A graphic showing baboons interacting with a touchscreen to identify symbols for food rewards."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Easy food vs hard mental challenges",
+      "visual_type": "science",
+      "visual": "An animation split screen showing easy tasks versus complex tasks with multiple incorrect symbols."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Meet Mako and Lome!",
+      "visual_type": "science",
+      "visual": "Close-up of a baboon looking curiously at a screen, highlighting the two individuals who chose harder tasks."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Learning for the sake of it?",
+      "visual_type": "science",
+      "visual": "Text overlay and lab graphics showing that learning may be its own reward, but more studies are needed."
+    }
+  ],
+  "description": "A recent study published in PLOS One reveals that some Guinea baboons voluntarily choose challenging tasks over easy food rewards, suggesting a form of curiosity once thought exclusive to humans.",
+  "hashtags": [
+    "#ScienceNews",
+    "#AnimalBehavior",
+    "#Baboons",
+    "#PrimateCuriosity",
+    "#ScienceShorts"
+  ],
+  "primary_sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+  ],
+  "source_provenance": {
+    "publisher": "ScienceDaily",
+    "publisher_title": "Scientists discover a surprisingly human trait in baboons",
+    "published_at": "2026-12-24T10:24:55+00:00",
+    "fetched_at": "2026-12-29T11:34:08.591050+00:00",
+    "text_sha256": "53008ae8b077e79be63f622690f8e5e9c13e523c5be2496a1711ffba1df9e0d4"
+  },
+  "independent_evidence": [],
+  "claim_checks": [
+    {
+      "claim": "Did two baboons named Mako and Lome choose harder tasks over easy food?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Was the study published on December 9, 2026, in PLOS One by Noëmon Baudouin and colleagues?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

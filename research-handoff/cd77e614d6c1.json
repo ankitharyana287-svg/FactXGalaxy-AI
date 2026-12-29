@@ -1,0 +1,100 @@
+{
+  "handoff_id": "cd77e614d6c1",
+  "created_at": "2026-12-29T12:55:28.884633+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "NASA Hubble Spots Star Siphoning Planet's Atmosphere!",
+  "hook": "Kya ek star ek planet ki poori hawa khinch raha hai? Dekhiye Hubble ka yeh hairan karne wala khulasa!",
+  "voiceover": "NASA ke Hubble Space Telescope ne ek ajeeb aur naya nazaara dekha hai! Exoplanet DS Tucanae A b ki atmosphere sirf strip nahi ho rahi, balki star ke magnetic field se siphon ho rahi hai. Yeh young Neptune-sized planet apne star ke itna kareeb hai ki iski escaping hydrogen gas star ki taraf high speeds mein khechi ja rahi hai. Scientists ke mutabiq, yeh magnetic star-planet interaction ka pehla aisa unokha example hai. Kya yeh planet apna sab kuch kho dega? Aise hi space mysteries ke liye bane rahiye!",
+  "key_points": [
+    "Hubble spots host star stripping planet DS Tucanae A b atmosphere",
+    "Gas is funneled toward the star by its magnetic field (magnetic siphoning)",
+    "Planet orbits a young Sun-like star located 140 light-years away",
+    "Escaping hydrogen gas moves inward at speeds between 60 and 250 miles per second"
+  ],
+  "caveat": "Yeh draft sirf di gayi source text par aadharit hai aur isme koi extra ya unverified fact nahi joda gaya hai.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "NASA Hubble Space Telescope Discoveries",
+      "visual_type": "science",
+      "visual": "Artist's concept animation of exoplanet DS Tucanae A b and its host star."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Exoplanet Atmosphere Stripped by Star",
+      "visual_type": "science",
+      "visual": "Graphic showing stellar winds and radiation stripping gas away from a planet."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Magnetic Siphoning Phenomenon",
+      "visual_type": "science",
+      "visual": "Animation showing gas flowing inward and splitting toward the star's magnetic poles."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "High-Speed Hydrogen Gas Streams",
+      "visual_type": "science",
+      "visual": "Ultraviolet light visualization of gas streaming at 60 to 250 miles per second."
+    }
+  ],
+  "description": "NASA's Hubble Telescope spots host star stripping planet's atmosphere in a unique magnetic siphoning phenomenon. Watch to learn about exoplanet DS Tucanae A b.",
+  "hashtags": [
+    "#NASA",
+    "#HubbleTelescope",
+    "#Space",
+    "#Astronomy",
+    "#Exoplanet",
+    "#ScienceNews"
+  ],
+  "primary_sources": [
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "www.nasa.gov",
+      "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    },
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "www.esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Did Hubble observe DS Tucanae A b atmosphere being siphoned by its host star?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Is the star located 140 light-years from Earth?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,0 +1,174 @@
+{
+  "handoff_id": "cb34f2e98594",
+  "created_at": "2026-12-29T12:55:28.883608+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "2026 was the year of the JWST Little Red Dots",
+  "hook": "James Webb Space Telescope के mysterious 'Little Red Dots' ने 2026 में पूरी astronomy की दुनिया को हैरान कर दिया है!",
+  "voiceover": "2026 में astronomy की दुनिया में एक ही चर्चा सबसे ज्यादा रही—James Webb Space Telescope के Little Red Dots! 13.2 billion साल पुराने ये रहस्यमयी लाल डॉट्स आज के ब्रह्मांड में दिखाई नहीं देते। वैज्ञानिक Xiaohui Fan के अनुसार, ये JWST के सबसे неожидан यानी unexpected discoveries में से एक हैं। ये बहुत compact हैं और इनके अंदर गैस बहुत तेज़ी से घूम रही है, ठीक quasars की तरह। कुछ रिसर्चर्स मानते हैं कि ये overfeeding supermassive black holes हो सकते हैं, या फिर ये globular clusters और supermassive stars में evolve हुए होंगे। क्या ये early universe के ब्लैक होल्स का राज खोलेंगे? जानिए स्पेस से जुड़ी हर बड़ी खबर!",
+  "key_points": [
+    "JWST discovered mysterious 'Little Red Dots' dating back 13.2 billion years (600 million years after the Big Bang).",
+    "They are very compact, have rapidly moving gas, and mostly appear in the early universe while disappearing later.",
+    "Prevailing theories suggest they are powered by supermassive black holes or could be forming globular clusters with supermassive stars."
+  ],
+  "caveat": "Even the powerful JWST cannot directly resolve the center part of Little Red Dots to definitively prove they are powered by black holes.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "JWST's Little Red Dots dominated 2026 astronomy",
+      "visual_type": "science",
+      "visual": "A stylized graphic showing the James Webb Space Telescope with glowing red cosmic dots in deep space."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Looking 13.2 billion years back in time",
+      "visual_type": "science",
+      "visual": "An animation demonstrating how light travels, acting like a time machine to show the early universe."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Compact objects with rapidly moving gas",
+      "visual_type": "science",
+      "visual": "An illustration of a supermassive black hole surrounded by an accretion disk and gas clouds."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Could they evolve into globular clusters?",
+      "visual_type": "science",
+      "visual": "A split comparison graphic showing a Little Red Dot next to a modern globular cluster like 47 Tucanae."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "The biggest cosmic mystery continues",
+      "visual_type": "science",
+      "visual": "An artistic rendering of early galaxies interacting and forming stars in the early cosmos."
+    }
+  ],
+  "description": "Explore the mystery of the James Webb Space Telescope's Little Red Dots that took over astronomy research in 2026. Are they supermassive black holes or forming globular clusters?",
+  "hashtags": [
+    "#JWST",
+    "#Astronomy",
+    "#SpaceScience",
+    "#BlackHoles",
+    "#LittleRedDots"
+  ],
+  "primary_sources": [
+    "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots"
+  ],
+  "source_provenance": {
+    "publisher": "www.space.com",
+    "publisher_title": "2026 was the year of the JWST Little Red Dots",
+    "published_at": "20261228T121500Z",
+    "fetched_at": "2026-12-29T12:54:22.477752+00:00",
+    "text_sha256": "06bcef27df90014460a3f605d8ec3337fd306fe65df4dd2ba4ba1ccbcb84666d"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    },
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "nasa.gov",
+      "text_sha256": "94a577533d4a58d0015235be1a932e986cda67fcd77a027fe4782add86bad85d",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "JWST sees Little Red Dots as they existed 13.2 billion years ago, just 600 million years after the Big Bang.",
+      "ai_review": {
+        "claim": "JWST sees Little Red Dots as they existed 13.2 billion years ago, just 600 million years after the Big Bang.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention 'Little Red Dots' or this specific timeframe regarding them.",
+        "limitations": "The provided text contains no information about Little Red Dots."
+      }
+    },
+    {
+      "claim": "Little Red Dots are compact with spectral lines suggesting gas moving rapidly around a central source.",
+      "ai_review": {
+        "claim": "Little Red Dots are compact with spectral lines suggesting gas moving rapidly around a central source.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention 'Little Red Dots' or their spectral lines and gas movement.",
+        "limitations": "The provided text contains no information about Little Red Dots."
+      }
+    },
+    {
+      "claim": "Some 2026 research suggests Little Red Dots could evolve into globular clusters containing supermassive stars.",
+      "ai_review": {
+        "claim": "Some 2026 research suggests Little Red Dots could evolve into globular clusters containing supermassive stars.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention 'Little Red Dots' or their potential evolution into globular clusters.",
+        "limitations": "The provided text contains no information about Little Red Dots."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "JWST sees Little Red Dots as they existed 13.2 billion years ago, just 600 million years after the Big Bang.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": [
+            "For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
+            "2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "domain": "nasa.gov",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Little Red Dots are compact with spectral lines suggesting gas moving rapidly around a central source.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "domain": "nasa.gov",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Some 2026 research suggests Little Red Dots could evolve into globular clusters containing supermassive stars.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "domain": "nasa.gov",
+          "exact_passages": [
+            "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and R"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

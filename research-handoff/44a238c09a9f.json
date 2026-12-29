@@ -1,0 +1,107 @@
+{
+  "handoff_id": "44a238c09a9f",
+  "created_at": "2026-12-29T12:55:28.886571+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "A Christmas Tree Star Cluster in X-Rays",
+  "hook": "Dekho space ka apna Christmas Tree star cluster, jo X-rays mein chamakta hai!",
+  "voiceover": "Space mein bhi ek Christmas tree hai! NASA ke Astronomy Picture of the Day ke mutabiq, NGC 2264 star forming region ko ek Christmas tree star cluster kehte hain. Yeh constellation Monoceros, the Unicorn mein hai. Is image mein interstellar gas aur dust ko false color green mein dikhaya gaya hai. Tree ke colorful ornaments jaise young stars, jinki age one se five million years hai, NASA ke Chandra X-ray Observatory se observe kiye gaye hain. Hamara Sun lagbhag 4.5 billion years purana hai. Zyada massive aur hotter stars jaldi evolve hote hain, aur inme B-type stars bhi shamil hain.",
+  "key_points": [
+    "NGC 2264 is a star forming region known as the Christmas Tree Star Cluster in the constellation Monoceros.",
+    "Observed with NASA's Chandra X-ray Observatory, showing young stars aged 1 to 5 million years.",
+    "Interstellar gas and dust are shown in false color green in the featured image.",
+    "Includes B-type stars hotter than 10 thousand kelvins that change brightness periodically."
+  ],
+  "caveat": "The claims are based entirely on the provided NASA APOD source text and remain unverified by external sources.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Christmas Tree Star Cluster in X-Rays",
+      "visual_type": "science",
+      "visual": "False color image showing green interstellar gas and dust of star forming region NGC 2264."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Monoceros Constellation",
+      "visual_type": "science",
+      "visual": "Graphic/image highlighting the region in the constellation of Monoceros, the Unicorn."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Young Stars as Ornaments",
+      "visual_type": "science",
+      "visual": "Zoomed view of young stars observed with NASA's Chandra X-ray Observatory."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hot B-Type Stars",
+      "visual_type": "science",
+      "visual": "Animation or graphic showing massive stars hotter than 10 thousand kelvins changing brightness."
+    }
+  ],
+  "description": "Discover the Christmas Tree Star Cluster in X-rays based on NASA's Astronomy Picture of the Day for December 24, 2026.",
+  "hashtags": [
+    "#NASA",
+    "#APOD",
+    "#Space",
+    "#Astronomy",
+    "#ChristmasTreeCluster",
+    "#ChandraXray"
+  ],
+  "primary_sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "domain": "www.nasa.gov",
+      "text_sha256": "1d94616db933464ea96e13df4aca350af80298ac1f90b82cdfa14db059dc1d4f",
+      "excerpt": "Webb Telescope Brings Hidden Stars to Light - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 6 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Res"
+    },
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "www.esa.int",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "NGC 2264 is a Christmas Tree Star Cluster located in Monoceros.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "Young stars in the cluster have ages from one to five million years.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    },
+    {
+      "claim": "B-type stars in the region are hotter than 10 thousand kelvins.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      }
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
