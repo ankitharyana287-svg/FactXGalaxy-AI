@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build one queued short, or a clearly labelled unverified research preview."""
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
@@ -92,11 +93,14 @@ def main():
     run([sys.executable, "tools/quality_check.py", str(working_brief),
          "--video", str(video), "--output", str(output / "quality-report.md")])
 
+    video_sha256 = hashlib.sha256(video.read_bytes()).hexdigest()
+    brief["generated_video"] = str(video)
+    brief["generated_video_sha256"] = video_sha256
     if queue_file:
         brief["queue_status"] = "generated"
-        brief["generated_video"] = str(video)
         queue_file.write_text(json.dumps(brief, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Marked queue item generated: {queue_file}")
+    print(f"Exact review video SHA-256: {video_sha256}")
     elif review_only:
         print("Research draft remains draft_only; it was NOT promoted to the production queue.")
     print(f"REVIEW VIDEO: {video}")
