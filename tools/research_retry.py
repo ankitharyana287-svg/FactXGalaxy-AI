@@ -9,7 +9,8 @@ def main():
         print(f"Research cross-check attempt {attempt}/{attempts}", flush=True)
         result = subprocess.run([sys.executable, "tools/crosscheck_research.py"], check=False)
         unresolved = 0
-        for path in Path("research-drafts").glob("*.json"):
+        recent_drafts = sorted(Path("research-drafts").glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+        for path in recent_drafts:
             try:
                 draft = json.loads(path.read_text(encoding="utf-8"))
                 review = draft.get("cross_source_review") or {}
