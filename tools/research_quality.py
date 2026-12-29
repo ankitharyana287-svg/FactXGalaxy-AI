@@ -16,7 +16,7 @@ def main():
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
             missing = [key for key in REQUIRED if not draft.get(key)]
-            claims = draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else []
+            claims = draft.get("claims_to_check", []) if isinstance(draft.get("claims_to_check"), list) else []
             urls = draft.get("sources", []) if isinstance(draft.get("sources"), list) else []
             valid_urls = [u for u in urls if urlparse(u).scheme == "https" and urlparse(u).hostname]
             title_key = re.sub(r"[^a-z0-9]+", "", str(draft.get("title", "")).lower())
@@ -27,13 +27,19 @@ def main():
                 age_days = max(0, (datetime.now(timezone.utc) - fetched).total_seconds() / 86400)
             except Exception:
                 age_days = None
+            review = draft.get("cross_source_review") or {}
+            claim_checks = review.get("claim_checks", []) if isinstance(review.get("claim_checks"), list) else []
+            checked_claims = {str(x.get("claim", "")).strip() for x in claim_checks if isinstance(x, dict)}
+            expected_claims = {str(x).strip() for x in claims if str(x).strip()}
+            passage_rows = review.get("retrieved_passages_by_claim", [])
+            passage_claims = {str(x.get("claim", "")).strip() for x in passage_rows if isinstance(x, dict) and x.get("passages")}
             checks = {
                 "complete_schema": not missing,
                 "has_source_links": bool(valid_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
                 "has_independent_review": bool((draft.get("cross_source_review") or {}).get("independent_sources")),
-                "has_claim_level_review": bool((draft.get("cross_source_review") or {}).get("claim_checks")),
-                "has_exact_passage_retrieval": bool((draft.get("cross_source_review") or {}).get("retrieved_passages_by_claim")),
+                "every_claim_reviewed": bool(expected_claims) and expected_claims.issubset(checked_claims),
+                "every_claim_has_retrieved_passage": bool(expected_claims) and expected_claims.issubset(passage_claims),
                 "has_video_generator_handoff": (REPORTS.parent / "research-handoff" / (path.stem + ".json")).is_file(),
                 "not_duplicate_title": not duplicate,
                 "source_fetch_timestamp_present": age_days is not None,
@@ -43,7 +49,9 @@ def main():
             row = {"file": str(path), "title": draft.get("title", ""), "quality_score": score,
                    "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,
                    "source_date_basis": "publisher publication date" if draft.get("source_published") else "fetch date fallback",
-                   "cross_source_status": (draft.get("cross_source_review") or {}).get("status", "NOT_REVIEWED"),
+                   "cross_source_status": review.get("status", "NOT_REVIEWED"),
+                   "claims_expected": len(expected_claims), "claims_reviewed": len(expected_claims & checked_claims),
+                   "claims_with_passages": len(expected_claims & passage_claims),
                    "fact_status": "UNVERIFIED — human source review required"}
             rows.append(row)
         except Exception as exc:
