@@ -92,7 +92,7 @@ def model(prompt):
 def retrieve_passages(claim, source_text, limit=4):
     words = {w for w in re.findall(r"[a-z0-9]{4,}", claim.lower()) if w not in STOP}
     ranked = []
-    for sentence in re.split(r"(?<=[.!?])\\s+", source_text):
+    for sentence in re.split(r"(?<=[.!?])\s+", source_text):
         sentence_words = set(re.findall(r"[a-z0-9]{4,}", sentence.lower()))
         score = len(words & sentence_words)
         if score >= 2:
@@ -155,17 +155,22 @@ def main():
                 path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 checked += 1
                 continue
+            claims_for_review = draft.get("claims_to_check") or draft.get("key_points", [])
+            passage_candidates = [
+                {"claim": claim, "sources": [
+                    {"url": item["url"], "domain": item["domain"],
+                     "exact_passages": retrieve_passages(claim, item["excerpt"])}
+                    for item in evidence
+                ]} for claim in claims_for_review
+            ]
             prompt = (
-                "You are an evidence-comparison assistant. Compare the draft's key factual claims "
-                "only against the supplied source excerpts. Do not use outside knowledge. "
-                "For each claim classify supported, contradicted, or not_mentioned. Distinguish "
-                "independent corroboration from repeated wording. Never infer support from topic similarity. "
-                "Return JSON only with keys overall_status (CORROBORATED, MIXED, CONFLICTING, or INSUFFICIENT), "
-                "claim_checks (array of objects with claim, status, supporting_source_urls, explanation), "
-                "limitations (array). If a source does not clearly state the claim, mark not_mentioned.\n"
-                "DRAFT CLAIMS:\n" + json.dumps(draft.get("key_points", []), ensure_ascii=False) +
-                "\nPRIMARY SOURCE URL:\n" + str((draft.get("sources") or [""])[0]) +
-                "\nINDEPENDENT SOURCE EXCERPTS:\n" + json.dumps(evidence, ensure_ascii=False)
+                "Compare each claim ONLY with the exact retrieved passages below. Do not use outside knowledge. "
+                "Return JSON only: overall_status (CORROBORATED, MIXED, CONFLICTING, INSUFFICIENT), "
+                "claim_checks (claim, status supported/contradicted/not_mentioned, supporting_source_urls, "
+                "exact_quote copied verbatim from a supplied passage or empty string, explanation), limitations. "
+                "A claim is supported only if a passage explicitly states it. Never infer from topic similarity.\\n"
+                "CLAIMS AND RETRIEVED PASSAGES:\\n" + json.dumps(passage_candidates, ensure_ascii=False) +
+                "\\nPRIMARY SOURCE URL:\\n" + str((draft.get("sources") or [""])[0])
             )
             used, answer = model(prompt)
             if not answer:
@@ -181,14 +186,7 @@ def main():
                 "checked_at": datetime.now(timezone.utc).isoformat(),
                 "independent_sources": evidence,
                 "claim_checks": review.get("claim_checks", []),
-                "retrieved_passages_by_claim": [
-                    {"claim": claim, "sources": [
-                        {"url": item["url"], "domain": item["domain"],
-                         "exact_passages": retrieve_passages(claim, item["excerpt"])}
-                        for item in evidence
-                    ]}
-                    for claim in draft.get("key_points", [])
-                ],
+                "retrieved_passages_by_claim": passage_candidates,
                 "limitations": review.get("limitations", []),
                 "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
             }
