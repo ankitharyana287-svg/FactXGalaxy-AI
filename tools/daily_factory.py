@@ -101,7 +101,7 @@ def main():
         queue_file.write_text(json.dumps(brief, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Marked queue item generated: {queue_file}")
     print(f"Exact review video SHA-256: {video_sha256}")
-    elif review_only:
+    if review_only:
         print("Research draft remains draft_only; it was NOT promoted to the production queue.")
     print(f"REVIEW VIDEO: {video}")
 
