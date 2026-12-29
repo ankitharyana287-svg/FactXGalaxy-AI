@@ -1,0 +1,76 @@
+{
+  "title": "Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!",
+  "hook": "Kya aapko pata hai ki duniya ke ek desh mein raste par kachra fekna illegal nahi hai, par kuch aur ajeeb hi chizein hoti hain?",
+  "voiceover": "Japan apni unique technology aur lifestyle ke liye jana jata hai, lekin wahan ke kuch social rules baaki duniya se bilkul alag hain. Wahan public transport mein zorr se baat karna ya phone par call sunna rude maana jata hai. Kuch reports kehti hain ki office culture mein bhi wahan extra hours kaam karna ek common habit hai. Iske alawa, wahan bina driver ke chalne wali public transport services par bhi tezi se kaam chal raha hai. Kya aap aise desh mein rehna pasand karenge jahan itne strict social codes ho? Comment mein batao!",
+  "key_points": [
+    "Japan mein public transport mein phone par baat karna ya shor machana anuchit maana jata hai.",
+    "Wahan ke corporate culture mein lambe working hours ek common practice batayi jati hai.",
+    "Autonomous yaani driverless public transport par wahan kafi experiment ho rahe hain."
+  ],
+  "caveat": "Yeh sabhi baatein general observations aur media reports par aadharit hain, har Japanese citizen ya city par yeh same rule laagu ho yeh zaroori nahi.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Japan ki ek busy street ya subway ka shot",
+      "visual_type": "Stock Video",
+      "visual": "Tokyo ki shant subah ya subway station ka wide angle shot jahan log chupchaap chal rahe hain."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Public transport etiquette",
+      "visual_type": "Stock Animation",
+      "visual": "Ek phone icon par cross ka sign aur ek shant vyakti ka animated icon."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Office culture",
+      "visual_type": "Stock Video",
+      "visual": "Office desk par laptop ke sath kaam karte hue log, rat ke samay roshni mein."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Future tech and transport",
+      "visual_type": "Stock Video",
+      "visual": "Ek futuristic train ya automated bus sadak par chalti hui."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Aapki kya rai hai?",
+      "visual_type": "Text Motion Graphics",
+      "visual": "Bold text on screen: 'Would you live here?' with comment icon flashing."
+    }
+  ],
+  "description": "Japan ke kuch unique social norms aur futuristic technologies ke baare mein jaaniye is short video mein. Yeh draft unverified hai aur iski satyata ki pushti primary sources se karni zaroori hai.",
+  "hashtags": [
+    "#JapanCulture",
+    "#TechFacts",
+    "#HinglishShorts",
+    "#DidYouKnow",
+    "#WorldFacts"
+  ],
+  "claims_to_check": [
+    "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
+    "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/HdtJ-N5-P5w"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/HdtJ-N5-P5w"
+  ],
+  "trend_reference_title": "எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 | Japan Amazing Technology #fastfactstamil #shorts",
+  "trend_reference_channel": "Fast Facts தமிழ் ",
+  "trend_score_at_discovery": 79.48,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-HdtJ-N5-P5w",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T12:45:48.782995+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

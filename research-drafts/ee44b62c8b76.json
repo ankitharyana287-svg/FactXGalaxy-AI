@@ -1,0 +1,171 @@
+{
+  "title": "This invisible light could make indoor air safer",
+  "hook": "Kya ek invisible light indoor air ko germs se safe bana sakti hai?",
+  "voiceover": "Kya ek invisible light indoor air ko germs se safe bana sakti hai? Yeh far-UVC light hai, jo 222 nanometers wavelength ki hoti hai. Purani germicidal UV lights 254 nanometers ki hoti thi jo skin aur eyes ko damage karti thi, lekin far-UVC kam penetrate karti hai. Kuch studies kehti hain ki yeh pathogens ko khatam kar sakti hai, par scientists mein abhi bhi debate hai. Kuch ka kehna hai ki independent testing aur proper airflow ki zaroorat hai, kyunki yeh ozone bhi generate kar sakti hai. Biosecurity firms isme invest kar rahi hain, par experts mante hain ki yeh akele air cleaner ka solution nahi hai.",
+  "key_points": [
+    "Far-UVC uses 222-nanometer wavelength invisible light to scrub pathogens from indoor air continuously.",
+    "Older germicidal systems used 254-nanometer light which could injure human skin and eyes.",
+    "Scientists disagree on readiness; results from studies have been mixed regarding real-world efficacy.",
+    "Far-UVC lamps can also generate ozone, which can irritate airways and create pollutants."
+  ],
+  "caveat": "UNVERIFIED: The claims about far-UVC efficacy and safety in everyday indoor spaces are still debated by researchers, and results from preliminary studies are mixed.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Invisible light for safer air?",
+      "visual_type": "science",
+      "visual": "Animation showing respiratory particles and invisible UV light killing a virus in the air."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "What is Far-UVC?",
+      "visual_type": "science",
+      "visual": "Diagram comparing 222-nanometer far-UVC light with older 254-nanometer germicidal lights."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Mixed scientific results",
+      "visual_type": "science",
+      "visual": "Footage of a lab setting or research facility with text showing mixed test results."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Ozone and safety concerns",
+      "visual_type": "science",
+      "visual": "Close up of an air purifier or UV lamp device showing chemical byproduct generation icons."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Not a one-shot solution",
+      "visual_type": "science",
+      "visual": "Wide shot of an indoor room with ventilation airflow and text about public standards."
+    }
+  ],
+  "description": "Yeh video far-UVC invisible light technology ke baare mein baat karti hai jo indoor air ko safer banane ka daava karti hai, lekin iske scientific debates aur safety concerns ko bhi highlight karti hai.",
+  "hashtags": [
+    "#FarUVC",
+    "#IndoorAir",
+    "#ScienceNews",
+    "#TechReview",
+    "#AirSafety"
+  ],
+  "claims_to_check": [
+    "Far-UVC light with a 222-nanometer wavelength is less damaging to skin and eyes than 254-nanometer light.",
+    "Far-UVC lamps can continuously scrub pathogens from indoor air.",
+    "Far-UVC lamps can generate ozone which can irritate airways."
+  ],
+  "sources": [
+    "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+  ],
+  "source_name": "MIT Technology Review",
+  "source_title": "This invisible light could make indoor air safer",
+  "research_model": "Gemini",
+  "source_text_sha256": "09fbfa1d28227fde035cebd664b08c27b9777a0613ef69f6e3a45a5b7503d6a8",
+  "source_fetched_at": "2026-12-29T12:44:56.017402+00:00",
+  "source_domain": "www.technologyreview.com",
+  "source_published": "2026-12-28T10:00:00+00:00",
+  "source_excerpt": "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air. But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use. Related Story Why we’re watching these climate tech companies Read next Germicidal UV light is nothing new. Hospitals, wastewater plants, and food processing facilities have used it for decades, but those systems employ light with a wavelength of 254 nanometers, which can injure human skin and eyes. That’s why air-disinfection systems typically confine the technology to ducts or aim it above people’s heads. By comparison, far-UVC has a wavelength of 222 nanometers; when filtered, that light penetrates skin and eye tissues less deeply, reducing the risk of damage. That could bring",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "ee44b62c8b76",
+  "draft_id": "ed64e3a296a5",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T12:45:23.517471+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Strange distortions in cosmic light could unmask dark matter",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+        "domain": "sciencedaily.com",
+        "text_sha256": "a8f14ab1de037dbb7999bf5f7eb64a83fc7cf40eddf320729e490ce66d746d5f",
+        "excerpt": "Strange distortions in cosmic light could unmask dark matter | ScienceDaily Science News from research organizations Strange distortions in cosmic light could unmask dark matter Date: December 28, 2026 Source: The University of Hong Kong Summary: Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Artist’s impression illustrating how wave-like density patterns produced by ultralight dark matter could warp space and alter the path of light from a distant source. As the light travels past the lensing object on its way to Earth, it follows a distorted path shaped by the surrounding mass distribution. The reflective sphere symbolizes the still-unknown nature of dark matter. The image was created using 3D computer graphics software. Credit: Amruth Alfred Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects. For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predict"
+      },
+      {
+        "source_name": "NASA",
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "domain": "nasa.gov",
+        "text_sha256": "1157fe12e8368bacc141315c997bf02a5d475ff1b1a1ad3e22743bd9b85dc9f1",
+        "excerpt": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Researc"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Far-UVC light with a 222-nanometer wavelength is less damaging to skin and eyes than 254-nanometer light.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided retrieved passages contain no exact passages or information regarding this claim.",
+        "limitations": "The retrieved passages are empty for this source."
+      },
+      {
+        "claim": "Far-UVC lamps can continuously scrub pathogens from indoor air.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided retrieved passages contain no exact passages or information regarding this claim.",
+        "limitations": "The retrieved passages are empty for this source."
+      },
+      {
+        "claim": "Far-UVC lamps can generate ozone which can irritate airways.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided retrieved passages contain no exact passages or information regarding this claim.",
+        "limitations": "The retrieved passages are empty for this source."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Far-UVC light with a 222-nanometer wavelength is less damaging to skin and eyes than 254-nanometer light.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+            "domain": "nasa.gov",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Far-UVC lamps can continuously scrub pathogens from indoor air.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+            "domain": "nasa.gov",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Far-UVC lamps can generate ozone which can irritate airways.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+            "domain": "nasa.gov",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "None of the claims are mentioned in the provided retrieved passages.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

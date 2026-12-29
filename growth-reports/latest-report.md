@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T12:02:25.522717+00:00
+- Generated: 2026-12-29T12:44:26.698986+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts](https://www.youtube.com/shorts/9AqqIPN_Pvg) —  • রহস্য বাংলা • | 18,069 | 3,982.3 | 4.74% | 87.64 |
+| 1 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 1,935 | 1,970.6 | 3.62% | 79.48 |
 | 2 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
-| 3 | [THE UNLUCKIEST NAME LETTERS? 💔🥶 \| A, S &amp; M Personality Facts! #shorts](https://www.youtube.com/shorts/orBKhg58CNo) — Learn With Truth | 10,376 | 1,216.2 | 0.26% | 71.30 |
-| 4 | [Technology of Ship LifeBoard \|\|জাহাজের অবাক করা প্রযুক্তি😱#shorts #ship #engineering #facts](https://www.youtube.com/shorts/ccQ2EcsdPik) — YT ABIR PRO | 8,510 | 1,159.9 | 0.01% | 70.58 |
-| 5 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 18,462 | 842.0 | 3.00% | 70.37 |
-| 6 | [ଏ ଲୋକଟି ଯାହା ଦେଖିଲା😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/83pHN8HrWq4) — rk fact odia | 9,021 | 1,113.8 | 0.01% | 70.18 |
-| 7 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 344 | 688.0 | 4.65% | 70.00 |
-| 8 | [Frozen Bubbles Look Like Magic! 😍](https://www.youtube.com/shorts/lx3aNq-5Ad0) — Facts Visor | 795 | 768.0 | 0.00% | 66.45 |
-| 9 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 1,079 | 704.0 | 0.37% | 65.95 |
-| 10 | [Claude से Viral Animated Videos कैसे बना रहे हैं लोग? 🤯 30 Second Free Setup (Hindi) #shorts](https://www.youtube.com/shorts/uJksQLXX1Ec) — Tricky tech | 271 | 542.0 | 2.58% | 65.55 |
+| 3 | [THE UNLUCKIEST NAME LETTERS? 💔🥶 \| A, S &amp; M Personality Facts! #shorts](https://www.youtube.com/shorts/orBKhg58CNo) — Learn With Truth | 11,482 | 1,243.7 | 0.24% | 71.51 |
+| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 19,668 | 869.3 | 2.84% | 70.53 |
+| 5 | [ଏ ଲୋକଟି ଯାହା ଦେଖିଲା😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/83pHN8HrWq4) — rk fact odia | 9,968 | 1,132.8 | 0.01% | 70.34 |
+| 6 | [The Science of Static Electricity! ⚡ #3danimation #animation](https://www.youtube.com/shorts/ItJEG7RrIlQ) — Shub D Films | 705 | 836.0 | 0.99% | 68.29 |
+| 7 | [Frozen Bubbles Look Like Magic! 😍](https://www.youtube.com/shorts/lx3aNq-5Ad0) — Facts Visor | 879 | 506.5 | 0.00% | 62.30 |
+| 8 | [All Chips Lovers Must Watch This! 😱🍟#shorts #chipslover #facts](https://www.youtube.com/shorts/jlFxaaihRps) — Fact ki Factory_11 | 324 | 491.1 | 0.00% | 61.99 |
+| 9 | [Apple Just Made the Thinnest iPhone Ever?! 😱📱 #shorts](https://www.youtube.com/shorts/_s8eo1TCmGE) — The content lab | 3,323 | 460.4 | 0.00% | 61.34 |
+| 10 | [Fevicol ka ye science fact 99% log nahi jaante! 😱 #ai  #shorts #facts](https://www.youtube.com/shorts/CGl3uc_xNrc) — Priyal Tech Tips | 291 | 235.3 | 6.19% | 60.83 |
 
 ## Weekly content direction
 
