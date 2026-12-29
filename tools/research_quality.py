@@ -31,14 +31,17 @@ def main():
                 "complete_schema": not missing,
                 "has_source_links": bool(valid_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
-                "has_independent_review": bool(draft.get("cross_source_review")),
+                "has_independent_review": bool((draft.get("cross_source_review") or {}).get("independent_sources")),
+                "has_claim_level_review": bool((draft.get("cross_source_review") or {}).get("claim_checks")),
+                "has_video_generator_handoff": (REPORTS.parent / "research-handoff" / (path.stem + ".json")).is_file(),
                 "not_duplicate_title": not duplicate,
                 "source_fetch_timestamp_present": age_days is not None,
                 "source_not_stale_30d": age_days is not None and age_days <= 30,
             }
             score = round(100 * sum(checks.values()) / len(checks))
             row = {"file": str(path), "title": draft.get("title", ""), "quality_score": score,
-                   "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,\n                   "source_date_basis": "publisher publication date" if draft.get("source_published") else "fetch date fallback",
+                   "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,
+                   "source_date_basis": "publisher publication date" if draft.get("source_published") else "fetch date fallback",
                    "cross_source_status": (draft.get("cross_source_review") or {}).get("status", "NOT_REVIEWED"),
                    "fact_status": "UNVERIFIED — human source review required"}
             rows.append(row)
