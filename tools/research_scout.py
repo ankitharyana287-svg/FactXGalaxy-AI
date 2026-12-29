@@ -19,9 +19,11 @@ FEEDS = [
     ("NASA", "https://www.nasa.gov/rss/dyn/breaking_news.rss", {"nasa.gov"}),
     ("NOAA", "https://www.noaa.gov/rss.xml", {"noaa.gov"}),
     ("ESA", "https://www.esa.int/rssfeed/Our_Activities/Space_Science", {"esa.int"}),
+    ("MIT Technology Review", "https://www.technologyreview.com/feed/", {"technologyreview.com"}),
 ]
 OUT = Path("research-inbox")
-MAX_PER_FEED = 8
+MAX_PER_FEED = 12
+MAX_AGE_DAYS = 30
 
 
 def clean(value):
@@ -77,6 +79,13 @@ def parse_feed(source, url, domains):
                               "{http://www.w3.org/2005/Atom}updated")
         if not title or not allowed(link, domains):
             continue
+        published_at = parse_date(published)
+        try:
+            age_days = (datetime.now(timezone.utc) - datetime.fromisoformat(published_at.replace("Z", "+00:00"))).total_seconds() / 86400
+            if age_days > MAX_AGE_DAYS:
+                continue
+        except Exception:
+            age_days = None
         key = hashlib.sha256(link.encode("utf-8")).hexdigest()[:12]
         results.append({
             "id": key,
@@ -84,7 +93,10 @@ def parse_feed(source, url, domains):
             "title": title,
             "feed_summary": summary[:1800],
             "source_url": link,
-            "published": parse_date(published),
+            "published": published_at,
+            "age_days_at_discovery": round(age_days, 1) if age_days is not None else None,
+            "publisher_domain": (urlparse(link).hostname or "").lower(),
+            "discovery_quality": "recent_source_linked_lead",
             "discovered_at": datetime.now(timezone.utc).isoformat(),
             "research_status": "needs_human_source_review",
             "note": "Lead only. Open the source, confirm the claims and context, then write a separate approved content-queue brief."
