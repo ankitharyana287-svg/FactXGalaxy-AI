@@ -57,6 +57,8 @@ def fetch(url):
     host = domain(url)
     req = urllib.request.Request(url, headers={"User-Agent": "FactXGalaxyCrossCheck/1.0"})
     with urllib.request.urlopen(req, timeout=20) as response:
+        if domain(response.geturl()) != host:
+            raise ValueError("Redirected to a different publisher domain")
         raw = response.read(1_500_000)
     parser = Extractor()
     parser.feed(raw.decode("utf-8", errors="replace"))
