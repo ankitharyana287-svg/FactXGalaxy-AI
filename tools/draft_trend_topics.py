@@ -31,7 +31,15 @@ def main():
         print("No YouTube trend snapshot found; skipping trend-inspired drafts.")
         return
     data = json.loads(snapshots[0].read_text(encoding="utf-8"))
-    candidates = [v for v in data.get("videos", []) if v.get("title") and v.get("video_url")][:5]
+    candidates = [v for v in data.get("videos", []) if v.get("title") and v.get("video_url")]
+    intelligence_path = Path("research-intelligence/latest-report.json")
+    if intelligence_path.exists():
+        intelligence = json.loads(intelligence_path.read_text(encoding="utf-8"))
+        novelty = {row.get("title", "").strip().lower(): row for row in intelligence.get("candidates", [])}
+        candidates = [v for v in candidates
+                      if not novelty.get(v.get("title", "").strip().lower(), {}).get("duplicate_or_near_duplicate", False)]
+        print("Research Intelligence removed repeated/near-duplicate trend candidates.")
+    candidates = candidates[:5]
     if not candidates:
         print("No trend candidates found; skipping trend-inspired drafts.")
         return
