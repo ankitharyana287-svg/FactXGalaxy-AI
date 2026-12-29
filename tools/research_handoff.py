@@ -66,7 +66,7 @@ def main():
                     "text_sha256": draft.get("source_text_sha256", "")
                 },
                 "independent_evidence": evidence,
-                "claim_checks": claim_rows,
+                "claim_checks": claim_rows,\n                "retrieved_passages_by_claim": review.get("retrieved_passages_by_claim", []),
                 "cross_source_status": review.get("status", "NOT_REVIEWED"),
                 "handoff_status": "evidence_attached_human_review_required" if enough_evidence
                                   else "needs_more_evidence_or_human_review",
