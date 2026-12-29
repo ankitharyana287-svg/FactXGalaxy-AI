@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Score research-draft completeness and flag stale/duplicate items; never certify truth."""
+import hashlib, json, re
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+
+DRAFTS = Path("research-drafts")
+REPORTS = Path("research-reports")
+REQUIRED = ("title", "hook", "voiceover", "key_points", "caveat", "scenes", "description", "hashtags", "claims_to_check")
+
+def main():
+    REPORTS.mkdir(exist_ok=True)
+    rows, seen = [], {}
+    for path in sorted(DRAFTS.glob("*.json")):
+        try:
+            draft = json.loads(path.read_text(encoding="utf-8"))
+            missing = [key for key in REQUIRED if not draft.get(key)]
+            claims = draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else []
+            urls = draft.get("sources", []) if isinstance(draft.get("sources"), list) else []
+            valid_urls = [u for u in urls if urlparse(u).scheme == "https" and urlparse(u).hostname]
+            title_key = re.sub(r"[^a-z0-9]+", "", str(draft.get("title", "")).lower())
+            duplicate = title_key in seen if title_key else False
+            if title_key and not duplicate: seen[title_key] = path.name
+            try:
+                fetched = datetime.fromisoformat(str(draft.get("source_fetched_at", "")).replace("Z", "+00:00"))
+                age_days = max(0, (datetime.now(timezone.utc) - fetched).total_seconds() / 86400)
+            except Exception:
+                age_days = None
+            checks = {
+                "complete_schema": not missing,
+                "has_source_links": bool(valid_urls),
+                "has_claims_to_check": bool(draft.get("claims_to_check")),
+                "has_independent_review": bool(draft.get("cross_source_review")),
+                "not_duplicate_title": not duplicate,
+                "source_fetch_timestamp_present": age_days is not None,
+                "source_not_stale_30d": age_days is not None and age_days <= 30,
+            }
+            score = round(100 * sum(checks.values()) / len(checks))
+            row = {"file": str(path), "title": draft.get("title", ""), "quality_score": score,
+                   "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,
+                   "cross_source_status": (draft.get("cross_source_review") or {}).get("status", "NOT_REVIEWED"),
+                   "fact_status": "UNVERIFIED — human source review required"}
+            rows.append(row)
+        except Exception as exc:
+            rows.append({"file": str(path), "error": str(exc), "quality_score": 0})
+    report = {"generated_at": datetime.now(timezone.utc).isoformat(), "draft_count": len(rows),
+              "average_quality_score": round(sum(r.get("quality_score", 0) for r in rows) / len(rows)) if rows else 0,
+              "drafts": rows, "publication_allowed": False,
+              "note": "Completeness score only; not a truth score. A person must open sources and verify each claim."}
+    (REPORTS / "latest-quality-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    lines = ["# Research Quality Report", "", f"- Drafts checked: {len(rows)}",
+             f"- Average completeness score: {report['average_quality_score']}/100",
+             "- Scores measure metadata/completeness only, not factual accuracy.", "- Publication allowed: NO", ""]
+    for row in rows:
+        lines += [f"## {row.get('title') or row['file']}", f"- Completeness: {row.get('quality_score', 0)}/100",
+                  f"- Independent review: {row.get('cross_source_status', 'not available')}",
+                  f"- Missing fields: {', '.join(row.get('missing_fields', [])) or 'none'}",
+                  f"- Fact status: {row.get('fact_status', 'needs inspection')}", ""]
+    (REPORTS / "latest-quality-report.md").write_text("\n".join(lines), encoding="utf-8")
+    print(f"Research quality report saved; drafts checked: {len(rows)}; average completeness: {report['average_quality_score']}/100")
+if __name__ == "__main__":
+    main()
