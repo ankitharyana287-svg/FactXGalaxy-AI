@@ -60,6 +60,8 @@ def fetch(url):
         try:
             with urllib.request.urlopen(req, timeout=20) as response:
                 final_host = domain(response.geturl())
+                if final_host == "google-news-wrapper":
+                    raise ValueError("Google News link did not resolve to an allowlisted publisher")
                 raw = response.read(1_500_000)
             break
         except Exception:
