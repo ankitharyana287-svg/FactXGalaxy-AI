@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:12:58.211633+00:00",
+  "generated_at": "2026-12-29T09:56:35.555663+00:00",
   "project": "Fact.xGalaxy AI Content Factory",
   "mode": "free_first",
   "agents": [
@@ -19,7 +19,7 @@
       "status": "partial",
       "does": "Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.",
       "limits": [
-        "A curated competitor-channel list and per-channel monitoring are not configured.",
+        "Per-channel watchlist requires channel IDs in repository variable COMPETITOR_CHANNEL_IDS.",
         "Trend scores are discovery signals, not viral predictions."
       ]
     },
@@ -29,7 +29,7 @@
       "status": "partial",
       "does": "Builds a vertical short from an approved brief and generates Hindi narration using the configured free-first voice path.",
       "limits": [
-        "A persistent AI avatar video provider is not integrated.",
+        "A persistent AI-avatar provider is not integrated; free-first renderer remains the fallback.",
         "Google Flow clips still require manual export and placement in the repository."
       ]
     },

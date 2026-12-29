@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Six-Agent Team Status
 
-- Generated: 2026-12-29T06:12:58.211633+00:00
+- Generated: 2026-12-29T09:56:35.555663+00:00
 - This is a capability report, not a claim that six autonomous agents are running 24/7.
 
 ## Researcher Agent
@@ -18,7 +18,7 @@ Collects NASA/NOAA/ESA source leads and prepares source-linked research drafts w
 Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.
 
 **Limits / next work:**
-- A curated competitor-channel list and per-channel monitoring are not configured.
+- Per-channel watchlist requires channel IDs in repository variable COMPETITOR_CHANNEL_IDS.
 - Trend scores are discovery signals, not viral predictions.
 
 ## Video Generator Agent
@@ -27,7 +27,7 @@ Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.
 Builds a vertical short from an approved brief and generates Hindi narration using the configured free-first voice path.
 
 **Limits / next work:**
-- A persistent AI avatar video provider is not integrated.
+- A persistent AI-avatar provider is not integrated; free-first renderer remains the fallback.
 - Google Flow clips still require manual export and placement in the repository.
 
 ## Video Editing Agent

@@ -1,0 +1,64 @@
+{
+  "title": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
+  "hook": "Socho, hazaaron ton ka rocket aasmaan se wapas aaye aur bina kiske sahare ke seedha zameen par khada ho jaye! Yeh kaise mumkin hai?",
+  "voiceover": "Jab ek rocket space se wapas laut'ta hai, toh iski speed behad zyada hoti hai. Isse rokne ke liye engineers 'retro-propulsion' ka use karte hain, yaani landing ke waqt rockets ko ulta chalaakar brake lagaya jata hai. Saath hi, iske grid fins hawa ke pressure ko control karke rocket ko balance rakhte hain. Lekin gravity ke khilaf is balance ko banaye rakhne ke liye real-time mein computer calculations ki zaroorat padti hai. Kya yeh technology future mein sabhi space missions ka standard ban jayegi ya isme abhi bhi bade risks baaki hain?",
+  "key_points": [
+    "Rockets use retro-propulsion to slow down during atmospheric descent.",
+    "Grid fins help steer and stabilize the rocket against air resistance.",
+    "Onboard computers make split-second thrust adjustments to maintain an upright position."
+  ],
+  "caveat": "The exact thrust mechanisms, control algorithms, and software redundancies used by modern reusable rocket companies remain proprietary and vary between different aerospace designs.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Aasmaan se tezi se niche aata hua rocket",
+      "visual_type": "3D Animation",
+      "visual": "A stylized 3D rocket descending rapidly through the upper atmosphere against a sunset sky."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Retro-propulsion aur engine ki aag",
+      "visual_type": "Close-up 3D Render",
+      "visual": "Close-up shot of the rocket engine nozzles igniting downward to create counter-thrust and slow the descent."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Grid fins ka istemaal",
+      "visual_type": "Animation",
+      "visual": "A transparent view highlighting small grid fins moving dynamically to cut through the air currents."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Zameen par seedha khada hona",
+      "visual_type": "Wide angle shot",
+      "visual": "The rocket successfully landing upright on a designated platform with landing legs deployed."
+    }
+  ],
+  "description": "Explore the physics and engineering behind how modern rockets manage to perform vertical landings. A quick look at retro-propulsion and aerodynamic grid fins in action.",
+  "hashtags": [
+    "#RocketScience",
+    "#SpaceTech",
+    "#Physics",
+    "#Inventions",
+    "#TechShorts"
+  ],
+  "claims_to_check": [
+    "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
+    "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?"
+  ],
+  "sources": [
+    "https://www.youtube.com/watch?v=oHoUtSgcBm4"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/watch?v=oHoUtSgcBm4"
+  ],
+  "trend_reference_title": "Rocket Wapas Aakar Seedha Khada Kaise Ho Jata Hai? 🚀 #shorts",
+  "trend_reference_channel": "3D Me Samjho",
+  "trend_score_at_discovery": 68.41,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-oHoUtSgcBm4",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+}
