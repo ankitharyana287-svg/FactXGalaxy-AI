@@ -27,7 +27,7 @@ def fetch(url):
     if len(text)<700: raise ValueError('Not enough article text extracted')
     return text[:14000]
 def model(prompt):
-    for name,fn in [('OpenAI',call_openai),('Gemini',call_gemini)]:
+    for name,fn in [('Gemini',call_gemini),('OpenAI',call_openai)]:
         try:
             value=fn(prompt)
             if value: return name,value
