@@ -100,7 +100,8 @@ def retrieve_passages(claim, source_text, limit=4):
     return [sentence for _, sentence in ranked[:limit]]
 def main():
     checked = 0
-    for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
             if draft.get("cross_source_review") and draft["cross_source_review"].get("status") != "NO_INDEPENDENT_MATCH_FOUND" and draft["cross_source_review"].get("claim_checks"):
@@ -129,7 +130,7 @@ def main():
             evidence = []
             seen_domains = set()
             for _, lead in candidates:
-                if len(evidence) >= 2:
+                if len(evidence) >= 3:
                     break
                 try:
                     host, body = fetch(lead["source_url"])
