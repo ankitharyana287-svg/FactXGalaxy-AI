@@ -17,7 +17,8 @@ def safe_url(value):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     made = 0
-    for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
             sources = [u for u in draft.get("sources", []) if safe_url(u)]
