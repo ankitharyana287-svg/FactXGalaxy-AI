@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Publish an already human-approved Fact.xGalaxy short to configured platforms."""
-import json, os, sys, time
+import hashlib, json, os, sys, time
 from pathlib import Path
 
 brief_path = Path(os.environ["BRIEF_PATH"])
@@ -14,6 +14,10 @@ if not brief.get("sources") or not brief.get("title"):
     raise SystemExit("BLOCKED: title and source URLs are required.")
 if not video_path.is_file() or video_path.stat().st_size < 100_000:
     raise SystemExit("BLOCKED: rendered video missing or unexpectedly small.")
+actual_video_sha256 = hashlib.sha256(video_path.read_bytes()).hexdigest()
+approved_video_sha256 = brief.get("approved_video_sha256")
+if not approved_video_sha256 or actual_video_sha256 != approved_video_sha256:
+    raise SystemExit("BLOCKED: this MP4 does not match the exact video approved by the user.")
 
 platforms = []
 if os.getenv("YOUTUBE_CLIENT_ID") and os.getenv("YOUTUBE_CLIENT_SECRET") and os.getenv("YOUTUBE_REFRESH_TOKEN"):
