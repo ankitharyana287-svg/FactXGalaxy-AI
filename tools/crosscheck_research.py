@@ -111,7 +111,8 @@ def main():
                     and expected_prior.issubset(prior_checks)
                     and all(prior_checks[x].get("status") == "supported" and prior_checks[x].get("exact_quote") for x in expected_prior)):
                 continue
-            primary = (draft.get("source_title", "") + " " + draft.get("hook", "") + " " +
+            primary = (draft.get("title", "") + " " + draft.get("source_title", "") + " " +
+                       draft.get("trend_reference_title", "") + " " + draft.get("hook", "") + " " +
                        " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
             wanted = terms(primary)
             if isinstance(draft.get("claims_to_check"), list):
