@@ -80,7 +80,7 @@ def terms(value):
     return {w for w in words if w not in STOP and not w.isdigit()}
 
 def model(prompt):
-    for name, fn in (("OpenAI", call_openai), ("Gemini", call_gemini)):
+    for name, fn in (("Gemini", call_gemini), ("OpenAI", call_openai)):
         try:
             answer = fn(prompt)
             if answer:
