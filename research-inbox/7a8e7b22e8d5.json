@@ -1,0 +1,14 @@
+{
+  "id": "7a8e7b22e8d5",
+  "source_name": "NOAA",
+  "title": "Test NOAA News Item",
+  "feed_summary": "Test NOAA News Item Subtitle - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Download Image December 2, 2026 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. 0 On",
+  "source_url": "https://www.noaa.gov/news/test-noaa-news-item",
+  "published": "2026-12-02T16:45:23+00:00",
+  "age_days_at_discovery": 26.8,
+  "publisher_domain": "www.noaa.gov",
+  "discovery_quality": "recent_source_linked_lead",
+  "discovered_at": "2026-12-29T11:25:27.927124+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Lead only. Open the source, confirm the claims and context, then write a separate approved content-queue brief."
+}

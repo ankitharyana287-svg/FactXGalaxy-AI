@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T11:08:42.602976+00:00
+- Generated: 2026-12-29T11:25:32.579656+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts](https://www.youtube.com/shorts/9AqqIPN_Pvg) —  • রহস্য বাংলা • | 11,500 | 3,157.5 | 5.98% | 86.56 |
+| 1 | [🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts](https://www.youtube.com/shorts/9AqqIPN_Pvg) —  • রহস্য বাংলা • | 13,304 | 3,391.8 | 5.59% | 86.89 |
 | 2 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
-| 3 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 16,595 | 789.1 | 3.31% | 70.03 |
-| 4 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 578 | 906.8 | 0.69% | 68.80 |
-| 5 | [This Bike Refuses to Fall Down! 😱 Self-Balancing Motorcycle #shorts #facts](https://www.youtube.com/shorts/mIXOtAKcXwI) — Fact Hidden Reality | 9,273 | 961.8 | 0.00% | 68.70 |
-| 6 | [Oru Snowflake-um Innoru Snowflake-um Same Illaya? ❄️😱 \| Amazing Nature Facts #shorts](https://www.youtube.com/shorts/vtQM3eTKjbw) — Fact X tamil | 909 | 673.4 | 2.75% | 67.89 |
-| 7 | [इनमें से कौन सा शब्द स्त्रीलिंग है? 🤔 \| GK Quiz \| Hindi Grammar #shorts #trending #facts](https://www.youtube.com/shorts/UbVEaPsZbr4) — Myfacts | 569 | 782.0 | 0.53% | 67.16 |
-| 8 | [Best Bottle Rocket Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/6_CnN9o183Q) — Craft Wallah 96 | 5,390 | 510.7 | 1.61% | 63.99 |
-| 9 | [Pura code Ai khud likhega #aitricks #deepwiki #chatgpt #education #ai #shorts #technology #algorithm](https://www.youtube.com/shorts/rw1xn4Aj0Eg) — Tech.Delshiv | 784 | 471.3 | 1.53% | 63.11 |
-| 10 | [5 AI Tools You Need to Know! 🔥 #shorts](https://www.youtube.com/shorts/7W2ajvkPz6A) — Nawaz Shaikh  | 1,222 | 332.3 | 4.91% | 63.00 |
+| 3 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 17,017 | 798.5 | 3.24% | 70.08 |
+| 4 | [This Bike Refuses to Fall Down! 😱 Self-Balancing Motorcycle #shorts #facts](https://www.youtube.com/shorts/mIXOtAKcXwI) — Fact Hidden Reality | 9,658 | 973.4 | 0.00% | 68.82 |
+| 5 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 835 | 909.9 | 0.48% | 68.62 |
+| 6 | [Frozen Bubbles Look Like Magic! 😍](https://www.youtube.com/shorts/lx3aNq-5Ad0) — Facts Visor | 411 | 822.0 | 0.00% | 67.13 |
+| 7 | [इनमें से कौन सा शब्द स्त्रीलिंग है? 🤔 \| GK Quiz \| Hindi Grammar #shorts #trending #facts](https://www.youtube.com/shorts/UbVEaPsZbr4) — Myfacts | 772 | 765.9 | 0.39% | 66.81 |
+| 8 | [Best Bottle Rocket Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/6_CnN9o183Q) — Craft Wallah 96 | 5,532 | 510.6 | 1.59% | 63.97 |
+| 9 | [5 AI Tools You Need to Know! 🔥 #shorts](https://www.youtube.com/shorts/7W2ajvkPz6A) — Nawaz Shaikh  | 1,291 | 326.2 | 5.27% | 63.17 |
+| 10 | [Pura code Ai khud likhega #aitricks #deepwiki #chatgpt #education #ai #shorts #technology #algorithm](https://www.youtube.com/shorts/rw1xn4Aj0Eg) — Tech.Delshiv | 792 | 407.4 | 1.64% | 61.76 |
 
 ## Weekly content direction
 

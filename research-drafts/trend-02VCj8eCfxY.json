@@ -1,0 +1,70 @@
+{
+  "title": "Screen Time Fix? Simple Physics You Can Try at Home!",
+  "hook": "Kids glued to screens all day? Yeh simple ghar ka experiment unhe phone se door kar sakta hai!",
+  "voiceover": "Kya aapke bacche bhi din bhar phone mein ghuse rehte hain? Unhe real-world magic dikhane ke liye ek simple science trick try karte hain! Ek glass mein paani lo, uske upar ek card ya plastic sheet rakho, aur kuch coins uspar balance karo. Phir dheere se card ko pull karo ya dekho ki weight kaise distribute hota hai. Is tarah ke hands-on physics aur friction wale experiments baccho ki curiosity jagate hain aur unhe digital screens se todkar physical activities mein involve karte hain. Isme koi complex chemical ki zaroorat nahi hai, bas thodi si observation chahiye.",
+  "key_points": [
+    "Simple household items can spark curiosity in children.",
+    "Hands-on experiments help reduce dependency on digital screens.",
+    "Basic physics concepts like friction and balance can be tested easily."
+  ],
+  "caveat": "Always supervise children closely during physical or liquid-based home experiments to prevent accidents.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Bacche phone mein busy hain",
+      "visual_type": "Stock Footage",
+      "visual": "A child looking intently at a glowing smartphone screen in a dim room."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Ghar ki cheezein nikalein",
+      "visual_type": "B-roll",
+      "visual": "Close-up of a glass, water, a playing card, and a few coins placed on a wooden table."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Experiment setup karein",
+      "visual_type": "Demonstration",
+      "visual": "Hands placing a card over a water-filled glass and balancing a coin on top."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Physics ka magic dekhein",
+      "visual_type": "Slow Motion",
+      "visual": "A quick visual of testing balance and weight distribution using simple household items."
+    }
+  ],
+  "description": "Looking for ways to keep kids engaged offline? Try this easy physics-based experiment using everyday items at home to boost curiosity without screens!",
+  "hashtags": [
+    "#ScienceExperiments",
+    "#ScreenTimeFix",
+    "#KidsActivities",
+    "#LearningAtHome",
+    "#PhysicsFun"
+  ],
+  "claims_to_check": [
+    "Do hands-on science experiments measurably reduce children's daily screen time compared to other offline activities?",
+    "Does this specific coin-and-card balancing demonstration effectively teach foundational physics principles to young children?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/02VCj8eCfxY"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/02VCj8eCfxY"
+  ],
+  "trend_reference_title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
+  "trend_reference_channel": "Mini Lab Hindi\n\n",
+  "trend_score_at_discovery": 83.0,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-02VCj8eCfxY",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T11:25:42.114822+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}
