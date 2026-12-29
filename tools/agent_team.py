@@ -29,11 +29,13 @@ def main():
         {
             "id": "researcher",
             "name": "Researcher Agent",
-            "status": "implemented_basic" if exists("tools/research_scout.py", "tools/draft_research.py", "tools/crosscheck_research.py", "tools/research_quality.py", "tools/research_handoff.py") else "missing",
-            "does": "Collects source-linked leads, extracts publisher text, prepares provenance-tracked drafts, compares claims with independent publisher evidence, creates a structured Video Generator handoff package, and audits completeness/freshness.",
-            "limits": ["Discovery combines six RSS feeds with GDELT recent-web discovery, restricted to an explicit publisher allowlist; it is still not exhaustive full-web research.",
-                "Video Generator receives a structured evidence handoff in research-handoff/; it remains review-only and is not a verified production brief.",
-                "Independent evidence is limited to matching allowlisted sources discovered in the research inbox; GDELT broadens discovery but does not guarantee coverage.", "Completeness scores measure metadata and freshness, not truth.", "Each generated draft records source provenance and can receive an AI-assisted comparison against up to two different approved publishers; subdomains of the same publisher are not counted as independent.", "The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources."]
+            "status": "advanced_review_pipeline" if exists("tools/research_scout.py", "tools/research_web_discovery.py", "tools/research_intelligence.py", "tools/draft_research.py", "tools/crosscheck_research.py", "tools/research_retry.py", "tools/research_quality.py", "tools/research_handoff.py") else "partial",
+            "does": "Discovers source-linked leads and rising Shorts, extracts publisher text, creates provenance-tracked drafts, cross-checks every requested claim, retries incomplete reviews, retrieves matching source passages, deduplicates topics, compares candidate titles with channel performance, and creates a review-only Video Generator handoff.",
+            "limits": ["Web discovery uses configured RSS feeds and GDELT with an explicit publisher allowlist; it is not exhaustive full-web search.",
+                "Topic memory and performance feedback use title similarity, not semantic understanding or causal attribution.",
+                "Independent evidence is limited to matching allowlisted sources discovered in the research inbox; GDELT does not guarantee coverage.",
+                "AI comparisons can miss sources or misclassify claims; human primary-source review is still required.",
+                "Handoffs remain unverified and publication-blocked until a person checks every claim and source."]
         },
         {
             "id": "viral_shorts_finder",
