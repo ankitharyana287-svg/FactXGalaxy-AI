@@ -15,7 +15,7 @@ The daily workflow runs `tools/growth_manager.py` and saves `growth-reports/late
 ## Implemented
 
 - Daily source scout reads public RSS feeds from NASA, NOAA and ESA and saves new source-linked leads to `research-inbox/`.
-- **YouTube trend scout** searches recent India/Hindi YouTube videos across science, space, amazing facts, technology and history topics. It estimates views per hour and engagement, ranks candidates, and saves a daily JSON snapshot plus `trend-inbox/latest-report.md`.
+- **Viral Shorts Finder** searches recent India/Hindi Shorts-oriented videos across facts, science, AI tools and technology. It filters short-form candidates by duration, estimates views per hour and engagement, ranks candidates, and saves a daily JSON snapshot plus `trend-inbox/latest-report.md`.
 - The YouTube trend scout reuses the existing YouTube OAuth client ID, client secret and refresh token; no separate API key or paid trend service is required. The five daily search queries use YouTube Data API quota (typically 500 search units per run, plus low-cost statistics lookups).
 - Trend ranking is a discovery signal, not a guarantee of future virality. Lifetime views divided by age is only an estimate; YouTube's public search API cannot identify Shorts perfectly, and the short-duration filter may include regular videos under four minutes.
 - The scout records source titles, video URLs, channels, publish dates, view counts, likes, comments and estimated trend signals. A trending video is **not** a factual source.
@@ -33,7 +33,7 @@ After scanning, `tools/draft_trend_topics.py` asks a configured OpenAI or Gemini
 
 ## YouTube trend research
 
-The daily workflow runs `tools/youtube_trend_scout.py` after the official RSS scout. It searches the previous 72 hours using five Hindi-oriented queries and writes:
+The daily workflow runs `tools/youtube_trend_scout.py` after the official RSS scout. It searches the previous 72 hours using seven Hindi/India-oriented queries for Facts, Science, AI Tools and Tech, and writes:
 
 - `trend-inbox/YYYY-MM-DD.json`: ranked video records and metrics.
 - `trend-inbox/latest-report.md`: readable Top 30 report with links.
