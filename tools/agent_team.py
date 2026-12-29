@@ -30,15 +30,15 @@ def main():
             "id": "researcher",
             "name": "Researcher Agent",
             "status": "implemented_basic" if exists("tools/research_scout.py", "tools/draft_research.py") else "missing",
-            "does": "Collects NASA/NOAA/ESA source leads and prepares source-linked research drafts when an AI provider is configured.",
-            "limits": ["RSS discovery is not full-web research.", "Draft claims remain unverified until a person checks primary sources."]
+            "does": "Collects NASA/NOAA/ESA source leads, scans viral short-form candidates through the connected trend finder, and prepares source-linked research drafts when an AI provider is configured.",
+            "limits": ["RSS discovery is not full-web research.", "Each generated draft now records the fetched source text hash, fetch time, domain and excerpt for traceability.", "Draft claims remain unverified until a person checks primary sources."]
         },
         {
-            "id": "competitor_analysis",
-            "name": "Competitor Analysis Agent",
+            "id": "viral_shorts_finder",
+            "name": "Viral Shorts Finder Agent",
             "status": "partial" if exists("tools/youtube_trend_scout.py") else "missing",
-            "does": "Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.",
-            "limits": ["Per-channel watchlist requires channel IDs in repository variable COMPETITOR_CHANNEL_IDS.", "Trend scores are discovery signals, not viral predictions."]
+            "does": "Finds individual recent India/Hindi short-form video candidates and ranks estimated momentum; it does not monitor competitor channels.",
+            "limits": ["YouTube Data API does not expose a definitive Shorts flag, so some ordinary short videos may appear.", "Trend scores are discovery signals, not viral predictions."]
         },
         {
             "id": "video_generator",
