@@ -40,7 +40,7 @@ def terms(value):
 
 def get_text(url, limit=1_500_000):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 FactXGalaxyResearch/1.0"})
-    with urllib.request.urlopen(req, timeout=12) as response:
+    with urllib.request.urlopen(req, timeout=8) as response:
         return response.read(limit)
 
 def get_gdelt(query):
@@ -105,7 +105,7 @@ def main():
         except Exception:
             pass
     saved = 0
-    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
     for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
