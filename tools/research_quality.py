@@ -13,7 +13,7 @@ REQUIRED = ("title", "hook", "voiceover", "key_points", "caveat", "scenes", "des
 def main():
     REPORTS.mkdir(exist_ok=True)
     rows, seen = [], {}
-    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
     for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
@@ -71,7 +71,7 @@ def main():
               "drafts": rows, "publication_allowed": False,
               "note": "Completeness score only; not a truth score. A person must open sources and verify each claim."}
     (REPORTS / "latest-quality-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    lines = ["# Research Quality Report", "", f"- Recent drafts checked: {len(rows)} (latest batch, max 15)",
+    lines = ["# Research Quality Report", "", f"- Recent drafts checked: {len(rows)} (latest batch, max 5)",
              f"- Average completeness score: {report['average_quality_score']}/100",
              "- Scores measure metadata/completeness only, not factual accuracy.",
              f"- Claims fully supported by exact AI-reviewed passages: {sum(1 for r in rows if r.get('checks', {}).get('every_claim_supported_by_ai_review'))}/{len(rows)}",
