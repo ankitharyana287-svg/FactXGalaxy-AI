@@ -49,7 +49,8 @@ class Links(HTMLParser):
 
 def main():
     found = 0
-    for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
             if draft.get("primary_source_scan_at"):
