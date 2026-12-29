@@ -104,11 +104,7 @@ def main():
     for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
-            prior = draft.get("cross_source_review") or {}
-            prior_checks = prior.get("claim_checks", [])
-            expected = {str(x).strip() for x in (draft.get("claims_to_check") or draft.get("key_points") or []) if str(x).strip()}
-            prior_map = {str(x.get("claim", "")).strip(): x.get("status") for x in prior_checks if isinstance(x, dict)}
-            if prior.get("status") == "CORROBORATED" and expected and expected.issubset(prior_map) and all(prior_map.get(x) == "supported" for x in expected):
+            if draft.get("cross_source_review") and draft["cross_source_review"].get("status") != "NO_INDEPENDENT_MATCH_FOUND" and draft["cross_source_review"].get("claim_checks"):
                 continue
             primary = (draft.get("source_title", "") + " " + draft.get("hook", "") + " " +
                        " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
