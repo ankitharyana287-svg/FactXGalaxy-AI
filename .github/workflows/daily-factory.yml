@@ -1,4 +1,5 @@
 name: Fact.xGalaxy Daily Content Factory
+# Researcher pipeline includes primary-source discovery, claim evidence and regression-tested topic memory.
 
 on:
   workflow_dispatch:
@@ -113,7 +114,7 @@ jobs:
       - name: Find original studies, datasets and official records
         run: python tools/research_primary_sources.py
 
-      - name: Cross-check research drafts against independent and primary sources
+      - name: Cross-check claims against independent and primary source passages
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
