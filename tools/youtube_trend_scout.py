@@ -21,6 +21,11 @@ OUT = Path("trend-inbox")
 WINDOW_HOURS = int(os.getenv("TREND_WINDOW_HOURS", "72"))
 PER_QUERY = int(os.getenv("TREND_RESULTS_PER_QUERY", "25"))
 MAX_DURATION_SECONDS = int(os.getenv("TREND_MAX_DURATION_SECONDS", "180"))
+EXCLUDED_TITLE_TERMS = {
+    "grenade", "bomb", "explosive", "explosives", "gun", "firearm", "weapon",
+    "weapons", "knife", "knives", "shooting", "attack", "massacre", "terror",
+    "terrorist", "detonator", "ammunition", "ammo"
+}
 QUERIES = [
     "viral facts shorts hindi",
     "amazing science facts shorts",
@@ -131,8 +136,17 @@ def main():
                 "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking.",
             })
 
+    safe_candidates = []
+    excluded = 0
+    for row in found.values():
+        title_words = set(re.findall(r"[a-z]+", row.get("title", "").lower()))
+        if title_words & EXCLUDED_TITLE_TERMS:
+            excluded += 1
+            continue
+        if "views" in row:
+            safe_candidates.append(row)
     ranked = sorted(
-        (row for row in found.values() if "views" in row),
+        safe_candidates,
         key=lambda x: (x.get("trend_score", 0), x.get("views_per_hour_estimate", 0)),
         reverse=True,
     )
@@ -144,6 +158,7 @@ def main():
         "language_hint": "Hindi/India search relevance",
         "query_count": len(QUERIES),
         "candidate_count": len(ranked),
+        "excluded_safety_count": excluded,
         "max_duration_seconds": MAX_DURATION_SECONDS,
         "ranking_method": "Estimated views/hour plus capped likes-and-comments per view; not a guarantee of virality.",
         "shorts_detection_note": "YouTube Data API has no definitive Shorts flag. These are Shorts-oriented search results up to the configured duration and may include ordinary short videos.",
@@ -158,6 +173,7 @@ def main():
         f"- Recent upload window: {WINDOW_HOURS} hours",
         f"- Maximum candidate duration: {MAX_DURATION_SECONDS} seconds",
         f"- Short-form candidates: {len(ranked)}",
+        f"- Excluded safety-sensitive candidates: {excluded}",
         "",
         "Ranked by estimated views/hour plus a capped engagement signal. This is a discovery shortlist, not a guaranteed viral ranking. YouTube's API does not expose a definitive Shorts flag, so some ordinary short videos may appear.",
         "",
