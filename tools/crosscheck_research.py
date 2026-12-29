@@ -60,8 +60,7 @@ def fetch(url):
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=20) as response:
-                if domain(response.geturl()) != host:
-                    raise ValueError("Redirected to a different publisher domain")
+                final_host = domain(response.geturl())
                 raw = response.read(1_500_000)
             break
         except Exception:
@@ -73,7 +72,7 @@ def fetch(url):
     body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
     if len(body) < 500:
         raise ValueError("Insufficient source text")
-    return host, body[:9000]
+    return final_host, body[:9000]
 
 def terms(value):
     words = re.findall(r"[a-z0-9]{3,}", value.lower())
