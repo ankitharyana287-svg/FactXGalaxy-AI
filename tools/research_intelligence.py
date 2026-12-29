@@ -67,7 +67,7 @@ def main():
         if item.get("title"):
             drafts.append({"title": item["title"], "file": path.name,
                            "source_ids": {video_id(u) for u in item.get("sources", []) if u}})
-    candidates, additions = [], []
+    candidates, additions, seen_candidate_titles = [], [], []
     now = datetime.now(timezone.utc).isoformat()
     for item in trend.get("videos", []):
         title = str(item.get("title", "")).strip()
@@ -76,8 +76,9 @@ def main():
         vid = video_id(url)
         best_old = max((similarity(title, old.get("title", "")) for old in topics), default=0)
         best_draft = max((similarity(title, d["title"]) for d in drafts), default=0)
+        best_candidate = max((similarity(title, old_title) for old_title in seen_candidate_titles), default=0)
         same_source = bool(vid and any(vid in d["source_ids"] for d in drafts))
-        duplicate_score = max(best_old, best_draft, 1.0 if same_source else 0.0)
+        duplicate_score = max(best_old, best_draft, best_candidate, 1.0 if same_source else 0.0)
         duplicate = duplicate_score >= 0.56
         matches = []
         for v in videos:
@@ -104,6 +105,7 @@ def main():
             "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
         }
         candidates.append(row)
+        seen_candidate_titles.append(title)
         if not duplicate:
             additions.append({"title": title, "first_seen": now, "source_url": url,
                               "source_video_id": vid, "topic_tokens": sorted(tokens(title)),
