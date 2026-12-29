@@ -36,11 +36,11 @@ def get_json(url):
     last = None
     for attempt in range(2):
         try:
-            with urllib.request.urlopen(req, timeout=12) as response:
+            with urllib.request.urlopen(req, timeout=8) as response:
                 return json.loads(response.read(2_000_000).decode("utf-8", errors="replace"))
         except Exception as exc:
             last = exc
-            if attempt < 2:
+            if attempt < 1:
                 time.sleep(2 ** attempt)
     raise last
 
