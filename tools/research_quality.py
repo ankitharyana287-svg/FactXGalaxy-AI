@@ -13,7 +13,8 @@ REQUIRED = ("title", "hook", "voiceover", "key_points", "caveat", "scenes", "des
 def main():
     REPORTS.mkdir(exist_ok=True)
     rows, seen = [], {}
-    for path in sorted(DRAFTS.glob("*.json")):
+    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
             missing = [key for key in REQUIRED if not draft.get(key)]
@@ -70,9 +71,12 @@ def main():
               "drafts": rows, "publication_allowed": False,
               "note": "Completeness score only; not a truth score. A person must open sources and verify each claim."}
     (REPORTS / "latest-quality-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    lines = ["# Research Quality Report", "", f"- Drafts checked: {len(rows)}",
+    lines = ["# Research Quality Report", "", f"- Recent drafts checked: {len(rows)} (latest batch, max 15)",
              f"- Average completeness score: {report['average_quality_score']}/100",
-             "- Scores measure metadata/completeness only, not factual accuracy.", "- Publication allowed: NO", ""]
+             "- Scores measure metadata/completeness only, not factual accuracy.",
+             f"- Claims fully supported by exact AI-reviewed passages: {sum(1 for r in rows if r.get('checks', {}).get('every_claim_supported_by_ai_review'))}/{len(rows)}",
+             f"- Drafts with at least one retrieved claim passage: {sum(1 for r in rows if r.get('claims_with_passages', 0) > 0)}/{len(rows)}",
+             "- Publication allowed: NO", ""]
     for row in rows:
         lines += [f"## {row.get('title') or row['file']}", f"- Completeness: {row.get('quality_score', 0)}/100",
                   f"- Independent review: {row.get('cross_source_status', 'not available')}",
