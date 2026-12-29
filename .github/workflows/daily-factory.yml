@@ -65,7 +65,10 @@ jobs:
       - name: Discover source-linked research leads
         run: python tools/research_scout.py
 
-      - name: Discover broader web research leads\n        run: python tools/research_web_discovery.py\n\n      - name: Find fast-rising viral Shorts candidates
+      - name: Discover broader web research leads
+        run: python tools/research_web_discovery.py
+
+      - name: Find fast-rising viral Shorts candidates
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
