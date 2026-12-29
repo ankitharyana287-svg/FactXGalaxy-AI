@@ -38,7 +38,7 @@ jobs:
           if os.environ.get("CONFIRM_PUBLISH", "").strip() != "Haan, daal do":
               print("Blocked: exact per-video approval phrase is required.")
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                  output.write("found=false\\n")
+                  output.write("found=false\n")
               raise SystemExit(0)
           approved = []
           for path in sorted(Path("content-queue").glob("*.json")):
