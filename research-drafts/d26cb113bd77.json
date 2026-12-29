@@ -1,0 +1,71 @@
+{
+  "title": "A common eye health supplement could supercharge cancer treatments",
+  "hook": "Kya ek aam eye health supplement cancer treatments ko supercharge kar sakta hai?",
+  "voiceover": "Kya ek aam eye health supplement cancer treatments ko supercharge kar sakta hai? University of Chicago ke researchers ne discover kiya hai ki zeaxanthin, ek natural nutrient jo normally eyes ki protection ke liye liya jata hai, immune system ki power ko badha sakta hai. Yeh plant-derived compound killer T cells ko stabilize karta hai, jisse woh cancer cells ko aur acchi tarah destroy kar paate hain. Animal studies mein, jab zeaxanthin ko immunotherapy drugs ke sath diya gaya, toh tumor growth slow ho gayi aur anticancereffects significantly increase ho gaye. Lekin yaad rakhein, yeh benefits abhi human patients mein unproven hain aur clinical trials zaroori hain.",
+  "key_points": [
+    "Zeaxanthin is a natural nutrient normally taken for eye health.",
+    "Researchers found it enhances CD8+ T cells to recognize and destroy cancer cells.",
+    "In mice experiments, pairing zeaxanthin with immunotherapy showed greater anticancer effects.",
+    "The compound is found in spinach, kale, and orange peppers."
+  ],
+  "caveat": "Benefits in human patients remain unproven, and clinical trials are required.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Eye health supplement linked to cancer fighting?",
+      "visual_type": "science",
+      "visual": "A bottle of eye supplements next to scientific graphics of cancer cells."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Discovered by University of Chicago researchers",
+      "visual_type": "science",
+      "visual": "Lab setting with researchers analyzing cellular structures under a microscope."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Zeaxanthin boosts killer T cells",
+      "visual_type": "science",
+      "visual": "3D animation showing immune T cells targeting and attacking a cancer cell."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Stronger results when paired with immunotherapy",
+      "visual_type": "science",
+      "visual": "Chart graphic comparing tumor growth reduction in animal models."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Found in everyday foods like spinach and kale",
+      "visual_type": "science",
+      "visual": "Fresh green vegetables like spinach, kale, and orange peppers on a table."
+    }
+  ],
+  "description": "New research suggests that zeaxanthin, a common eye health supplement and plant nutrient, may enhance cancer immunotherapy by boosting killer T cell activity. However, human trials are still needed.",
+  "hashtags": [
+    "#CancerResearch",
+    "#HealthNews",
+    "#ScienceDaily",
+    "#Immunotherapy",
+    "#Nutrition"
+  ],
+  "claims_to_check": [
+    "Zeaxanthin enhances CD8+ T cell function and immunotherapy efficacy in animal/lab models.",
+    "Benefits in human patients remain unproven."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "A common eye health supplement could supercharge cancer treatments",
+  "research_model": "Gemini",
+  "source_text_sha256": "74b213df5a9f2c70e3e4e242f4f80d923317082b7a04ffb2df926c1c89f91e22",
+  "source_fetched_at": "2026-12-29T11:34:05.159576+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-28T10:42:26+00:00",
+  "source_excerpt": "A common eye health supplement could supercharge cancer treatments | ScienceDaily Science News from research organizations A common eye health supplement could supercharge cancer treatments Date: December 28, 2026 Source: University of Chicago Medical Center Summary: A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A popular eye health supplement may hold an unexpected key to strengthening the body’s defenses against cancer. Credit: AI/ScienceDaily.com A natural nutrient commonly taken to protect eyesight may have a remarkable second benefit: helping the immune system fight cancer. Researchers at the University of Chicago have discovered that zeaxanthin, a plant-derived compound belonging to a family of colorful pigments called carotenoids, can enhance the ability of immune cells to recognize and destroy cancer cells. The findings, published in Cell Reports Medicine , suggest that this inexpensive and widely available die",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "d26cb113bd77",
+  "draft_id": "273895a7dd2f"
+}

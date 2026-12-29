@@ -1,0 +1,127 @@
+{
+  "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+  "hook": "क्या Mediterranean sea में आने वाली तबाही से कोई नहीं बच सकता? UNESCO ने दी बड़ी चेतावनी!",
+  "voiceover": "UNESCO ने चेतावनी दी है कि Mediterranean region में एक सुनामी आना लगभग तय है! खूबसूरत beaches और शांत पानी के नीचे एक छिपा हुआ खतरा मंडरा रहा है। वैज्ञानिकों का कहना है कि कुछ सुनामी लहरें तो 10 मिनट से भी कम समय में shore पर पहुंच सकती हैं, यानी official warning आने से पहले ही हमला हो सकता है। फ्रेंच रिवेरा जैसे इलाकों में ऐतिहासिक रूप से खतरनाक लहरें आ चुकी हैं। हाल की research में Ligurian fault पर earthquake hazards का पता चला है। हालांकि वैज्ञानिकों के पास exact date नहीं है, लेकिन बढ़ती आबादी और खतरे को देखते हुए Nice और Cannes जैसे शहरों में emergency drills शुरू हो चुकी हैं।",
+  "key_points": [
+    "UNESCO warns a Mediterranean tsunami is almost inevitable within its projected timeframe.",
+    "Some tsunami waves can reach the shore in less than 10 minutes, leaving little time for warnings.",
+    "The Mediterranean basin has the second-highest number of historically recorded tsunamis after the Pacific.",
+    "Recent 2026 research examined earthquake hazards and the Ligurian Fault beneath the region's waters.",
+    "Coastal areas like Nice and Cannes are taking major steps, conducting emergency exercises, and earning 'Tsunami Ready' recognition."
+  ],
+  "caveat": "Based strictly on published UNESCO warnings and scientific research reports; does not predict exact dates for future events.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "UNESCO warns of Mediterranean tsunami",
+      "visual_type": "science",
+      "visual": "Text overlay on footage of calm blue Mediterranean water turning turbulent with a warning alert graphic."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Waves in under 10 minutes",
+      "visual_type": "science",
+      "visual": "Fast-motion computer simulation map showing waves hitting a crowded European beach rapidly."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Second highest tsunami history",
+      "visual_type": "science",
+      "visual": "Archival footage style depiction of historical coastal flooding and seismic wave movement across a basin."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "New research on underwater faults",
+      "visual_type": "science",
+      "visual": "3D geological cross-section animation showing an underwater fault line like the Ligurian Fault rupturing."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Communities taking action",
+      "visual_type": "science",
+      "visual": "Clips of coastal cities like Nice conducting emergency evacuation exercises and setting up refuge signs."
+    }
+  ],
+  "description": "UNESCO warns that a Mediterranean tsunami is inevitable, with research highlighting hidden earthquake hazards and waves that can strike in under 10 minutes.",
+  "hashtags": "#Mediterranean #Tsunami #UNESCO #ScienceNews #EarthquakeHazard #Geology",
+  "claims_to_check": [
+    "UNESCO warned the probability of a tsunami wave exceeding one meter in the Mediterranean within 30 years is close to 100%.",
+    "Some waves can reach shore in less than 10 minutes.",
+    "A 2026 study in Communications Earth & Environment examined earthquake hazards along the Ligurian Fault."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+  "research_model": "Gemini",
+  "source_text_sha256": "50263b5178ee86829f372a11a1ba73416abb6de4d653de4f2e0d94ff11dd3f98",
+  "source_fetched_at": "2026-12-29T11:33:59.022618+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-24T17:40:53+00:00",
+  "source_excerpt": "UNESCO warns that a Mediterranean tsunami is inevitable | ScienceDaily Science News from research organizations UNESCO warns that a Mediterranean tsunami is inevitable Date: December 24, 2026 Source: ScienceDaily.com Summary: UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY The Mediterranean harbors an underestimated tsunami threat that could strike Europe's famous coastlines before emergency warnings even arrive. Credit: AI/ScienceDaily.com The Mediterranean is famous for its calm blue waters, spectacular beaches, and some of the world's most popular vacation destinations. Yet beneath those seemingly peaceful waters lies a natural hazard that many residents and tourists rarely consider: tsunamis. In some circumstances, a tsunami could reach the French Riviera in less than 10 minutes, leaving authorities with littl",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "4efd073787a1",
+  "draft_id": "5d049fbbce13",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T11:34:50.101577+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "domain": "technologyreview.com",
+        "text_sha256": "9f7c31ee88fe823f7da158dba5ec49526cd07f582d8151ec9f588462665737ca",
+        "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+      },
+      {
+        "source_name": "NASA",
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "domain": "nasa.gov",
+        "text_sha256": "c7785d845b290c4e1a28b69b42c339994f419d8e4ed1f9879621894ba944e4d3",
+        "excerpt": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Resea"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "UNESCO warns a Mediterranean tsunami is almost inevitable within its projected timeframe.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information regarding UNESCO, tsunamis, or the Mediterranean."
+      },
+      {
+        "claim": "Some tsunami waves can reach the shore in less than 10 minutes, leaving little time for warnings.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information regarding tsunami wave arrival times or warnings."
+      },
+      {
+        "claim": "The Mediterranean basin has the second-highest number of historically recorded tsunamis after the Pacific.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any information regarding historical tsunami statistics for the Mediterranean or Pacific."
+      },
+      {
+        "claim": "Recent 2026 research examined earthquake hazards and the Ligurian Fault beneath the region's waters.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not mention earthquake hazards or the Ligurian Fault."
+      },
+      {
+        "claim": "Coastal areas like Nice and Cannes are taking major steps, conducting emergency exercises, and earning 'Tsunami Ready' recognition.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts do not contain any mentions of Nice, Cannes, or 'Tsunami Ready' recognition."
+      }
+    ],
+    "limitations": [
+      "None of the supplied source excerpts match the primary source URL (https://www.sciencedaily.com/releases/2026/12/261221073211.htm) or contain any text related to the draft claims. The provided excerpts pertain exclusively to MIT Technology Review's 'The Download' newsletter and NASA's Curiosity rover."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

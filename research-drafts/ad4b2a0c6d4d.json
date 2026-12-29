@@ -1,0 +1,119 @@
+{
+  "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+  "hook": "High blood pressure affects millions, yet almost nobody uses this simple, inexpensive kitchen swap!",
+  "voiceover": "High blood pressure is a massive health issue, affecting nearly half of U.S. adults. But researchers found a surprisingly simple, inexpensive solution: salt substitutes! By replacing regular table salt with potassium-enriched alternatives, people can reduce sodium while increasing potassium intake. Yet, usage is shockingly low—dropping to just two point five percent by twenty twenty! Why? Low awareness, taste concerns, and cost. But wait! Salt substitutes aren't safe for everyone, especially those with kidney disease or people taking certain medications. Always consult a healthcare professional before making a change.",
+  "key_points": [
+    "Salt substitutes replace sodium chloride with potassium chloride to help lower blood pressure.",
+    "Only 2.5% of U.S. adults used salt substitutes by 2020, down from a peak of 5.4% in 2013-2014.",
+    "Not safe for everyone; people with kidney disease or specific medications risk dangerous high potassium levels."
+  ],
+  "caveat": "Salt substitutes can cause dangerous hyperkalemia in people with kidney disease or those taking certain medications; consult a doctor first.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "High blood pressure is extremely common!",
+      "visual_type": "science",
+      "visual": "Text overlay showing nearly half of U.S. adults have high blood pressure against a medical background."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The simple swap: Salt substitutes!",
+      "visual_type": "science",
+      "visual": "A kitchen table comparison showing regular table salt being swapped for a potassium-enriched alternative."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Shockingly low usage rates",
+      "visual_type": "science",
+      "visual": "Graphic showing usage dropping to just 2.5% by 2020 among U.S. adults."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Why isn't everyone using it?",
+      "visual_type": "science",
+      "visual": "Visuals highlighting low awareness, potential taste differences, and limited clinician discussions."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Important Safety Warning!",
+      "visual_type": "science",
+      "visual": "Warning icon highlighting kidney disease and medication risks associated with extra potassium."
+    }
+  ],
+  "description": "Discover why remarkably few adults use salt substitutes to manage high blood pressure, how potassium-enriched salt works, and why you should consult a doctor first.",
+  "hashtags": [
+    "#BloodPressure",
+    "#HealthNews",
+    "#HeartHealth",
+    "#ScienceNews",
+    "#Nutrition"
+  ],
+  "claims_to_check": [
+    "Salt substitute use fell to 2.5% among U.S. adults by 2020.",
+    "122.4 million adults in the United States had high blood pressure based on 2017-2020 data.",
+    "Potassium-enriched salt substitutes can raise blood potassium levels dangerously in people with kidney disease."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+  "research_model": "Gemini",
+  "source_text_sha256": "2356c45ef3d82093c82d9f67fccc29eefdc46ff249b53870d9bb1b11b2bafa3e",
+  "source_fetched_at": "2026-12-29T11:34:02.272697+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-27T16:03:59+00:00",
+  "source_excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with med",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "ad4b2a0c6d4d",
+  "draft_id": "7bd3bcf9b3db",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T11:34:47.898661+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "What’s next in space for 2027",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "domain": "technologyreview.com",
+        "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
+        "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Salt substitutes replace sodium chloride with potassium chloride to help lower blood pressure.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts discuss astronomy (the James Webb Space Telescope and early stars) and space exploration in 2027. They contain no information about salt substitutes, sodium chloride, potassium chloride, or blood pressure."
+      },
+      {
+        "claim": "Only 2.5% of U.S. adults used salt substitutes by 2020, down from a peak of 5.4% in 2013-2014.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts contain no information regarding the percentage of U.S. adults using salt substitutes."
+      },
+      {
+        "claim": "Not safe for everyone; people with kidney disease or specific medications risk dangerous high potassium levels.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "explanation": "The provided source excerpts contain no information regarding the safety of salt substitutes for individuals with kidney disease or specific medications."
+      }
+    ],
+    "limitations": [
+      "None of the supplied source excerpts contain information relevant to the draft claims about salt substitutes, sodium chloride, potassium chloride, or their health effects and usage statistics. The provided sources exclusively discuss astrophysics (Webb telescope observations of early stars) and space exploration plans for 2027."
+    ],
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}
