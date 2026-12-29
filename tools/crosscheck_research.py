@@ -19,7 +19,7 @@ from ai_team import call_openai, call_gemini
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
-ALLOWED = {"nasa.gov", "noaa.gov", "esa.int"}
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com"}
 STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
         "first", "from", "have", "into", "more", "most", "other", "over", "same",
         "some", "than", "that", "their", "there", "these", "this", "those", "through",
