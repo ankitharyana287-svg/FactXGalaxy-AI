@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Build source-and-evidence packages for the Video Generator; never certify truth."""
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+
+DRAFTS = Path("research-drafts")
+OUT = Path("research-handoff")
+
+
+def safe_url(value):
+    parsed = urlparse(str(value or ""))
+    return parsed.scheme == "https" and bool(parsed.hostname)
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    made = 0
+    for path in sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True):
+        try:
+            draft = json.loads(path.read_text(encoding="utf-8"))
+            sources = [u for u in draft.get("sources", []) if safe_url(u)]
+            review = draft.get("cross_source_review") or {}
+            evidence = [
+                item for item in review.get("independent_sources", [])
+                if safe_url(item.get("url"))
+            ]
+            claims = draft.get("claims_to_check", [])
+            checks = review.get("claim_checks", [])
+            checks_by_claim = {
+                str(item.get("claim", "")).strip(): item
+                for item in checks if isinstance(item, dict)
+            }
+            claim_rows = []
+            for claim in claims if isinstance(claims, list) else []:
+                claim_rows.append({
+                    "claim": str(claim),
+                    "ai_review": checks_by_claim.get(str(claim).strip(), {
+                        "status": "NOT_CHECKED",
+                        "explanation": "No exact claim-level review was returned."
+                    })
+                })
+            enough_evidence = bool(sources and evidence and claim_rows and
+                                   len(claim_rows) == len(checks) and
+                                   all(row["ai_review"].get("status") == "supported"
+                                       for row in claim_rows))
+            package = {
+                "handoff_id": path.stem,
+                "created_at": datetime.now(timezone.utc).isoformat(),
+                "destination": "Video Generator Agent",
+                "topic": draft.get("title", ""),
+                "hook": draft.get("hook", ""),
+                "voiceover": draft.get("voiceover", ""),
+                "key_points": draft.get("key_points", []),
+                "caveat": draft.get("caveat", ""),
+                "scenes": draft.get("scenes", []),
+                "description": draft.get("description", ""),
+                "hashtags": draft.get("hashtags", []),
+                "primary_sources": sources,
+                "source_provenance": {
+                    "publisher": draft.get("source_name", ""),
+                    "publisher_title": draft.get("source_title", ""),
+                    "published_at": draft.get("source_published", ""),
+                    "fetched_at": draft.get("source_fetched_at", ""),
+                    "text_sha256": draft.get("source_text_sha256", "")
+                },
+                "independent_evidence": evidence,
+                "claim_checks": claim_rows,
+                "cross_source_status": review.get("status", "NOT_REVIEWED"),
+                "handoff_status": "evidence_attached_human_review_required" if enough_evidence
+                                  else "needs_more_evidence_or_human_review",
+                "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+                "publication_allowed": False,
+                "generator_instruction": (
+                    "Use this as a review-only creative brief. Preserve caveats, do not add "
+                    "unsupported factual details, and do not treat AI evidence labels as proof. "
+                    "A human must open the original sources and approve every claim before publishing."
+                )
+            }
+            target = OUT / (path.stem + ".json")
+            target.write_text(json.dumps(package, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            made += 1
+        except Exception as exc:
+            print("Handoff failed for", path.name, ":", str(exc)[:240])
+    print("Video Generator research handoff packages written:", made,
+          "(all remain unverified; publication blocked).")
+
+
+if __name__ == "__main__":
+    main()
