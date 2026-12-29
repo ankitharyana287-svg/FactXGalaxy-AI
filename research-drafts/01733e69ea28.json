@@ -1,0 +1,59 @@
+{
+  "title": "NASA Artemis Accords: Lunar Exploration Momentum",
+  "hook": "NASA और दुनिया भर के देश चांद की खोज के लिए कैसे बना रहे हैं इतिहास? आइए जानते हैं!",
+  "voiceover": "NASA headed into 2027 with massive momentum! 40 percent of the world's nations are now working with NASA through the Artemis Accords for safe, peaceful, and responsible space exploration. With Kazakhstan signing in December, the total number of signing nations reached 79 by the end of 2026. Partners are putting the ten principles into practice on the Moon Base, focusing on scientific data sharing, interoperability, and debris mitigation. From launching CubeSats on Artemis II to workshops in Peru and Türkiye, international collaboration is officially shaping a golden age of lunar exploration!",
+  "key_points": [
+    "40% of the world's nations work with NASA via Artemis Accords.",
+    "Total signatories reached 79 by the end of 2026, including Kazakhstan.",
+    "Partners focus on Moon Base participation, data sharing, and debris mitigation."
+  ],
+  "caveat": "Based strictly on the provided NASA text; verify ongoing mission timelines independently.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Artemis Accords Growth",
+      "visual_type": "science",
+      "visual": "Graphic showing global nations joining the Artemis Accords leading up to 2027."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Reaching 79 Nations",
+      "visual_type": "science",
+      "visual": "A world map highlighting partner countries including Kazakhstan."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Moon Base & Interoperability",
+      "visual_type": "science",
+      "visual": "Animation of a lunar base with shared technology and data streams."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Artemis II & Workshops",
+      "visual_type": "science",
+      "visual": "Rocket launch depiction alongside international meetings in Peru and Türkiye."
+    }
+  ],
+  "description": "Discover how NASA and Artemis Accords international partners are building momentum for lunar exploration, reaching 79 signatory nations by the end of 2026.",
+  "hashtags": [
+    "#NASA",
+    "#ArtemisAccords",
+    "#Moon",
+    "#SpaceExploration",
+    "#ScienceNews"
+  ],
+  "claims_to_check": [
+    "Did total signatories reach 79 by the end of 2026?",
+    "Did Kazakhstan sign in December 2026?"
+  ],
+  "sources": [
+    "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+  ],
+  "source_name": "NASA",
+  "source_title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "01733e69ea28",
+  "draft_id": "eb05a74e053d"
+}

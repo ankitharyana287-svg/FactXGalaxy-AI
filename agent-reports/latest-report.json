@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-29T06:08:48.956320+00:00",
+  "project": "Fact.xGalaxy AI Content Factory",
+  "mode": "free_first",
+  "agents": [
+    {
+      "id": "researcher",
+      "name": "Researcher Agent",
+      "status": "implemented_basic",
+      "does": "Collects NASA/NOAA/ESA source leads and prepares source-linked research drafts when an AI provider is configured.",
+      "limits": [
+        "RSS discovery is not full-web research.",
+        "Draft claims remain unverified until a person checks primary sources."
+      ]
+    },
+    {
+      "id": "competitor_analysis",
+      "name": "Competitor Analysis Agent",
+      "status": "partial",
+      "does": "Scans recent India/Hindi YouTube topic candidates and ranks estimated momentum.",
+      "limits": [
+        "A curated competitor-channel list and per-channel monitoring are not configured.",
+        "Trend scores are discovery signals, not viral predictions."
+      ]
+    },
+    {
+      "id": "video_generator",
+      "name": "Video Generator Agent",
+      "status": "partial",
+      "does": "Builds a vertical short from an approved brief and generates Hindi narration using the configured free-first voice path.",
+      "limits": [
+        "A persistent AI avatar video provider is not integrated.",
+        "Google Flow clips still require manual export and placement in the repository."
+      ]
+    },
+    {
+      "id": "video_editor",
+      "name": "Video Editing Agent",
+      "status": "implemented_basic",
+      "does": "Renders vertical MP4, captions/branding, narration and structural media checks.",
+      "limits": [
+        "Automated checks do not verify factual accuracy, spelling quality or media rights."
+      ]
+    },
+    {
+      "id": "approval",
+      "name": "Approval Agent",
+      "status": "human_gate",
+      "does": "Requires a human-approved brief before the publishing workflow can proceed.",
+      "limits": [
+        "The human must watch the exact final video and verify sources; approval is not an AI fact-check."
+      ]
+    },
+    {
+      "id": "auto_upload",
+      "name": "Auto Upload Agent",
+      "status": "partial",
+      "does": "Publishes only after approval and only to platforms with valid configured credentials.",
+      "platforms": {
+        "YouTube Shorts": "not_configured_or_not_integrated",
+        "Instagram Reels": "not_configured_or_not_integrated",
+        "TikTok": "not_configured_or_not_integrated",
+        "LinkedIn": "not_configured_or_not_integrated",
+        "X": "not_configured_or_not_integrated",
+        "Facebook": "not_configured_or_not_integrated"
+      },
+      "limits": [
+        "Current publisher supports YouTube and Instagram only.",
+        "TikTok, LinkedIn, X and Facebook publishing are not implemented.",
+        "Platform API eligibility and permissions are required."
+      ]
+    }
+  ],
+  "safety": {
+    "public_actions_require_explicit_human_approval": true,
+    "no_auto_comment_replies": true,
+    "no_paid_provider_calls_without_user_configuration": true,
+    "fact_checking_is_human_required": true
+  }
+}

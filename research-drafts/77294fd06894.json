@@ -1,0 +1,53 @@
+{
+  "title": "Uranus ke Rings aur Moons: James Webb Space Telescope ka Kamal!",
+  "hook": "Kya aapko pata hai ki Uranus ke rings aur moons ke baare mein APOD mein kya dikhaya gaya hai?",
+  "voiceover": "Dosto! NASA ke APOD mein 29 December 2026 ko Uranus ke rings aur moons ki ek stunning image dikhayi gayi hai. Yeh image James Webb Space Telescope ne infrared light mein li hai, jismein Uranus ke vertical rings aur iske 29 mein se 9 moons nazar aa rahe hain. Zyadatar moons ke naam Shakespeare aur Alexander Pope ke characters par rakhe gaye hain. Yeh sabhi moons Kepler’s three laws of planetary motion ko follow karte hain, jise Isaac Newton ne gravity se connect kiya tha. Aise cosmos ki dependability ko dekh kar, kya aap moon ki kasam khaenge?",
+  "key_points": [
+    "James Webb Space Telescope ne Uranus ke vertical rings aur 9 moons ki infrared image li.",
+    "Uranus ke zyadatar moons ke naam Shakespeare aur Alexander Pope ke characters par hain.",
+    "Moons aur planets Kepler’s three laws of planetary motion ke anusar move karte hain."
+  ],
+  "caveat": "Yeh source text ke adhaar par unverified daawa hai, isliye official NASA updates check karein.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Uranus ke Rings aur Moons",
+      "visual_type": "science",
+      "visual": "NASA APOD ka title aur Uranus ki infrared image background mein."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "James Webb Space Telescope",
+      "visual_type": "science",
+      "visual": "James Webb Space Telescope ka animation ya graphic."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Shakespeare aur Moons ke Naam",
+      "visual_type": "science",
+      "visual": "Uranus ke moons aur unke Shakespearean characters ka text overlay."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Kepler's Laws aur Gravity",
+      "visual_type": "science",
+      "visual": "Planets aur orbits ka motion graph ya animation."
+    }
+  ],
+  "description": "NASA ke APOD (29 Dec 2026) ke anusar James Webb Space Telescope ne Uranus ke rings aur moons ki infrared image capture ki hai.",
+  "hashtags": "#Uranus #NASA #JWST #SpaceFacts #Astronomy #HinglishShorts",
+  "claims_to_check": [
+    "James Webb Space Telescope captured Uranus with vertical rings and nine of its twenty-nine moons in infrared light.",
+    "Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope."
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+  ],
+  "source_name": "NASA",
+  "source_title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "77294fd06894",
+  "draft_id": "5f6cf99840e5"
+}

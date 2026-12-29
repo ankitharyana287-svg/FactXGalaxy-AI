@@ -1,0 +1,61 @@
+{
+  "title": "Counting Down to 2027: Three",
+  "hook": "Dekho kaise NASA ke satellite ne Iceland mein number '3' dhoondh liya!",
+  "voiceover": "2027 tak ke countdown mein, NASA Earth Observatory lekar aaya hai ek amazing image! Iceland ke Vatnajökull ice cap ka edge bilkul number '3' jaisa curve karta hai. Yeh false-color image Landsat 8 ke Operational Land Imager ne capture kiya tha. Yeh 2014 aur 2015 mein eruption hue Holuhraun lava field ke paas hai. Is eruption ne 85 square kilometers ka lava field banaya tha! Is image mein shortwave infrared aur near infrared light ka use karke lava ki temperature variations dikhayi gayi hain. Nature ka ye kamaal dekhkar sabhi heran hain!",
+  "key_points": [
+    "NASA Earth Observatory is counting down to 2027 with number-shaped natural phenomena.",
+    "The edge of Iceland’s Vatnajökull ice cap curves like the number '3' beside the Holuhraun lava field.",
+    "Captured on April 2, 2015, by the OLI on Landsat 8 using false-color imagery.",
+    "The Holuhraun eruption produced 85 square kilometers of lava field before ending in February 2015."
+  ],
+  "caveat": "Image is a false-color representation captured in 2015 and part of a countdown feature by NASA Earth Observatory.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Counting down to 2027 with NASA!",
+      "visual_type": "science",
+      "visual": "Text overlay on a space or Earth background showing the countdown title."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Iceland’s Vatnajökull ice cap curves like '3'",
+      "visual_type": "science",
+      "visual": "False-color satellite image of Iceland showing the ice cap curving beside the dark lava field."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Captured by Landsat 8 OLI",
+      "visual_type": "science",
+      "visual": "Zoomed view of the Holuhraun lava field captured in April 2015 with infrared bands."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Holuhraun lava field covers 85 sq km",
+      "visual_type": "science",
+      "visual": "Comparison visuals or graphical representation of the vast lava area produced by the eruption."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Nature's hidden numbers from space!",
+      "visual_type": "science",
+      "visual": "Back to the full false-color image highlighting the number '3' shape clearly."
+    }
+  ],
+  "description": "Discover how NASA's Landsat 8 captured an incredible natural feature in Iceland shaped like the number '3' as part of the countdown to 2027!",
+  "hashtags": "#NASA #EarthObservatory #Iceland #Landsat #SpaceScience #Hinglish",
+  "claims_to_check": [
+    "The edge of Iceland's Vatnajökull ice cap curves like the number 3 beside the Holuhraun lava field.",
+    "The image was captured on April 2, 2015, by the OLI on Landsat 8.",
+    "The Holuhraun eruption covered 85 square kilometers."
+  ],
+  "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+  ],
+  "source_name": "NASA",
+  "source_title": "Counting Down to 2027: Three",
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "a0cefe0d34f3",
+  "draft_id": "d35530695b78"
+}
