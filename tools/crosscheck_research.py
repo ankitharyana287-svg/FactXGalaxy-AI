@@ -56,7 +56,7 @@ def fetch(url):
     if host == "google-news-wrapper" and not urlparse(url).path.startswith("/rss/articles/"):
         raise ValueError("Unapproved Google News URL path")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 FactXGalaxyCrossCheck/1.0"})
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             with urllib.request.urlopen(req, timeout=20) as response:
                 final_host = domain(response.geturl())
@@ -65,7 +65,7 @@ def fetch(url):
                 raw = response.read(1_500_000)
             break
         except Exception:
-            if attempt == 2:
+            if attempt == 1:
                 raise
             time.sleep(2 ** attempt)
     parser = Extractor()
@@ -101,7 +101,7 @@ def retrieve_passages(claim, source_text, limit=4):
     return [sentence for _, sentence in ranked[:limit]]
 def main():
     checked = 0
-    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:15]
+    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
@@ -146,7 +146,7 @@ def main():
             evidence = []
             seen_domains = set()
             for _, lead in candidates:
-                if len(evidence) >= 3:
+                if len(evidence) >= 2:
                     break
                 try:
                     try:
@@ -176,7 +176,7 @@ def main():
                     print("Could not fetch candidate source:", str(exc)[:160])
             claims_for_review = draft.get("claims_to_check") or draft.get("key_points", [])
             primary_evidence = []
-            for candidate in draft.get("primary_source_candidates", [])[:4]:
+            for candidate in draft.get("primary_source_candidates", [])[:2]:
                 try:
                     url = candidate.get("url", "")
                     host, body = fetch(url)
