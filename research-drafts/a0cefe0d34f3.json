@@ -54,14 +54,107 @@
   "source_name": "NASA",
   "source_title": "Counting Down to 2027: Three",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "a0cefe0d34f3",
   "draft_id": "d35530695b78",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-29T10:27:09.423247+00:00",
-    "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
-  }
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T12:08:54.675571+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+        "domain": "sciencedaily.com",
+        "text_sha256": "b8e2fb1a4652dd3792fadba8b083114b5d14e0aa1877af396ac084246634f842",
+        "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "What’s next in space for 2027",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "domain": "technologyreview.com",
+        "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
+        "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "The edge of Iceland's Vatnajökull ice cap curves like the number 3 beside the Holuhraun lava field.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information about the edge of Iceland's Vatnajökull ice cap or the Holuhraun lava field.",
+        "limitations": "None of the provided sources contain exact passages supporting this claim."
+      },
+      {
+        "claim": "The image was captured on April 2, 2015, by the OLI on Landsat 8.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages contain no mention of an image captured on April 2, 2015, by the OLI on Landsat 8.",
+        "limitations": "None of the provided sources contain exact passages supporting this claim."
+      },
+      {
+        "claim": "The Holuhraun eruption covered 85 square kilometers.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages contain no mention of the Holuhraun eruption or the area it covered.",
+        "limitations": "None of the provided sources contain exact passages supporting this claim."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "The edge of Iceland's Vatnajökull ice cap curves like the number 3 beside the Holuhraun lava field.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "The image was captured on April 2, 2015, by the OLI on Landsat 8.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "The Holuhraun eruption covered 85 square kilometers.",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The retrieved passages for all sources are empty, providing no text to corroborate or contradict the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

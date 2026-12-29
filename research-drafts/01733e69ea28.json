@@ -52,14 +52,66 @@
   "source_name": "NASA",
   "source_title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "01733e69ea28",
   "draft_id": "eb05a74e053d",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-29T10:27:20.298962+00:00",
-    "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
-  }
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T12:08:59.602417+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "See the data behind our investigation of deaths at the border",
+        "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "domain": "technologyreview.com",
+        "text_sha256": "01884e18031d7ceffa7d4537bc690b5c85a334115a46e4c0004cfeeebab841eb",
+        "excerpt": "See the data behind our investigation of deaths at the border | MIT Technology Review Skip to Content Dying on Camera View all stories Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF's records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff's offices in Texas, a state where migrant deaths ha"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Did total signatories reach 79 by the end of 2026?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding whether total signatories reached 79 by the end of 2026.",
+        "limitations": "The provided exact passages are empty."
+      },
+      {
+        "claim": "Did Kazakhstan sign in December 2026?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding whether Kazakhstan signed in December 2026.",
+        "limitations": "The provided exact passages are empty."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Did total signatories reach 79 by the end of 2026?",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Did Kazakhstan sign in December 2026?",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+            "domain": "technologyreview.com",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The retrieved passages for both claims are completely empty, providing no text to support or contradict the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

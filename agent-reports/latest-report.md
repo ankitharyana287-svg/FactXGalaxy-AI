@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Six-Agent Team Status
 
-- Generated: 2026-12-29T11:37:04.071815+00:00
+- Generated: 2026-12-29T12:13:07.793294+00:00
 - This is a capability report, not a claim that six autonomous agents are running 24/7.
 
 ## Researcher Agent
@@ -9,9 +9,9 @@
 Collects source-linked leads, extracts publisher text, prepares provenance-tracked drafts, compares claims with independent publisher evidence, creates a structured Video Generator handoff package, and audits completeness/freshness.
 
 **Limits / next work:**
-- Discovery is RSS/feed based, not exhaustive full-web research.
+- Discovery combines six RSS feeds with GDELT recent-web discovery, restricted to an explicit publisher allowlist; it is still not exhaustive full-web research.
 - Video Generator receives a structured evidence handoff in research-handoff/; it remains review-only and is not a verified production brief.
-- Independent evidence is limited to matching sources already discovered in the research inbox; no broad web search API is configured.
+- Independent evidence is limited to matching allowlisted sources discovered in the research inbox; GDELT broadens discovery but does not guarantee coverage.
 - Completeness scores measure metadata and freshness, not truth.
 - Each generated draft records source provenance and can receive an AI-assisted comparison against up to two different approved publishers; subdomains of the same publisher are not counted as independent.
 - The comparison can miss sources or misclassify claims; draft claims remain unverified until a person checks primary sources.

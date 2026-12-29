@@ -64,8 +64,66 @@
   "source_domain": "www.sciencedaily.com",
   "source_published": "2026-12-28T10:42:26+00:00",
   "source_excerpt": "A common eye health supplement could supercharge cancer treatments | ScienceDaily Science News from research organizations A common eye health supplement could supercharge cancer treatments Date: December 28, 2026 Source: University of Chicago Medical Center Summary: A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A popular eye health supplement may hold an unexpected key to strengthening the body’s defenses against cancer. Credit: AI/ScienceDaily.com A natural nutrient commonly taken to protect eyesight may have a remarkable second benefit: helping the immune system fight cancer. Researchers at the University of Chicago have discovered that zeaxanthin, a plant-derived compound belonging to a family of colorful pigments called carotenoids, can enhance the ability of immune cells to recognize and destroy cancer cells. The findings, published in Cell Reports Medicine , suggest that this inexpensive and widely available die",
-  "fact_status": "UNVERIFIED — human review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "research_lead_id": "d26cb113bd77",
-  "draft_id": "273895a7dd2f"
+  "draft_id": "273895a7dd2f",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T12:08:34.447059+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Zeaxanthin enhances CD8+ T cell function and immunotherapy efficacy in animal/lab models.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not mention zeaxanthin, CD8+ T cells, or immunotherapy efficacy; the source text is completely empty.",
+        "limitations": "Retrieved passages contain no text or evidence related to the claim."
+      },
+      {
+        "claim": "Benefits in human patients remain unproven.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not mention human patients or unproven benefits.",
+        "limitations": "Retrieved passages contain no text or evidence related to the claim."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Zeaxanthin enhances CD8+ T cell function and immunotherapy efficacy in animal/lab models.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Benefits in human patients remain unproven.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The retrieved passages contain no exact passages (empty arrays), making it impossible to corroborate or contradict either claim using the provided data.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
 }

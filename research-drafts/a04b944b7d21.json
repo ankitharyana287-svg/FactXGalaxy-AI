@@ -1,0 +1,167 @@
+{
+  "title": "US-Mexico Border Deaths Data Investigation",
+  "hook": "क्या advanced surveillance towers के सामने US-Mexico border पर लोग मर रहे हैं? MIT Tech Review ने एक चौंकाने वाला dataset रिलीज़ किया है!",
+  "voiceover": "US-Mexico border पर advanced surveillance technology लगी होने के बावजूद लोग क्यों मर रहे हैं? MIT Technology Review और Times of San Diego की एक नई जांच के अनुसार, उन्होंने border surveillance towers और human remains की locations का एक नया dataset public किया है। इस investigation में over 1,000 undocumented deaths का विश्लेषण किया गया है, जिसमें पता चला कि कई मौतें towers की range के अंदर हुईं। चौंकाने वाली बात यह है कि local law enforcement agencies ने इन मामलों में cameras की footage कभी review ही नहीं की। अब यह data researchers और investigators के लिए GitHub पर उपलब्ध है ताकि वे इसकी और जांच कर सकें।",
+  "key_points": [
+    "MIT Technology Review released a new public dataset on US-Mexico border surveillance towers and human remains locations.",
+    "The investigation analyzed over 1,000 previously undocumented migrant deaths near border surveillance range.",
+    "According to the text, local law enforcement agencies investigating these deaths never requested or reviewed footage from the cameras."
+  ],
+  "caveat": "This draft is unverified and based solely on the provided text. Claims about government inaction or law enforcement practices come directly from the source text and need independent verification.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "US-Mexico Border Data Investigation",
+      "visual_type": "science",
+      "visual": "A map graphic highlighting the US-Mexico border region with surveillance icons."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Advanced Surveillance vs Border Deaths",
+      "visual_type": "science",
+      "visual": "Satellite imagery overlay showing surveillance tower coverage areas."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "1,000+ Undocumented Deaths Analyzed",
+      "visual_type": "science",
+      "visual": "Text graphic showing document pages and data points being sorted."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Footage Never Reviewed by Police?",
+      "visual_type": "science",
+      "visual": "An icon of a security camera with a question mark over it."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Dataset Now Public on GitHub",
+      "visual_type": "science",
+      "visual": "A code repository interface graphic representing public data access."
+    }
+  ],
+  "description": "MIT Technology Review and Times of San Diego have made public a dataset investigating deaths at the US-Mexico border near surveillance towers. Watch to know more.",
+  "hashtags": [
+    "#BorderData",
+    "#TechReview",
+    "#Surveillance",
+    "#Investigation",
+    "#DataScience"
+  ],
+  "claims_to_check": [
+    "MIT Technology Review and Times of San Diego analyzed over 1,000 deaths not previously documented.",
+    "Customs and Border Protection officials stated the government has never performed a comparable analysis.",
+    "Investigators from more than a dozen agencies stated they never reviewed footage from the surveillance cameras where people died."
+  ],
+  "sources": [
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+  ],
+  "source_name": "MIT Technology Review",
+  "source_title": "See the data behind our investigation of deaths at the border",
+  "research_model": "Gemini",
+  "source_text_sha256": "01884e18031d7ceffa7d4537bc690b5c85a334115a46e4c0004cfeeebab841eb",
+  "source_fetched_at": "2026-12-29T12:03:15.607967+00:00",
+  "source_domain": "www.technologyreview.com",
+  "source_published": "2026-12-23T17:00:00+00:00",
+  "source_excerpt": "See the data behind our investigation of deaths at the border | MIT Technology Review Skip to Content Dying on Camera View all stories Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF's records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people w",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "a04b944b7d21",
+  "draft_id": "cdf454c6e17d",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-29T12:08:26.924836+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "domain": "esa.int",
+        "text_sha256": "cdad583db4f670aca7439ba3de60cd57e9200adfcb0e9df205b4b4f5722fc6ac",
+        "excerpt": "Gaia unveils two-billion-star map of our galaxy and beyond Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Gaia ] [ Science ] Gaia unveils two-billion-star map of our galaxy and beyond 02 DEC. 2026 publication date The European Space Agency ’s Milky Way-mapper, Gaia , has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings. There have been several intermediate Gaia data releases over the past decade, each of which has fundamentally changed our view of the Milky Way galaxy and wider cosmos. Yet despite their profound scientific impact, these were previews of the main event: Gaia Data Release 4, the mission’s first principal data release. Media modal copy url 0 favorites publication date 0 Views The Milky Way galaxy and its neighbours (edge-on) Explore The Milky Way in full colour from Gaia’s Data Release 4 Explore The Milky Way galaxy and its neighbours (face-on) Explore Released today, this dataset is what Gaia was built for. Gathered over 66 months, it contains more than 400 TB of new information about our cosmic surroundings: a colossal 1.5 trillion observations of 2.8 billion stars and other celestial objects in our galaxy and beyond. "
+      },
+      {
+        "source_name": "ScienceDaily",
+        "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "domain": "sciencedaily.com",
+        "text_sha256": "110b8ceac5e43440fe186b5c6b20207c0f1ad3a0bebd795525a295c2d70a0813",
+        "excerpt": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY An extraordinary fossil discovery in China reveals previously unknown physical traits of the mysterious Denisovans who lived more than 130,000 years ago. Credit: Shutterstock Researchers working in Southwest China have uncovered rare fossils from the Denisovans, a mysterious group of extinct human relatives that once inhabited Asia. The remains date back to the late Middle Pleistocene and include the first confirmed Denisovan radius, one of the two long bones that make up the forearm. Denisovans were initially identified through genetic analysis and are thought to have occupied vast areas of Asia. However, their fossil record remains remarkably sparse, particularly when it comes to bones from below the skull. This scarcity has left a major gap in their known geographic distribution in Southwest China and limited scientists' understanding of the physical characteristics that helped Denisovans survive in different environments. Using a new approach to analyzing anc"
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "MIT Technology Review and Times of San Diego analyzed over 1,000 deaths not previously documented.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention MIT Technology Review, Times of San Diego, or any analysis of deaths."
+      },
+      {
+        "claim": "Customs and Border Protection officials stated the government has never performed a comparable analysis.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding Customs and Border Protection officials or statements about a comparable analysis."
+      },
+      {
+        "claim": "Investigators from more than a dozen agencies stated they never reviewed footage from the surveillance cameras where people died.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention investigators, agencies, or surveillance camera footage."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "MIT Technology Review and Times of San Diego analyzed over 1,000 deaths not previously documented.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "domain": "esa.int",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Customs and Border Protection officials stated the government has never performed a comparable analysis.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "domain": "esa.int",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Investigators from more than a dozen agencies stated they never reviewed footage from the surveillance cameras where people died.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "domain": "esa.int",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages are entirely unrelated to the claims (they are about ESA's Gaia mission and a ScienceDaily release) and contain no text to support or contradict the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

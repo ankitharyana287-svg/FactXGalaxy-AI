@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T11:31:53.791797+00:00
+- Generated: 2026-12-29T12:02:25.522717+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts](https://www.youtube.com/shorts/9AqqIPN_Pvg) —  • রহস্য বাংলা • | 14,151 | 3,512.9 | 5.36% | 87.01 |
+| 1 | [🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts](https://www.youtube.com/shorts/9AqqIPN_Pvg) —  • রহস্য বাংলা • | 18,069 | 3,982.3 | 4.74% | 87.64 |
 | 2 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
-| 3 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 17,138 | 800.2 | 3.21% | 70.08 |
-| 4 | [ଏ ଲୋକଟି ଯାହା ଦେଖିଲା😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/83pHN8HrWq4) — rk fact odia | 8,032 | 1,058.2 | 0.01% | 69.67 |
-| 5 | [Frozen Bubbles Look Like Magic! 😍](https://www.youtube.com/shorts/lx3aNq-5Ad0) — Facts Visor | 535 | 1,017.0 | 0.00% | 69.26 |
-| 6 | [This Bike Refuses to Fall Down! 😱 Self-Balancing Motorcycle #shorts #facts](https://www.youtube.com/shorts/mIXOtAKcXwI) — Fact Hidden Reality | 9,844 | 981.7 | 0.00% | 68.90 |
-| 7 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 869 | 849.0 | 0.46% | 67.91 |
-| 8 | [इनमें से कौन सा शब्द स्त्रीलिंग है? 🤔 \| GK Quiz \| Hindi Grammar #shorts #trending #facts](https://www.youtube.com/shorts/UbVEaPsZbr4) — Myfacts | 802 | 720.0 | 0.37% | 66.18 |
-| 9 | [5 AI Tools You Need to Know! 🔥 #shorts](https://www.youtube.com/shorts/7W2ajvkPz6A) — Nawaz Shaikh  | 1,314 | 323.3 | 5.17% | 62.99 |
-| 10 | [3 Free AI Tools जो आपकी Script को Viral बना देंगे! 🤖 (#3 Is Best) \| Day 10/33 #shorts](https://www.youtube.com/shorts/6P0r1RUtXmg) — Clarify Growth  | 466 | 455.6 | 0.00% | 61.24 |
+| 3 | [THE UNLUCKIEST NAME LETTERS? 💔🥶 \| A, S &amp; M Personality Facts! #shorts](https://www.youtube.com/shorts/orBKhg58CNo) — Learn With Truth | 10,376 | 1,216.2 | 0.26% | 71.30 |
+| 4 | [Technology of Ship LifeBoard \|\|জাহাজের অবাক করা প্রযুক্তি😱#shorts #ship #engineering #facts](https://www.youtube.com/shorts/ccQ2EcsdPik) — YT ABIR PRO | 8,510 | 1,159.9 | 0.01% | 70.58 |
+| 5 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 18,462 | 842.0 | 3.00% | 70.37 |
+| 6 | [ଏ ଲୋକଟି ଯାହା ଦେଖିଲା😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/83pHN8HrWq4) — rk fact odia | 9,021 | 1,113.8 | 0.01% | 70.18 |
+| 7 | [எதிர்கால உலகம் இப்பவே வாழும் நாடு ஜப்பான்! 😱🇯🇵 \| Japan Amazing Technology #fastfactstamil #shorts](https://www.youtube.com/shorts/HdtJ-N5-P5w) — Fast Facts தமிழ்  | 344 | 688.0 | 4.65% | 70.00 |
+| 8 | [Frozen Bubbles Look Like Magic! 😍](https://www.youtube.com/shorts/lx3aNq-5Ad0) — Facts Visor | 795 | 768.0 | 0.00% | 66.45 |
+| 9 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 1,079 | 704.0 | 0.37% | 65.95 |
+| 10 | [Claude से Viral Animated Videos कैसे बना रहे हैं लोग? 🤯 30 Second Free Setup (Hindi) #shorts](https://www.youtube.com/shorts/uJksQLXX1Ec) — Tricky tech | 271 | 542.0 | 2.58% | 65.55 |
 
 ## Weekly content direction
 
