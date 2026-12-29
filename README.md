@@ -70,12 +70,12 @@ Run manually from **GitHub → Actions → Fact.xGalaxy Daily Content Factory �
 
 Add keys only in GitHub repository Settings → Secrets and variables → Actions. Never commit keys or paste them into chat.
 
-- `OPENAI_API_KEY`
+- `FACTXGALAXY_GEMINI_KEY` (or `GEMINI_API_KEY`) — **primary provider**
+- `OPENAI_API_KEY` — **automatic backup provider** when Gemini is missing or fails
 - `ANTHROPIC_API_KEY`
-- `FACTXGALAXY_GEMINI_KEY` (or `GEMINI_API_KEY`)
 - `LLAMA_API_KEY` and variable `LLAMA_BASE_URL`
 
-Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROVIDERS.md). If credentials are absent, those reviewers are skipped.
+Optional model variables are documented in [tools/AI_PROVIDERS.md](tools/AI_PROVIDERS.md). Research drafting and claim-review tasks try Gemini first, then OpenAI if Gemini is unavailable or errors. If both credentials are absent or both providers fail, the task is skipped and drafts remain unverified. API usage may be paid or rate-limited; configure only providers you intend to use.
 
 ## Six-Agent team
 
