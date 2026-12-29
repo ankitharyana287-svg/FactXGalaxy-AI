@@ -61,7 +61,7 @@ def get_google_news(query):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
         summary = re.sub(r"<[^>]+>", " ", item.findtext("description") or "")
-        summary = re.sub(r"\\s+", " ", summary).strip()
+        summary = re.sub(r"\s+", " ", summary).strip()
         source = item.find("source")
         source_url = source.attrib.get("url", "") if source is not None else ""
         host = publisher_domain(source_url)
@@ -76,7 +76,7 @@ def get_google_news(query):
 
 def save_candidate(item, related_draft, overlap, seen):
     url = item.get("url") or item.get("source_url", "")
-    title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
+    title = re.sub(r"\s+", " ", item.get("title", "")).strip()
     host = item.get("publisher_domain") or publisher_domain(url)
     if not title or not url or not host or url in seen:
         return False
@@ -91,7 +91,7 @@ def save_candidate(item, related_draft, overlap, seen):
         "research_status": "needs_human_source_review",
         "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
     }
-    (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     seen.add(url)
     return True
 
