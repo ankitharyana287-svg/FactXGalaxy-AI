@@ -63,7 +63,7 @@ jobs:
         run: python -m pip install -r requirements.txt
 
       - name: Validate Python syntax
-        run: python -m py_compile tools/agent_team.py tools/research_scout.py tools/research_web_discovery.py tools/research_primary_sources.py tools/research_retry.py tools/draft_research.py tools/crosscheck_research.py tools/research_quality.py tools/research_handoff.py tools/research_intelligence.py tools/youtube_trend_scout.py tools/growth_manager.py tools/draft_trend_topics.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
+        run: python -m py_compile tools/agent_team.py tools/research_scout.py tools/research_web_discovery.py tools/research_topic_sources.py tools/research_primary_sources.py tools/research_retry.py tools/draft_research.py tools/crosscheck_research.py tools/research_quality.py tools/research_handoff.py tools/research_intelligence.py tools/youtube_trend_scout.py tools/growth_manager.py tools/draft_trend_topics.py tools/render_flow_short.py tools/render_short.py tools/daily_factory.py tools/generate_voiceover.py
 
       - name: Discover source-linked research leads
         run: python tools/research_scout.py
@@ -110,6 +110,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python tools/draft_research.py
+
+      - name: Discover topic-specific independent research sources
+        run: python tools/research_topic_sources.py
 
       - name: Find original studies, datasets and official records
         run: python tools/research_primary_sources.py
