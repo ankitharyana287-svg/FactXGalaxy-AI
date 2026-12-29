@@ -68,7 +68,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T10:56:13.273929+00:00",
+    "checked_at": "2026-12-29T11:09:20.681619+00:00",
     "independent_sources": [
       {
         "source_name": "NASA",
@@ -84,35 +84,35 @@
         "claim": "Nancy Grace Roman Space Telescope unveiled its first seven views and high-resolution images.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt does not contain any information regarding the Nancy Grace Roman Space Telescope or its first images."
+        "explanation": "The provided source excerpt does not mention the Nancy Grace Roman Space Telescope or its first images."
       },
       {
         "claim": "Designed to study dark energy, dark matter, and discover exoplanets at massive speed.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt mentions 'Dark Energy' and 'Dark Matter' as generic topics on the website, but does not state that the Roman Space Telescope is designed to study them or discover exoplanets."
+        "explanation": "The provided source excerpt mentions 'Dark Energy' and 'Dark Matter' as topics under 'The Universe', but does not state that the Roman Space Telescope was designed to study them along with discovering exoplanets at massive speed."
       },
       {
         "claim": "Images include the Carina Nebula Complex, Milky Way core, and Fornax A galaxy.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt does not mention the Carina Nebula Complex, Milky Way core, or Fornax A galaxy."
+        "explanation": "The provided source excerpt contains no mention of these specific images."
       },
       {
         "claim": "ESA contributed star trackers, batteries, and detectors for the coronagraph instrument.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt contains no details regarding ESA contributions or components for the Roman Space Telescope."
+        "explanation": "The provided source excerpt does not mention contributions from ESA or the Roman Space Telescope."
       },
       {
         "claim": "Full science operations are expected to begin by 1 January 2027.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpt does not mention any operational start dates for the telescope."
+        "explanation": "The provided source excerpt contains no information regarding the start date of full science operations."
       }
     ],
     "limitations": [
-      "The primary source excerpt provided does not contain the specific content related to the Roman Space Telescope article referenced by the URL."
+      "The primary source URL returned an excerpt from a NASA page about the Webb Telescope and general navigation links, lacking any content about the Nancy Grace Roman Space Telescope."
     ],
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },

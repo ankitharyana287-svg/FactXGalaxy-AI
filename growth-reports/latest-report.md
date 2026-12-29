@@ -1,11 +1,11 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-28T17:22:28.582642+00:00
+- Generated: 2026-12-29T11:08:42.602976+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
-- Total channel views: 1489
+- Total channel views: 1492
 - Latest uploads reviewed: 10
-- Analytics period: 2026-11-30 to 2026-12-28
+- Analytics period: 2026-12-01 to 2026-12-29
 
 ## Latest videos — public metrics
 
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [BTS ARMY मिली ISHOWSPEED से! 😳💜 \| Mystery Hindi Shorts #shorts](https://www.youtube.com/watch?v=Xs0msf_zYWk) — Mystery Hindi Shorts | 3,960 | 813.8 | 7.10% | 74.13 |
-| 2 | [Rocket Wapas Aakar Seedha Khada Kaise Ho Jata Hai? 🚀 #shorts](https://www.youtube.com/watch?v=oHoUtSgcBm4) — 3D Me Samjho | 614 | 875.8 | 0.65% | 68.41 |
-| 3 | [How To Actually Survive A Falling  Elevator \| 3d Animation #shorts](https://www.youtube.com/watch?v=QuZbWraqsR4) — DOMOSAPIENS EXPLAINED  | 2,593 | 670.9 | 2.04% | 67.15 |
-| 4 | [दुनिया में लोग ऐसे भी &#39;हैलो&#39; बोलते हैं?! 😱😂 #shorts #facts #hindi](https://www.youtube.com/watch?v=nLgTe6R49ZU) — Panna Tunes2 | 977 | 658.3 | 1.43% | 66.34 |
-| 5 | [Lift Gir Rahi Hai? 😱 \| Jump = Sabse Badi Galti! #Shorts](https://www.youtube.com/watch?v=phg0VPD62w4) — ToonVersee | 835 | 533.6 | 1.08% | 63.89 |
-| 6 | [बांध (DAM) लाखों लीटर पानी को कैसे रोकता है? 😱 #amazingfacts #facts #hindifacts](https://www.youtube.com/watch?v=uMVpui7_Ex8) — Info Spark 001 | 867 | 387.0 | 4.04% | 63.65 |
-| 7 | [Sikandar Neend aur Aish se Nafrat Kyun Karta Tha? \| Closed Files #shorts](https://www.youtube.com/watch?v=PxSKGkgbfyc) — Explain by laxx | 935 | 323.7 | 4.49% | 62.32 |
-| 8 | [भारत ने मंगल ग्रह पर आखिर क्या उखाड़ा है? 🇮🇳🔴 #shorts #isro #mangalyaan](https://www.youtube.com/watch?v=ggRInBEWorE) — AOSMORA | 1,894 | 460.0 | 0.05% | 61.39 |
-| 9 | [Chand Har Saal Dharti Se Door Ja Raha Hai! 🌕 #shorts](https://www.youtube.com/watch?v=qq5XyaPkDIY) — ImagineVerse9s | 694 | 312.0 | 3.89% | 61.35 |
-| 10 | [What If Earth Had a Black Hole Instead of the Sun? #shorts](https://www.youtube.com/watch?v=zm00ZCCwEJI) — Unseen IQ Verse | 758 | 301.6 | 4.22% | 61.35 |
+| 1 | [🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts](https://www.youtube.com/shorts/9AqqIPN_Pvg) —  • রহস্য বাংলা • | 11,500 | 3,157.5 | 5.98% | 86.56 |
+| 2 | [8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment](https://www.youtube.com/shorts/02VCj8eCfxY) — Mini Lab Hindi
+| 3 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 16,595 | 789.1 | 3.31% | 70.03 |
+| 4 | [दुनिया की सबसे सफेद चीज़! 😱 #shorts #factsinhindi #factson #white #paint #viral #funny](https://www.youtube.com/shorts/XX6csiaFaXM) — Facts On | 578 | 906.8 | 0.69% | 68.80 |
+| 5 | [This Bike Refuses to Fall Down! 😱 Self-Balancing Motorcycle #shorts #facts](https://www.youtube.com/shorts/mIXOtAKcXwI) — Fact Hidden Reality | 9,273 | 961.8 | 0.00% | 68.70 |
+| 6 | [Oru Snowflake-um Innoru Snowflake-um Same Illaya? ❄️😱 \| Amazing Nature Facts #shorts](https://www.youtube.com/shorts/vtQM3eTKjbw) — Fact X tamil | 909 | 673.4 | 2.75% | 67.89 |
+| 7 | [इनमें से कौन सा शब्द स्त्रीलिंग है? 🤔 \| GK Quiz \| Hindi Grammar #shorts #trending #facts](https://www.youtube.com/shorts/UbVEaPsZbr4) — Myfacts | 569 | 782.0 | 0.53% | 67.16 |
+| 8 | [Best Bottle Rocket Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/6_CnN9o183Q) — Craft Wallah 96 | 5,390 | 510.7 | 1.61% | 63.99 |
+| 9 | [Pura code Ai khud likhega #aitricks #deepwiki #chatgpt #education #ai #shorts #technology #algorithm](https://www.youtube.com/shorts/rw1xn4Aj0Eg) — Tech.Delshiv | 784 | 471.3 | 1.53% | 63.11 |
+| 10 | [5 AI Tools You Need to Know! 🔥 #shorts](https://www.youtube.com/shorts/7W2ajvkPz6A) — Nawaz Shaikh  | 1,222 | 332.3 | 4.91% | 63.00 |
 
 ## Weekly content direction
 

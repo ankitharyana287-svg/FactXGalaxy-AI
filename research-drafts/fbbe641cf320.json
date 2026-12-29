@@ -55,7 +55,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-29T10:59:27.353373+00:00",
+    "checked_at": "2026-12-29T11:09:23.159237+00:00",
     "independent_sources": [
       {
         "source_name": "NASA",
@@ -71,30 +71,29 @@
         "claim": "BepiColombo arrived at Mercury after eight years of travel.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information about BepiColombo, its travel time, or its arrival at Mercury."
+        "explanation": "The provided source excerpts do not contain any information about BepiColombo arriving at Mercury or the duration of its travel."
       },
       {
         "claim": "Joint mission by ESA and JAXA utilizing two simultaneous orbiters: MPO and Mio.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information regarding ESA, JAXA, MPO, or Mio."
+        "explanation": "The provided source excerpts do not mention ESA, JAXA, BepiColombo, or its orbiters MPO and Mio."
       },
       {
         "claim": "Successfully entered Mercury orbit in November 2026 using weak stability capture.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information regarding BepiColombo entering Mercury orbit or the methods used."
+        "explanation": "The provided source excerpts do not contain any information regarding BepiColombo entering Mercury's orbit in November 2026 or using weak stability capture."
       },
       {
         "claim": "MPO and Mio successfully separated in December 2026, preparing for the science phase.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
-        "explanation": "The provided source excerpts contain no information about the separation of MPO and Mio."
+        "explanation": "The provided source excerpts do not contain any information about the separation of MPO and Mio in December 2026."
       }
     ],
     "limitations": [
-      "The primary source URL content was not provided in the excerpts.",
-      "The supplied source excerpt is about NASA's Curiosity Mars Rover and contains no information relevant to BepiColombo."
+      "The primary source URL and independent source excerpts provided do not contain the text or content related to BepiColombo's arrival at Mercury, only mentioning general NASA mission information and unrelated topics."
     ],
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },

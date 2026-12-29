@@ -1,0 +1,76 @@
+{
+  "title": "Ghar Ke Samaan Se 3 Crazy Science Tricks!",
+  "hook": "Kitchen mein rakhi in cheezon se aap aisi cheezein kar sakte ho jo dekh kar sabhi shock ho jayenge!",
+  "voiceover": "Agar aapko lagta hai ki science sirf badi laboratories mein hoti hai, toh yeh dekhiye! Sabse pehle, ek simple glass aur paani ke sath light ka refraction try karke dekhiye ki arrows ki direction kaise ulat jaati hai. Dusra, ek balloon mein thoda paani bhar kar use aag ke upar laane par kya balloon foontega ya nahi? Physics kehta hai ki paani heat ko absorb kar leta hai. Aur teesra, paani aur oil ki density difference se ek chhota sa lava lamp banana. Inmein se kaun sa trick aapne pehle try kiya hai? Comments mein batao aur aise hi interesting experiments ke liye follow karo!",
+  "key_points": [
+    "Refraction illusion using a glass of water and arrows",
+    "Heat absorption property of water using a filled balloon and fire",
+    "Density difference demonstration using oil and water"
+  ],
+  "caveat": "Always perform science experiments involving fire, glass, or liquids under adult supervision and with proper safety gear.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kitchen ke items se science?",
+      "visual_type": "B-roll",
+      "visual": "A person setting up a glass of water on a kitchen table with drawn arrows on paper behind it."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Arrow ki direction magic!",
+      "visual_type": "Demonstration",
+      "visual": "Close-up of arrows pointing right appearing to point left through the water glass due to refraction."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Balloon aur aag ka test",
+      "visual_type": "Demonstration",
+      "visual": "A water-filled balloon held safely close to a lit candle flame without bursting."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Oil aur paani ka layer",
+      "visual_type": "Demonstration",
+      "visual": "Pouring cooking oil into coloured water in a clear bottle, showing distinct separate layers."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Try karo aur batao!",
+      "visual_type": "Text Animation",
+      "visual": "Dynamic text asking viewers to comment their favourite trick with science experiment icons."
+    }
+  ],
+  "description": "Try these 3 amazing science experiments and illusions right at home using everyday household items! Let us know which one amazed you the most in the comments.",
+  "hashtags": [
+    "#shorts",
+    "#scienceexperiments",
+    "#diy",
+    "#sciencehacks",
+    "#learning"
+  ],
+  "claims_to_check": [
+    "Does a water-filled balloon completely resist bursting when exposed to an open flame under normal conditions?",
+    "Does light refraction through a glass of water consistently reverse horizontal arrows regardless of viewing angle and distance?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/9AqqIPN_Pvg"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/9AqqIPN_Pvg"
+  ],
+  "trend_reference_title": "🔥সায়েন্সের ৩টি অসাধারণ ম্যাজিক ট্রিকস! 😱 #shorts #ytshorts",
+  "trend_reference_channel": " • রহস্য বাংলা •",
+  "trend_score_at_discovery": 86.56,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-9AqqIPN_Pvg",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-29T11:09:14.635806+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}
