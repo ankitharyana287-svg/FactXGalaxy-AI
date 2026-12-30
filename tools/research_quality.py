@@ -87,9 +87,14 @@ def main():
                 "source_fetch_timestamp_present": age_days is not None,
                 "source_not_stale_30d": age_days is not None and age_days <= 30,
             }
+            checks["has_official_primary_source"] = any(
+                isinstance(item, dict) and str(item.get("source_type", "")).startswith("official_")
+                for item in primary_reviewed
+            )
             checks["evidence_gate_pass"] = all([
                 checks["has_two_independent_sources"],
                 checks["has_primary_source_reviewed"],
+                checks["has_official_primary_source"],
                 checks["every_claim_supported_by_ai_review"],
                 checks["every_claim_has_retrieved_passage"],
                 checks["has_video_generator_handoff"]
