@@ -162,6 +162,36 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         self.assertEqual(repaired["claim_checks"][0]["status"], "not_mentioned")
         self.assertEqual(repaired["overall_status"], "MIXED")
 
+    def test_inside_out_myth_is_supported_by_exact_negative_source_quote(self):
+        from crosscheck_research import repair_claim_quotes_from_passages
+        claim = "Do microwave ovens cook food from the inside out?"
+        quote = "Contrary to popular belief, microwave technology does not cook food from the inside out."
+        review = {"overall_status": "CORROBORATED", "claim_checks": [{
+            "claim": claim, "status": "not_mentioned", "exact_quote": "",
+            "supporting_source_urls": [],
+        }]}
+        passages = [{"claim": claim, "sources": [{
+            "url": "https://www.pubs.ext.vt.edu/FST/FST-324/FST-324.html",
+            "exact_passages": [quote],
+        }]}]
+        repaired = repair_claim_quotes_from_passages(review, passages)
+        check = repaired["claim_checks"][0]
+        self.assertEqual(check["status"], "supported")
+        self.assertEqual(check["exact_quote"], quote)
+        self.assertEqual(check["supporting_source_urls"], [
+            "https://www.pubs.ext.vt.edu/FST/FST-324/FST-324.html"
+        ])
+
+    def test_inside_out_claim_rejects_quote_without_negation(self):
+        from crosscheck_research import claim_quote_is_semantically_specific
+        claim = "Do microwave ovens cook food from the inside out?"
+        self.assertFalse(claim_quote_is_semantically_specific(
+            claim, "Microwave technology cooks food from the inside out."
+        ))
+        self.assertTrue(claim_quote_is_semantically_specific(
+            claim, "Microwave technology does not cook food from the inside out."
+        ))
+
     def test_quote_from_wrong_url_is_repaired_to_actual_source(self):
         from crosscheck_research import repair_claim_quotes_from_passages
         claim = "Does a magnetron inside a microwave oven produce microwaves?"
