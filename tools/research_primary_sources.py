@@ -74,6 +74,33 @@ def main():
                 " ".join(str(x) for x in (draft.get("key_points") or [])),
                 " ".join(str(x) for x in (draft.get("claims_to_check") or []))
             ]).lower()
+            # Curated peer-reviewed studies for psychology drafts. These are
+            # discovery candidates only; the cross-check must fetch each paper
+            # and match claim-specific passages before any evidence can count.
+            if any(term in topic_context for term in ("psychology", "mirroring", "social pain", "decision making", "nonconscious mimicry")):
+                candidates.extend([
+                    {
+                        "url": "https://pubmed.ncbi.nlm.nih.gov/10402679/",
+                        "domain": "pubmed.ncbi.nlm.nih.gov",
+                        "source_type": "primary_peer_reviewed_study",
+                        "link_text": "Chartrand & Bargh (1999) — The Chameleon Effect",
+                        "discovered_from": "curated psychology primary-study seed"
+                    },
+                    {
+                        "url": "https://pubmed.ncbi.nlm.nih.gov/14551436/",
+                        "domain": "pubmed.ncbi.nlm.nih.gov",
+                        "source_type": "primary_peer_reviewed_study",
+                        "link_text": "Eisenberger et al. (2003) — Does Rejection Hurt?",
+                        "discovered_from": "curated psychology primary-study seed"
+                    },
+                    {
+                        "url": "https://www.nature.com/articles/nn.2112",
+                        "domain": "www.nature.com",
+                        "source_type": "primary_peer_reviewed_study",
+                        "link_text": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
+                        "discovered_from": "curated psychology primary-study seed"
+                    }
+                ])
             # Add official, directly relevant records for Japan topics. These are
             # candidates only; crosscheck_research.py must fetch and inspect them.
             if any(term in topic_context for term in ("japan", "japanese", "driverless", "autonomous transport")):
