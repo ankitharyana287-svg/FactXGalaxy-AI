@@ -110,13 +110,23 @@ def named_anchors(value):
             if w.casefold() not in generic and len(w) >= 3}
 
 def source_matches_topic(title, body, topic, anchors):
-    """Reject unrelated articles even when generic words overlap."""
+    """Require multiple topic-specific terms; one broad word like 'invisible' is not enough."""
     title_words = topic_terms(title)
     topic_words = topic_terms(topic)
     body_words = topic_terms(body[:9000])
-    if anchors:
-        return bool(anchors & (title_words | body_words))
-    return len(topic_words & title_words) >= 2 or len(topic_words & body_words) >= 3
+    broad = {
+        "air", "invisible", "gas", "gases", "science", "scientific", "facts",
+        "fact", "amazing", "explained", "video", "short", "shorts", "world",
+        "new", "study", "research", "technology", "latest", "what", "how"
+    }
+    distinctive = topic_words - broad
+    title_overlap = len(distinctive & title_words)
+    body_overlap = len(distinctive & body_words)
+    # A named anchor is only a hint. It must be accompanied by a second
+    # topic-specific term so "invisible light" cannot match "invisible air".
+    anchor_match = bool(anchors & (title_words | body_words))
+    return (title_overlap >= 2 or body_overlap >= 3 or
+            (anchor_match and body_overlap >= 2 and bool(distinctive & title_words)))
 
 def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
     words = topic_terms(claim)
