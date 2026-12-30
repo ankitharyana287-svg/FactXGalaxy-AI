@@ -153,12 +153,10 @@ def main():
                         host, body = fetch(lead["source_url"])
                         source_type = "independent_publisher_article"
                     except Exception as fetch_exc:
-                        body = re.sub(r"\s+", " ", str(lead.get("feed_summary", ""))).strip()
-                        if len(body) < 120:
-                            raise fetch_exc
-                        host = domain("https://" + str(lead.get("publisher_domain", "")))
-                        source_type = "publisher_rss_excerpt"
-                        print("Using publisher RSS excerpt after article fetch failed:", host)
+                        # RSS excerpts are discovery metadata, never corroborating evidence.
+                        print("Skipping source without fetchable full publisher text:",
+                              lead.get("publisher_domain", ""), type(fetch_exc).__name__)
+                        continue
                     if host in seen_domains:
                         continue
                     seen_domains.add(host)
