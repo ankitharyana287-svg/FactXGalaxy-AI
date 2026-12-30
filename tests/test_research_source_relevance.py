@@ -24,7 +24,7 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
         body = "Pika AI can generate short clips from text prompts."
         self.assertTrue(source_matches_topic("A guide to AI video", body, topic, anchors))
 
-    def test_passage_without_topic_anchor_is_not_retrieved(self):
+    def test_lizard_food_short_does_not_match_unrelated_baboon_article(self):\n        topic = "What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary"\n        anchors = named_anchors(topic)\n        self.assertEqual(anchors, {"lizard"})\n        body = ("Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. "\n                "The study discusses animal curiosity and learning.")\n        self.assertFalse(source_matches_topic(\n            "Scientists discover a surprisingly human trait in baboons", body, topic, anchors\n        ))\n\n    def test_passage_without_topic_anchor_is_not_retrieved(self):
         topic = "Pika AI: Real Magic ya Sirf Hype?"
         anchors = named_anchors(topic)
         text = ("Pika AI creates videos from prompts. "
