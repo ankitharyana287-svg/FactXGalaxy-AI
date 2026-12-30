@@ -17,7 +17,7 @@ ALLOWED_ARTICLE = {
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
-    "nasa.gov", "noaa.gov", "esa.int", "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
+    "nasa.gov", "noaa.gov", "esa.int", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
 }
 PRIMARY_DOMAINS = {
     "doi.org": "doi_record", "arxiv.org": "preprint",
@@ -31,7 +31,7 @@ PRIMARY_DOMAINS = {
     "pnas.org": "journal_or_research", "royalsocietypublishing.org": "journal_or_research",
     "ieee.org": "technical_research", "acm.org": "technical_research",
     "who.int": "official_agency", "cdc.gov": "official_agency",
-    "japan.travel": "official_tourism_guidance", "jreast.co.jp": "official_rail_operator",
+    "japan.travel": "official_tourism_guidance", "jreast.co.jp": "official_rail_operator", "jr-central.co.jp": "official_rail_operator",
     "mhlw.go.jp": "official_labour_statistics", "mlit.go.jp": "official_transport_policy",
     "oecd.org": "international_statistics", "imo.org": "intergovernmental_maritime_authority"
 }
@@ -77,10 +77,10 @@ def main():
                         "discovered_from": "topic-specific official source seed"
                     },
                     {
-                        "url": "https://www.mlit.go.jp/Road25/sogoryoku/index.html",
-                        "domain": "www.mlit.go.jp",
-                        "source_type": "official_transport_policy",
-                        "link_text": "Japan MLIT — autonomous mobility implementation",
+                        "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+                        "domain": "global.jr-central.co.jp",
+                        "source_type": "official_rail_operator",
+                        "link_text": "JR Central — Shinkansen mobile phone guidance",
                         "discovered_from": "topic-specific official source seed"
                     }
                 ])
