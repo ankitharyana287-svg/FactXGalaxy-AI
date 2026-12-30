@@ -89,16 +89,40 @@ def model(prompt):
             print(name, "unavailable:", str(exc)[:200])
     return None, None
 
-def retrieve_passages(claim, source_text, limit=4):
-    words = {w for w in re.findall(r"[a-z0-9]{4,}", claim.lower()) if w not in STOP}
+def topic_terms(value):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", str(value).lower())
+            if w not in STOP and not w.isdigit()}
+
+def named_anchors(value):
+    generic = STOP | {"real", "magic", "sirf", "hype", "secret", "crazy", "amazing",
+                      "what", "how", "why", "when", "from", "last"}
+    return {w.casefold() for w in re.findall(r"\\b(?:[A-Z][a-z]{2,}|[A-Z]{2,})\\b", str(value))
+            if w.casefold() not in generic and len(w) >= 3}
+
+def source_matches_topic(title, body, topic, anchors):
+    """Reject unrelated articles even when generic words overlap."""
+    title_words = topic_terms(title)
+    topic_words = topic_terms(topic)
+    body_words = topic_terms(body[:9000])
+    if anchors:
+        return bool(anchors & (title_words | body_words))
+    return len(topic_words & title_words) >= 2 or len(topic_words & body_words) >= 3
+
+def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
+    words = topic_terms(claim)
+    anchors = anchors or set()
+    topic_words = topic_words or set()
     ranked = []
-    for sentence in re.split(r"(?<=[.!?])\s+", source_text):
-        sentence_words = set(re.findall(r"[a-z0-9]{4,}", sentence.lower()))
+    for sentence in re.split(r"(?<=[.!?])\\s+", source_text):
+        sentence_words = topic_terms(sentence)
         score = len(words & sentence_words)
-        if score >= 2:
-            ranked.append((score, sentence.strip()[:700]))
+        topic_score = len(topic_words & sentence_words)
+        has_anchor = not anchors or bool(anchors & sentence_words)
+        if has_anchor and (score >= 2 or (score >= 1 and topic_score >= 2)):
+            ranked.append((score + topic_score, sentence.strip()[:700]))
     ranked.sort(key=lambda item: item[0], reverse=True)
     return [sentence for _, sentence in ranked[:limit]]
+
 def main():
     checked = 0
     recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
@@ -129,6 +153,16 @@ def main():
                        draft.get("trend_reference_title", "") + " " + draft.get("hook", "") + " " +
                        " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
             wanted = terms(primary)
+            topic_context = " ".join([
+                str(draft.get("title", "")), str(draft.get("source_title", "")),
+                str(draft.get("trend_reference_title", "")),
+                " ".join(str(x) for x in (draft.get("key_points") or []) if x)
+            ])
+            topic_words = topic_terms(topic_context)
+            anchors = named_anchors(" ".join([
+                str(draft.get("title", "")), str(draft.get("source_title", "")),
+                str(draft.get("trend_reference_title", ""))
+            ]))
             if isinstance(draft.get("claims_to_check"), list):
                 wanted |= terms(" ".join(str(x) for x in draft["claims_to_check"]))
             candidates = []
@@ -172,6 +206,9 @@ def main():
                         continue
                     if host in seen_domains:
                         continue
+                    if not source_matches_topic(lead.get("title", ""), body, topic_context, anchors):
+                        print("Rejecting unrelated source for topic:", lead.get("title", "")[:100])
+                        continue
                     seen_domains.add(host)
                     evidence.append({
                         "source_name": lead.get("source_name", host),
@@ -193,7 +230,7 @@ def main():
                     host, body = fetch(url)
                     passages = []
                     for claim in claims_for_review if isinstance(claims_for_review, list) else []:
-                        passages.append({"claim": str(claim), "exact_passages": retrieve_passages(str(claim), body)})
+                        passages.append({"claim": str(claim), "exact_passages": retrieve_passages(str(claim), body, anchors=anchors, topic_words=topic_words)})
                     primary_evidence.append({
                         "source_name": candidate.get("link_text") or host,
                         "url": url, "domain": host,
@@ -213,16 +250,11 @@ def main():
                 path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 checked += 1
                 continue
-            topic_context = " ".join([
-                str(draft.get("title", "")), str(draft.get("source_title", "")),
-                str(draft.get("trend_reference_title", "")),
-                " ".join(str(x) for x in (draft.get("key_points") or []) if x)
-            ])
             passage_candidates = [
                 {"claim": claim, "sources": [
                     {"url": item["url"], "domain": item["domain"],
                      "source_type": item.get("source_type", "independent_secondary_source"),
-                     "exact_passages": retrieve_passages(str(claim) + " " + topic_context, item.get("text_for_review", item["excerpt"]))}
+                     "exact_passages": retrieve_passages(str(claim), item.get("text_for_review", item["excerpt"]), anchors=anchors, topic_words=topic_words)}
                     for item in evidence + primary_evidence
                 ]} for claim in claims_for_review
             ]
