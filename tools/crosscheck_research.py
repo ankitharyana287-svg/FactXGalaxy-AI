@@ -73,7 +73,7 @@ def fetch(url):
     body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
     if len(body) < 500:
         raise ValueError("Insufficient source text")
-    return final_host, body[:30000]
+    return final_host, body[:150000]
 
 def terms(value):
     words = re.findall(r"[a-z0-9]{3,}", value.lower())
@@ -113,7 +113,7 @@ def source_matches_topic(title, body, topic, anchors):
     """Require multiple topic-specific terms; one broad word like 'invisible' is not enough."""
     title_words = topic_terms(title)
     topic_words = topic_terms(topic)
-    body_words = topic_terms(body[:30000])
+    body_words = topic_terms(body[:150000])
     broad = {
         "air", "invisible", "gas", "gases", "science", "scientific", "facts",
         "fact", "amazing", "explained", "video", "short", "shorts", "world",
