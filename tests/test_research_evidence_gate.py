@@ -106,13 +106,15 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         checks = [{
             "claim": claim, "status": "supported",
             "exact_quote": "Microwaves excite molecules such as water which rotate and generate heat.",
-            "supporting_source_urls": ["https://cfs.gov.hk"],
+            "supporting_source_urls": ["https://cfs.gov.hk", "https://fda.gov"],
         }]
         passages = {claim: [
             {"url": "https://epa.gov",
              "exact_passages": ["Microwaves cause molecules in food to vibrate and generate heat."]},
             {"url": "https://cfs.gov.hk",
              "exact_passages": ["Microwaves excite molecules such as water which rotate and generate heat."]},
+            {"url": "https://fda.gov",
+             "exact_passages": ["Microwaves excite water molecules which rotate and generate heat."]},
         ]}
         self.assertTrue(prior_review_is_grounded([claim], checks, passages))
 
@@ -223,10 +225,10 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         self.assertFalse(all_claims_verified(claims, checks, passages))
 
     def test_two_distinct_domains_per_claim_can_pass_corroboration_gate(self):
-        claim = "Claim A"
+        claim = "NASA research reports evidence about lunar water"
         passages = [{"claim": claim, "sources": [
-            {"url": "https://nasa.gov/a", "exact_passages": ["evidence A appears here"]},
-            {"url": "https://nature.com/a", "exact_passages": ["independent evidence A appears here"]},
+            {"url": "https://nasa.gov/a", "exact_passages": ["NASA research reports evidence about lunar water"]},
+            {"url": "https://nature.com/a", "exact_passages": ["Independent evidence about lunar water research"]},
         ]}]
         review = {"overall_status": "CORROBORATED", "claim_checks": [
             {"claim": claim, "status": "supported"}
