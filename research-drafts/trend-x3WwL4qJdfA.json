@@ -69,73 +69,12 @@
   "draft_id": "trend-x3WwL4qJdfA",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T17:00:08.658780+00:00",
+  "primary_source_scan_at": "2026-12-30T18:46:32.451605+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
-    "status": "INSUFFICIENT",
-    "review_model": "Gemini",
-    "checked_at": "2026-12-30T17:00:28.048950+00:00",
-    "independent_sources": [
-      {
-        "source_name": "ScienceDaily",
-        "title": "Scientists discover a surprisingly human trait in baboons",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "02ec173a2d36d7ec613e9061452a1da98f0858b28ad78f66cbd5cb0c690bb344",
-        "excerpt": "Scientists discover a surprisingly human trait in baboons | ScienceDaily Science News from research organizations Scientists discover a surprisingly human trait in baboons Date: December 24, 2026 Source: PLOS Summary: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Guinea baboons (Papio papio) resting in their outdoor enclosure at the CNRS Primatology Station in Rousset-sur-Arc, France. The openings in the wall behind them lead to the automated touchscreen testing booths, which the baboons can enter whenever they choose. Credit: Nicolas Claidière, CC-BY 4.0 For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards. The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues. Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments "
-      }
-    ],
-    "primary_sources_reviewed": [],
-    "claim_checks": [
-      {
-        "claim": "Kya aam gharelu chhipkaliyon (House Geckos) ke andar aisa koi chemical poison hota hai jo human food ko turant lethal bana de?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
-        "corroboration_domains": [
-          "sciencedaily.com"
-        ],
-        "corroborated_by_two_domains": false
-      },
-      {
-        "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
-        "corroboration_domains": [],
-        "corroborated_by_two_domains": false
-      }
-    ],
-    "retrieved_passages_by_claim": [
-      {
-        "claim": "Kya aam gharelu chhipkaliyon (House Geckos) ke andar aisa koi chemical poison hota hai jo human food ko turant lethal bana de?",
-        "sources": [
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "Scientists discover a surprisingly human trait in baboons | ScienceDaily Science News from research organizations Scientists discover a surprisingly human trait in baboons Date: December 24, 2026 Source: PLOS Summary: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks."
-            ]
-          }
-        ]
-      },
-      {
-        "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
-        "sources": [
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
-          }
-        ]
-      }
-    ],
-    "limitations": "The provided retrieved passages are completely unrelated to the claims and discuss baboons and food rewards, providing no information to evaluate the claims.",
-    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T18:47:18.153993+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
   }
 }

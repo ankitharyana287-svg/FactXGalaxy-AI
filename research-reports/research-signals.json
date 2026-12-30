@@ -1,48 +1,9 @@
 {
-  "generated_at": "2026-12-30T17:50:44.831776+00:00",
+  "generated_at": "2026-12-30T18:47:25.933018+00:00",
   "trend_candidates": [],
   "rising_signal_count": 0,
   "cooling_signal_count": 0,
   "draft_reviews": [
-    {
-      "file": "4e965e7dd870.json",
-      "title": "Snowy Chicago from Space",
-      "language_hint": "Hindi_or_Devanagari",
-      "evidence_coverage_percent": 100,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 2,
-      "risk_flags": [],
-      "disposition": "HUMAN_REVIEW_REQUIRED",
-      "hindi_explanation": "Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-bKUO-agWbrM.json",
-      "title": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-ZLYlhMjhqzg.json",
-      "title": "Pika AI: Real Magic ya Sirf Hype?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
     {
       "file": "trend-tAM2zdZXvPc.json",
       "title": "Galti se delete hua data? Stop using this trick!",
@@ -55,45 +16,6 @@
         "claims_missing_review",
         "no_fetched_independent_or_primary_evidence"
       ],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-Ajku4z3aCp4.json",
-      "title": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 83,
-      "claims_expected": 6,
-      "claims_reviewed": 6,
-      "claims_supported_by_ai_review": 5,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-orBKhg58CNo.json",
-      "title": "Naam Ke Initials Aur Personality: Science Kya Kehti Hai?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 50,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 1,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-oHoUtSgcBm4.json",
-      "title": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 50,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 1,
-      "risk_flags": [],
       "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
       "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
       "publication_allowed": false
@@ -112,8 +34,8 @@
       "publication_allowed": false
     },
     {
-      "file": "trend-b1I30WZVYF8.json",
-      "title": "Ocean Ka Sabse Ajeeb Jeev! 🐙",
+      "file": "trend-x3WwL4qJdfA.json",
+      "title": "Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,
@@ -128,8 +50,97 @@
       "publication_allowed": false
     },
     {
-      "file": "trend-ccQ2EcsdPik.json",
-      "title": "Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?",
+      "file": "trend-ppZszk_irnA.json",
+      "title": "Aapke phone ke andar aakhir chupa hai kitna sona?",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 0,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [
+        "claims_missing_review",
+        "no_fetched_independent_or_primary_evidence"
+      ],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-wyt4zj2csOs.json",
+      "title": "20 मंजिला तैरता शहर: इतने बड़े जहाज़ की नींव ज़मीन पर नहीं, बल्कि पानी में या ड्राई डॉक में कैसे रखी जाती है?",
+      "language_hint": "Hindi_or_Devanagari",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 0,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [
+        "claims_missing_review",
+        "no_fetched_independent_or_primary_evidence"
+      ],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-Ajku4z3aCp4.json",
+      "title": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 67,
+      "claims_expected": 6,
+      "claims_reviewed": 6,
+      "claims_supported_by_ai_review": 4,
+      "risk_flags": [
+        "claim_contradicted"
+      ],
+      "disposition": "REJECT_FOR_SCRIPTING_PENDING_RESOLUTION",
+      "hindi_explanation": "Sources mein takraav mila hai; is topic ko abhi script mein use na karein.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-orBKhg58CNo.json",
+      "title": "Naam Ke Initials Aur Personality: Science Kya Kehti Hai?",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 100,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 2,
+      "risk_flags": [],
+      "disposition": "HUMAN_REVIEW_REQUIRED",
+      "hindi_explanation": "Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-TUdeincqVCo.json",
+      "title": "Sleep Studies Paid Me Kitna? 🛌",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 50,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 1,
+      "risk_flags": [],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-KAET_ubouK0.json",
+      "title": "Black Hole Ki Khinch: Aapka Kya Hoga?",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 0,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [
+        "claims_missing_review",
+        "no_fetched_independent_or_primary_evidence"
+      ],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-bKUO-agWbrM.json",
+      "title": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,

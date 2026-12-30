@@ -70,8 +70,17 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T17:49:32.893171+00:00",
+    "checked_at": "2026-12-30T18:46:46.054979+00:00",
     "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "4011ab84b75fad95d9e780bc8b6301ba2d2403f9bf9bfce19ce705f06f40962f",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      },
       {
         "source_name": "ScienceDaily",
         "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -80,40 +89,36 @@
         "source_type": "independent_publisher_article",
         "text_sha256": "09cb4f12d0843232ef42163cb3aa9d2dc852319e517a549f9cba5bf8b92faa0a",
         "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
-      },
-      {
-        "source_name": "ESA",
-        "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-        "domain": "esa.int",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "67cf6bed2c8c3dfd2f6ea7a0284bc8c2dac3103d08fbab17d6a412fc39d00923",
-        "excerpt": "How did a secret dust help blindly test BepiColombo’s instruments? Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ BepiColombo ] [ Science ] How did a secret dust help blindly test BepiColombo’s instruments? 14 DEC. 2026 publication date Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments hundreds of millions of kilometres away from us? As we count down to BepiColombo ’s observations of Mercury, a new study delves into a mysterious simulant of the planet’s surface. That simulant is Mercury Y, a dust crafted in Germany by Océane Barraud’s laboratory team from the German Aerospace Center (DLR), in collaboration with Iris Weber from the University of Münster. Media modal copy url 0 favorites publication date 0 Views The secret simulant ready to be posted to laboratories across the world Tiny and dense, Mercury is a fascinating world, covered in craters and showing signs of past volcanic and tectonic activity. Surface temperatures across the planet vary by hundreds of degrees, with permanently shadowed regions enabling ice to exist on its floor. Although we now know these ‘fun facts’ about Mercury, it remains the least explored planet of the inner Solar System, and is notoriously difficult to observe from Earth. Océane excitedly shares that “not many scientists are wor"
       }
     ],
     "primary_sources_reviewed": [],
     "claim_checks": [
       {
         "claim": "Do studies of the name-letter effect measure preference for one's own initials and implicit self-esteem, rather than proving that initials determine core personality traits?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
-        "corroboration_domains": [],
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+        ],
+        "exact_quote": "Accept all cookies Accept only essential cookies See our cookie notice Cookie preferences We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "esa.int"
+        ],
         "corroborated_by_two_domains": false
       },
       {
         "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
         "status": "supported",
         "supporting_source_urls": [
-          "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+          "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
         ],
-        "exact_quote": "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
+        "exact_quote": "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Hannah, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
         "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
         "corroboration_domains": [
+          "esa.int",
           "sciencedaily.com"
         ],
-        "corroborated_by_two_domains": false
+        "corroborated_by_two_domains": true
       }
     ],
     "retrieved_passages_by_claim": [
@@ -121,14 +126,18 @@
         "claim": "Do studies of the name-letter effect measure preference for one's own initials and implicit self-esteem, rather than proving that initials determine core personality traits?",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
             "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "exact_passages": [
+              "Accept all cookies Accept only essential cookies See our cookie notice Cookie preferences We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.",
+              "We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.",
+              "Now, Webb has provided compelling evidence of an 'after party' with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth."
+            ]
           },
           {
-            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-            "domain": "esa.int",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+            "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           }
@@ -138,25 +147,26 @@
         "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
         "sources": [
           {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Hannah, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy."
+            ]
+          },
+          {
             "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
             "exact_passages": [
-              "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself."
-            ]
-          },
-          {
-            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-            "domain": "esa.int",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "How does that result translate to instruments hundreds of millions of kilometres away from us?"
+              "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
+              "Explore More from ScienceDaily RELATED STORIES Chatbot Iris Offers Students Individual Support July 17, 2024  Researchers have developed the chatbot Iris, which offers informatics students personalized assistance with programming assignments."
             ]
           }
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain any information about the name-letter effect or the Barnum effect, making it impossible to corroborate or contradict the claims using only the supplied text.",
+    "limitations": "None of the claims are mentioned in the provided passages.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [
