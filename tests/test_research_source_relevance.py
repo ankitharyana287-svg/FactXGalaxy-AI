@@ -53,6 +53,21 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
         passages = retrieve_passages(claim, long_page, anchors={"japan"}, topic_words={"train", "phone"})
         self.assertTrue(any("refrain from talking on the phone" in p for p in passages))
 
+
+    def test_psychology_claims_match_their_primary_research_passages(self):
+        claims = (
+            "Does nonconscious mimicry cause people to adopt interaction partners postures and mannerisms?",
+            "Does social exclusion activate brain regions also associated with physical pain?",
+            "Can brain activity predict a simple choice before a person becomes consciously aware of it?"
+        )
+        bodies = (
+            "The chameleon effect refers to nonconscious mimicry of the postures, mannerisms, facial expressions and other behaviors of interaction partners.",
+            "A neuroimaging study examined social exclusion and whether the brain bases of social pain are similar to those of physical pain.",
+            "We found that the outcome of a decision can be encoded in brain activity up to 10 seconds before it enters awareness."
+        )
+        for claim, body in zip(claims, bodies):
+            self.assertTrue(retrieve_passages(claim, body))
+
     def test_passage_without_topic_anchor_is_not_retrieved(self):
         topic = "Pika AI: Real Magic ya Sirf Hype?"
         anchors = named_anchors(topic)
