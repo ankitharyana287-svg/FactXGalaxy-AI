@@ -266,7 +266,7 @@ def repair_claim_quotes_from_passages(review, passage_candidates):
             review["overall_status"] = "MIXED"
     return review
 
-def claim_has_two_independent_domains(passages):
+def claim_has_two_independent_domains(claim, passages):
     """Require claim-specific retrieved passages from two distinct allow-listed domains."""
     found = set()
     for source in passages if isinstance(passages, list) else []:
@@ -277,9 +277,7 @@ def claim_has_two_independent_domains(passages):
         except Exception:
             continue
         if host != "google-news-wrapper" and any(
-            claim_quote_is_semantically_specific(
-                source.get("claim", ""), passage
-            )
+            claim_quote_is_semantically_specific(claim, passage)
             for passage in source.get("exact_passages", [])
         ):
             found.add(host)
@@ -333,7 +331,7 @@ def prior_review_is_grounded(expected_claims, checks, passages_by_claim):
         urls = set(item.get("supporting_source_urls") or [])
         if item.get("status") != "supported" or not quote or not urls:
             return False
-        if not claim_has_two_independent_domains(passages_by_claim.get(claim, [])):
+        if not claim_has_two_independent_domains(claim, passages_by_claim.get(claim, [])):
             return False
         if not claim_quote_is_semantically_specific(claim, quote):
             return False
