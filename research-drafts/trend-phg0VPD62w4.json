@@ -55,18 +55,76 @@
   "trend_reference_channel": "ToonVersee",
   "trend_score_at_discovery": 63.89,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-phg0VPD62w4",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-30T07:04:29.126024+00:00",
-    "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T09:38:52.565561+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "f5458b8bd121da04d697d70b2fb057838c8b6080d367910ea5a713ad59d44833",
+        "excerpt": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY An extraordinary fossil discovery in China reveals previously unknown physical traits of the mysterious Denisovans who lived more than 130,000 years ago. Credit: Shutterstock Researchers working in Southwest China have uncovered rare fossils from the Denisovans, a mysterious group of extinct human relatives that once inhabited Asia. The remains date back to the late Middle Pleistocene and include the first confirmed Denisovan radius, one of the two long bones that make up the forearm. Denisovans were initially identified through genetic analysis and are thought to have occupied vast areas of Asia. However, their fossil record remains remarkably sparse, particularly when it comes to bones from below the skull. This scarcity has left a major gap in their known geographic distribution in Southwest China and limited scientists' understanding of the physical characteristics that helped Denisovans survive in different environments. Using a new approach to analyzing anc"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Does jumping right before impact in a free-falling elevator theoretically reduce relative landing velocity if timed with absolute precision?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passage does not mention jumping in a free-falling elevator."
+      },
+      {
+        "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages discuss a 140,000-year-old Denisovan forearm bone and fossils, but do not mention jump velocity or moving reference frames."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Does jumping right before impact in a free-falling elevator theoretically reduce relative landing velocity if timed with absolute precision?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China.",
+              "\"Rare 140,000-year-old bone reveals new secrets of a mysterious human relative.\" ScienceDaily.",
+              "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative.",
+              "\"Rare 140,000-year-old bone reveals new secrets of a mysterious human relative.\" ScienceDaily."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages do not contain information related to the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T07:03:49.681361+00:00",
+  "primary_source_scan_at": "2026-12-30T09:38:06.240947+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

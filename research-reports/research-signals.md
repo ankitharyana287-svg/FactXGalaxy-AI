@@ -1,48 +1,13 @@
 # Research Signals
 
 - Trend candidates: 50
-- Rising score signals since previous run: 19
-- Cooling score signals since previous run: 28
+- Rising score signals since previous run: 15
+- Cooling score signals since previous run: 33
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### Aapka Dimag Yeh Kyun Karta Hai? 🧠
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Jupiter Ka Monster Storm: Asli Sach Kya Hai?
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Black Hole Ki Khinch: Aapka Kya Hoga?
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
 ### Kya Naam Ke Pehle Akshar Se Personality Pata Chalti Hai?
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Japan train etiquette: phone calls and Shinkansen deck areas
-- Language hint: English_or_Latin
-- Evidence coverage: 50% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Pika AI: Real Magic ya Sirf Hype?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
@@ -56,13 +21,6 @@
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Close Call! Ye Kaisa Accident Tha?
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
 ### Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
@@ -74,7 +32,49 @@
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Japan train etiquette: phone calls and Shinkansen deck areas
+- Language hint: English_or_Latin
+- Evidence coverage: 50% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Ajeeb Hello! Duniya Ke Alag Greetings 🌍
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Black Hole Ki Khinch: Aapka Kya Hoga?
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Jupiter Ka Monster Storm: Asli Sach Kya Hai?
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ## Limitations

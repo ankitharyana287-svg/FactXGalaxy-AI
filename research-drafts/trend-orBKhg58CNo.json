@@ -71,7 +71,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:26:23.136761+00:00",
+    "checked_at": "2026-12-30T09:39:16.200374+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -92,21 +92,45 @@
         "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
       }
     ],
-    "primary_sources_reviewed": [],
+    "primary_sources_reviewed": [
+      {
+        "source_name": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
+        "url": "https://www.nature.com/articles/nn.2112",
+        "domain": "nature.com",
+        "source_type": "primary_peer_reviewed_study",
+        "text_sha256": "b741d89629250c8f6c2e091642e4737cccbed3da08d6e1b1635b8dee0a7b5674",
+        "excerpt": "Unconscious determinants of free decisions in the human brain | Nature Neuroscience Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement Unconscious determinants of free decisions in the human brain Download PDF Abstract There has been a long controversy as to whether subjectively 'free' decisions are determined by brain activity ahead of time. We found that the outcome of a decision can be encoded in brain activity of prefrontal and parietal cortex up to 10 s before it enters awareness. This delay presumably reflects the operation of a network of high-level control areas that begin to prepare an upcoming decision long before it enters awareness. Download PDF Explore related subjects Discover the latest articles and news in related subjects. Neurobiological Mechanisms of Decision Making Main The impression that we are able to freely choose between different possible courses of action is fundamental to our mental life. However, it has been suggested that this subjective experience of freedom is no more than an illusion and that our actions are initiated by unconscious mental processes long before we become aware of our intention to act 1 , 2 , 3 . In a previous experiment 1 , electrical brain activity was recorded while subjects were asked to press a button as soon",
+        "claim_passages": [
+          {
+            "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
+            "exact_passages": [
+              "Third, does any leading brain activity indeed selectively predict the specific outcome of a choice ahead of time?",
+              "To rule out the idea that any leading activity merely reflects unspecific preparatory activation 13 , it is necessary to study free decisions between more than one behavioral option 11 , 14 ."
+            ]
+          },
+          {
+            "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
+            "exact_passages": [
+              "Instead, it specifically encodes how a subject is going to decide."
+            ]
+          }
+        ]
+      }
+    ],
     "claim_checks": [
       {
         "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention name initials or core personality traits."
+        "explanation": "None of the provided passages mention name initials or core personality traits."
       },
       {
         "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention the Barnum effect or alphabet-based personality readings."
+        "explanation": "None of the provided passages mention the Barnum effect or alphabet-based personality readings."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -117,13 +141,24 @@
             "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "exact_passages": [
+              "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
+            ]
           },
           {
             "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
             "domain": "esa.int",
             "source_type": "independent_publisher_article",
             "exact_passages": []
+          },
+          {
+            "url": "https://www.nature.com/articles/nn.2112",
+            "domain": "nature.com",
+            "source_type": "primary_peer_reviewed_study",
+            "exact_passages": [
+              "Third, does any leading brain activity indeed selectively predict the specific outcome of a choice ahead of time?",
+              "To rule out the idea that any leading activity merely reflects unspecific preparatory activation 13 , it is necessary to study free decisions between more than one behavioral option 11 , 14 ."
+            ]
           }
         ]
       },
@@ -136,7 +171,8 @@
             "source_type": "independent_publisher_article",
             "exact_passages": [
               "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
-              "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself."
+              "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
+              "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
             ]
           },
           {
@@ -146,14 +182,48 @@
             "exact_passages": [
               "The amount of metals available when stars form is important, since metals influence how bright stars are, what colour they are, and how long they live."
             ]
+          },
+          {
+            "url": "https://www.nature.com/articles/nn.2112",
+            "domain": "nature.com",
+            "source_type": "primary_peer_reviewed_study",
+            "exact_passages": [
+              "Instead, it specifically encodes how a subject is going to decide."
+            ]
           }
         ]
       }
     ],
-    "limitations": "The provided retrieved passages contain no information addressing name initials, core personality traits, the Barnum effect, or alphabet-based personality readings.",
+    "limitations": "The provided text passages do not contain any information regarding name initials, core personality traits, or the Barnum effect.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
-  "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:23:20.913243+00:00",
-  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+  "primary_source_candidates": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10402679/",
+      "domain": "pubmed.ncbi.nlm.nih.gov",
+      "source_type": "primary_peer_reviewed_study",
+      "link_text": "Chartrand & Bargh (1999) — The Chameleon Effect",
+      "discovered_from": "curated psychology primary-study seed"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14551436/",
+      "domain": "pubmed.ncbi.nlm.nih.gov",
+      "source_type": "primary_peer_reviewed_study",
+      "link_text": "Eisenberger et al. (2003) — Does Rejection Hurt?",
+      "discovered_from": "curated psychology primary-study seed"
+    },
+    {
+      "url": "https://www.nature.com/articles/nn.2112",
+      "domain": "www.nature.com",
+      "source_type": "primary_peer_reviewed_study",
+      "link_text": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
+      "discovered_from": "curated psychology primary-study seed"
+    }
+  ],
+  "primary_source_scan_at": "2026-12-30T09:38:06.114111+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "source_fetched_at": "2026-12-30T09:39:06.350567+00:00",
+  "source_text_sha256": "b741d89629250c8f6c2e091642e4737cccbed3da08d6e1b1635b8dee0a7b5674",
+  "source_name": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
+  "source_title": ""
 }

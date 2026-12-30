@@ -64,8 +64,17 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T06:49:05.219941+00:00",
+    "checked_at": "2026-12-30T09:39:03.812180+00:00",
     "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "94aa8ee1851257682c5c7dc8798d32ded339051a52ba6f2268cc7392f58cb715",
+        "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+      },
       {
         "source_name": "ScienceDaily",
         "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
@@ -74,15 +83,6 @@
         "source_type": "independent_publisher_article",
         "text_sha256": "3cbc013fdc544daba20dbb6ca6094b8856d0eac173d1023b4279aa2b39a526fe",
         "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
-      },
-      {
-        "source_name": "MIT Technology Review",
-        "title": "How will we know when we’ve found life beyond Earth?",
-        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-        "domain": "technologyreview.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "8553c0215cda1d7e4c07945422439cd4860dd41919593f595fc9994fc5ad4776",
-        "excerpt": "How will we know when we've found life beyond Earth? | MIT Technology Review Skip to Content MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt. The regolith looked like something from one of Earth’s deserts: desiccated, irradiated, and dead. Nevertheless, the probe began examining it for signs of life. Related Story The role of the astronaut is in flux Read next The robot was Viking 1 . And in the mid-1970s the spacecraft, along with its identical counterpart Viking 2, hunted for evidence that living things might still exist on the Martian surface. They added nutrients laced with radioactive carbon-14 to the sediment, with the idea that if there were something alive, it would digest these nutrients and release radioactive carbon dioxide as waste. Tantalizingly, these “ labeled release ” experiments did indeed detect radioactive carbon dioxide. But other instruments found no evidence of life. The landers carried mass spectrometers that were sensitive to carbon-based (“organic”) compounds, and those devices detected no trace . This has resulted in 50 years of arguments over whether the Viking experiments did or did not find life. Why did one experiment give positive results while the others were negative? Was there a problem with the instruments? Was the result a product of un"
       }
     ],
     "primary_sources_reviewed": [],
@@ -92,14 +92,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided passages mention reusable orbital-class rockets, retro-propulsion, aerodynamic surfaces, or parachutes."
+        "explanation": "The provided passages do not mention whether reusable orbital-class rockets rely exclusively on retro-propulsion or if aerodynamic surfaces and parachutes are used."
       },
       {
         "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided passages mention onboard flight computers, wind shear variations, or vertical touchdowns."
+        "explanation": "The provided passages contain no information regarding onboard flight computers calculating wind shear variations during vertical touchdown."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -107,22 +107,19 @@
         "claim": "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
         "sources": [
           {
+            "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "1 SpaceX has fully recovered an orbital rocket for the first time CEO Elon Musk said both the ship and booster will fly again."
+            ]
+          },
+          {
             "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
             "exact_passages": [
               "Consuming too much sodium and not enough potassium are two dietary factors that can increase the risk of developing hypertension."
-            ]
-          },
-          {
-            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-            "domain": "technologyreview.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "“Those are telescopes that were never meant to be pointed that close to the sun,” says Graham, and filtering out all that solar radiation requires major adjustments to the raw data.",
-              "Today astrobiologists are most excited about “agnostic biosignatures,” which don’t rely on assumptions about what extra­terrestrial life looks like.",
-              "NASA/JPL-CALTECH/MSSS For instance, living organisms are highly organized and complex, so an environment that contains unusual chemical complexity—perhaps an anomalous buildup of certain chemicals—could be indicative of life.",
-              "“What are all the things that one has to look at to really say with more confidence that we have found life?” he asks."
             ]
           }
         ]
@@ -131,26 +128,28 @@
         "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
         "sources": [
           {
+            "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "1 SpaceX has fully recovered an orbital rocket for the first time CEO Elon Musk said both the ship and booster will fly again."
+            ]
+          },
+          {
             "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
             "exact_passages": [
               "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
             ]
-          },
-          {
-            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-            "domain": "technologyreview.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
           }
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain any information addressing the claims about reusable orbital-class rockets or flight computers calculating wind shear.",
+    "limitations": "The retrieved passages discuss topics such as SpaceX recovering an orbital rocket, sodium and potassium dietary factors, diabetes, and various scientific news headlines, none of which contain information to address the specific technical claims provided.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T06:48:32.403011+00:00",
+  "primary_source_scan_at": "2026-12-30T09:38:06.238319+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }
