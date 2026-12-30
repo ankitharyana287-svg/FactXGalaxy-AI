@@ -214,8 +214,15 @@ def main():
                         continue
                     overlap = len(wanted & terms(lead.get("title", "") + " " + lead.get("feed_summary", "")))
                     directly_linked = lead.get("related_draft") == path.name
-                    if overlap >= 2 or directly_linked:
-                        candidates.append((overlap + (100 if directly_linked else 0), lead))
+                    curated_primary = url in {
+                        str(item.get("url", "")).strip()
+                        for item in (draft.get("primary_source_candidates") or [])
+                        if isinstance(item, dict)
+                    }
+                    if overlap >= 2 or directly_linked or curated_primary:
+                        # Prefer the draft's explicitly curated official-source candidates over stale inbox leads.
+                        priority = 200 if curated_primary else 100 if directly_linked else 0
+                        candidates.append((overlap + priority, lead))
                 except Exception:
                     continue
             candidates.sort(key=lambda item: item[0], reverse=True)
