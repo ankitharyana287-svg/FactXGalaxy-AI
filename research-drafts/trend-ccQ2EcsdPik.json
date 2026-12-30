@@ -65,16 +65,16 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T04:57:56.226588+00:00",
+    "checked_at": "2026-12-30T07:04:28.915760+00:00",
     "independent_sources": [
       {
-        "source_name": "ScienceDaily",
-        "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "590ddf6f9219d7c006e015a391191d9322c92273123989ff85e8f06982a24183",
-        "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
+        "source_name": "International Maritime Organization",
+        "title": "IMO Ballast Water Management",
+        "url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+        "domain": "imo.org",
+        "source_type": "official_primary_source",
+        "text_sha256": "b1a5aeddfdfcbc71a7a41af7fdde5005cd1a1618732521b012828e14f00280ca",
+        "excerpt": "Ballast Water Management Since the introduction of steel-hulled ships , water has been used as ballast to stabilize ships at sea. Ballast water is pumped in to maintain safe operating conditions throughout a voyage. This practice reduces stress on the hull, provides transverse stability, improves propulsion and manoeuvrability, and compensates for weight changes in various cargo load levels and due to fuel and water consumption. While ballast water is essential for safe and efficient modern shipping operations, it may pose serious ecological, economic and health problems due to the multitude of marine species carried in ships’ ballast water. These include bacteria, microbes, small invertebrates, eggs, cysts and larvae of various species. The transferred species may survive to establish a reproductive population in the host environment, becoming invasive, out-competing native species and multiplying into pest proportions. Scientists first recognized the signs of an alien species introduction after a mass occurrence of the Asian phytoplankton algae Odontella (Biddulphia sinensis) in the North Sea in 1903. But it was not until the 1970s that the scientific community began reviewing the problem in detail. In the late 1980s, Canada and Australia were among countries experiencing particular problems with invasive species, and they brought their concerns to the attention of IMO's Marine Environment Protection Committee (MEPC). The extent of the problem of invasive species in ships’ ballast water is largely due to the expanded trade and traffic volumes over the last several decades"
       },
       {
         "source_name": "MIT Technology Review",
@@ -86,21 +86,42 @@
         "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
       }
     ],
-    "primary_sources_reviewed": [],
+    "primary_sources_reviewed": [
+      {
+        "source_name": "imo.org",
+        "url": "https://www.imo.org/en",
+        "domain": "imo.org",
+        "source_type": "intergovernmental_maritime_authority",
+        "text_sha256": "fd5c3fe58e0d198256b650949fbe3cbdeb58566ecb5af013e33d2cf276cf6cc9",
+        "excerpt": "International Maritime Organization Top Story IMO addresses maritime threats and sets next steps for autonomous shipping rules Maritime Safety Committee outlines next steps towards mandatory regulations for autonomous ships, condemns attacks on merchant ships and supports regional efforts to combat piracy. Find out more Top Story Selfless acts of courage honoured at IMO Bravery Awards Norwegian rescue diver honoured for his attempt to save a child; Philippine Coast Guard sea marshals and Stena Immaculate crew recognized for lifesaving actions. Find out more Top Story Ex-U.S Coast Guard captain recognized for lasting contributions to global shipping Mr. Jeffrey G. Lantz, former head of the United States delegation to IMO, was presented with the prestigious International Maritime Prize. Find out more Top Story Seafarers serve the world. The world must protect them ​Joint Statement by the Director-General of the International Labour Organization (ILO), the Secretary-General of the International Maritime Organization (IMO), and the United Nations High Commissioner for Human Rights. Find out more IMO – the International Maritime Organization – is the United Nations specialized agency with responsibility for the safety and security of shipping and the prevention of marine and atmospheric pollution by ships. IMO's work supports the UN sustainable development goals. IMO At Glance 176 // Member States 50 // Conventions And Protocols Find out more about IMO What's New View All 21 December 2026 IMO strengthens port security preparedness in Djibouti Port facilities and public authoriti",
+        "claim_passages": [
+          {
+            "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
+            "exact_passages": []
+          },
+          {
+            "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
+            "exact_passages": [
+              "FIND OUT MORE WORLD MARITIME THEME FIND OUT MORE Day of the Seafarer FIND OUT MORE IMO Awards FIND OUT MORE RESOURCES Global Integrated Shipping Information System (GISIS) Annual IOEO Summary Reports IMO Financial Statements Financial Regulations and Financial Rules IMO Code of Ethics Code of Conduct for Delegates, Observers and Other Participants at IMO Meetings, Events and Activities to Prevent Harassment including Sexual Harassment IMO Policy on Intellectual Property Women in Maritime Speakers Bureau Lessons Learned from Marine Casualties IMO Secretariat Policy On Access To Information Maritime Safety Investigation Reports ACCESS IMO DOCUMENTS IMO MEETINGS Sub-Committee on Pollution Preve"
+            ]
+          }
+        ]
+      }
+    ],
     "claim_checks": [
       {
         "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding cargo ships or automated satellite navigation."
+        "explanation": "The retrieved passages contain no mention of cargo ships, automated satellite navigation, deep sea voyages, or manual intervention."
       },
       {
         "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding ballast water systems or ship stability."
+        "explanation": "While the passages state that water has been used as ballast to stabilize ships at sea, they do not state that ballast water systems are the sole mechanism or that they maintain stability in all weather conditions."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -108,15 +129,24 @@
         "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+            "domain": "imo.org",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "Ballast Water Management Since the introduction of steel-hulled ships , water has been used as ballast to stabilize ships at sea.",
+              "Marine Environment Pollution Prevention Oil Pollution Chemical Pollution Sewage Garbage Climate action and clean air in shipping Pollution Preparedness and Response Preparing for Marine Pollution Incidents Responding to Marine Pollution Incidents Information resources Ballast Water Management BWM Convention and Guidelines BWM Technologies BWM FAQ BWM Capacity Building Invasive Aquatic Species (IAS) Biofouling Common Hull Fouling Invasive Species Anti-fouling systems Ship Recycling Joint ILO/IMO/BC Working Group on Ship Scrapping Port Reception facilities Special Areas under MARPOL Particularly Sensitive Sea Areas London Convention and Protocol Compliance with the London Convention and Protoc"
+            ]
           },
           {
             "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
             "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.imo.org/en",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
             "exact_passages": []
           }
         ]
@@ -125,24 +155,128 @@
         "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+            "domain": "imo.org",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "While continuing its work towards the development of an international treaty, the Organization adopted, in November 1997, resolution A.868(20) - Guidelines for the control and management of ships' ballast water to minimize the transfer of harmful aquatic organisms and pathogens , inviting its Member States to use these new guidelines when addressing the issue of IAS.",
+              "All ships have to carry a Ballast Water Record Book and are required to carry out ballast water management procedures to a given standard.",
+              "Marine Environment Pollution Prevention Oil Pollution Chemical Pollution Sewage Garbage Climate action and clean air in shipping Pollution Preparedness and Response Preparing for Marine Pollution Incidents Responding to Marine Pollution Incidents Information resources Ballast Water Management BWM Convention and Guidelines BWM Technologies BWM FAQ BWM Capacity Building Invasive Aquatic Species (IAS) Biofouling Common Hull Fouling Invasive Species Anti-fouling systems Ship Recycling Joint ILO/IMO/BC Working Group on Ship Scrapping Port Reception facilities Special Areas under MARPOL Particularly Sensitive Sea Areas London Convention and Protocol Compliance with the London Convention and Protoc",
+              "While ballast water is essential for safe and efficient modern shipping operations, it may pose serious ecological, economic and health problems due to the multitude of marine species carried in ships’ ballast water."
+            ]
           },
           {
             "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
             "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "exact_passages": [
+              "By Grace Huckins archive page The six worst technologies of 2026 From ultrahazardous AI to noisy Amazon drones, these are the 2026 technologies we could all do without."
+            ]
+          },
+          {
+            "url": "https://www.imo.org/en",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "FIND OUT MORE WORLD MARITIME THEME FIND OUT MORE Day of the Seafarer FIND OUT MORE IMO Awards FIND OUT MORE RESOURCES Global Integrated Shipping Information System (GISIS) Annual IOEO Summary Reports IMO Financial Statements Financial Regulations and Financial Rules IMO Code of Ethics Code of Conduct for Delegates, Observers and Other Participants at IMO Meetings, Events and Activities to Prevent Harassment including Sexual Harassment IMO Policy on Intellectual Property Women in Maritime Speakers Bureau Lessons Learned from Marine Casualties IMO Secretariat Policy On Access To Information Maritime Safety Investigation Reports ACCESS IMO DOCUMENTS IMO MEETINGS Sub-Committee on Pollution Preve"
+            ]
           }
         ]
       }
     ],
-    "limitations": "The provided retrieved passages contain no text or exact passages to evaluate the veracity of the claims.",
+    "limitations": "The provided passages do not contain information regarding cargo ship navigation or the complete set of mechanisms responsible for a ship's stability in all weather conditions.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
-  "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T04:57:08.565595+00:00",
-  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+  "primary_source_candidates": [
+    {
+      "url": "https://www.imo.org/en",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/GoogleSearch/SearchPosts/Default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Pages/Default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Pages/FAQs.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/HistoryOfIMO/Pages/Default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Careers/Pages/default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Procurement/Pages/default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Membership/Pages/Default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Pages/Structure.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Pages/Council-candidates.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Strategy/Pages/Default.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    },
+    {
+      "url": "https://www.imo.org/en/About/Pages/Annual-report.aspx",
+      "domain": "www.imo.org",
+      "source_type": "intergovernmental_maritime_authority",
+      "link_text": "",
+      "discovered_from": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"
+    }
+  ],
+  "primary_source_scan_at": "2026-12-30T07:03:53.111945+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "source_fetched_at": "2026-12-30T07:04:08.456031+00:00",
+  "source_text_sha256": "fd5c3fe58e0d198256b650949fbe3cbdeb58566ecb5af013e33d2cf276cf6cc9",
+  "source_name": "imo.org",
+  "source_title": ""
 }

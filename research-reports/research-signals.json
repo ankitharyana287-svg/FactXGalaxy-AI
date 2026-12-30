@@ -1,28 +1,25 @@
 {
-  "generated_at": "2026-12-30T06:49:18.184746+00:00",
+  "generated_at": "2026-12-30T07:04:45.012735+00:00",
   "trend_candidates": [],
   "rising_signal_count": 0,
   "cooling_signal_count": 0,
   "draft_reviews": [
     {
-      "file": "trend-tAM2zdZXvPc.json",
-      "title": "Galti se delete hua data? Stop using this trick!",
+      "file": "trend-x3WwL4qJdfA.json",
+      "title": "Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,
-      "claims_reviewed": 0,
+      "claims_reviewed": 2,
       "claims_supported_by_ai_review": 0,
-      "risk_flags": [
-        "claims_missing_review",
-        "no_fetched_independent_or_primary_evidence"
-      ],
+      "risk_flags": [],
       "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
       "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
       "publication_allowed": false
     },
     {
-      "file": "trend-oHoUtSgcBm4.json",
-      "title": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
+      "file": "trend-orBKhg58CNo.json",
+      "title": "Kya Naam Ke Pehle Akshar Se Personality Pata Chalti Hai?",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,
@@ -50,47 +47,8 @@
       "publication_allowed": false
     },
     {
-      "file": "trend-x3WwL4qJdfA.json",
-      "title": "Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-HdtJ-N5-P5w.json",
-      "title": "Japan ke public transport ke 2 interesting rules!",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-orBKhg58CNo.json",
-      "title": "Kya Naam Ke Pehle Akshar Se Personality Pata Chalti Hai?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-KAET_ubouK0.json",
-      "title": "Black Hole Ki Khinch: Aapka Kya Hoga?",
+      "file": "trend-tAM2zdZXvPc.json",
+      "title": "Galti se delete hua data? Stop using this trick!",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,
@@ -105,34 +63,79 @@
       "publication_allowed": false
     },
     {
+      "file": "trend-ccQ2EcsdPik.json",
+      "title": "Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-HdtJ-N5-P5w.json",
+      "title": "Japan ki trains mein phone calls ke 2 important etiquette tips",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 50,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 1,
+      "risk_flags": [],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-CENMC4MuQww.json",
+      "title": "Apple ne iPhone 2 aur 9 kyun skip kiya?",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 0,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [
+        "claims_missing_review",
+        "no_fetched_independent_or_primary_evidence"
+      ],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-9AqqIPN_Pvg.json",
+      "title": "Ghar Ke Samaan Se 3 Crazy Science Tricks!",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 0,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [
+        "claims_missing_review",
+        "no_fetched_independent_or_primary_evidence"
+      ],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-QuZbWraqsR4.json",
+      "title": "Elevator Fall Myth vs Physics: Kya Bach Sakte Ho?",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 0,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 0,
+      "risk_flags": [],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "publication_allowed": false
+    },
+    {
       "file": "trend-bKUO-agWbrM.json",
       "title": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-ZLYlhMjhqzg.json",
-      "title": "Pika AI: Real Magic ya Sirf Hype?",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 0,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-LTdnRm4xevY.json",
-      "title": "Close Call! Ye Kaisa Accident Tha?",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,

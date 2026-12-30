@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-30T06:48:29.480947+00:00",
+  "generated_at": "2026-12-30T07:03:48.033315+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
-      "query": "national tourism organization mutabik trains buses phone baat",
+      "query": "national tourism organization faq says people usually avoid",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 1,
+      "official_sources_seeded": 1,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-x3WwL4qJdfA.json",
+      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -22,26 +32,6 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "formatting baad computer kuch bhi naya save karein",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-oHoUtSgcBm4.json",
-      "query": "rockets use retro-propulsion slow down during atmospheric descent",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 4,
-      "saved_candidates": 1,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 3
-    },
-    {
       "draft": "trend-phg0VPD62w4.json",
       "query": "lift sath aapki speed bhi hoti free fall",
       "gdelt_results": 0,
@@ -52,16 +42,26 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-x3WwL4qJdfA.json",
-      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
+      "draft": "trend-tAM2zdZXvPc.json",
+      "query": "formatting baad computer kuch bhi naya save karein",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ccQ2EcsdPik.json",
+      "query": "cargo ships apne massive size weight bawajood samandar",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 4,
+      "official_sources_seeded": 4,
+      "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 1,
+  "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

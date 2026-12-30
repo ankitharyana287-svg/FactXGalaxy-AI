@@ -1,0 +1,16 @@
+{
+  "id": "5d5d4a83a1ea",
+  "source_name": "International Maritime Organization",
+  "title": "IMO Ballast Water Management",
+  "feed_summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification.",
+  "source_url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+  "published": "",
+  "publisher_domain": "imo.org",
+  "source_type": "official_primary_source",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-ccQ2EcsdPik.json",
+  "topic_overlap": 3,
+  "discovered_at": "2026-12-30T07:03:39.435255+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+}

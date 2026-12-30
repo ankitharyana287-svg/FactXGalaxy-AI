@@ -1,0 +1,16 @@
+{
+  "id": "abd84f482bf0",
+  "source_name": "Japan National Tourism Organization",
+  "title": "Japan National Tourism Organization — Rules and Manners FAQ",
+  "feed_summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification.",
+  "source_url": "https://www.japan.travel/en/faq/",
+  "published": "",
+  "publisher_domain": "japan.travel",
+  "source_type": "official_primary_source",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-HdtJ-N5-P5w.json",
+  "topic_overlap": 3,
+  "discovered_at": "2026-12-30T07:02:56.025749+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+}
