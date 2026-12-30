@@ -137,7 +137,7 @@ def source_matches_topic(title, body, topic, anchors):
     # topic-specific terms so an unrelated water article cannot match.
     anchor_match = bool(anchors & (title_words | body_words))
     return (title_overlap >= 2 or body_overlap >= 3 or
-            (anchor_match and body_overlap >= 2 and bool(distinctive & body_words)))
+            (anchor_match and body_overlap >= 1 and bool(distinctive & body_words)))
 
 def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
     words = topic_terms(claim)
