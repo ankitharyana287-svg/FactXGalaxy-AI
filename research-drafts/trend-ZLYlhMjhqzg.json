@@ -63,12 +63,12 @@
   "draft_id": "trend-ZLYlhMjhqzg",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:50:13.517757+00:00",
+  "primary_source_scan_at": "2026-12-30T11:10:22.988265+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:51:04.191845+00:00",
+    "checked_at": "2026-12-30T11:11:08.247420+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -87,16 +87,16 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss border surveillance and DNA sample matching, and do not mention Pika AI or its video generation capabilities.",
-        "limitations": "The provided text contains no information regarding Pika AI."
+        "explanation": "The provided text passages do not contain any information about Pika AI, text prompts, or human motion generation.",
+        "limitations": "The retrieved passage discusses DNA samples, nationalities, and consulates related to border surveillance, which is completely unrelated to the claim."
       },
       {
         "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information about Pika AI or its availability.",
-        "limitations": "The provided text contains no information regarding Pika AI."
+        "explanation": "The provided text passages do not contain any information regarding Pika AI, user availability, feature sets, or rendering speeds.",
+        "limitations": "No relevant passages were retrieved to evaluate this claim."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -125,7 +125,7 @@
         ]
       }
     ],
-    "limitations": "None of the claims are addressed by the provided passages.",
+    "limitations": "None of the provided passages mention Pika AI or its features, availability, or capabilities. All evaluations are based solely on the absence of supporting evidence in the text.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

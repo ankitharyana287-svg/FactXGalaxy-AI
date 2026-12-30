@@ -1,17 +1,17 @@
 {
   "handoff_id": "trend-Ajku4z3aCp4",
-  "created_at": "2026-12-30T10:37:37.600366+00:00",
+  "created_at": "2026-12-30T11:11:25.808879+00:00",
   "destination": "Video Generator Agent",
   "topic": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
   "hook": "Microwave khana andar se hi garam karta hai? Science ka jawab kuch aur hai.",
-  "voiceover": "Microwave ke andar magnetron naam ka part microwaves banata hai. Ye waves food mein absorb hoti hain. Food ke water molecules vibrate karte hain aur heat generate hoti hai. Food mein water, fat aur sugar ki quantity ke saath uska shape aur size bhi heating rate ko affect karte hain. Ek common myth bhi clear kar lo: microwave thick food ko andar se bahar nahi pakata. Waves food mein limited depth tak pahunchti hain; outer layers se heat andar ki taraf transfer hoti hai. Isliye microwave cooking ka science interesting hai, lekin 'inside-out cooking' wali baat sahi nahi.",
+  "voiceover": "Microwave ke andar magnetron naam ka part microwaves banata hai. Ye waves food mein absorb hoti hain. Food ke water molecules vibrate karte hain aur heat generate hoti hai. Food mein water, fat aur sugar ki quantity ke saath uska shape aur size bhi heating rate ko affect karte hain. Ek common myth clear kar lo: microwave food ko andar se bahar cook nahi karta. Waves food mein limited depth tak pahunchti hain, aur baaki food heat ke through cook hota hai. Isliye microwave cooking ka science interesting hai, lekin 'inside-out cooking' wali baat sahi nahi.",
   "key_points": [
     "A magnetron generates microwaves inside the oven.",
     "Microwaves absorbed by food cause water molecules to vibrate and produce heat.",
     "Food composition, including water, fat and sugar content, affects heating rate.",
-    "Microwave ovens do not cook thick food from the inside out; heat transfers from warmer outer layers toward the center."
+    "Microwave ovens do not cook food from the inside out."
   ],
-  "caveat": "Heating rate and penetration vary with food composition, shape, size, moisture and oven design. Avoid claiming that every food heats uniformly or strictly from the inside out.",
+  "caveat": "Heating rate and penetration vary with food composition, shape, size, moisture and oven design. Do not claim that all foods heat uniformly or that microwaves always cook food from the inside out.",
   "scenes": [
     {
       "duration_seconds": 6,
@@ -38,7 +38,7 @@
       "visual": "The same bowl taken out with steam rising, while the ceramic bowl feels normal to touch."
     }
   ],
-  "description": "Microwave oven ke magnetron, water molecules, food composition aur inside-out heating myth ko simple Hinglish mein samjhein. Claims official FDA, food-safety aur university sources se verify hone hain.",
+  "description": "Microwave oven ke magnetron, water molecules, food composition aur inside-out heating myth ko simple Hinglish mein samjhein. Claims official food-safety aur university sources se verify hone hain.",
   "hashtags": [
     "#MicrowaveScience",
     "#KitchenTech",
@@ -55,7 +55,7 @@
     "publisher": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
     "publisher_title": "",
     "published_at": "",
-    "fetched_at": "2026-12-30T10:36:38.975946+00:00",
+    "fetched_at": "2026-12-30T11:10:50.958583+00:00",
     "text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426"
   },
   "independent_evidence": [],
@@ -118,8 +118,8 @@
           "claim": "Do microwaves cause water molecules in food to vibrate, producing heat?",
           "exact_passages": [
             "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
-            "Cook large pieces of meats at medium power for a longer period to enable heat to reach the food centre without overcooking the outer.",
             "When the superheated water is disturbed, the boiling water would erupt out of the cup and may cause injuries.",
+            "Cook large pieces of meats at medium power for a longer period to enable heat to reach the food centre without overcooking the outer.",
             "Do not over-heat water or liquids so as to avoid the potential danger caused by the superheated product (water or liquid over the boiling temperature without an appearance of boiling)."
           ]
         },
@@ -127,18 +127,18 @@
           "claim": "Does food composition, including water content, fat content and sugar content, affect how quickly food heats in a microwave?",
           "exact_passages": [
             "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
-            "Nevertheless, it is not recommended to use plastic wraps for prolonged microwave cooking of foods, especially high-fat or high-sugar foods.",
             "Metals are not suitable materials in microwave cooking as metal containers would reflect the microwave and the food inside would not be properly cooked.",
-            "As for plastic films used for wrapping or covering food during microwave cooking, evidence showed that although there was migration of some of the chemicals used for making the films into food, the amount of migrated chemicals was generally low and does not pose a threat to health."
+            "As for plastic films used for wrapping or covering food during microwave cooking, evidence showed that although there was migration of some of the chemicals used for making the films into food, the amount of migrated chemicals was generally low and does not pose a threat to health.",
+            "Nevertheless, it is not recommended to use plastic wraps for prolonged microwave cooking of foods, especially high-fat or high-sugar foods."
           ]
         },
         {
-          "claim": "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
+          "claim": "Do microwave ovens cook food from the inside out?",
           "exact_passages": [
             "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
             "In general, the microwaves inside the microwave oven are not absorbed by glass, plastic and ceramic, and are reflected by metals.",
-            "Microwave ovens in the market are so designed that when the door is open, the power will be cut off and that when in operation, no radiations or microwaves will be leaked out unless the door is damaged.",
-            "Do not cook eggs with intact shells so as to avoid explosion due to the building up of steam inside; remove or crack the egg shell, pierce the egg yolk/white several times before cooking the egg inside microwave oven."
+            "Metals are not suitable materials in microwave cooking as metal containers would reflect the microwave and the food inside would not be properly cooked.",
+            "Microwave ovens in the market are so designed that when the door is open, the power will be cut off and that when in operation, no radiations or microwaves will be leaked out unless the door is damaged."
           ]
         },
         {
@@ -186,12 +186,12 @@
           ]
         },
         {
-          "claim": "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
+          "claim": "Do microwave ovens cook food from the inside out?",
           "exact_passages": [
             "Microwave ovens use electromagnetic waves called microwaves that penetrate food, causing molecules in the food to vibrate and generate heat that cooks the food.",
             "The microwaves produced inside the oven are absorbed by food and produce the heat that cooks the food.",
             "Microwave ovens are constructed to ensure the electromagnetic radiation does not leave the oven.",
-            "Non-Ionizing Radiation Used in Microwave Ovens Radiation Facts Microwave ovens use a form of electromagnetic radiation called microwaves."
+            "Most injuries from microwave ovens are the result of heat related burns from overheated food or liquids."
           ]
         },
         {
@@ -237,16 +237,16 @@
             "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
             "Contrary to popular belief, microwave technology does not cook food from the inside out.",
             "How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products.",
-            "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food."
+            "The heating rate of food depends on its composition."
           ]
         },
         {
-          "claim": "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
+          "claim": "Do microwave ovens cook food from the inside out?",
           "exact_passages": [
             "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-            "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food.",
+            "How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products.",
             "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-            "Microwave technology is used to cook, thaw, melt, dry, render, and blanch foods (Fellows 2009)."
+            "(Photo courtesy of Tommy Saunders, Virginia Tech.) Commercial microwave technology is a process generating enough power to heat or cook larger quantities of food (Fellows 2009)."
           ]
         },
         {
@@ -282,7 +282,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Microwave ovens use electromagnetic waves called microwaves that penetrate food, causing molecules in the food to vibrate and generate heat that cooks the food.",
-        "explanation": "The sources confirm that microwaves cause molecules (including water according to other sources) to vibrate and generate heat."
+        "explanation": "The sources state that microwaves cause molecules (or specific molecules like water) to vibrate and generate heat."
       },
       "exact_quote_found_in_retrieved_passage": true
     },
@@ -295,20 +295,22 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The retrieved passage explicitly lists fat content and sugar content as factors influencing heating speed."
+        "explanation": "The source explicitly confirms that fat content, sugar content, and other compositional factors influence heating speed."
       },
       "exact_quote_found_in_retrieved_passage": true
     },
     {
-      "claim": "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
+      "claim": "Do microwave ovens cook food from the inside out?",
       "ai_review": {
-        "claim": "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "While sources note that microwave technology does not cook food from the inside out and that waves travel only 1 to 1.5 inches deep, none of the passages explicitly state that the inside is heated mainly by conduction."
+        "claim": "Do microwave ovens cook food from the inside out?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
+        ],
+        "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
+        "explanation": "The source explicitly refutes this claim, stating that microwave technology does not cook food from the inside out."
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     },
     {
       "claim": "Do microwaves penetrate food only to a depth of about 1 to 1.5 inches?",
@@ -319,7 +321,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "In fact, the electromagnetic waves only travel to a depth of about 1 to 1 ½ inches into the food; the remainder of the food is cooked by the heat generated as a result of reactions the electromagnetic waves have with the food (FSIS 2013).",
-        "explanation": "The passage explicitly states that electromagnetic waves travel to a depth of about 1 to 1 1/2 inches into the food."
+        "explanation": "The source explicitly verifies that electromagnetic waves travel to a depth of about 1 to 1 1/2 inches into the food."
       },
       "exact_quote_found_in_retrieved_passage": true
     }
@@ -372,8 +374,8 @@
           "source_type": "official_food_safety_authority",
           "exact_passages": [
             "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
-            "Cook large pieces of meats at medium power for a longer period to enable heat to reach the food centre without overcooking the outer.",
             "When the superheated water is disturbed, the boiling water would erupt out of the cup and may cause injuries.",
+            "Cook large pieces of meats at medium power for a longer period to enable heat to reach the food centre without overcooking the outer.",
             "Do not over-heat water or liquids so as to avoid the potential danger caused by the superheated product (water or liquid over the boiling temperature without an appearance of boiling)."
           ]
         },
@@ -410,9 +412,9 @@
           "source_type": "official_food_safety_authority",
           "exact_passages": [
             "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
-            "Nevertheless, it is not recommended to use plastic wraps for prolonged microwave cooking of foods, especially high-fat or high-sugar foods.",
             "Metals are not suitable materials in microwave cooking as metal containers would reflect the microwave and the food inside would not be properly cooked.",
-            "As for plastic films used for wrapping or covering food during microwave cooking, evidence showed that although there was migration of some of the chemicals used for making the films into food, the amount of migrated chemicals was generally low and does not pose a threat to health."
+            "As for plastic films used for wrapping or covering food during microwave cooking, evidence showed that although there was migration of some of the chemicals used for making the films into food, the amount of migrated chemicals was generally low and does not pose a threat to health.",
+            "Nevertheless, it is not recommended to use plastic wraps for prolonged microwave cooking of foods, especially high-fat or high-sugar foods."
           ]
         },
         {
@@ -434,13 +436,13 @@
             "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
             "Contrary to popular belief, microwave technology does not cook food from the inside out.",
             "How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products.",
-            "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food."
+            "The heating rate of food depends on its composition."
           ]
         }
       ]
     },
     {
-      "claim": "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
+      "claim": "Do microwave ovens cook food from the inside out?",
       "sources": [
         {
           "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
@@ -449,8 +451,8 @@
           "exact_passages": [
             "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
             "In general, the microwaves inside the microwave oven are not absorbed by glass, plastic and ceramic, and are reflected by metals.",
-            "Microwave ovens in the market are so designed that when the door is open, the power will be cut off and that when in operation, no radiations or microwaves will be leaked out unless the door is damaged.",
-            "Do not cook eggs with intact shells so as to avoid explosion due to the building up of steam inside; remove or crack the egg shell, pierce the egg yolk/white several times before cooking the egg inside microwave oven."
+            "Metals are not suitable materials in microwave cooking as metal containers would reflect the microwave and the food inside would not be properly cooked.",
+            "Microwave ovens in the market are so designed that when the door is open, the power will be cut off and that when in operation, no radiations or microwaves will be leaked out unless the door is damaged."
           ]
         },
         {
@@ -461,7 +463,7 @@
             "Microwave ovens use electromagnetic waves called microwaves that penetrate food, causing molecules in the food to vibrate and generate heat that cooks the food.",
             "The microwaves produced inside the oven are absorbed by food and produce the heat that cooks the food.",
             "Microwave ovens are constructed to ensure the electromagnetic radiation does not leave the oven.",
-            "Non-Ionizing Radiation Used in Microwave Ovens Radiation Facts Microwave ovens use a form of electromagnetic radiation called microwaves."
+            "Most injuries from microwave ovens are the result of heat related burns from overheated food or liquids."
           ]
         },
         {
@@ -470,9 +472,9 @@
           "source_type": "official_university_extension",
           "exact_passages": [
             "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-            "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food.",
+            "How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products.",
             "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-            "Microwave technology is used to cook, thaw, melt, dry, render, and blanch foods (Fellows 2009)."
+            "(Photo courtesy of Tommy Saunders, Virginia Tech.) Commercial microwave technology is a process generating enough power to heat or cook larger quantities of food (Fellows 2009)."
           ]
         }
       ]
@@ -511,8 +513,8 @@
       ]
     }
   ],
-  "cross_source_status": "MIXED",
-  "handoff_status": "needs_more_evidence_or_human_review",
+  "cross_source_status": "CORROBORATED",
+  "handoff_status": "evidence_attached_human_review_required",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,
   "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."

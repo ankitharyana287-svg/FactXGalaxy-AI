@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:35:59.116939+00:00",
+  "generated_at": "2026-12-30T11:10:22.776294+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -32,38 +32,38 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "d71fd2ebd06b.json",
-      "query": "global greenhouse-gas emissions are projected fall renewable power",
+      "draft": "9d115d4bddf3.json",
+      "query": "neural implant trainers work brain-computer interfaces like braingate",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 5,
-      "saved_candidates": 5,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "df3ff98473c9.json",
-      "query": "mit review publishes annual top breakthrough technologies for",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 9,
-      "saved_candidates": 9,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-TUdeincqVCo.json",
-      "query": "sleep studies are real experiments conducted researchers participants",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 1,
+      "google_news_allowlisted": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
-      "rejected_low_overlap": 1
+      "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-x3WwL4qJdfA.json",
-      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
+      "draft": "trend-9Z3tvvthV3s.json",
+      "query": "bolt shabd prayog aam taur tej raftaar liye",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "great red spot earth size bhi bada massive",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ZLYlhMjhqzg.json",
+      "query": "pika converts text prompts and images clips aims",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -72,6 +72,6 @@
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 14,
+  "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

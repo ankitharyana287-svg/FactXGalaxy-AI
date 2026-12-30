@@ -1,0 +1,73 @@
+{
+  "title": "Fastest Bolt Mystery",
+  "hook": "Kya aapne kabhi socha hai ki duniya ke sabse tez daudne wale insaan ka naam 'Bolt' hi kyun hai?",
+  "voiceover": "Jab hum 'Bolt' shabd sunte hain, toh zehen mein bijli ki chamak ya phir ek iconic sprinter ka chehra aata hai. Lekin kya aapko pata hai ki ye naam aakhir kis tarah history aur science se juda hai? Kuch log kehte hain ki ye naam sirf ek coincidence hai, toh kuch ka maanana hai ki iske peeche ek alag hi kahani hai. Kya sach mein kisi ka naam uski kshamta par pad sakta hai? Iske baare mein alag-alag daave kiye jaate hain, par asli sach kya hai, ye abhi bhi ek sawaal hai.",
+  "key_points": [
+    "Bolt shabd ka prayog aam taur par tej raftaar ke liye hota hai.",
+    "Kya naam kisi vyakti ki performance ko prabhavit kar sakta hai?",
+    "Is vishay par alag-alag sanskriti aur bhashaon mein alag mannayein hain."
+  ],
+  "caveat": "Ye daava keval lokpriya baaton aur bhasha vigyan par aadharit hai; iska koi vaijyanik ya aitihasik pramanik aadhar swikrit nahi hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Bijli ki chamak aur bolt shabd ki shuruat",
+      "visual_type": "Stock Footage",
+      "visual": "A dark stormy sky with a bright lightning bolt flashing across."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya naam ka raftaar se koi sambandh hai?",
+      "visual_type": "Motion Graphics",
+      "visual": "Text appearing on screen: 'Naam aur Raftaar?' with a question mark animation."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Aam mannyataon aur rochak tathya ki khoj",
+      "visual_type": "B-Roll",
+      "visual": "A person looking confused while reading a book in a library."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Kya ye sirf ek sanyog hai?",
+      "visual_type": "Stock Footage",
+      "visual": "Close up of a dictionary page highlighting the word 'Bolt'."
+    }
+  ],
+  "description": "Kya aap jante hain 'Bolt' shabd ke peeche ka rochak rahasya? Jaaniye iske baare mein kuch alag pehlu. Yahan di gayi jaankari keval srot par aadharit hai aur iski pushti nahi ki gayi hai.",
+  "hashtags": [
+    "#shorts",
+    "#factsinhindi",
+    "#bolt",
+    "#mystery",
+    "#education"
+  ],
+  "claims_to_check": [
+    "Kya 'Bolt' naam ka prayog sabse pehle kis vishesh sandarbh mein kiya gaya tha?",
+    "Kya kisi vyakti ke naam ka uski physical speed par koi vaijyanik prabhav padta hai?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/9Z3tvvthV3s"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/9Z3tvvthV3s"
+  ],
+  "trend_reference_title": "ऐसा BOLT कभी देखा है? 😱|#shorts #factsinhindi #bolt #factson",
+  "trend_reference_channel": "Facts On",
+  "trend_score_at_discovery": 71.66,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-9Z3tvvthV3s",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T11:10:22.887872+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T11:11:17.471095+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

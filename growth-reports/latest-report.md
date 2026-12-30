@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T10:33:39.895099+00:00
+- Generated: 2026-12-30T11:09:00.298561+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 22,067 | 4,003.8 | 4.70% | 87.66 |
-| 2 | [20 मंजिला विशाल जहाज़ कैसे बनता है? 🤯 \| How a 20-Story Cruise Ship is Built  🚢🔥 #shorts #new #ai](https://www.youtube.com/shorts/wyt4zj2csOs) — Priyal Tech Tips | 515 | 551.6 | 8.54% | 71.69 |
-| 3 | [What Can Pika AI Actually Do? #Shorts](https://www.youtube.com/shorts/ZLYlhMjhqzg) — Oldie AI | 7,576 | 576.5 | 5.08% | 68.67 |
-| 4 | [पतंग हवा में कैसे उड़ती है? 🪁 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/PzUvwGXYsqk) — Creator Bhai 2.0 | 397 | 794.0 | 0.00% | 66.78 |
-| 5 | [কাঠ তোলার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/b2yqWz0XgOs) — Isa Ahamed's funn | 879 | 702.8 | 0.34% | 65.91 |
-| 6 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,716 | 488.6 | 2.70% | 64.63 |
-| 7 | [महाभारत का पुराना नाम क्या था? 🤯 #shorts #sanatandharma #dharma](https://www.youtube.com/shorts/w6p82TJ7qvE) — Sanatan in 60 Seconds | 435 | 521.2 | 0.92% | 63.50 |
-| 8 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 1,322 | 475.5 | 1.36% | 63.03 |
-| 9 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,847 | 469.6 | 0.65% | 62.19 |
-| 10 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 1,055 | 346.6 | 2.65% | 61.16 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 22,515 | 3,690.7 | 4.67% | 86.81 |
+| 2 | [ऐसा BOLT कभी देखा है? 😱\|#shorts #factsinhindi #bolt #factson](https://www.youtube.com/shorts/9Z3tvvthV3s) — Facts On | 789 | 1,229.3 | 0.51% | 71.66 |
+| 3 | [20 मंजिला विशाल जहाज़ कैसे बनता है? 🤯 \| How a 20-Story Cruise Ship is Built  🚢🔥 #shorts #new #ai](https://www.youtube.com/shorts/wyt4zj2csOs) — Priyal Tech Tips | 855 | 561.5 | 7.72% | 71.04 |
+| 4 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 5,322 | 861.2 | 1.60% | 69.19 |
+| 5 | [जम्हाई देखकर जम्हाई क्यों आती है? 🥱 #shorts #facts](https://www.youtube.com/shorts/cZAHuzub7L8) — The Decode | 500 | 896.6 | 0.00% | 68.00 |
+| 6 | [पतंग हवा में कैसे उड़ती है? 🪁 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/PzUvwGXYsqk) — Creator Bhai 2.0 | 869 | 851.4 | 0.00% | 67.48 |
+| 7 | [पानी में पेंसिल टेढ़ी क्यों दिखती है? 😱 \| प्रकाश का अपवर्तन \| Mystic Era #shorts #trendingshorts](https://www.youtube.com/shorts/ThZT6sMoXPI) — Mystic Era  | 696 | 759.6 | 0.00% | 66.34 |
+| 8 | [​$19,000 Sirf Bed Pe Letne Ke?! 😳 #shorts](https://www.youtube.com/shorts/TUdeincqVCo) — Raj king of AI | 614 | 752.7 | 0.00% | 66.25 |
+| 9 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,722 | 482.3 | 2.70% | 64.50 |
+| 10 | [😱 सिर्फ 1 Prompt से बनाओ Amazing AI Video 🔥 \| Free AI Video Prompt #shorts](https://www.youtube.com/shorts/hsXX_2YM3Zs) — Jitu Ai Tech | 525 | 605.1 | 0.19% | 64.26 |
 
 ## Weekly content direction
 
