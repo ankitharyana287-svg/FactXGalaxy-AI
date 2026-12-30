@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:38:06.044700+00:00",
+  "generated_at": "2026-12-30T09:50:13.351069+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -13,7 +13,37 @@
     },
     {
       "draft": "trend-orBKhg58CNo.json",
-      "query": "internet trends claim name initials like and dictate",
+      "query": "name-letter effect examines favorable evaluations one own name",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-Ajku4z3aCp4.json",
+      "query": "magnetron generates microwaves inside the appliance specifically target",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "great red spot earth size bhi bada massive",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ZLYlhMjhqzg.json",
+      "query": "pika converts text prompts and images clips aims",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -24,36 +54,6 @@
     {
       "draft": "trend-tAM2zdZXvPc.json",
       "query": "formatting baad computer kuch bhi naya save karein",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-oHoUtSgcBm4.json",
-      "query": "rockets use retro-propulsion slow down during atmospheric descent",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 4,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 3
-    },
-    {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift sath aapki speed bhi hoti free fall",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-ccQ2EcsdPik.json",
-      "query": "cargo ships apne massive size weight bawajood samandar",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,

@@ -63,12 +63,12 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:23:21.185100+00:00",
+  "primary_source_scan_at": "2026-12-30T09:50:13.515993+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:27:16.473948+00:00",
+    "checked_at": "2026-12-30T09:51:13.346185+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -80,13 +80,13 @@
         "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
       },
       {
-        "source_name": "ScienceDaily",
-        "title": "A bizarre contagious cancer is spreading from fish to fish",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-        "domain": "sciencedaily.com",
+        "source_name": "MIT Technology Review",
+        "title": "What’s next in space for 2027",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "domain": "technologyreview.com",
         "source_type": "independent_publisher_article",
-        "text_sha256": "306df07a1b6989aeb1d3740fff916a48315ec3c0a130f463be1f0437e647b8be",
-        "excerpt": "A bizarre contagious cancer is spreading from fish to fish | ScienceDaily Science News from research organizations A bizarre contagious cancer is spreading from fish to fish Date: December 22, 2026 Source: University of Vermont Summary: Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists in Vermont have been studying catfish with mysterious black lesions—like this one. They were surprised to learn that the lesions are melanoma skin cancer and more surprised to discover that the cancer is transmissible, moving from fish to fish like a parasite. This is the first time a transmissible cancer has been found in a freshwater animal and only the fourth time in any animal. The diseased fish were first found in Lake Memphremagog on the Vermont/Quebec border, but now the team has found fish with this cancer in other lakes in New England and Canada. Credit: Vermont Fish & Wildlife A mysterious disease that causes raised black lesions on catfish in Lake Memphremagog and other lakes across New England and Canada has turned out to be something remarkably unusual: the first known transmissible cancer in freshwater fish. Rather than developing independently in each infected fish, the cancer spreads when living tumor cells pass from one animal to another. In this way, the cancer cell"
+        "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
+        "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
       }
     ],
     "primary_sources_reviewed": [],
@@ -96,14 +96,16 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages contain no mention of a 17th-century spot, Jupiter, or the Great Red Spot."
+        "explanation": "None of the retrieved passages mention the spot observed in the 17th century or today's Great Red Spot.",
+        "limitations": "The provided text contains no information about Jupiter's Great Red Spot or historical observations of it."
       },
       {
         "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages contain no mention of Jupiter's storm observations or astronomers like Cassini."
+        "explanation": "None of the retrieved passages mention Jupiter's storm observations or early astronomers like Cassini.",
+        "limitations": "The provided text lacks any information regarding historical storm observations or early astronomers."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -117,12 +119,10 @@
             "exact_passages": []
           },
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "While visiting the Concord River in Massachusetts in July 1852, Thoreau recorded an unusual observation: \"one of these large pouts [catfish] had a very large velvet-black spot, which included the right pectoral fin; a kind of disease I have often observed on them.\" Six years later, Thoreau described another diseased catfish in the Assabet, a tributary of the Concord River, writing: \"I see a pout this afternoon in the Assabet\" and describing it as \"lying on the bottom, near the shore, evidently diseased."
-            ]
+            "exact_passages": []
           }
         ]
       },
@@ -138,17 +138,17 @@
             ]
           },
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
             "exact_passages": [
-              "Monster Salamander With Powerful Jaws Unearthed in Tennessee Fossil Find June 17, 2025  A massive, extinct salamander with jaws like a vice once roamed ancient Tennessee and its fossil has just rewritten what we thought we knew about Appalachian amphibians."
+              "Such plans have drawn much backlash—not just for how they will mar astronomers’ images of the sky, but also for how they will raise the risk of collisions in low Earth orbit."
             ]
           }
         ]
       }
     ],
-    "limitations": "The provided passages do not contain information related to Jupiter, the Great Red Spot, or historical astronomical observations by Cassini.",
+    "limitations": "The retrieved passages discuss unrelated topics (Webb's observations of GN-z11 and Hebe, and satellite backlash/space debris) and do not contain information to verify or refute either claim.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

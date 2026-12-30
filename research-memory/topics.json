@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:37:10.999764+00:00",
+  "updated_at": "2026-12-30T09:48:47.880618+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -3479,6 +3479,41 @@
         "हो"
       ],
       "trend_score_at_first_seen": 45.3
+    },
+    {
+      "title": "Microwave के अंदर आखिर होता क्या है? | Amazing Science #shorts #shortsfeed",
+      "first_seen": "2026-12-30T09:48:47.880618+00:00",
+      "source_url": "https://www.youtube.com/shorts/Ajku4z3aCp4",
+      "source_video_id": "Ajku4z3aCp4",
+      "topic_tokens": [
+        "amazing",
+        "microwave",
+        "science",
+        "shortsfeed",
+        "अंदर",
+        "आखिर",
+        "के",
+        "क्या",
+        "है",
+        "होता"
+      ],
+      "trend_score_at_first_seen": 53.16
+    },
+    {
+      "title": "5 Robots &amp; Gadgets That Do the Work for You #shorts",
+      "first_seen": "2026-12-30T09:48:47.880618+00:00",
+      "source_url": "https://www.youtube.com/shorts/hX8Vzca410c",
+      "source_video_id": "hX8Vzca410c",
+      "topic_tokens": [
+        "amp",
+        "do",
+        "for",
+        "gadgets",
+        "robots",
+        "work",
+        "you"
+      ],
+      "trend_score_at_first_seen": 52.39
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T09:37:10.951699+00:00
+- Generated: 2026-12-30T09:48:47.844179+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 21,645 | 4,736.2 | 4.67% | 89.31 |
-| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 9,831 | 1,295.6 | 0.97% | 72.64 |
-| 3 | [😱 ऑक्टोपस के होते हैं 3 दिल! 🐙 \| Amazing Science Fact in Hindi #Shorts](https://www.youtube.com/shorts/ef7W5CHxvwA) — Fact Ki AI | 699 | 859.8 | 1.00% | 68.58 |
-| 4 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,696 | 498.7 | 2.70% | 64.84 |
-| 5 | [কাঠ তোলার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/b2yqWz0XgOs) — Isa Ahamed's funn | 304 | 608.0 | 0.33% | 64.45 |
-| 6 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,755 | 586.7 | 0.68% | 64.45 |
-| 7 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 915 | 497.5 | 1.86% | 63.97 |
-| 8 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 889 | 422.8 | 3.04% | 63.53 |
-| 9 | [How Do Octopuses Change Color in Seconds? 🐙 #shorts #viral #trending](https://www.youtube.com/shorts/2E0zbTLuOVc) — SS_knows_yt | 556 | 492.1 | 0.00% | 62.01 |
-| 10 | [😲 ജിമ്മനും ബോക്സറും ഞെട്ടി! ഒരു കടലാസ് ഇത്രയും ഭാരം താങ്ങുമോ? 🤯 \| Amazing Paper Experiment](https://www.youtube.com/shorts/mRY7JV2lk4w) — Power of You | 260 | 393.8 | 1.92% | 61.71 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 21,723 | 4,559.9 | 4.71% | 88.97 |
+| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 10,111 | 1,299.3 | 0.94% | 72.64 |
+| 3 | [কাঠ তোলার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/b2yqWz0XgOs) — Isa Ahamed's funn | 554 | 1,101.3 | 0.36% | 70.41 |
+| 4 | [😱 ऑक्टोपस के होते हैं 3 दिल! 🐙 \| Amazing Science Fact in Hindi #Shorts](https://www.youtube.com/shorts/ef7W5CHxvwA) — Fact Ki AI | 774 | 768.9 | 1.16% | 67.63 |
+| 5 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,702 | 496.6 | 2.70% | 64.80 |
+| 6 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,926 | 604.7 | 0.62% | 64.69 |
+| 7 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 953 | 468.8 | 1.99% | 63.52 |
+| 8 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 902 | 392.8 | 2.99% | 62.75 |
+| 9 | [How Do Octopuses Change Color in Seconds? 🐙 #shorts #viral #trending](https://www.youtube.com/shorts/2E0zbTLuOVc) — SS_knows_yt | 682 | 515.3 | 0.00% | 62.47 |
+| 10 | [SPACE mein BINA SUIT nikal gaye toh?! 🚀😱 Sirf 15 second! #space #shorts](https://www.youtube.com/shorts/lm8zcFo1tDk) — Deep Explains Hindi | 821 | 455.6 | 0.73% | 61.97 |
 
 ## Weekly content direction
 

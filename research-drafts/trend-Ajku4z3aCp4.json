@@ -1,0 +1,129 @@
+{
+  "title": "Microwave का Invisible Magic!",
+  "hook": "Microwave खाना बाहर से ठंडा और अंदर से उबलता हुआ कैसे कर देता है?",
+  "voiceover": "कभी सोचा है कि microwave के अंदर ऐसा क्या होता है जो सिर्फ 1 मिनट में ठंडे खाने को गर्म कर देता है? असल में, इसके अंदर एक part होता है जिसे magnetron कहते हैं। ये invisible waves छोड़ता है, जिन्हें microwaves कहा जाता है। ये waves खाने के अंदर मौजूद पानी के molecules पर सीधा वार करती हैं। जब ये waves उन molecules से टकराती हैं, तो उन्हें बहुत तेज़ speed से vibrate यानी कंपन कराने लगती हैं। इस आपसी घर्षण से heat पैदा होती है, और खाना अंदर से पकने लगता है। यही वजह है कि कभी-कभी बर्तन ठंडा रहता है लेकिन खाना खौल रहा होता है!",
+  "key_points": [
+    "Magnetron generates microwaves inside the appliance.",
+    "Microwaves specifically target and interact with water molecules in food.",
+    "Rapid molecular vibration and friction generate heat.",
+    "Heating occurs from the inside out, often leaving containers cooler than food."
+  ],
+  "caveat": "The exact efficiency of heating and wave penetration can vary depending on the food's density, moisture distribution, and container material.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Cold food going into microwave",
+      "visual_type": "stock_footage",
+      "visual": "A person placing a cold bowl of curry inside a closed microwave."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Inside the machine",
+      "visual_type": "animation",
+      "visual": "3D graphic showing a magnetron component emitting invisible energy waves."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Water molecules vibrating",
+      "visual_type": "animation",
+      "visual": "Microscopic view of water molecules rapidly shaking and colliding, creating heat glow."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Steaming hot food coming out",
+      "visual_type": "stock_footage",
+      "visual": "The same bowl taken out with steam rising, while the ceramic bowl feels normal to touch."
+    }
+  ],
+  "description": "Ever wondered what goes on behind the glass door of your microwave? Let's look at the science of invisible waves and water molecules in this quick breakdown! Remember: this draft needs fact-checking before publishing.",
+  "hashtags": [
+    "#MicrowaveScience",
+    "#KitchenTech",
+    "#ScienceFacts",
+    "#Shorts",
+    "#HinglishScience"
+  ],
+  "claims_to_check": [
+    "Do microwaves exclusively target water molecules, or do they also interact significantly with fat and sugar molecules?",
+    "Does heating in a microwave strictly happen from the inside out for all types of food?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/Ajku4z3aCp4"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/Ajku4z3aCp4"
+  ],
+  "trend_reference_title": "Microwave के अंदर आखिर होता क्या है? | Amazing Science #shorts #shortsfeed",
+  "trend_reference_channel": "FactNovaVS",
+  "trend_score_at_discovery": 53.16,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-Ajku4z3aCp4",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T09:50:13.405477+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T09:51:22.048707+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "82273cb37edf2201ebfe980881025dd01140465a0d40c7a4b2a192700ed2c12e",
+        "excerpt": "Human skin inspires an ingenious new coating that fights fire and repels water | ScienceDaily Science News from research organizations Human skin inspires an ingenious new coating that fights fire and repels water Date: December 27, 2026 Source: Tsinghua University Press Summary: Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have developed a human skin-inspired coating that repels water, suppresses flames, and could revolutionize fire protection. Credit: AI/ScienceDaily.com Human skin has inspired scientists to develop a protective coating that combines exceptional water resistance with powerful fire protection, potentially overcoming a major weakness of conventional flame-retardant materials. Although flame-retardant coatings play an essential role in fire safety, many contain hydrophilic materials, meaning they readily attract water. Prolonged exposure to moisture or high humidity can cause these materials to dissolve, reducing their durability and effectiveness. To address this problem, a research team led by Wendong Liu at Dalian University of Technology in Dalian, China, developed a coating modeled on the two-layer structure of human skin. The material combines outstanding water repellency with the ability to suppress and extinguish flames. The findings were recent"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Do microwaves exclusively target water molecules, or do they also interact significantly with fat and sugar molecules?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passage discusses flame-retardant coatings and hydrophilic materials attracting water, but does not mention microwaves or their interaction with water, fat, or sugar molecules."
+      },
+      {
+        "claim": "Does heating in a microwave strictly happen from the inside out for all types of food?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information about microwaves or how food heats."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Do microwaves exclusively target water molecules, or do they also interact significantly with fat and sugar molecules?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Although flame-retardant coatings play an essential role in fire safety, many contain hydrophilic materials, meaning they readily attract water."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Does heating in a microwave strictly happen from the inside out for all types of food?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages contain no information regarding microwaves, how they heat food, or their interaction with water, fat, and sugar molecules.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  }
+}

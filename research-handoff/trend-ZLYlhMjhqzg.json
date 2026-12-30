@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-ZLYlhMjhqzg",
-  "created_at": "2026-12-30T05:09:14.908812+00:00",
+  "created_at": "2026-12-30T09:51:22.091310+00:00",
   "destination": "Video Generator Agent",
   "topic": "Pika AI: Real Magic ya Sirf Hype?",
   "hook": "Kya ek text prompt se sach mein Hollywood jaisi video ban sakti hai? Let's test Pika AI!",
@@ -59,12 +59,12 @@
   "independent_evidence": [
     {
       "source_name": "MIT Technology Review",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "domain": "technologyreview.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "2f660ce00a288e1ac66ab59df6f06f4f7c7cbbb6982510873164f9ecad3940a0",
-      "excerpt": "How will we know when we've found life beyond Earth? | MIT Technology Review Skip to Content MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt. The regolith looked like something from one of Earth’s deserts: desiccated, irradiated, and dead. Nevertheless, the probe began examining it for signs of life. Related Story The role of the astronaut is in flux Read next The robot was Viking 1 . And in the mid-1970s the spacecraft, along with its identical counterpart Viking 2, hunted for evidence that living things might still exist on the Martian surface. They added nutrients laced with radioactive carbon-14 to the sediment, with the idea that if there were something alive, it would digest these nutrients and release radioactive carbon dioxide as waste. Tantalizingly, these “ labeled release ” experiments did indeed detect radioactive carbon dioxide. But other instruments found no evidence of life. The landers carried mass spectrometers that were sensitive to carbon-based (“organic”) compounds, and those devices detected no trace . This has resulted in 50 years of arguments over whether the Viking experiments did or did not find life. Why did one experiment give positive results while the others were negative? Was there a problem with the instruments? Was the result a product of un"
+      "text_sha256": "c4e7b887ab8c62532573b59801cd815a2715fab157ae8e063cd5f171496ad698",
+      "excerpt": "When migrants die near the border, federal surveillance could reveal how, and who was responsible. But local investigators never find out. | MIT Technology Review Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , "
     }
   ],
   "primary_source_candidates": [],
@@ -77,7 +77,8 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages contain no mention of Pika AI or its capabilities regarding human motion generation."
+        "explanation": "The retrieved passages discuss border surveillance and DNA sample matching, and do not mention Pika AI or its video generation capabilities.",
+        "limitations": "The provided text contains no information regarding Pika AI."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -88,7 +89,8 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages contain no mention of Pika AI or its availability to users."
+        "explanation": "The retrieved passages do not contain any information about Pika AI or its availability.",
+        "limitations": "The provided text contains no information regarding Pika AI."
       },
       "exact_quote_found_in_retrieved_passage": false
     }
@@ -98,10 +100,12 @@
       "claim": "Pika AI can generate realistic human motion from a single text prompt without any artifacts.",
       "sources": [
         {
-          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
           "domain": "technologyreview.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "If she has a match on a DNA sample, for instance, she’ll ask the agency about the person’s nationality and any other information it has, so she can know what consulate to contact."
+          ]
         }
       ]
     },
@@ -109,7 +113,7 @@
       "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
       "sources": [
         {
-          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
           "domain": "technologyreview.com",
           "source_type": "independent_publisher_article",
           "exact_passages": []
