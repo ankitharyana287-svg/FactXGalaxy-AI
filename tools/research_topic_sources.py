@@ -149,7 +149,8 @@ def main():
                 str(draft.get("source_title", "")),
                 str(title), str(draft.get("trend_reference_title", ""))
             ])
-            query_terms = list(dict.fromkeys(terms(focused_context)))[:10]\n            official_seeded = add_official_topic_sources(draft, path, seen)
+            query_terms = list(dict.fromkeys(terms(focused_context)))[:10]
+            official_seeded = add_official_topic_sources(draft, path, seen)
             if len(query_terms) < 2:
                 continue
             query = " ".join(query_terms[:8])
