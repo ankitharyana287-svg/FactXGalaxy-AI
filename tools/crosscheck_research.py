@@ -73,7 +73,7 @@ def fetch(url):
     body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
     if len(body) < 500:
         raise ValueError("Insufficient source text")
-    return final_host, body[:9000]
+    return final_host, body[:30000]
 
 def terms(value):
     words = re.findall(r"[a-z0-9]{3,}", value.lower())
@@ -113,7 +113,7 @@ def source_matches_topic(title, body, topic, anchors):
     """Require multiple topic-specific terms; one broad word like 'invisible' is not enough."""
     title_words = topic_terms(title)
     topic_words = topic_terms(topic)
-    body_words = topic_terms(body[:9000])
+    body_words = topic_terms(body[:30000])
     broad = {
         "air", "invisible", "gas", "gases", "science", "scientific", "facts",
         "fact", "amazing", "explained", "video", "short", "shorts", "world",
@@ -219,6 +219,8 @@ def main():
                 except Exception:
                     continue
             candidates.sort(key=lambda item: item[0], reverse=True)
+            claims_for_review = draft.get("claims_to_check") or draft.get("key_points", [])
+            claims_for_review = claims_for_review if isinstance(claims_for_review, list) else []
             evidence = []
             seen_domains = set()
             for _, lead in candidates:
@@ -227,7 +229,7 @@ def main():
                 try:
                     try:
                         host, body = fetch(lead["source_url"])
-                        source_type = "independent_publisher_article"
+                        source_type = lead.get("source_type") or "independent_publisher_article"
                     except Exception as fetch_exc:
                         # RSS excerpts are discovery metadata, never corroborating evidence.
                         print("Skipping source without fetchable full publisher text:",
@@ -237,6 +239,13 @@ def main():
                         continue
                     if not source_matches_topic(lead.get("title", ""), body, topic_context, anchors):
                         print("Rejecting unrelated source for topic:", lead.get("title", "")[:100])
+                        continue
+                    claim_passages = [
+                        retrieve_passages(str(claim), body, anchors=anchors, topic_words=topic_words)
+                        for claim in claims_for_review
+                    ]
+                    if not any(claim_passages):
+                        print("Rejecting source without claim-specific passages:", lead.get("title", "")[:100])
                         continue
                     seen_domains.add(host)
                     evidence.append({
@@ -251,7 +260,6 @@ def main():
                     })
                 except Exception as exc:
                     print("Could not fetch candidate source:", str(exc)[:160])
-            claims_for_review = draft.get("claims_to_check") or draft.get("key_points", [])
             primary_evidence = []
             for candidate in draft.get("primary_source_candidates", [])[:2]:
                 try:
@@ -262,8 +270,11 @@ def main():
                         print("Rejecting unrelated primary source for topic:", candidate_title[:100])
                         continue
                     passages = []
-                    for claim in claims_for_review if isinstance(claims_for_review, list) else []:
+                    for claim in claims_for_review:
                         passages.append({"claim": str(claim), "exact_passages": retrieve_passages(str(claim), body, anchors=anchors, topic_words=topic_words)})
+                    if not any(row["exact_passages"] for row in passages):
+                        print("Rejecting primary source without claim-specific passages:", candidate_title[:100])
+                        continue
                     primary_evidence.append({
                         "source_name": candidate.get("link_text") or host,
                         "url": url, "domain": host,
