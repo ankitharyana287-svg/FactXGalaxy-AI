@@ -108,9 +108,22 @@ def main():
             prior = draft.get("cross_source_review") or {}
             expected_prior = {str(x).strip() for x in (draft.get("claims_to_check") or draft.get("key_points") or []) if str(x).strip()}
             prior_checks = {str(x.get("claim", "")).strip(): x for x in prior.get("claim_checks", []) if isinstance(x, dict)}
-            if (prior.get("status") == "CORROBORATED" and expected_prior
-                    and expected_prior.issubset(prior_checks)
-                    and all(prior_checks[x].get("status") == "supported" and prior_checks[x].get("exact_quote") for x in expected_prior)):
+            prior_passages = {
+                str(row.get("claim", "")).strip(): [
+                    " ".join(str(p).split()).casefold()
+                    for source in row.get("sources", []) if isinstance(source, dict)
+                    for p in source.get("exact_passages", []) if p
+                ]
+                for row in prior.get("retrieved_passages_by_claim", []) if isinstance(row, dict)
+            }
+            prior_grounded = bool(expected_prior) and set(prior_checks) == expected_prior and all(
+                prior_checks[claim].get("status") == "supported"
+                and (quote := " ".join(str(prior_checks[claim].get("exact_quote", "")).split()).casefold())
+                and any(quote in passage for passage in prior_passages.get(claim, []))
+                for claim in expected_prior
+            )
+            if prior.get("status") == "CORROBORATED" and prior_grounded:
+                print("Skipping fully grounded prior review:", path.name)
                 continue
             primary = (draft.get("title", "") + " " + draft.get("source_title", "") + " " +
                        draft.get("trend_reference_title", "") + " " + draft.get("hook", "") + " " +
