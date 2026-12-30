@@ -228,6 +228,10 @@ def main():
                 try:
                     url = candidate.get("url", "")
                     host, body = fetch(url)
+                    candidate_title = candidate.get("title") or candidate.get("link_text") or ""
+                    if not source_matches_topic(candidate_title, body, topic_context, anchors):
+                        print("Rejecting unrelated primary source for topic:", candidate_title[:100])
+                        continue
                     passages = []
                     for claim in claims_for_review if isinstance(claims_for_review, list) else []:
                         passages.append({"claim": str(claim), "exact_passages": retrieve_passages(str(claim), body, anchors=anchors, topic_words=topic_words)})
