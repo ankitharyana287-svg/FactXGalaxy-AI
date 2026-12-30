@@ -67,9 +67,13 @@ def main():
                 str(item.get("domain") or urlparse(str(item.get("url", ""))).hostname or "").lower()
                 for item in independent_sources if isinstance(item, dict)
             }
+            evidence_urls = [
+                item.get("url") for item in independent_sources + primary_reviewed
+                if isinstance(item, dict) and urlparse(str(item.get("url", ""))).scheme == "https"
+            ]
             checks = {
                 "complete_schema": not missing,
-                "has_source_links": bool(valid_urls),
+                "has_source_links": bool(valid_urls) and bool(evidence_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
                 "has_independent_review": bool(independent_sources),
                 "has_two_independent_sources": len(independent_domains) >= 2,
