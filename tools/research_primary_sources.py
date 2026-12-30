@@ -17,7 +17,7 @@ ALLOWED_ARTICLE = {
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
-    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
+    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org", "psu.edu", "loc.gov"
 }
 PRIMARY_DOMAINS = {
     "doi.org": "doi_record", "arxiv.org": "preprint",
@@ -155,6 +155,20 @@ def main():
                         "source_type": "official_university_extension",
                         "link_text": "Virginia Tech — How Microwave Technology Processes Foods",
                         "discovered_from": "topic-specific university source seed"
+                    },
+                    {
+                        "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
+                        "domain": "www.psu.edu",
+                        "source_type": "university_research_explainer",
+                        "link_text": "Penn State — How Do Microwaves Cook Food?",
+                        "discovered_from": "topic-specific university source seed"
+                    },
+                    {
+                        "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224035358mp_/https%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+                        "domain": "webarchive-beta.loc.gov",
+                        "source_type": "official_usda_guidance_archived",
+                        "link_text": "USDA FSIS — Cooking with Microwave Ovens (Library of Congress web archive)",
+                        "discovered_from": "topic-specific archived official source seed"
                     }
                 ])
             # Curated peer-reviewed studies for psychology drafts. These are
