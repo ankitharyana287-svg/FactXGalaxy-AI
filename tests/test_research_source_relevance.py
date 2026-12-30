@@ -34,6 +34,16 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
             "Scientists discover a surprisingly human trait in baboons", body, topic, anchors
         ))
 
+    def test_invisible_air_topic_rejects_far_uvc_article(self):
+        topic = ("Invisible Air Mein Kya Chhipa Hai? Hawa ek gas mixture hai. "
+                 "Fractional distillation separates nitrogen oxygen and argon.")
+        anchors = named_anchors("Invisible Air Mein Kya Chhipa Hai?")
+        body = ("Far-UVC invisible light could make indoor air safer. "
+                "The article discusses ultraviolet lamps and airborne pathogens.")
+        self.assertFalse(source_matches_topic(
+            "This invisible light could make indoor air safer", body, topic, anchors
+        ))
+
     def test_passage_without_topic_anchor_is_not_retrieved(self):
         topic = "Pika AI: Real Magic ya Sirf Hype?"
         anchors = named_anchors(topic)
