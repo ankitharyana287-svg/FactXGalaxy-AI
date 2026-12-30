@@ -1,46 +1,39 @@
 {
-  "title": "Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!",
-  "hook": "Kya aapko pata hai ki duniya ke ek desh mein raste par kachra fekna illegal nahi hai, par kuch aur ajeeb hi chizein hoti hain?",
-  "voiceover": "Japan apni unique technology aur lifestyle ke liye jana jata hai, lekin wahan ke kuch social rules baaki duniya se bilkul alag hain. Wahan public transport mein zorr se baat karna ya phone par call sunna rude maana jata hai. Kuch reports kehti hain ki office culture mein bhi wahan extra hours kaam karna ek common habit hai. Iske alawa, wahan bina driver ke chalne wali public transport services par bhi tezi se kaam chal raha hai. Kya aap aise desh mein rehna pasand karenge jahan itne strict social codes ho? Comment mein batao!",
+  "title": "Japan ke public transport ke 2 interesting rules!",
+  "hook": "Japan ki trains mein phone call karne ke rules interesting hain—aur Shinkansen mein ek khaas exception bhi hai!",
+  "voiceover": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye. Lekin Shinkansen ke liye JR Central ki official guide ek useful detail batati hai: apni seat par voice call na karein. Zaroori call karni ho, to cars ke beech wale deck area mein ja sakte hain. Yaani har train operator ki guidance ek jaisi nahi hoti. Japan travel karte waqt local instructions follow karna best hai.",
   "key_points": [
-    "Japan mein public transport mein phone par baat karna ya shor machana anuchit maana jata hai.",
-    "Wahan ke corporate culture mein lambe working hours ek common practice batayi jati hai.",
-    "Autonomous yaani driverless public transport par wahan kafi experiment ho rahe hain."
+    "Japan National Tourism Organization ke mutabik, trains aur buses mein phone par baat karne se bachna aur awaaz dheemi rakhna achhe manners ka hissa hai.",
+    "JR Central ki official Shinkansen guide ke mutabik, seat par voice call nahi karni chahiye; zaroori call ke liye cars ke beech deck area ka use karne ki salah di gayi hai."
   ],
-  "caveat": "Yeh sabhi baatein general observations aur media reports par aadharit hain, har Japanese citizen ya city par yeh same rule laagu ho yeh zaroori nahi.",
+  "caveat": "Yeh travel-etiquette guidance hai, Japan bhar mein lagu koi ek universal criminal law nahi. Train operators aur services ke rules alag ho sakte hain.",
   "scenes": [
     {
       "duration_seconds": 6,
-      "caption": "Japan ki ek busy street ya subway ka shot",
+      "caption": "Japan ki train aur busy station",
       "visual_type": "Stock Video",
-      "visual": "Tokyo ki shant subah ya subway station ka wide angle shot jahan log chupchaap chal rahe hain."
-    },
-    {
-      "duration_seconds": 7,
-      "caption": "Public transport etiquette",
-      "visual_type": "Stock Animation",
-      "visual": "Ek phone icon par cross ka sign aur ek shant vyakti ka animated icon."
-    },
-    {
-      "duration_seconds": 7,
-      "caption": "Office culture",
-      "visual_type": "Stock Video",
-      "visual": "Office desk par laptop ke sath kaam karte hue log, rat ke samay roshni mein."
+      "visual": "Tokyo station ya Japan train platform ka wide cinematic shot."
     },
     {
       "duration_seconds": 8,
-      "caption": "Future tech and transport",
+      "caption": "Phone silent rakhein, call avoid karein",
+      "visual_type": "Stock Animation",
+      "visual": "Train passenger phone silent mode par set karta hua, quiet carriage atmosphere."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Shinkansen mein call ka exception",
       "visual_type": "Stock Video",
-      "visual": "Ek futuristic train ya automated bus sadak par chalti hui."
+      "visual": "Shinkansen train interior aur cars ke beech deck/corridor ka shot."
     },
     {
       "duration_seconds": 7,
-      "caption": "Aapki kya rai hai?",
+      "caption": "Local instructions follow karein",
       "visual_type": "Text Motion Graphics",
-      "visual": "Bold text on screen: 'Would you live here?' with comment icon flashing."
+      "visual": "On-screen text: Respect local train etiquette."
     }
   ],
-  "description": "Japan ke kuch unique social norms aur futuristic technologies ke baare mein jaaniye is short video mein. Yeh draft unverified hai aur iski satyata ki pushti primary sources se karni zaroori hai.",
+  "description": "Japan ke public transport etiquette par do official travel/railway guides se sourced facts. Phone-call guidance service ke hisaab se vary kar sakti hai.",
   "hashtags": [
     "#JapanCulture",
     "#TechFacts",
@@ -49,8 +42,8 @@
     "#WorldFacts"
   ],
   "claims_to_check": [
-    "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
-    "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?"
+    "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye.",
+    "JR Central ki official Shinkansen guide ke mutabik, passengers ko apni seat par voice calls se bachna chahiye aur zaroori call ke liye cars ke beech deck area mein jaana chahiye."
   ],
   "sources": [
     "https://www.youtube.com/shorts/HdtJ-N5-P5w"
@@ -62,18 +55,18 @@
   "trend_reference_channel": "Fast Facts தமிழ் ",
   "trend_score_at_discovery": 79.48,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "fact_status": "UNVERIFIED — fresh official-source review required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-HdtJ-N5-P5w",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-30T05:09:14.866788+00:00",
+    "status": "NOT_REVIEWED",
     "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+    "claim_checks": [],
+    "retrieved_passages_by_claim": [],
+    "primary_sources_reviewed": []
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T05:08:08.590308+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }
