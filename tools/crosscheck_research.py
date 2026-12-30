@@ -52,27 +52,39 @@ def domain(url):
     raise ValueError("Unapproved source domain")
 
 def fetch(url):
+    """Fetch only allow-listed publisher pages; retry transient failures and report exact causes."""
     host = domain(url)
     if host == "google-news-wrapper" and not urlparse(url).path.startswith("/rss/articles/"):
         raise ValueError("Unapproved Google News URL path")
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 FactXGalaxyCrossCheck/1.0"})
-    for attempt in range(2):
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36 FactXGalaxyCrossCheck/2.0",
+        "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "identity",
+        "Connection": "close"
+    }
+    last = None
+    for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=20) as response:
-                final_host = domain(response.geturl())
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=30) as response:
+                final_url = response.geturl()
+                final_host = domain(final_url)
                 if final_host == "google-news-wrapper":
-                    raise ValueError("Google News link did not resolve to an allowlisted publisher")
-                raw = response.read(1_500_000)
+                    raise ValueError("Google News link stayed on redirect wrapper; use direct publisher URL")
+                raw = response.read(2_000_000)
             break
-        except Exception:
-            if attempt == 1:
-                raise
-            time.sleep(2 ** attempt)
+        except Exception as exc:
+            last = exc
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+    else:
+        raise last
     parser = Extractor()
     parser.feed(raw.decode("utf-8", errors="replace"))
-    body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
+    body = re.sub(r"\\s+", " ", " ".join(parser.parts)).strip()
     if len(body) < 500:
-        raise ValueError("Insufficient source text")
+        raise ValueError("Insufficient source text after HTML extraction ({} chars)".format(len(body)))
     return final_host, body[:150000]
 
 def terms(value):
@@ -411,7 +423,7 @@ def main():
                     except Exception as fetch_exc:
                         # RSS excerpts are discovery metadata, never corroborating evidence.
                         print("Skipping source without fetchable full publisher text:",
-                              lead.get("publisher_domain", ""), type(fetch_exc).__name__)
+                              lead.get("publisher_domain", ""), type(fetch_exc).__name__, str(fetch_exc)[:180])
                         continue
                     if host in seen_domains:
                         continue
@@ -437,7 +449,7 @@ def main():
                         "text_for_review": body,
                     })
                 except Exception as exc:
-                    print("Could not fetch candidate source:", str(exc)[:160])
+                    print("Could not fetch candidate source:", type(exc).__name__, str(exc)[:180])
             primary_evidence = []
             for candidate in draft.get("primary_source_candidates", [])[:8]:
                 try:
@@ -461,7 +473,7 @@ def main():
                         "excerpt": body[:1600], "text_for_review": body, "claim_passages": passages
                     })
                 except Exception as exc:
-                    print("Could not fetch primary-source candidate:", str(exc)[:160])
+                    print("Could not fetch primary-source candidate:", type(exc).__name__, str(exc)[:180])
             if not evidence and not primary_evidence:
                 draft["cross_source_review"] = {
                     "status": "NO_INDEPENDENT_MATCH_FOUND",
