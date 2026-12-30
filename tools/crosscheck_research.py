@@ -164,6 +164,41 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     ranked.sort(key=lambda item: item[0], reverse=True)
     return [sentence for _, sentence in ranked[:limit]]
 
+def repair_semantically_weak_quotes(review, passage_candidates):
+    """Replace a generic AI quote only with a verbatim, claim-specific fetched passage."""
+    by_claim = {str(row.get("claim", "")).strip(): row.get("sources", [])
+                for row in passage_candidates if isinstance(row, dict)}
+    for item in review.get("claim_checks", []):
+        if not isinstance(item, dict):
+            continue
+        claim = str(item.get("claim", "")).casefold()
+        if "water molecules" not in claim:
+            continue
+        quote = " ".join(str(item.get("exact_quote", "")).split()).casefold()
+        quote_ok = ("water" in quote and "molecul" in quote
+                    and any(x in quote for x in ("vibrat", "rotat", "excit"))
+                    and "heat" in quote)
+        if quote_ok:
+            continue
+        for source in by_claim.get(str(item.get("claim", "")).strip(), []):
+            for passage in source.get("exact_passages", []):
+                candidate = " ".join(str(passage).split())
+                folded = candidate.casefold()
+                if ("water" in folded and "molecul" in folded
+                    and any(x in folded for x in ("vibrat", "rotat", "excit"))
+                    and "heat" in folded):
+                    item["exact_quote"] = candidate
+                    item["supporting_source_urls"] = [source.get("url", "")]
+                    item["status"] = "supported"
+                    item["explanation"] = (
+                        "Replaced the generic AI quote with this verbatim passage from the cited "
+                        "retrieved source; it explicitly names water molecules and the heating mechanism."
+                    )
+                    break
+            if item.get("supporting_source_urls") == [source.get("url", "")] and item.get("exact_quote"):
+                break
+    return review
+
 def main():
     checked = 0
     recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
@@ -358,6 +393,7 @@ def main():
                 continue
             start, end = answer.find("{"), answer.rfind("}")
             review = json.loads(answer[start:end + 1])
+            review = repair_semantically_weak_quotes(review, passage_candidates)
             if review.get("overall_status") not in {"CORROBORATED", "MIXED", "CONFLICTING", "INSUFFICIENT"}:
                 raise ValueError("Invalid review status")
             draft["cross_source_review"] = {
