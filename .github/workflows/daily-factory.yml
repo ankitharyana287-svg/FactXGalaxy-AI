@@ -38,6 +38,7 @@ on:
       - "tools/research_signals.py"
       - "tests/test_research_signals.py"
       - "content-queue/*.json"
+      - "research-drafts/*.json"
       - ".github/workflows/daily-factory.yml"
 
 permissions:
