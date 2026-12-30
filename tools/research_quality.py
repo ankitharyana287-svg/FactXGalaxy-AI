@@ -60,7 +60,7 @@ def main():
                 "has_independent_review": bool((draft.get("cross_source_review") or {}).get("independent_sources")),
                 "has_primary_source_candidate": bool(primary_candidates),
                 "has_primary_source_reviewed": bool(primary_reviewed),
-                "every_claim_reviewed": bool(expected_claims) and expected_claims.issubset(checked_claims),
+                "every_claim_reviewed": bool(expected_claims) and expected_claims == checked_claims,
                 "every_claim_supported_by_ai_review": bool(expected_claims) and expected_claims == checked_claims and expected_claims.issubset(supported_with_grounded_quotes),
                 "every_claim_has_retrieved_passage": bool(expected_claims) and expected_claims.issubset(passage_claims),
                 "has_video_generator_handoff": (REPORTS.parent / "research-handoff" / (path.stem + ".json")).is_file(),
