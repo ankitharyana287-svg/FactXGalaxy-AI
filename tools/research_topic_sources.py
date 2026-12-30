@@ -105,6 +105,7 @@ def main():
         except Exception:
             pass
     saved = 0
+    diagnostics = []
     recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
     for path in recent:
         try:
@@ -116,13 +117,18 @@ def main():
                 continue
             query = " ".join(query_terms[:6])
             found = []
+            gdelt_total = 0
+            gdelt_allowed = 0
+            rss_total = 0
             try:
                 gdelt = get_gdelt(query)
+                gdelt_total = len(gdelt.get("articles", []))
                 for item in gdelt.get("articles", []):
                     url = item.get("url", "")
                     host = publisher_domain(url)
                     found_title = item.get("title", "")
                     if host and found_title:
+                        gdelt_allowed += 1
                         found.append({
                             "title": found_title, "url": url, "publisher_domain": host,
                             "source_name": host, "published": item.get("seendate", "")
@@ -132,15 +138,39 @@ def main():
             if not found:
                 try:
                     found = get_google_news(query)
+                    rss_total = len(found)
                 except Exception as exc:
                     print("Google News RSS discovery unavailable:", path.name, type(exc).__name__)
+            saved_for_draft = 0
+            rejected_overlap = 0
             for item in found:
                 overlap = len(set(query_terms) & set(terms(item.get("title", "") + " " + item.get("summary", ""))))
                 if overlap >= 1 and save_candidate(item, path.name, overlap, seen):
                     saved += 1
+                    saved_for_draft += 1
+                elif overlap < 1:
+                    rejected_overlap += 1
+            diagnostics.append({
+                "draft": path.name, "query": query,
+                "gdelt_results": gdelt_total, "gdelt_allowlisted": gdelt_allowed,
+                "google_news_allowlisted": rss_total,
+                "saved_candidates": saved_for_draft,
+                "rejected_low_overlap": rejected_overlap
+            })
+            print("Topic source diagnostics:", json.dumps(diagnostics[-1], ensure_ascii=False))
         except Exception as exc:
             print("Topic discovery failed:", path.name, str(exc)[:160])
         time.sleep(0.35)
+    report = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "drafts": diagnostics,
+        "candidates_saved_this_run": saved,
+        "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
+    }
+    Path("research-reports").mkdir(exist_ok=True)
+    Path("research-reports/topic-source-diagnostics.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+    )
     print("Topic-specific research discovery saved", saved, "allowlisted candidates.")
 
 if __name__ == "__main__":
