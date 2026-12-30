@@ -1,7 +1,7 @@
 {
   "title": "Aapka Dimag Yeh Kyun Karta Hai? 🧠",
   "hook": "Kya aapko pata hai ki aapka dimag khud aapke sath ek hidden game khelta hai?",
-  "voiceover": "Kya aapko pata hai ki aapka dimag khud aapke sath ek hidden game khelta hai? Jab hum kisi ko pasand karte hain, toh humara subconscious unke jaisa bolne ya act karne lagta hai, jise hum mirroring kehte hain. Dusra, kya aapne notice kiya hai ki purane dukh ya gusse ko yaad karte waqt humara sharir sach mein wahi physical pain mehsoos kar sakta hai? Aur teesra, jab hum koi bada decision lete hain, toh humara brain pehle se hi option select kar chuka hota hai, bas humein logic baad mein dhundhna padta hai. In baaton ke peeche kya sachai hai, yeh abhi bhi research ka vishay hai.",
+  "voiceover": "Kya aapko pata hai ki aapka dimag social situations mein kitne automatic patterns use karta hai? Pehla: hum kabhi-kabhi saamne wale ke gestures aur posture bina notice kiye copy kar lete hain—research ise nonconscious mimicry kehti hai. Dusra: social rejection se brain ke kuch wahi regions active ho sakte hain jo physical pain research mein bhi dekhe gaye, lekin dono bilkul ek jaise nahi hain. Teesra: ek experiment mein simple choice se pehle brain activity se choice ka andaza lagaya gaya; iska matlab yeh nahi ki har bada decision pehle se fixed hota hai.",
   "key_points": [
     "Subconscious mirroring behaviors when liking someone",
     "Emotional pain triggering physical discomfort memories",
@@ -43,8 +43,9 @@
     "#Learning"
   ],
   "claims_to_check": [
-    "Does the human brain select a decision before the conscious mind rationalizes it?",
-    "Can emotional distress or negative memories physically trigger measurable pain receptors in the body?"
+    "Does nonconscious mimicry cause people to adopt interaction partners' postures and mannerisms?",
+    "Does social exclusion activate brain regions also associated with physical pain?",
+    "Can brain activity predict a simple choice before a person becomes consciously aware of it?"
   ],
   "sources": [
     "https://www.youtube.com/shorts/28E4f59ycZg"
@@ -56,73 +57,16 @@
   "trend_reference_channel": "Facto Gyan",
   "trend_score_at_discovery": 47.72,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "fact_status": "UNVERIFIED — fresh claim-specific primary-source review required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-28E4f59ycZg",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:23:20.910843+00:00",
+  "primary_source_scan_at": null,
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
-    "status": "INSUFFICIENT",
-    "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:27:24.941386+00:00",
-    "independent_sources": [
-      {
-        "source_name": "MIT Technology Review",
-        "title": "What’s next in space for 2027",
-        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-        "domain": "technologyreview.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
-        "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
-      }
-    ],
-    "primary_sources_reviewed": [],
-    "claim_checks": [
-      {
-        "claim": "Does the human brain select a decision before the conscious mind rationalizes it?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages do not mention the human brain, decision making, or conscious rationalization."
-      },
-      {
-        "claim": "Can emotional distress or negative memories physically trigger measurable pain receptors in the body?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages do not mention emotional distress, negative memories, or pain receptors."
-      }
-    ],
-    "retrieved_passages_by_claim": [
-      {
-        "claim": "Does the human brain select a decision before the conscious mind rationalizes it?",
-        "sources": [
-          {
-            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-            "domain": "technologyreview.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite."
-            ]
-          }
-        ]
-      },
-      {
-        "claim": "Can emotional distress or negative memories physically trigger measurable pain receptors in the body?",
-        "sources": [
-          {
-            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-            "domain": "technologyreview.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
-          }
-        ]
-      }
-    ],
-    "limitations": "The provided retrieved passages do not contain information about either of the claims.",
-    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+    "status": "NOT_REVIEWED",
+    "note": "Previous unrelated source match discarded. New claim-specific source retrieval required."
   }
 }
