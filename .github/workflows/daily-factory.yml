@@ -146,6 +146,10 @@ jobs:
         if: always()
         run: python tools/research_quality.py
 
+      - name: Build trend movement, language and evidence-risk signals
+        if: always()
+        run: python tools/research_signals.py
+
       - name: Build next queued short
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
