@@ -33,6 +33,8 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
         self.assertFalse(source_matches_topic(
             "Scientists discover a surprisingly human trait in baboons", body, topic, anchors
         ))
+
+    def test_passage_without_topic_anchor_is_not_retrieved(self):
         topic = "Pika AI: Real Magic ya Sirf Hype?"
         anchors = named_anchors(topic)
         text = ("Pika AI creates videos from prompts. "
