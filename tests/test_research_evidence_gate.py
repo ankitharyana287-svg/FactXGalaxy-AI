@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
+from crosscheck_research import prior_review_is_grounded
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
@@ -80,6 +81,49 @@ class ResearchEvidenceGateTests(unittest.TestCase):
             {"url": "https://official.example/b", "exact_passages": ["evidence from B"]},
         ]
         self.assertFalse(claim_quote_is_source_grounded(check, sources))
+
+    def test_prior_review_with_generic_water_quote_is_not_reused(self):
+        claim = "Do microwaves cause water molecules in food to vibrate and produce heat?"
+        checks = [{
+            "claim": claim, "status": "supported",
+            "exact_quote": "Microwaves cause molecules in food to vibrate and generate heat.",
+            "supporting_source_urls": ["https://official.example/epa"],
+        }]
+        passages = {claim: [{
+            "url": "https://official.example/epa",
+            "exact_passages": ["Microwaves cause molecules in food to vibrate and generate heat."]
+        }]}
+        self.assertFalse(prior_review_is_grounded([claim], checks, passages))
+
+    def test_prior_review_requires_quote_from_the_cited_source(self):
+        claim = "Do microwaves cause water molecules in food to rotate and produce heat?"
+        checks = [{
+            "claim": claim, "status": "supported",
+            "exact_quote": "Microwaves excite molecules such as water which rotate and generate heat.",
+            "supporting_source_urls": ["https://official.example/cfs"],
+        }]
+        passages = {claim: [
+            {"url": "https://official.example/epa",
+             "exact_passages": ["Microwaves cause molecules in food to vibrate and generate heat."]},
+            {"url": "https://official.example/cfs",
+             "exact_passages": ["Microwaves excite molecules such as water which rotate and generate heat."]},
+        ]}
+        self.assertTrue(prior_review_is_grounded([claim], checks, passages))
+
+    def test_prior_review_rejects_quote_at_wrong_source_url(self):
+        claim = "Do microwaves cause water molecules in food to rotate and produce heat?"
+        checks = [{
+            "claim": claim, "status": "supported",
+            "exact_quote": "Microwaves excite molecules such as water which rotate and generate heat.",
+            "supporting_source_urls": ["https://official.example/epa"],
+        }]
+        passages = {claim: [
+            {"url": "https://official.example/epa",
+             "exact_passages": ["Generic molecules vibrate and generate heat."]},
+            {"url": "https://official.example/cfs",
+             "exact_passages": ["Microwaves excite molecules such as water which rotate and generate heat."]},
+        ]}
+        self.assertFalse(prior_review_is_grounded([claim], checks, passages))
 
 
 if __name__ == "__main__":
