@@ -1,14 +1,14 @@
 {
   "title": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
   "hook": "Microwave khana andar se hi garam karta hai? Science ka jawab kuch aur hai.",
-  "voiceover": "Microwave ke andar magnetron naam ka part microwaves banata hai. Ye energy food mein absorb hoti hai—khaaskar water molecules aur food ke ions ke saath interaction ke through—jisse heat generate hoti hai. Food ki moisture, salt, fat aur sugar content heating ko affect kar sakti hai. Lekin ek common myth galat hai: microwave hamesha khana andar se bahar ki taraf nahi pakata. Waves food mein limited depth tak penetrate karti hain; thick food ka center aksar bahari garam layers se conduction ke through heat hota hai. Isliye microwave heating ka science simple hai, par 'inside-out' explanation sahi nahi.",
+  "voiceover": "Microwave ke andar magnetron naam ka part microwaves banata hai. Ye waves food mein absorb hoti hain. Food ke water molecules vibrate karte hain aur heat generate hoti hai. Food mein water, fat aur sugar ki quantity ke saath uska shape aur size bhi heating rate ko affect karte hain. Ek common myth bhi clear kar lo: microwave thick food ko andar se bahar nahi pakata. Waves food mein limited depth tak pahunchti hain; outer layers se heat andar ki taraf transfer hoti hai. Isliye microwave cooking ka science interesting hai, lekin 'inside-out cooking' wali baat sahi nahi.",
   "key_points": [
     "A magnetron generates microwaves inside the oven.",
-    "Microwave energy is absorbed by food; water molecules and ions contribute to dielectric and ionic heating.",
-    "Food composition, including moisture, salt, fat and sugar, affects microwave heating.",
-    "Microwaves do not cook thick food strictly from the inside out; heat reaches the center partly by conduction."
+    "Microwaves absorbed by food cause water molecules to vibrate and produce heat.",
+    "Food composition, including water, fat and sugar content, affects heating rate.",
+    "Microwave ovens do not cook thick food from the inside out; heat transfers from warmer outer layers toward the center."
   ],
-  "caveat": "Heating and penetration depend on food composition, shape, moisture, salt, oven design and heating time. Avoid saying all food heats uniformly or strictly from the inside out.",
+  "caveat": "Heating rate and penetration vary with food composition, shape, size, moisture and oven design. Avoid claiming that every food heats uniformly or strictly from the inside out.",
   "scenes": [
     {
       "duration_seconds": 6,
@@ -35,7 +35,7 @@
       "visual": "The same bowl taken out with steam rising, while the ceramic bowl feels normal to touch."
     }
   ],
-  "description": "Microwave oven ke magnetron, food mein energy absorption aur inside-out heating myth ko simple Hinglish mein samjhein. Claims official FDA, USDA aur university sources se check hone hain.",
+  "description": "Microwave oven ke magnetron, water molecules, food composition aur inside-out heating myth ko simple Hinglish mein samjhein. Claims official FDA, food-safety aur university sources se verify hone hain.",
   "hashtags": [
     "#MicrowaveScience",
     "#KitchenTech",
@@ -44,11 +44,16 @@
     "#HinglishScience"
   ],
   "claims_to_check": [
-    "Do microwave ovens heat food as microwave energy is absorbed by water, fats and sugars, producing rapid molecular motion and heat?",
-    "Do microwaves penetrate food only to a limited depth, with the center of thick foods heated mainly by conduction rather than from the inside out?"
+    "Are microwaves produced inside a microwave oven by an electron tube called a magnetron?",
+    "Do microwaves cause water molecules in food to vibrate, producing heat?",
+    "Does food composition, including water content, fat content and sugar content, affect how quickly food heats in a microwave?",
+    "Do microwave ovens fail to cook thick foods from the inside out, with outer layers heated mainly by microwaves and the inside heated mainly by conduction?",
+    "Do microwaves penetrate food only to a depth of about 1 to 1.5 inches?"
   ],
   "sources": [
-    "https://www.youtube.com/shorts/Ajku4z3aCp4"
+    "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+    "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
+    "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
   ],
   "trend_reference_urls": [
     "https://www.youtube.com/shorts/Ajku4z3aCp4"
@@ -57,181 +62,21 @@
   "trend_reference_channel": "FactNovaVS",
   "trend_score_at_discovery": 53.16,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "fact_status": "UNVERIFIED — HUMAN SOURCE REVIEW REQUIRED",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-Ajku4z3aCp4",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
-  "primary_source_candidates": [
-    {
-      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
-      "domain": "www.fda.gov",
-      "source_type": "official_primary_source",
-      "link_text": "U.S. FDA — Microwave Ovens: Cooking with Microwaves",
-      "discovered_from": "topic-specific official source seed"
-    },
-    {
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
-      "domain": "www.fsis.usda.gov",
-      "source_type": "official_primary_source",
-      "link_text": "USDA FSIS — Cooking with Microwave Ovens",
-      "discovered_from": "topic-specific official source seed"
-    },
-    {
-      "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-      "domain": "www.pubs.ext.vt.edu",
-      "source_type": "official_university_extension",
-      "link_text": "Virginia Tech — How Microwave Technology Processes Foods",
-      "discovered_from": "topic-specific university source seed"
-    }
-  ],
-  "primary_source_scan_at": "2026-12-30T10:05:54.584700+00:00",
-  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": null,
+  "primary_source_scan_note": "Fresh official-source scan required; candidate URLs are not evidence until fetched and claim-matched.",
   "cross_source_review": {
-    "status": "INSUFFICIENT",
-    "review_model": "Gemini",
-    "checked_at": "2026-12-30T10:07:29.502055+00:00",
-    "independent_sources": [
-      {
-        "source_name": "Virginia Cooperative Extension at Virginia Tech",
-        "title": "Virginia Tech — How is Microwave Technology Used to Process Foods?",
-        "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-        "domain": "vt.edu",
-        "source_type": "official_primary_source",
-        "text_sha256": "f345b604817035d4f9873e582dae699f4ca70ffc49194a9ac4cfa5a32b2a93f4",
-        "excerpt": "How is Microwave Technology Used to Process Foods? | VCE Publications | Virginia Tech How is Microwave Technology Used to Process Foods? ID FST-324P Authors as Published Authored by Nicole Arnold, Doctoral Student, Virginia Tech, Food Science and Technology; Lily Yang, Postdoctoral Researcher, Virginia Tech, Food Science and Technology; Renee Boyer, Professor, Virginia Tech, Food Science and Technology; and Tommy Saunders, Associate Extension Specialist, Virginia Tech, Food Science and Technology. Reviewed by H. Lester Schonberger, Associate Extension Specialist, Department of Food Science and Technology, Virginia Tech. First published April 2019, last reviewed October 2025. EXPERT REVIEWED Background Microwave ovens are a staple in American homes. The same technology used in consumer household microwave ovens is also commonly used in food processing at the commercial level. Microwave technology is used to cook, thaw, melt, dry, render, and blanch foods (Fellows 2009). How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products. These quick vibrations generate heat that warms or cooks the product. The heating rate of food depends on its composition. For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source t"
-      },
-      {
-        "source_name": "ScienceDaily",
-        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "82273cb37edf2201ebfe980881025dd01140465a0d40c7a4b2a192700ed2c12e",
-        "excerpt": "Human skin inspires an ingenious new coating that fights fire and repels water | ScienceDaily Science News from research organizations Human skin inspires an ingenious new coating that fights fire and repels water Date: December 27, 2026 Source: Tsinghua University Press Summary: Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have developed a human skin-inspired coating that repels water, suppresses flames, and could revolutionize fire protection. Credit: AI/ScienceDaily.com Human skin has inspired scientists to develop a protective coating that combines exceptional water resistance with powerful fire protection, potentially overcoming a major weakness of conventional flame-retardant materials. Although flame-retardant coatings play an essential role in fire safety, many contain hydrophilic materials, meaning they readily attract water. Prolonged exposure to moisture or high humidity can cause these materials to dissolve, reducing their durability and effectiveness. To address this problem, a research team led by Wendong Liu at Dalian University of Technology in Dalian, China, developed a coating modeled on the two-layer structure of human skin. The material combines outstanding water repellency with the ability to suppress and extinguish flames. The findings were recent"
-      }
-    ],
-    "primary_sources_reviewed": [
-      {
-        "source_name": "Virginia Tech — How Microwave Technology Processes Foods",
-        "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-        "domain": "vt.edu",
-        "source_type": "official_university_extension",
-        "text_sha256": "f345b604817035d4f9873e582dae699f4ca70ffc49194a9ac4cfa5a32b2a93f4",
-        "excerpt": "How is Microwave Technology Used to Process Foods? | VCE Publications | Virginia Tech How is Microwave Technology Used to Process Foods? ID FST-324P Authors as Published Authored by Nicole Arnold, Doctoral Student, Virginia Tech, Food Science and Technology; Lily Yang, Postdoctoral Researcher, Virginia Tech, Food Science and Technology; Renee Boyer, Professor, Virginia Tech, Food Science and Technology; and Tommy Saunders, Associate Extension Specialist, Virginia Tech, Food Science and Technology. Reviewed by H. Lester Schonberger, Associate Extension Specialist, Department of Food Science and Technology, Virginia Tech. First published April 2019, last reviewed October 2025. EXPERT REVIEWED Background Microwave ovens are a staple in American homes. The same technology used in consumer household microwave ovens is also commonly used in food processing at the commercial level. Microwave technology is used to cook, thaw, melt, dry, render, and blanch foods (Fellows 2009). How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products. These quick vibrations generate heat that warms or cooks the product. The heating rate of food depends on its composition. For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source t",
-        "claim_passages": [
-          {
-            "claim": "Do microwave ovens heat food as microwave energy is absorbed by water, fats and sugars, producing rapid molecular motion and heat?",
-            "exact_passages": [
-              "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-              "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-              "(Photo courtesy of Tommy Saunders, Virginia Tech.) Commercial microwave technology is a process generating enough power to heat or cook larger quantities of food (Fellows 2009).",
-              "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food."
-            ]
-          },
-          {
-            "claim": "Do microwaves penetrate food only to a limited depth, with the center of thick foods heated mainly by conduction rather than from the inside out?",
-            "exact_passages": [
-              "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-              "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food.",
-              "In fact, the electromagnetic waves only travel to a depth of about 1 to 1 ½ inches into the food; the remainder of the food is cooked by the heat generated as a result of reactions the electromagnetic waves have with the food (FSIS 2013).",
-              "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
-            ]
-          }
-        ]
-      }
-    ],
-    "claim_checks": [
-      {
-        "claim": "Do microwave ovens heat food as microwave energy is absorbed by water, fats and sugars, producing rapid molecular motion and heat?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages mention that microwave ovens convert electric energy to produce short radio waves using a magnetron, but they do not mention water, fats, sugars, or rapid molecular motion."
-      },
-      {
-        "claim": "Do microwaves penetrate food only to a limited depth, with the center of thick foods heated mainly by conduction rather than from the inside out?",
-        "status": "mixed",
-        "supporting_source_urls": [
-          "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
-        ],
-        "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The passages state that microwave technology does not cook food from the inside out and that electromagnetic waves travel to a depth of about 1 to 1 1/2 inches into the food with the remainder cooked by heat generated as a result of reactions, but they do not explicitly mention that the center is heated 'mainly by conduction'."
-      }
-    ],
-    "retrieved_passages_by_claim": [
-      {
-        "claim": "Do microwave ovens heat food as microwave energy is absorbed by water, fats and sugars, producing rapid molecular motion and heat?",
-        "sources": [
-          {
-            "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-            "domain": "vt.edu",
-            "source_type": "official_primary_source",
-            "exact_passages": [
-              "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-              "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-              "(Photo courtesy of Tommy Saunders, Virginia Tech.) Commercial microwave technology is a process generating enough power to heat or cook larger quantities of food (Fellows 2009).",
-              "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food."
-            ]
-          },
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci",
-              "Human skin inspires an ingenious new coating that fights fire and repels water | ScienceDaily Science News from research organizations Human skin inspires an ingenious new coating that fights fire and repels water Date: December 27, 2026 Source: Tsinghua University Press Summary: Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires."
-            ]
-          },
-          {
-            "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-            "domain": "vt.edu",
-            "source_type": "official_university_extension",
-            "exact_passages": [
-              "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-              "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-              "(Photo courtesy of Tommy Saunders, Virginia Tech.) Commercial microwave technology is a process generating enough power to heat or cook larger quantities of food (Fellows 2009).",
-              "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food."
-            ]
-          }
-        ]
-      },
-      {
-        "claim": "Do microwaves penetrate food only to a limited depth, with the center of thick foods heated mainly by conduction rather than from the inside out?",
-        "sources": [
-          {
-            "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-            "domain": "vt.edu",
-            "source_type": "official_primary_source",
-            "exact_passages": [
-              "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-              "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food.",
-              "In fact, the electromagnetic waves only travel to a depth of about 1 to 1 ½ inches into the food; the remainder of the food is cooked by the heat generated as a result of reactions the electromagnetic waves have with the food (FSIS 2013).",
-              "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
-            ]
-          },
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
-          },
-          {
-            "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
-            "domain": "vt.edu",
-            "source_type": "official_university_extension",
-            "exact_passages": [
-              "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-              "(Photo courtesy of Josip Simunovic, Department of Food, Bioprocessing and Nutrition Sciences, NC State University.) Efficacy Foods heated using microwave technology often cook unevenly, leaving cold spots in the food.",
-              "In fact, the electromagnetic waves only travel to a depth of about 1 to 1 ½ inches into the food; the remainder of the food is cooked by the heat generated as a result of reactions the electromagnetic waves have with the food (FSIS 2013).",
-              "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
-            ]
-          }
-        ]
-      }
-    ],
-    "limitations": "The provided passages lack specific details regarding the absorption of microwave energy by water, fats, and sugars to produce rapid molecular motion, as well as the explicit mention of conduction heating for the center of thick foods.",
-    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+    "status": "NOT_REVIEWED",
+    "independent_sources": [],
+    "primary_sources_reviewed": [],
+    "claim_checks": [],
+    "retrieved_passages_by_claim": [],
+    "note": "Fresh claim-specific evidence review required."
   },
   "research_priority": 100,
   "force_research_review": true,
