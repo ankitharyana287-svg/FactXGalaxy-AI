@@ -76,7 +76,7 @@ def get_bing_news(query):
         title = html.unescape((item.findtext("title") or "").strip())
         link = html.unescape((item.findtext("link") or "").strip())
         summary = re.sub(r"<[^>]+>", " ", item.findtext("description") or "")
-        summary = re.sub(r"\\s+", " ", html.unescape(summary)).strip()
+        summary = re.sub(r"\s+", " ", html.unescape(summary)).strip()
         host = publisher_domain(link)
         if title and link.startswith("https://") and host:
             rows.append({
