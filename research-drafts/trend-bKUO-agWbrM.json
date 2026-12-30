@@ -63,12 +63,12 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:08:57.381562+00:00",
+  "primary_source_scan_at": "2026-12-30T09:23:21.185100+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:10:27.207007+00:00",
+    "checked_at": "2026-12-30T09:27:16.473948+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -96,14 +96,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss Henry David Thoreau's observations of catfish and galaxy observations by the James Webb Space Telescope. None of the passages mention Jupiter, 17th-century astronomical observations, or the Great Red Spot."
+        "explanation": "The retrieved passages contain no mention of a 17th-century spot, Jupiter, or the Great Red Spot."
       },
       {
         "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages discuss Webb telescope galaxy observations and a fossil discovery of an extinct salamander. There is no mention of Jupiter, storm observation timelines, or historical astronomers such as Cassini."
+        "explanation": "The retrieved passages contain no mention of Jupiter's storm observations or astronomers like Cassini."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -148,7 +148,7 @@
         ]
       }
     ],
-    "limitations": "The provided passages are entirely unrelated to Jupiter or astronomical storm history, lacking any relevant context to evaluate the claims.",
+    "limitations": "The provided passages do not contain information related to Jupiter, the Great Red Spot, or historical astronomical observations by Cassini.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

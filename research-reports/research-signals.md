@@ -1,20 +1,20 @@
 # Research Signals
 
 - Trend candidates: 50
-- Rising score signals since previous run: 1
-- Cooling score signals since previous run: 10
+- Rising score signals since previous run: 19
+- Cooling score signals since previous run: 28
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### Future ke paani wale gadgets jo reality lagte hain ya sci-fi?
+### Aapka Dimag Yeh Kyun Karta Hai? 🧠
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Kya Naam Ke Pehle Akshar Se Personality Pata Chalti Hai?
+### Jupiter Ka Monster Storm: Asli Sach Kya Hai?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
@@ -28,7 +28,7 @@
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Jupiter Ka Monster Storm: Asli Sach Kya Hai?
+### Kya Naam Ke Pehle Akshar Se Personality Pata Chalti Hai?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
@@ -70,7 +70,7 @@
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Apple ne iPhone 2 aur 9 kyun skip kiya?
+### Lift Free Fall Myth: Jump Karke Bach Jaoge?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW

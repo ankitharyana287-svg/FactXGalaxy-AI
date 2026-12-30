@@ -1,0 +1,126 @@
+{
+  "handoff_id": "trend-28E4f59ycZg",
+  "created_at": "2026-12-30T09:27:25.049348+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Aapka Dimag Yeh Kyun Karta Hai? 🧠",
+  "hook": "Kya aapko pata hai ki aapka dimag khud aapke sath ek hidden game khelta hai?",
+  "voiceover": "Kya aapko pata hai ki aapka dimag khud aapke sath ek hidden game khelta hai? Jab hum kisi ko pasand karte hain, toh humara subconscious unke jaisa bolne ya act karne lagta hai, jise hum mirroring kehte hain. Dusra, kya aapne notice kiya hai ki purane dukh ya gusse ko yaad karte waqt humara sharir sach mein wahi physical pain mehsoos kar sakta hai? Aur teesra, jab hum koi bada decision lete hain, toh humara brain pehle se hi option select kar chuka hota hai, bas humein logic baad mein dhundhna padta hai. In baaton ke peeche kya sachai hai, yeh abhi bhi research ka vishay hai.",
+  "key_points": [
+    "Subconscious mirroring behaviors when liking someone",
+    "Emotional pain triggering physical discomfort memories",
+    "Post-hoc rationalization of decisions made by the brain"
+  ],
+  "caveat": "Psychological phenomena vary widely among individuals and are interpreted differently across various behavioral science frameworks.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Aapka dimag kaise kaam karta hai?",
+      "visual_type": "Stock Video",
+      "visual": "Close-up of a person looking thoughtfully at a smartphone screen in a dimly lit room."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Mirroring effect kya hota hai?",
+      "visual_type": "Stock Video",
+      "visual": "Two friends sitting at a cafe, unconsciously mimicking each other's hand gestures while laughing."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Emotional pain aur physical reaction",
+      "visual_type": "Stock Animation",
+      "visual": "Animated silhouette of a human holding their chest with glowing neural pathways lighting up."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Decision making aur logic",
+      "visual_type": "Stock Video",
+      "visual": "A person staring at a chess board, trying to figure out their next move with a confused expression."
+    }
+  ],
+  "description": "Explore fascinating everyday mind behaviors and cognitive quirks in this quick Hindi/Hinglish psychology breakdown. Discover how your subconscious might be influencing your choices without you realizing it. Remember, human behavior is complex and continuously studied by scientists.",
+  "hashtags": [
+    "#PsychologyFacts",
+    "#HumanBrain",
+    "#HindiShorts",
+    "#MindFacts",
+    "#Learning"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/28E4f59ycZg"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "MIT Technology Review",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "domain": "technologyreview.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
+      "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
+    }
+  ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Does the human brain select a decision before the conscious mind rationalizes it?",
+      "ai_review": {
+        "claim": "Does the human brain select a decision before the conscious mind rationalizes it?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention the human brain, decision making, or conscious rationalization."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Can emotional distress or negative memories physically trigger measurable pain receptors in the body?",
+      "ai_review": {
+        "claim": "Can emotional distress or negative memories physically trigger measurable pain receptors in the body?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention emotional distress, negative memories, or pain receptors."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Does the human brain select a decision before the conscious mind rationalizes it?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Can emotional distress or negative memories physically trigger measurable pain receptors in the body?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

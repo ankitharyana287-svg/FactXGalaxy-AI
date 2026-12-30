@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-bKUO-agWbrM",
-  "created_at": "2026-12-30T09:10:38.427710+00:00",
+  "created_at": "2026-12-30T09:27:25.049701+00:00",
   "destination": "Video Generator Agent",
   "topic": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
   "hook": "Kya Jupiter ka yeh famous laal daag sach mein 350 saal se chal raha hai, ya kahani kuch aur hai?",
@@ -86,7 +86,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss Henry David Thoreau's observations of catfish and galaxy observations by the James Webb Space Telescope. None of the passages mention Jupiter, 17th-century astronomical observations, or the Great Red Spot."
+        "explanation": "The retrieved passages contain no mention of a 17th-century spot, Jupiter, or the Great Red Spot."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -97,7 +97,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages discuss Webb telescope galaxy observations and a fossil discovery of an extinct salamander. There is no mention of Jupiter, storm observation timelines, or historical astronomers such as Cassini."
+        "explanation": "The retrieved passages contain no mention of Jupiter's storm observations or astronomers like Cassini."
       },
       "exact_quote_found_in_retrieved_passage": false
     }

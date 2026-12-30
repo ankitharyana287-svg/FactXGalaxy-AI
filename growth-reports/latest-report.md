@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T09:07:10.494867+00:00
+- Generated: 2026-12-30T09:21:59.440200+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 21,428 | 5,265.1 | 4.66% | 90.35 |
-| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 3,110 | 749.5 | 1.99% | 68.20 |
-| 3 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 953 | 711.9 | 1.99% | 67.69 |
-| 4 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 836 | 521.7 | 2.87% | 65.46 |
-| 5 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,540 | 618.2 | 0.78% | 65.06 |
-| 6 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,627 | 502.9 | 2.71% | 64.93 |
-| 7 | [😱 ऑक्टोपस के होते हैं 3 दिल! 🐙 \| Amazing Science Fact in Hindi #Shorts](https://www.youtube.com/shorts/ef7W5CHxvwA) — Fact Ki AI | 247 | 494.0 | 0.81% | 62.86 |
-| 8 | [How Do Octopuses Change Color in Seconds? 🐙 #shorts #viral #trending](https://www.youtube.com/shorts/2E0zbTLuOVc) — SS_knows_yt | 299 | 474.9 | 0.00% | 61.65 |
-| 9 | [Train Mod Par Girti Kyu Nahi? 😱🚆 \| Amazing Railway Science Facts #shorts](https://www.youtube.com/shorts/jMlXptKinos) — OLIUR 3D WORLD | 844 | 377.5 | 1.42% | 60.78 |
-| 10 | [Bijli Ki Taar Tight Kyun Nahi Hoti? 😱⚡ \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/sRxMLkIQiOQ) — Panther Core  | 857 | 417.3 | 0.00% | 60.36 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 21,556 | 4,993.6 | 4.65% | 89.81 |
+| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 9,349 | 1,274.6 | 0.98% | 72.50 |
+| 3 | [😱 ऑक्टोपस के होते हैं 3 दिल! 🐙 \| Amazing Science Fact in Hindi #Shorts](https://www.youtube.com/shorts/ef7W5CHxvwA) — Fact Ki AI | 462 | 825.8 | 1.30% | 68.47 |
+| 4 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 3,347 | 761.3 | 1.97% | 68.34 |
+| 5 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 944 | 595.4 | 1.91% | 65.82 |
+| 6 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,627 | 500.0 | 2.71% | 64.88 |
+| 7 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 889 | 480.7 | 3.04% | 64.81 |
+| 8 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,640 | 599.0 | 0.73% | 64.70 |
+| 9 | [😲 ജിമ്മനും ബോക്സറും ഞെട്ടി! ഒരു കടലാസ് ഇത്രയും ഭാരം താങ്ങുമോ? 🤯 \| Amazing Paper Experiment](https://www.youtube.com/shorts/mRY7JV2lk4w) — Power of You | 239 | 478.0 | 1.67% | 63.39 |
+| 10 | [How Do Octopuses Change Color in Seconds? 🐙 #shorts #viral #trending](https://www.youtube.com/shorts/2E0zbTLuOVc) — SS_knows_yt | 412 | 470.1 | 0.00% | 61.55 |
 
 ## Weekly content direction
 
