@@ -24,7 +24,7 @@ ALLOWED = {
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
     "nasa.gov", "noaa.gov", "esa.int", "nist.gov", "nsf.gov", "usgs.gov",
     "data.gov", "who.int", "cdc.gov", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov",
-    "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org"
+    "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
 }
 STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them japan ke yeh jo sirf wahi wahan waha kya kaise ajeeb rules hain hai tha thi aur par mein me par se ek ek air invisible gas gases science scientific facts fact amazing explained video videos short shorts world new study research technology latest how what".split())
 
@@ -96,6 +96,32 @@ def save_candidate(item, related_draft, overlap, seen):
     seen.add(url)
     return True
 
+def add_official_topic_sources(draft, path, seen):
+    """Add authoritative IMO pages when a draft is clearly about merchant ships."""
+    context = " ".join([
+        str(draft.get("title", "")),
+        " ".join(str(x) for x in (draft.get("key_points") or [])),
+        " ".join(str(x) for x in (draft.get("claims_to_check") or []))
+    ]).lower()
+    maritime_terms = ("cargo ship", "cargo ships", "ballast", "ship stability", "ship navigation", "merchant ship")
+    if not any(term in context for term in maritime_terms):
+        return 0
+    official = [
+        ("IMO Ballast Water Management", "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx"),
+        ("IMO Ship Design and Stability", "https://www.imo.org/en/ourwork/safety/pages/shipdesignandstability-default.aspx"),
+        ("IMO Safety of Navigation", "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"),
+        ("IMO SOLAS Convention", "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx")
+    ]
+    count = 0
+    for title, url in official:
+        if save_candidate({
+            "title": title, "url": url, "publisher_domain": "imo.org",
+            "source_name": "International Maritime Organization",
+            "summary": "Official IMO reference page; fetch and evaluate relevant passages claim by claim."
+        }, path.name, 3, seen):
+            count += 1
+    return count
+
 def main():
     DRAFTS.mkdir(parents=True, exist_ok=True)
     INBOX.mkdir(parents=True, exist_ok=True)
@@ -123,7 +149,7 @@ def main():
                 str(draft.get("source_title", "")),
                 str(title), str(draft.get("trend_reference_title", ""))
             ])
-            query_terms = list(dict.fromkeys(terms(focused_context)))[:10]
+            query_terms = list(dict.fromkeys(terms(focused_context)))[:10]\n            official_seeded = add_official_topic_sources(draft, path, seen)
             if len(query_terms) < 2:
                 continue
             query = " ".join(query_terms[:8])
@@ -168,7 +194,7 @@ def main():
                 "draft": path.name, "query": query,
                 "gdelt_results": gdelt_total, "gdelt_allowlisted": gdelt_allowed,
                 "google_news_allowlisted": rss_total,
-                "saved_candidates": saved_for_draft,
+                "saved_candidates": saved_for_draft + official_seeded,\n                "official_sources_seeded": official_seeded,
                 "rejected_low_overlap": rejected_overlap
             })
             print("Topic source diagnostics:", json.dumps(diagnostics[-1], ensure_ascii=False))
