@@ -106,7 +106,7 @@ def add_official_topic_sources(draft, path, seen):
     ]).lower()
     official = []
     maritime_terms = ("cargo ship", "cargo ships", "ballast", "ship stability", "ship navigation", "merchant ship")
-    japan_terms = ("japan", "japanese", "public transport", "driverless", "autonomous", "working hours")
+    japan_terms = ("japan", "japanese", "public transport", "rail etiquette", "phone calls", "mobile phone", "driverless", "autonomous", "working hours")
     if any(term in context for term in maritime_terms):
         official.extend([
             ("IMO Ballast Water Management", "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx", "imo.org", "International Maritime Organization"),
