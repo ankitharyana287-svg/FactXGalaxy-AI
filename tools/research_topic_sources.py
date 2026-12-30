@@ -19,7 +19,7 @@ DRAFTS = Path("research-drafts")
 INBOX = Path("research-inbox")
 ALLOWED = {
     "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com",
-    "nature.com", "science.org", "sciencemag.org", "technologyreview.com",
+    "nature.com", "science.org", "sciencemag.org", "technologyreview.com", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
     "nasa.gov", "noaa.gov", "esa.int", "nist.gov", "nsf.gov", "usgs.gov",
@@ -107,6 +107,13 @@ def add_official_topic_sources(draft, path, seen):
     official = []
     maritime_terms = ("cargo ship", "cargo ships", "ballast", "ship stability", "ship navigation", "merchant ship")
     japan_terms = ("japan", "japanese", "public transport", "rail etiquette", "phone calls", "mobile phone", "driverless", "autonomous", "working hours")
+    microwave_terms = ("microwave", "magnetron", "microwave oven", "microwave heating", "microwave food")
+    if any(term in context for term in microwave_terms):
+        official.extend([
+            ("FDA — Microwave Ovens: Cooking with Microwaves", "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens", "fda.gov", "U.S. Food and Drug Administration"),
+            ("USDA FSIS — Cooking with Microwave Ovens", "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens", "fsis.usda.gov", "USDA Food Safety and Inspection Service"),
+            ("Virginia Tech — How is Microwave Technology Used to Process Foods?", "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html", "vt.edu", "Virginia Cooperative Extension at Virginia Tech")
+        ])
     if any(term in context for term in maritime_terms):
         official.extend([
             ("IMO Ballast Water Management", "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx", "imo.org", "International Maritime Organization"),
