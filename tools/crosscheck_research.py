@@ -96,7 +96,7 @@ def topic_terms(value):
 def named_anchors(value):
     generic = STOP | {"real", "magic", "sirf", "hype", "secret", "crazy", "amazing",
                       "what", "how", "why", "when", "from", "last"}
-    return {w.casefold() for w in re.findall(r"\\b(?:[A-Z][a-z]{2,}|[A-Z]{2,})\\b", str(value))
+    return {w.casefold() for w in re.findall(r"\b(?:[A-Z][a-z]{2,}|[A-Z]{2,})\b", str(value))
             if w.casefold() not in generic and len(w) >= 3}
 
 def source_matches_topic(title, body, topic, anchors):
@@ -113,7 +113,7 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     anchors = anchors or set()
     topic_words = topic_words or set()
     ranked = []
-    for sentence in re.split(r"(?<=[.!?])\\s+", source_text):
+    for sentence in re.split(r"(?<=[.!?])\s+", source_text):
         sentence_words = topic_terms(sentence)
         score = len(words & sentence_words)
         topic_score = len(topic_words & sentence_words)
