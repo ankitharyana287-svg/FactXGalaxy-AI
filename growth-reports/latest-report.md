@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T07:02:55.403446+00:00
+- Generated: 2026-12-30T09:07:10.494867+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,7 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-Trend report not available in this run.
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 21,428 | 5,265.1 | 4.66% | 90.35 |
+| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 3,110 | 749.5 | 1.99% | 68.20 |
+| 3 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 953 | 711.9 | 1.99% | 67.69 |
+| 4 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 836 | 521.7 | 2.87% | 65.46 |
+| 5 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,540 | 618.2 | 0.78% | 65.06 |
+| 6 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,627 | 502.9 | 2.71% | 64.93 |
+| 7 | [😱 ऑक्टोपस के होते हैं 3 दिल! 🐙 \| Amazing Science Fact in Hindi #Shorts](https://www.youtube.com/shorts/ef7W5CHxvwA) — Fact Ki AI | 247 | 494.0 | 0.81% | 62.86 |
+| 8 | [How Do Octopuses Change Color in Seconds? 🐙 #shorts #viral #trending](https://www.youtube.com/shorts/2E0zbTLuOVc) — SS_knows_yt | 299 | 474.9 | 0.00% | 61.65 |
+| 9 | [Train Mod Par Girti Kyu Nahi? 😱🚆 \| Amazing Railway Science Facts #shorts](https://www.youtube.com/shorts/jMlXptKinos) — OLIUR 3D WORLD | 844 | 377.5 | 1.42% | 60.78 |
+| 10 | [Bijli Ki Taar Tight Kyun Nahi Hoti? 😱⚡ \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/sRxMLkIQiOQ) — Panther Core  | 857 | 417.3 | 0.00% | 60.36 |
 
 ## Weekly content direction
 

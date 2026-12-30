@@ -71,7 +71,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T07:04:37.269423+00:00",
+    "checked_at": "2026-12-30T09:10:36.980601+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -99,14 +99,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention name initials or core personality traits."
+        "explanation": "None of the provided sources contain any text or passages addressing correlation between name initials and personality traits."
       },
       {
         "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention the Barnum effect or alphabet-based personality readings."
+        "explanation": "The retrieved passages discuss AI changing people's minds regarding false beliefs and star formation metal content; neither the Barnum effect nor alphabet-based personality readings are mentioned."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -150,10 +150,10 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages contain no information addressing name initials, core personality traits, the Barnum effect, or alphabet-based personality readings.",
+    "limitations": "The provided passages do not contain information related to name initials, personality traits, the Barnum effect, or alphabet-based readings.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T07:03:49.679983+00:00",
+  "primary_source_scan_at": "2026-12-30T09:08:57.181684+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

@@ -55,7 +55,7 @@
   "trend_reference_channel": "Fast Facts தமிழ் ",
   "trend_score_at_discovery": 79.48,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — fresh source review required",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-HdtJ-N5-P5w",
@@ -76,19 +76,214 @@
       "discovered_from": "focused topic source correction"
     }
   ],
-  "source_name": "Japan National Tourism Organization",
+  "source_name": "Japan National Tourism Organization — How to travel by train and bus in Japan",
   "source_title": "How to travel by train and bus in Japan",
-  "source_fetched_at": "",
-  "source_text_sha256": "",
+  "source_fetched_at": "2026-12-30T09:08:59.197934+00:00",
+  "source_text_sha256": "cac7d0075ea1f7f460ac910d9c5a3516a854c380146a4d1b86283375648e4c02",
   "force_research_review": true,
   "primary_source_scan_at": "2026-12-30T07:03:49.676663+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
-    "status": "NOT_REVIEWED",
-    "independent_sources": [],
-    "primary_sources_reviewed": [],
-    "claim_checks": [],
-    "retrieved_passages_by_claim": [],
-    "note": "Fresh source fetch and claim-level review required."
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T09:10:06.636747+00:00",
+    "independent_sources": [
+      {
+        "source_name": "Japan National Tourism Organization",
+        "title": "Japan National Tourism Organization — How to travel by train and bus in Japan",
+        "url": "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "domain": "japan.travel",
+        "source_type": "official_primary_source",
+        "text_sha256": "cac7d0075ea1f7f460ac910d9c5a3516a854c380146a4d1b86283375648e4c02",
+        "excerpt": "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) HOME Back Destinations All Hokkaido Tohoku Aomori Akita Iwate Yamagata Miyagi Fukushima Hokuriku Shinetsu Niigata Toyama Ishikawa Fukui Nagano Kanto Tokyo Kanagawa Chiba Saitama Ibaraki Tochigi Gunma Tokai Yamanashi Shizuoka Gifu Aichi Mie Kansai Kyoto Osaka Shiga Hyogo Nara Wakayama Chugoku Tottori Shimane Okayama Hiroshima Yamaguchi Shikoku Tokushima Kagawa Ehime Kochi Kyushu Fukuoka Saga Nagasaki Oita Kumamoto Miyazaki Kagoshima Okinawa Major cities Hokkaido Sapporo Asahikawa Hakodate Kushiro Tohoku Sendai Aomori Akita Morioka Tsuruoka Fukushima Hokuriku Shinetsu Kanazawa Niigata Toyama Nagano Matsumoto Fukui Kanto Tokyo Yokohama Sai"
+      },
+      {
+        "source_name": "Central Japan Railway Company",
+        "title": "JR Central — Shinkansen Mobile Phone Guidance",
+        "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+        "domain": "jr-central.co.jp",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "57c6daa3440b8eabca3d01bad570318fc908fb0e8ee1603f4cad2e370d0ef05f",
+        "excerpt": "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen? How to buy tickets? Where to put luggage? How to read signs? Read this, and you will become a \"Shinkansen Master\"! Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route. The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route. Since 1964, we have maintained a perfect safety record with on board passenger fatalities, uniting the nation’s economy and culture. Dedicated to safety, precision, and comfort, we ensure every guest enjoys a flawless journey. Let the Tokaido Shinkansen—where tradition meets innovation—become an unforgettable part of your story. Why Choose Shinkansen? Where Moving Becomes a Moving Memory The Shinkansen is more than just a high-speed train; it is a space where Japanese culture and Omotenashi (hospitality) come together. We turn the time between cities into a highlight of your adventure, ensuring that the journey itself is as enriching as the destination. Discover how we elevate your travel experience. Watch the film Direct City-to-City Access Skip the airport transfers and long security lines. Travel from Tokyo Station to Shin-Osaka in just 2 hours 21 minutes. Since stations are in the city center, your sightseeing adventure begins the moment you arrive. Unmatched Frequency & Punctuality With \"Nozomi\" trains departing every few minutes during peak times, your schedule stays "
+      }
+    ],
+    "primary_sources_reviewed": [
+      {
+        "source_name": "Japan National Tourism Organization — How to travel by train and bus in Japan",
+        "url": "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "domain": "japan.travel",
+        "source_type": "official_primary_source",
+        "text_sha256": "cac7d0075ea1f7f460ac910d9c5a3516a854c380146a4d1b86283375648e4c02",
+        "excerpt": "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) HOME Back Destinations All Hokkaido Tohoku Aomori Akita Iwate Yamagata Miyagi Fukushima Hokuriku Shinetsu Niigata Toyama Ishikawa Fukui Nagano Kanto Tokyo Kanagawa Chiba Saitama Ibaraki Tochigi Gunma Tokai Yamanashi Shizuoka Gifu Aichi Mie Kansai Kyoto Osaka Shiga Hyogo Nara Wakayama Chugoku Tottori Shimane Okayama Hiroshima Yamaguchi Shikoku Tokushima Kagawa Ehime Kochi Kyushu Fukuoka Saga Nagasaki Oita Kumamoto Miyazaki Kagoshima Okinawa Major cities Hokkaido Sapporo Asahikawa Hakodate Kushiro Tohoku Sendai Aomori Akita Morioka Tsuruoka Fukushima Hokuriku Shinetsu Kanazawa Niigata Toyama Nagano Matsumoto Fukui Kanto Tokyo Yokohama Sai",
+        "claim_passages": [
+          {
+            "claim": "Japan National Tourism Organization's train and bus guide advises passengers to refrain from talking on the phone while on the train.",
+            "exact_passages": [
+              "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (",
+              "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+              "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE How to travel by train and bus in Japan OVERVIEW KEYWORDS HOME Stories & Guides How to travel by train and bus in Japan When traveling throughout Japan, most visitors use public transport, such as trains, the shinkansen (bullet train), and buses.",
+              "Recommended for You Story & Guide Traveling by Rail Regional JR Rail Passes Japan Railways (JR) Transportation in Japan Helpful Links First-time Visitors Weather in Japan Japan Tours & Activities FAQ Japan Photo & Video Library Links Related JNTO Sites JNTO Corporate Website Japan Convention Bureau About JNTO Who We Are Contact us Brochure Request logo inline-list Privacy Policy Cookie Policy Terms of Use social-media facebook instagram youtube twitter Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (Engli"
+            ]
+          },
+          {
+            "claim": "JR Central's Shinkansen guide recommends stepping into the deck area between cars if a passenger needs to make a voice call.",
+            "exact_passages": [
+              "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (",
+              "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+              "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE How to travel by train and bus in Japan OVERVIEW KEYWORDS HOME Stories & Guides How to travel by train and bus in Japan When traveling throughout Japan, most visitors use public transport, such as trains, the shinkansen (bullet train), and buses.",
+              "However, on a long-distance train such as the shinkansen, it is okay to use the corridor between cars for this."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "JR Central — Shinkansen Perfect Guide",
+        "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+        "domain": "jr-central.co.jp",
+        "source_type": "official_rail_operator",
+        "text_sha256": "57c6daa3440b8eabca3d01bad570318fc908fb0e8ee1603f4cad2e370d0ef05f",
+        "excerpt": "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen? How to buy tickets? Where to put luggage? How to read signs? Read this, and you will become a \"Shinkansen Master\"! Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route. The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route. Since 1964, we have maintained a perfect safety record with on board passenger fatalities, uniting the nation’s economy and culture. Dedicated to safety, precision, and comfort, we ensure every guest enjoys a flawless journey. Let the Tokaido Shinkansen—where tradition meets innovation—become an unforgettable part of your story. Why Choose Shinkansen? Where Moving Becomes a Moving Memory The Shinkansen is more than just a high-speed train; it is a space where Japanese culture and Omotenashi (hospitality) come together. We turn the time between cities into a highlight of your adventure, ensuring that the journey itself is as enriching as the destination. Discover how we elevate your travel experience. Watch the film Direct City-to-City Access Skip the airport transfers and long security lines. Travel from Tokyo Station to Shin-Osaka in just 2 hours 21 minutes. Since stations are in the city center, your sightseeing adventure begins the moment you arrive. Unmatched Frequency & Punctuality With \"Nozomi\" trains departing every few minutes during peak times, your schedule stays ",
+        "claim_passages": [
+          {
+            "claim": "Japan National Tourism Organization's train and bus guide advises passengers to refrain from talking on the phone while on the train.",
+            "exact_passages": [
+              "However, out of respect for other passengers, please refrain from making voice calls or watching videos with the sound on.",
+              "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+              "Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route.",
+              "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route."
+            ]
+          },
+          {
+            "claim": "JR Central's Shinkansen guide recommends stepping into the deck area between cars if a passenger needs to make a voice call.",
+            "exact_passages": [
+              "If you need to take a call, we recommend stepping into the deck area between the cars.",
+              "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+              "Merits of Shinkansen Online Reservation All on mobile from booking online to getting on board Use QR-Ticket to make your travel smooth Change reservations easily Save Your budget anytime reasonable At the Gate: Scan & Go Find the gate with a QR code scanner.",
+              "For a trip between Tokyo and Osaka, the Shinkansen consumes about 1/8th the energy and emits only 1/12th the CO2 per seat compared to airplanes."
+            ]
+          }
+        ]
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Japan National Tourism Organization's train and bus guide advises passengers to refrain from talking on the phone while on the train.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages from the Japan National Tourism Organization's guide mention train and bus travel in Japan, but they do not contain any text advising passengers to refrain from talking on the phone."
+      },
+      {
+        "claim": "JR Central's Shinkansen guide recommends stepping into the deck area between cars if a passenger needs to make a voice call.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://global.jr-central.co.jp/en/goldenroute/shinkansen/"
+        ],
+        "exact_quote": "If you need to take a call, we recommend stepping into the deck area between the cars.",
+        "explanation": "JR Central's Shinkansen guide explicitly states that if you need to take a call, they recommend stepping into the deck area between the cars."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Japan National Tourism Organization's train and bus guide advises passengers to refrain from talking on the phone while on the train.",
+        "sources": [
+          {
+            "url": "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+            "domain": "japan.travel",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (",
+              "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+              "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE How to travel by train and bus in Japan OVERVIEW KEYWORDS HOME Stories & Guides How to travel by train and bus in Japan When traveling throughout Japan, most visitors use public transport, such as trains, the shinkansen (bullet train), and buses.",
+              "Recommended for You Story & Guide Traveling by Rail Regional JR Rail Passes Japan Railways (JR) Transportation in Japan Helpful Links First-time Visitors Weather in Japan Japan Tours & Activities FAQ Japan Photo & Video Library Links Related JNTO Sites JNTO Corporate Website Japan Convention Bureau About JNTO Who We Are Contact us Brochure Request logo inline-list Privacy Policy Cookie Policy Terms of Use social-media facebook instagram youtube twitter Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (Engli"
+            ]
+          },
+          {
+            "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+            "domain": "jr-central.co.jp",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "However, out of respect for other passengers, please refrain from making voice calls or watching videos with the sound on.",
+              "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+              "Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route.",
+              "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route."
+            ]
+          },
+          {
+            "url": "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+            "domain": "japan.travel",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (",
+              "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+              "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE How to travel by train and bus in Japan OVERVIEW KEYWORDS HOME Stories & Guides How to travel by train and bus in Japan When traveling throughout Japan, most visitors use public transport, such as trains, the shinkansen (bullet train), and buses.",
+              "Recommended for You Story & Guide Traveling by Rail Regional JR Rail Passes Japan Railways (JR) Transportation in Japan Helpful Links First-time Visitors Weather in Japan Japan Tours & Activities FAQ Japan Photo & Video Library Links Related JNTO Sites JNTO Corporate Website Japan Convention Bureau About JNTO Who We Are Contact us Brochure Request logo inline-list Privacy Policy Cookie Policy Terms of Use social-media facebook instagram youtube twitter Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (Engli"
+            ]
+          },
+          {
+            "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+            "domain": "jr-central.co.jp",
+            "source_type": "official_rail_operator",
+            "exact_passages": [
+              "However, out of respect for other passengers, please refrain from making voice calls or watching videos with the sound on.",
+              "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+              "Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route.",
+              "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "JR Central's Shinkansen guide recommends stepping into the deck area between cars if a passenger needs to make a voice call.",
+        "sources": [
+          {
+            "url": "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+            "domain": "japan.travel",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (",
+              "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+              "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE How to travel by train and bus in Japan OVERVIEW KEYWORDS HOME Stories & Guides How to travel by train and bus in Japan When traveling throughout Japan, most visitors use public transport, such as trains, the shinkansen (bullet train), and buses.",
+              "However, on a long-distance train such as the shinkansen, it is okay to use the corridor between cars for this."
+            ]
+          },
+          {
+            "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+            "domain": "jr-central.co.jp",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "If you need to take a call, we recommend stepping into the deck area between the cars.",
+              "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+              "Merits of Shinkansen Online Reservation All on mobile from booking online to getting on board Use QR-Ticket to make your travel smooth Change reservations easily Save Your budget anytime reasonable At the Gate: Scan & Go Find the gate with a QR code scanner.",
+              "For a trip between Tokyo and Osaka, the Shinkansen consumes about 1/8th the energy and emits only 1/12th the CO2 per seat compared to airplanes."
+            ]
+          },
+          {
+            "url": "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+            "domain": "japan.travel",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "How to travel by train and bus in Japan | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (",
+              "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+              "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE How to travel by train and bus in Japan OVERVIEW KEYWORDS HOME Stories & Guides How to travel by train and bus in Japan When traveling throughout Japan, most visitors use public transport, such as trains, the shinkansen (bullet train), and buses.",
+              "However, on a long-distance train such as the shinkansen, it is okay to use the corridor between cars for this."
+            ]
+          },
+          {
+            "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+            "domain": "jr-central.co.jp",
+            "source_type": "official_rail_operator",
+            "exact_passages": [
+              "If you need to take a call, we recommend stepping into the deck area between the cars.",
+              "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+              "Merits of Shinkansen Online Reservation All on mobile from booking online to getting on board Use QR-Ticket to make your travel smooth Change reservations easily Save Your budget anytime reasonable At the Gate: Scan & Go Find the gate with a QR code scanner.",
+              "For a trip between Tokyo and Osaka, the Shinkansen consumes about 1/8th the energy and emits only 1/12th the CO2 per seat compared to airplanes."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages for the Japan National Tourism Organization website do not include the specific content regarding phone call etiquette, preventing verification of that claim.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

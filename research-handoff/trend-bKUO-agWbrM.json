@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-bKUO-agWbrM",
-  "created_at": "2026-12-30T05:09:14.908400+00:00",
+  "created_at": "2026-12-30T09:10:38.427710+00:00",
   "destination": "Video Generator Agent",
   "topic": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
   "hook": "Kya Jupiter ka yeh famous laal daag sach mein 350 saal se chal raha hai, ya kahani kuch aur hai?",
@@ -63,17 +63,17 @@
       "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
       "domain": "esa.int",
       "source_type": "independent_publisher_article",
-      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "text_sha256": "4011ab84b75fad95d9e780bc8b6301ba2d2403f9bf9bfce19ce705f06f40962f",
       "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
     },
     {
-      "source_name": "MIT Technology Review",
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "domain": "technologyreview.com",
+      "source_name": "ScienceDaily",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "domain": "sciencedaily.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
-      "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
+      "text_sha256": "306df07a1b6989aeb1d3740fff916a48315ec3c0a130f463be1f0437e647b8be",
+      "excerpt": "A bizarre contagious cancer is spreading from fish to fish | ScienceDaily Science News from research organizations A bizarre contagious cancer is spreading from fish to fish Date: December 22, 2026 Source: University of Vermont Summary: Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists in Vermont have been studying catfish with mysterious black lesions—like this one. They were surprised to learn that the lesions are melanoma skin cancer and more surprised to discover that the cancer is transmissible, moving from fish to fish like a parasite. This is the first time a transmissible cancer has been found in a freshwater animal and only the fourth time in any animal. The diseased fish were first found in Lake Memphremagog on the Vermont/Quebec border, but now the team has found fish with this cancer in other lakes in New England and Canada. Credit: Vermont Fish & Wildlife A mysterious disease that causes raised black lesions on catfish in Lake Memphremagog and other lakes across New England and Canada has turned out to be something remarkably unusual: the first known transmissible cancer in freshwater fish. Rather than developing independently in each infected fish, the cancer spreads when living tumor cells pass from one animal to another. In this way, the cancer cell"
     }
   ],
   "primary_source_candidates": [],
@@ -86,7 +86,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided retrieved passages contain any text discussing the 17th-century spot or Jupiter's Great Red Spot."
+        "explanation": "The retrieved passages discuss Henry David Thoreau's observations of catfish and galaxy observations by the James Webb Space Telescope. None of the passages mention Jupiter, 17th-century astronomical observations, or the Great Red Spot."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -97,7 +97,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided retrieved passages contain any text discussing Jupiter's storm observations or early astronomers like Cassini."
+        "explanation": "The provided passages discuss Webb telescope galaxy observations and a fossil discovery of an extinct salamander. There is no mention of Jupiter, storm observation timelines, or historical astronomers such as Cassini."
       },
       "exact_quote_found_in_retrieved_passage": false
     }
@@ -113,10 +113,12 @@
           "exact_passages": []
         },
         {
-          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-          "domain": "technologyreview.com",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "While visiting the Concord River in Massachusetts in July 1852, Thoreau recorded an unusual observation: \"one of these large pouts [catfish] had a very large velvet-black spot, which included the right pectoral fin; a kind of disease I have often observed on them.\" Six years later, Thoreau described another diseased catfish in the Assabet, a tributary of the Concord River, writing: \"I see a pout this afternoon in the Assabet\" and describing it as \"lying on the bottom, near the shore, evidently diseased."
+          ]
         }
       ]
     },
@@ -127,13 +129,17 @@
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "domain": "esa.int",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "With more details from Webb’s latest observations, the researchers now think that Hebe may orbit the more massive galaxy, GN-z11, much like how some local galaxies of similar mass, called ultra-faint dwarf galaxies, orbit our Milky Way galaxy."
+          ]
         },
         {
-          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-          "domain": "technologyreview.com",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "Monster Salamander With Powerful Jaws Unearthed in Tennessee Fossil Find June 17, 2025  A massive, extinct salamander with jaws like a vice once roamed ancient Tennessee and its fossil has just rewritten what we thought we knew about Appalachian amphibians."
+          ]
         }
       ]
     }

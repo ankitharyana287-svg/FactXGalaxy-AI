@@ -1,0 +1,73 @@
+{
+  "title": "Future ke paani wale gadgets jo reality lagte hain ya sci-fi?",
+  "hook": "Kya aapne kabhi socha hai ki paani peene ke tareeqe itne badal sakte hain?",
+  "voiceover": "Roz hum aam plastic bottles use karte hain, par tech market mein kuch ajeeb aur alag tarah ki bottles aa chuki hain. Jaise ki aisi bottles jo bina electricity ke paani ko thanda rakhne ka daawa karti hain, ya phir wo bottles jo UV light se paani ko saaf karne ki technology use karti hain. Kuch designs toh aise hain jo fold ho jaate hain jab wo khaali ho. Par sawaal ye hai ki kya ye rozana ke istemaal ke liye sach mein zaroori hain ya sirf ek trend? In gadgets ki durability aur asli utility par abhi bhi behas chal rahi hai.",
+  "key_points": [
+    "Market mein innovative paani ki bottles aa rahi hain jo alag features ka daawa karti hain.",
+    "Kuch designs self-cleaning ya UV filtration technology use karne ka kehte hain.",
+    "In products ki lambi umar aur practicality par consumers ke alag-alag reviews hain."
+  ],
+  "caveat": "Is video mein mention ki gayi bottle technologies aur unke claims ki sachai brand ke apne dawo par aadharit hai; inka lab test ya primary source verification abhi baaki hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Aam bottles vs ajeeb nayi bottles",
+      "visual_type": "Stock Footage",
+      "visual": "Split screen showing a standard transparent water bottle on one side and a futuristic metal container on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Tech features ka concept",
+      "visual_type": "Animation",
+      "visual": "An animated graphic showing light rays around a bottle cap, representing UV cleaning concept."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Foldable design ki jhalak",
+      "visual_type": "Product B-Roll",
+      "visual": "A flexible silicone container collapsing into a smaller size when empty."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Kya ye zaroori hain?",
+      "visual_type": "Text Motion Graphics",
+      "visual": "Bold text on screen asking 'Utility or Gimmick?' with a question mark animation."
+    }
+  ],
+  "description": "Kya futuristic water bottles sach mein game changer hain ya bas ek aur marketing trend? Aaiye dekhte hain inke concepts par ek nazar. Yaad rakhiye, har gadget ko kharidne se pehle uski durability zaroor check karein.",
+  "hashtags": [
+    "#TechGadgets",
+    "#SmartBottles",
+    "#Innovation",
+    "#FutureTech",
+    "#Hinglish"
+  ],
+  "claims_to_check": [
+    "Kya UV purification cap wali bottles bina kisi chemical ke 99% bacteria khatam kar sakti hain?",
+    "Kya foldable silicone bottles zyada lambe samay tak bina leak kiye chal sakti hain?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/WQakGIQ4vm8"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/WQakGIQ4vm8"
+  ],
+  "trend_reference_title": "3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts",
+  "trend_reference_channel": "FACTO XAURA ",
+  "trend_score_at_discovery": 90.35,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-WQakGIQ4vm8",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T09:08:57.180015+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T09:10:38.381369+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

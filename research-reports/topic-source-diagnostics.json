@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T07:03:48.033315+00:00",
+  "generated_at": "2026-12-30T09:08:57.119998+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
-      "query": "national tourism organization faq says people usually avoid",
+      "query": "national tourism organization train and bus guide advises",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 1,
+      "google_news_allowlisted": 2,
+      "saved_candidates": 2,
       "official_sources_seeded": 1,
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-x3WwL4qJdfA.json",
-      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
+      "draft": "trend-WQakGIQ4vm8.json",
+      "query": "market innovative paani bottles rahi alag features daawa",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -32,8 +32,8 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift sath aapki speed bhi hoti free fall",
+      "draft": "trend-KAET_ubouK0.json",
+      "query": "event horizon baad gravity extreme asar hota spaghettification",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -42,26 +42,16 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "formatting baad computer kuch bhi naya save karein",
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "great red spot earth size bhi bada massive",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-ccQ2EcsdPik.json",
-      "query": "cargo ships apne massive size weight bawajood samandar",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 4,
-      "official_sources_seeded": 4,
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 0,
+  "candidates_saved_this_run": 1,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n
