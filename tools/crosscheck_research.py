@@ -172,6 +172,15 @@ def claim_quote_is_semantically_specific(claim, quote):
         return ("water" in quote_text and "molecul" in quote_text
                 and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
                 and "heat" in quote_text)
+    # Handle a negatively phrased myth-check claim. The exact source must
+    # explicitly negate cooking "from the inside out"; mere topic overlap
+    # or a positive statement must never count as support.
+    if "inside out" in claim_text and "cook" in claim_text:
+        has_negation = any(phrase in quote_text for phrase in (
+            "does not cook", "do not cook", "doesn't cook",
+            "does not cook food", "not cook food"
+        ))
+        return has_negation and "inside out" in quote_text
     stop = STOP | {"does", "do", "did", "make", "like", "such", "inside", "from",
                    "food", "foods", "microwave", "microwaves", "oven", "ovens"}
     words = [w for w in re.findall(r"[a-z0-9]{3,}", claim_text)
