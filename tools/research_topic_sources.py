@@ -116,7 +116,7 @@ def add_official_topic_sources(draft, path, seen):
         ])
     if any(term in context for term in japan_terms):
         official.extend([
-            ("Japan National Tourism Organization — Rules and Manners FAQ", "https://www.japan.travel/en/faq/", "japan.travel", "Japan National Tourism Organization"),
+            ("Japan National Tourism Organization — How to travel by train and bus in Japan", "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/", "japan.travel", "Japan National Tourism Organization"),
             ("JR Central — Shinkansen Mobile Phone Guidance", "https://global.jr-central.co.jp/en/goldenroute/shinkansen/", "jr-central.co.jp", "Central Japan Railway Company")
         ])
     count = 0
