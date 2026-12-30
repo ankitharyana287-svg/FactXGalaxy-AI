@@ -17,7 +17,7 @@ ALLOWED_ARTICLE = {
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
-    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
+    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
 }
 PRIMARY_DOMAINS = {
     "doi.org": "doi_record", "arxiv.org": "preprint",
@@ -133,6 +133,20 @@ def main():
                         "domain": "www.fsis.usda.gov",
                         "source_type": "official_primary_source",
                         "link_text": "USDA FSIS — Cooking with Microwave Ovens",
+                        "discovered_from": "topic-specific official source seed"
+                    },
+                    {
+                        "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
+                        "domain": "www.cfs.gov.hk",
+                        "source_type": "official_food_safety_authority",
+                        "link_text": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
+                        "discovered_from": "topic-specific official source seed"
+                    },
+                    {
+                        "url": "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens",
+                        "domain": "www.epa.gov",
+                        "source_type": "official_agency",
+                        "link_text": "U.S. EPA — Non-Ionizing Radiation Used in Microwave Ovens",
                         "discovered_from": "topic-specific official source seed"
                     },
                     {
