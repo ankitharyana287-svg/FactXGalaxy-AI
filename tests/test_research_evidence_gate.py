@@ -43,6 +43,32 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://official.example/a", "exact_passages": ["real source text"]}]}))
 
 
+    def test_generic_molecule_quote_cannot_verify_water_molecule_claim(self):
+        check = {
+            "claim": "Do microwaves cause water molecules in food to vibrate and produce heat?",
+            "status": "supported",
+            "exact_quote": "Microwaves cause molecules in food to vibrate and generate heat.",
+            "supporting_source_urls": ["https://official.example/microwave"],
+        }
+        sources = [{
+            "url": "https://official.example/microwave",
+            "exact_passages": ["Microwaves cause molecules in food to vibrate and generate heat."]
+        }]
+        self.assertFalse(claim_quote_is_source_grounded(check, sources))
+
+    def test_water_specific_quote_can_verify_water_molecule_claim(self):
+        check = {
+            "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+            "status": "supported",
+            "exact_quote": "Microwaves excite molecules inside food such as water which rotate and generate heat.",
+            "supporting_source_urls": ["https://official.example/microwave"],
+        }
+        sources = [{
+            "url": "https://official.example/microwave",
+            "exact_passages": ["Microwaves excite molecules inside food such as water which rotate and generate heat."]
+        }]
+        self.assertTrue(claim_quote_is_source_grounded(check, sources))
+
     def test_quote_from_different_source_cannot_verify_claim(self):
         check = {
             "claim": "Claim A", "status": "supported",
