@@ -80,5 +80,31 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
         self.assertFalse(any("organisms" in p for p in passages))
 
 
+    def test_microwave_sources_match_microwave_topic(self):
+        topic = ("Microwave Food Ko Kaise Garam Karta Hai? Magnetron, water molecules, "
+                 "fat, sugar, heat and inside-out heating.")
+        anchors = named_anchors(topic)
+        body = ("Microwave ovens use a magnetron. Microwaves cause water molecules in food "
+                "to vibrate, producing heat. Microwave energy is also absorbed by water, "
+                "fats and sugars. Thick foods are not cooked from the inside out; microwaves "
+                "penetrate only to a limited depth and the center heats by conduction.")
+        self.assertTrue(source_matches_topic("FDA — Microwave Ovens", body, topic, anchors))
+
+    def test_microwave_claim_passages_are_retrieved(self):
+        topic_words = {"microwave", "microwaves", "food", "magnetron", "water",
+                       "molecules", "fat", "fats", "sugar", "sugars", "heat"}
+        claim_one = ("Do microwave ovens heat food as microwave energy is absorbed by "
+                     "water, fats and sugars, producing rapid molecular motion and heat?")
+        claim_two = ("Do microwaves penetrate food only to a limited depth, with the center "
+                     "of thick foods heated mainly by conduction rather than from the inside out?")
+        body = ("At that frequency, power is readily absorbed by water, fats and sugars, "
+                "resulting in very fast vibration and high temperatures that cook the food. "
+                "Microwaves penetrate the food to a depth of 1 to 1½ inches. In thicker pieces "
+                "of food, the microwaves don't reach the center. That area would cook by "
+                "conduction of heat from the outer areas of the food into the middle.")
+        self.assertTrue(retrieve_passages(claim_one, body, topic_words=topic_words))
+        self.assertTrue(retrieve_passages(claim_two, body, topic_words=topic_words))
+
+
 if __name__ == "__main__":
     unittest.main()
