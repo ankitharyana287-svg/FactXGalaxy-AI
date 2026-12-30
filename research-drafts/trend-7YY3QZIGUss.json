@@ -1,0 +1,157 @@
+{
+  "title": "Kyu Mausam Badal Raha Hai? Climate Shifts ke Asli Karan",
+  "hook": "Kya aapko pata hai ki hawa ka rukh badalte hi hamare shehar ka temperature itna kyun gir jata hai?",
+  "voiceover": "Dosto, jab bhi hum mausam me achanak badlav dekhte hain, toh hamare mann me yehi sawaal aata hai ki aakhir ye kyu ho raha hai. Kuch experts ka kehna hai ki atmospheric pressure aur ocean currents me hone wale minor shifts iske peeche ho sakte hain. Lekin kya ye sabhi badlav sirf natural cycles ki wajah se hain ya isme human activity ka bhi koi role hai? Iske alawa, wind patterns me hone wale variations bhi local climate ko directly affect karte hain. Halanki, exact trigger points ko lekar scientists abhi bhi research kar rahe hain. Isliye, kisi bhi final conclusion par pahunchne se pehle current meteorological data ko verify karna zaroori hai.",
+  "key_points": [
+    "Atmospheric pressure aur ocean currents climate ko affect karte hain.",
+    "Wind patterns local temperature me sudden changes la sakte hain.",
+    "Scientists abhi bhi exact triggers par research kar rahe hain."
+  ],
+  "caveat": "Weather patterns aur climate shifts par data lagataar update hota hai, isliye isko ek dynamic topic mana jata hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Mausam me achanak badlav",
+      "visual_type": "Stock Footage",
+      "visual": "A time-lapse of dark clouds moving quickly over a city skyline."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Atmospheric pressure aur currents",
+      "visual_type": "Animation",
+      "visual": "A 3D graphic showing wind arrows and ocean currents shifting around a globe."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Scientists ki research",
+      "visual_type": "Stock Footage",
+      "visual": "A meteorologist looking at computer screens displaying weather maps and graphs."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Data verification zaroori hai",
+      "visual_type": "Graphic",
+      "visual": "An icon of a checklist overlaying a live weather radar map."
+    }
+  ],
+  "description": "Janiye mausam me hone wale achanak badlavo ke peeche ke scientific factors ke baare me. Ye ek educational exploration hai weather patterns par.",
+  "hashtags": [
+    "#WeatherFacts",
+    "#ClimateScience",
+    "#Education",
+    "#HindiShorts"
+  ],
+  "claims_to_check": [
+    "Do atmospheric pressure and ocean currents alone account for sudden local temperature drops?",
+    "What specific meteorological metrics are currently used to measure wind pattern variations?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/7YY3QZIGUss"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/7YY3QZIGUss"
+  ],
+  "trend_reference_title": "Don&#39;t Touch the Tail! 💥 #facts",
+  "trend_reference_channel": "Ravi Factonic",
+  "trend_score_at_discovery": 69.43,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-7YY3QZIGUss",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T13:02:32.821209+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T13:03:29.705069+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "c0a12c1b5a9684ca58449b0f7ffe4efcd6a91dd16feb7a2bb31f961acfc5a888",
+        "excerpt": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret | ScienceDaily Science News from research organizations The zombie fungus that inspired “The Last of Us” has a disturbing new secret Date: December 29, 2026 Source: Queen Mary University of London Summary: Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY The fungus Ophiocordyceps llyodii bursts out of an infected ant. Credit: Phil Hoenle Deep in the tropical forests of Malaysian Borneo, scientists have discovered that ants killed by a notorious fungus can remain clinging to plants for at least 10 months after death. The discovery reveals another unsettling detail about the real fungus that inspired the zombie outbreak in HBO's popular drama The Last of Us , which is set to return in 2027. Researchers found that ants infected with Ophiocordyceps unilateralis remain attached to vegetation far longer than other small creatures killed by similar fungi. Their ability to \"hang on\" also exceeded scientists' expectations. The findings come from an international study led by a team that included ecologist Dr. Tom Fayle of Queen Mary University of London and published in the journal PeerJ . How Zombie Fungi Take Control of Ants The warmth and humidity of tropical forests create ideal conditions for fungi to flourish. Some h"
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "Here are the climate highs and lows of 2026",
+        "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "2bb022acd0e9fadbefa8b5b3360e93105c879dcc061a6b5d9902dc48ec5224ed",
+        "excerpt": "Here are the climate highs and lows of 2026 | MIT Technology Review Skip to Content EXECUTIVE SUMMARY Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in many countries. On the other hand, a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash floods that killed thousands in Nepal, and the war in Iran sent energy markets reeling. Global temperatures continued to climb as well, surpassing 2 °C above preindustrial levels in November. As the year comes to a close, our senior climate reporter Casey Crownhart and senior climate editor James Temple decided to compare notes on how recent events have left them feeling about the world’s ability to grapple with one of the greatest challenges of our era. Here’s the good news, and the not-so-good news, that we followed this year. Good news: An emissions turning point? Global greenhouse-gas emissions are projected to fall by about 0.4% in 2026 . That’s not exactly a reason to rejoice on its own: Experts say the drop is largely a short-term effect of the energy shock from the war in Iran—as fossil-fuel prices spiked, demand naturally fell. But there are still reasons to be optimistic about this measure of how the world is doing on climate change. For one, things could be a whole lo"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Do atmospheric pressure and ocean currents alone account for sudden local temperature drops?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding atmospheric pressure, ocean currents, or sudden local temperature drops."
+      },
+      {
+        "claim": "What specific meteorological metrics are currently used to measure wind pattern variations?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention specific meteorological metrics used to measure wind pattern variations."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Do atmospheric pressure and ocean currents alone account for sudden local temperature drops?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "A 115-Year Study Reveals a Surprising Answer Print Email Share Breaking this hour Popular Sweetener May Increase Stroke Risk Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Zombie Ants Have a 10-Month Death Grip Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure Trending Topics this week PLANTS & ANIMALS Trees Cats Fish EARTH & CLIMATE Geography Earthquakes Ice Ages FOSSILS & RUINS Ancient Civilizations Lost Treasures Early Humans Strange & Offbeat PLANTS & ANIMALS A Biz"
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "What specific meteorological metrics are currently used to measure wind pattern variations?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "\"These fungi are often used as a kind of insecticide in agricultural areas and so our findings will potentially help with understanding how to improve their use in this way.\" Why Fungal Outbreaks May Be Misleading The discovery that infected bodies can remain visible for so many months could change how scientists estimate the frequency of fungal infections in the wild.",
+              "To learn more about how these insects conquered the world, scientists used a combination of fossils, DNA, and data on the habitat preferences of modern species ...",
+              "TRENDING AT SCITECHDAILY.com Thousands of Sharks Are Vanishing From South Florida’s Winter Waters A Hidden Brain Mechanism May Explain How We Mentally Navigate the World Scientists Warn That Letting Kids Sip Alcohol May Have Lasting Consequences Are Humans Getting Smarter or Dumber?"
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "But there are still reasons to be optimistic about this measure of how the world is doing on climate change.",
+              "EVs and solar and wind power are expected to offset between 64% and 79% of the emissions associated with increasing power demand through 2028.",
+              "Here are the climate highs and lows of 2026 | MIT Technology Review Skip to Content EXECUTIVE SUMMARY Covering climate change in any given year requires making sense of a mishmash of advances and setbacks.",
+              "Cheap energy technologies are making a massive difference for our climate future."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages do not contain information addressing either of the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  }
+}

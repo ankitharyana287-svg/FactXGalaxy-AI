@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:43:08.066945+00:00",
+  "generated_at": "2026-12-30T13:02:32.384002+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -32,6 +32,16 @@
       "rejected_low_overlap": 0
     },
     {
+      "draft": "trend-7YY3QZIGUss.json",
+      "query": "atmospheric pressure ocean currents climate affect karte wind",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 5,
+      "saved_candidates": 2,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 2
+    },
+    {
       "draft": "trend-tAM2zdZXvPc.json",
       "query": "formatting baad computer kuch bhi naya save karein",
       "gdelt_results": 0,
@@ -40,16 +50,6 @@
       "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-oHoUtSgcBm4.json",
-      "query": "rockets use retro-propulsion slow down during atmospheric descent",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 3,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 2
     },
     {
       "draft": "trend-phg0VPD62w4.json",
@@ -62,8 +62,18 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-ccQ2EcsdPik.json",
-      "query": "cargo ships apne massive size weight bawajood samandar",
+      "draft": "trend-x3WwL4qJdfA.json",
+      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-wyt4zj2csOs.json",
+      "query": "story cruise ship built",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -72,6 +82,6 @@
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 0,
+  "candidates_saved_this_run": 2,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

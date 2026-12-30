@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T12:41:48.571732+00:00
+- Generated: 2026-12-30T13:00:54.993396+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -16,7 +16,7 @@
 | [WHO WAS CALLING AARAV? 😨 \| Hindi Horror Story Part 4](https://www.youtube.com/watch?v=bPzvtSb3mkM) | 710 | 5 | 0 |
 | [Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯](https://www.youtube.com/watch?v=bIc2uAezTok) | 30 | 0 | 0 |
 | [उसके पीछे उसके पापा खड़े थे! 😨 \| Hindi Horror Story Part 3 #shorts](https://www.youtube.com/watch?v=_Kx4fXQmasE) | 153 | 2 | 0 |
-| [उसके फोन से उसी का मैसेज आया! 😨 \| 12 बजे दरवाज़े पर कौन था? PART 2 #shorts](https://www.youtube.com/watch?v=ztg9boLdcvg) | 15 | 0 | 0 |
+| [उसके फोन से उसी का मैसेज आया! 😨 \| 12 बजे दरवाज़े पर कौन था? PART 2 #shorts](https://www.youtube.com/watch?v=ztg9boLdcvg) | 16 | 0 | 0 |
 | [12 बजे दरवाज़े पर कौन था? 😨 \| Hindi Horror Story \| Anime Horror #shorts](https://www.youtube.com/watch?v=hjHlefAZEKE) | 316 | 3 | 0 |
 | [Desi Swag 🔥 \| Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic](https://www.youtube.com/watch?v=qdX_K6ICsqw) | 13 | 0 | 0 |
 | [Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong](https://www.youtube.com/watch?v=QRMFD1P89qE) | 6 | 0 | 0 |
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,098 | 3,020.4 | 4.67% | 84.80 |
-| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 6,830 | 883.9 | 1.45% | 69.30 |
-| 3 | [#automobile #farming #lifeisbutadream #facts #shorts #technology #agrifuture](https://www.youtube.com/shorts/NGjeHSlkRr4) — Vishnu Chauhan  | 9,610 | 923.3 | 0.60% | 68.89 |
-| 4 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 8,046 | 818.5 | 1.06% | 68.14 |
-| 5 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 580 | 794.5 | 0.17% | 66.96 |
-| 6 | [Pakistan Ki Desi Washing Machine 😱](https://www.youtube.com/shorts/Bsu1-f31tM0) — All FACT  | 7,039 | 628.9 | 1.98% | 66.43 |
-| 7 | [सूरज पीला नहीं है! 😱 Sun Ka Asli Color](https://www.youtube.com/shorts/IBkmMrxaxKA) — Gagan Holik  | 742 | 697.1 | 0.67% | 66.16 |
-| 8 | [इंसान की आँख कैमरे से भी ज्यादा एडवांस है! 😱👁️ \| Amazing Science Facts #shorts #viral #facts #trend](https://www.youtube.com/shorts/tyXA_yWjAFM) — Facts Mines | 723 | 563.2 | 1.11% | 64.46 |
-| 9 | [Kya Megalodon Aaj Bhi Zinda Hai? 🦈 #shorts #facts #whatif #hindi](https://www.youtube.com/shorts/2_oY1HQT5ag) — WonderDesi | 813 | 536.5 | 1.48% | 64.35 |
-| 10 | [Plastic Tho Petrol Cheyacha? 😱⛽ \| Plastic to Fuel Technology \| Telugu Facts #shorts #petrol #youtube](https://www.youtube.com/shorts/sNNtRq61ehU) — StoryVerseToons-Telugu | 882 | 453.7 | 1.25% | 62.44 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,169 | 2,908.6 | 4.67% | 84.42 |
+| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 7,383 | 917.7 | 1.40% | 69.62 |
+| 3 | [Don&#39;t Touch the Tail! 💥 #facts](https://www.youtube.com/shorts/7YY3QZIGUss) — Ravi Factonic | 454 | 848.6 | 1.98% | 69.43 |
+| 4 | [#automobile #farming #lifeisbutadream #facts #shorts #technology #agrifuture](https://www.youtube.com/shorts/NGjeHSlkRr4) — Vishnu Chauhan  | 9,880 | 921.1 | 0.59% | 68.85 |
+| 5 | [Parle G Biscuits Disappear! 😳 #shorts #facts #didyouknow #3danimation](https://www.youtube.com/shorts/jI2nhzKMa0o) — STRANGE LOGIC | 468 | 929.2 | 0.00% | 68.35 |
+| 6 | [🐜 Amazing Facts About Ants 😱 \| चींटियों के ये राज़ जानकर हैरान रह जाओगे! #facts #shorts](https://www.youtube.com/shorts/dZK4ZWKJe0Q) — Amazing tathya 🧠 | 461 | 867.0 | 0.00% | 67.66 |
+| 7 | [How a Hernia Can Cut Off Blood Flow 😱🩺 #shorts](https://www.youtube.com/shorts/Oqo-6dsbsiw) — Don Games | 858 | 812.6 | 0.00% | 67.01 |
+| 8 | [Why Cold Bottle Get Wet on the Outside #shorts #ytshorts #science #condensation #waterbottle #facts](https://www.youtube.com/shorts/Ds8Jdk_BfiM) — IT'S NEXUS | 171 | 341.6 | 8.19% | 66.55 |
+| 9 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 753 | 718.3 | 0.13% | 65.92 |
+| 10 | [सूरज पीला नहीं है! 😱 Sun Ka Asli Color](https://www.youtube.com/shorts/IBkmMrxaxKA) — Gagan Holik  | 922 | 666.8 | 0.76% | 65.80 |
 
 ## Weekly content direction
 

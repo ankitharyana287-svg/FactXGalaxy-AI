@@ -1,0 +1,16 @@
+{
+  "id": "960e6ad0b7b3",
+  "source_name": "NOAA (.gov)",
+  "title": "Ocean currents - NOAA (.gov)",
+  "feed_summary": "Ocean currents &nbsp;&nbsp; NOAA (.gov)",
+  "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV0hYWExsdVBINmFqTFdWTnZraklNUHNaSFRSUDRhTjRwendWWHlQT2NPaWRIdVhyT2QyTjQ5OG96ejhrcWN4N1V3M3FNcnJJdS1WdjM2aWswRzNUSGVHbUxWWmczX1Bqel9BWGh2Z0ZmZUhWQXJNUENKNnozM3JBTGg2NTd3dw?oc=5",
+  "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+  "publisher_domain": "noaa.gov",
+  "source_type": "independent_publisher_article",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-7YY3QZIGUss.json",
+  "topic_overlap": 2,
+  "discovered_at": "2026-12-30T13:01:55.022967+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+}
