@@ -1,0 +1,67 @@
+{
+  "title": "Kyun Yeh Island Map Par Hote Hue Bhi Invisible Hai?",
+  "hook": "Duniya ka ek aisa tukda jahan jaana kanoonan mana hai, par kya aap jante hain iske peeche asli wajah kya hai?",
+  "voiceover": "North Sentinel Island ko duniya ki sabse khatarnak jagah kyu kaha jata hai? Aam taur par log sochte hain ki yahan ke log sirf outsiders par hamla karte hain. Par asal sawal yeh hai ki kya yeh isolation unki marzi se hai ya fir iske peeche kuch aur hi kahani hai? Bharat sarkar ne is island ke 5 kilometer ke daayre mein jana poori tarah ban kar rakha hai. Kuch purane records ke mutabiq, yahan ke rehne wale modern duniya ke contact mein aane se bachte hain. Kya yeh unki suraksha ke liye hai, ya fir hamari? Is par abhi bhi poori jankari nahi hai.",
+  "key_points": [
+    "North Sentinel Island ke aas-paas 5 km ka restricted zone hai.",
+    "Yahan ke nivaasi aam taur par baahar ke logon se sampark nahi rakhte.",
+    "Bharat sarkar ne inki aur outsiders ki suraksha ke liye yahan jana ban kiya hai."
+  ],
+  "caveat": "Is island aur yahan ke logon ke baare mein kai baatein dawe ke roop mein boli jaati hain, jinhe historical records ya official data se verify karna baaki hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Map par ek isolated island",
+      "visual_type": "Stock Footage",
+      "visual": "A digital map zooming into a remote island in the ocean with a restricted zone radius circle."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Samundar ki lehren aur ghana jangal",
+      "visual_type": "Stock Footage",
+      "visual": "Cinematic drone shot of dense green forests meeting the blue ocean waves."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Legal warning sign concept",
+      "visual_type": "Graphic Animation",
+      "visual": "An animated danger or restricted entry sign popping up over an ocean background."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Sawaal jo abhi bhi an-suljhe hain",
+      "visual_type": "Motion Graphics",
+      "visual": "A big question mark floating over a vintage parchment map background."
+    }
+  ],
+  "description": "Explore the mystery of North Sentinel Island in this short educational video. We look at why access is restricted and what remains unknown about this isolated place. Remember, this draft contains unverified claims and must be checked against primary sources before publishing.",
+  "hashtags": [
+    "#SentinelIsland",
+    "#UnknownFacts",
+    "#Geografia",
+    "#Shorts",
+    "#Mystery"
+  ],
+  "claims_to_check": [
+    "What are the exact legal boundaries and official notifications set by the Indian government regarding North Sentinel Island?",
+    "What historical records exist detailing outside contact with the Sentinelese people?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/Iwx4QXJckBk"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/Iwx4QXJckBk"
+  ],
+  "trend_reference_title": "Most Dengerous Island |Sentinal Island| #shorts #facts",
+  "trend_reference_channel": "LXN CURIO",
+  "trend_score_at_discovery": 59.54,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-Iwx4QXJckBk",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T19:23:13.399606+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+}

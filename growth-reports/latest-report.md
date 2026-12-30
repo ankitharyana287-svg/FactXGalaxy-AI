@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T18:56:43.019896+00:00
+- Generated: 2026-12-30T19:18:35.323665+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India](https://www.youtube.com/shorts/xsASmJtN0mU) — NexoraTech AI | 1,296 | 36.1 | 2.16% | 38.29 |
-| 2 | [AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts](https://www.youtube.com/shorts/oYW7QTIK1pU) — Toone chuaah  | 503 | 16.9 | 0.60% | 29.42 |
-| 3 | [AI Cyber Attacks in India Explained in 3 Steps 🔐](https://www.youtube.com/shorts/fsGahCOpC1Y) — Simwise  | 279 | 9.1 | 2.15% | 25.24 |
-| 4 | [The Ultimate Hinglish AI Test #Shorts](https://www.youtube.com/shorts/yRObjPRJZHU) — Tech Jugad India | 47 | 7.2 | 2.13% | 23.17 |
-| 5 | [jio payments Bank hack 3.63 3 crore gaye #shorts #trending #viralvideo #video #shortvideo #jio](https://www.youtube.com/shorts/dNbQD3OKEQk) — CRAZY RS | 462 | 8.8 | 0.22% | 23.08 |
-| 6 | [Claude AI Video Hack in 60s #Shorts](https://www.youtube.com/shorts/dFi2fIgt7uQ) — Tech Jugad India | 156 | 5.8 | 1.92% | 21.06 |
-| 7 | [क्या iPhone सच में Android से Safe है? 🔐😂 #shorts](https://www.youtube.com/shorts/cS76FQRfbUU) — Tech Ka Tola | 18 | 0.9 | 16.67% | 16.45 |
-| 8 | [Was India&#39;s Biggest Bank Hacked Last Night? #shorts](https://www.youtube.com/shorts/qZoimn5yJwM) — Root Cause | 106 | 2.9 | 1.89% | 15.62 |
-| 9 | [Who&#39;s Helping The Hackers? 🤖 #cybersecurity #technews](https://www.youtube.com/shorts/e8hMo80dUUE) — Tech Decoction | 67 | 2.6 | 1.49% | 14.37 |
-| 10 | [Hackers Copied Google&#39;s Gemini Code! 3 Big Tech Stories #Shorts](https://www.youtube.com/shorts/ryv13furVic) — REC | 4 | 0.5 | 25.00% | 14.21 |
+| 1 | [Parle G Biscuits Disappear! 😳 #shorts #facts #didyouknow #3danimation](https://www.youtube.com/shorts/jI2nhzKMa0o) — STRANGE LOGIC | 5,985 | 880.3 | 0.02% | 67.83 |
+| 2 | [Most Dengerous Island \|Sentinal Island\| #shorts #facts](https://www.youtube.com/shorts/Iwx4QXJckBk) — LXN CURIO | 2,231 | 384.3 | 0.00% | 59.54 |
+| 3 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 2,296 | 312.7 | 0.44% | 57.92 |
+| 4 | [Realistic 3D Story Video Kaise Banaye \| FREE Claude Skill (Hindi) #shorts](https://www.youtube.com/shorts/VwfDgHZSfJ0) — Teacher Boy  | 1,479 | 253.5 | 2.30% | 57.69 |
+| 5 | [7 FREE AI Tools Part 1 \| Screenshot Le Lo #shorts](https://www.youtube.com/shorts/fR43LC9qay4) — Aman Knowledge Shorts | 883 | 232.5 | 2.94% | 57.47 |
+| 6 | [इतना लंबा नाम सुना है क्या कभी? 😱! #shorts](https://www.youtube.com/shorts/8pJUoiCsymk) — Manu k fact | 1,305 | 273.3 | 0.69% | 56.83 |
+| 7 | [इमरजेंसी में प्लेन हवा में ईंधन क्यों गिराता है? #facts #ShortsHindi](https://www.youtube.com/shorts/ZwmTdCzsvhI) — JIGYASAWORKS | 1,541 | 260.8 | 0.00% | 55.68 |
+| 8 | [Ek daant ne khola 17,000 saal ka raaz! 🦣 (3D) #shorts #3danimation #ai #aivideo #viral #facts #hindi](https://www.youtube.com/shorts/MIJlE38QGU0) — BrainyPrashant  | 988 | 260.0 | 0.00% | 55.65 |
+| 9 | [SUDDEN BLACKOUT 🤯😳#shorts #facts](https://www.youtube.com/shorts/WevAMXOfGhM) — Factio gyan | 1,217 | 212.0 | 0.00% | 53.61 |
+| 10 | [Make Any TRENDING Video for FREE \| Create your own skill #Shorts #aivideo](https://www.youtube.com/shorts/x-XyvJDbwo8) — Ai For Everyone | 1,055 | 189.4 | 0.76% | 53.25 |
 
 ## Weekly content direction
 

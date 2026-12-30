@@ -1,11 +1,11 @@
 # Research Quality Report
 
-- Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 60/100
+- Recent drafts checked: 6 (latest batch, max 5)
+- Average completeness score: 57/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 3/7
-- Evidence gate PASS: 1/7
-- Drafts with at least one retrieved claim passage: 6/7
+- Claims fully supported by exact AI-reviewed passages: 2/6
+- Evidence gate PASS: 1/6
+- Drafts with at least one retrieved claim passage: 4/6
 - Publication allowed: NO
 
 ## Japan train etiquette: phone calls and Shinkansen deck areas
@@ -25,21 +25,7 @@
 ## Microwave Food Ko Kaise Garam Karta Hai? Science Explained
 - Completeness: 76/100
 - Independent review: MIXED
-- Primary-source candidates/reviewed: 5/2
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Kya AI aapki Local Boli samajhta hai?
-- Completeness: 41/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Jupiter Ka Monster Storm: Asli Sach Kya Hai?
-- Completeness: 47/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 0/0
+- Primary-source candidates/reviewed: 7/2
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -50,8 +36,15 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
-- Completeness: 59/100
+## Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
+- Completeness: 24/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Lift Free Fall Myth: Jump Karke Bach Jaoge?
+- Completeness: 41/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none

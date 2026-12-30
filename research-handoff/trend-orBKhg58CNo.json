@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-orBKhg58CNo",
-  "created_at": "2026-12-30T19:02:34.652019+00:00",
+  "created_at": "2026-12-30T19:24:21.049612+00:00",
   "destination": "Video Generator Agent",
   "topic": "Naam Ke Initials Aur Personality: Science Kya Kehti Hai?",
   "hook": "Kya Aapke Naam Ka Pehla Letter Aapki Personality Decide Karta Hai? Research Kuch Aur Batati Hai.",
@@ -116,7 +116,6 @@
         ],
         "exact_quote": "Accept all cookies Accept only essential cookies See our cookie notice Cookie preferences We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.",
         "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
-        "limitations": "No matching information in the provided passages.",
         "corroboration_domains": [
           "esa.int"
         ],
@@ -134,7 +133,6 @@
         ],
         "exact_quote": "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Hannah, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
         "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
-        "limitations": "No matching information in the provided passages.",
         "corroboration_domains": [
           "esa.int",
           "sciencedaily.com"

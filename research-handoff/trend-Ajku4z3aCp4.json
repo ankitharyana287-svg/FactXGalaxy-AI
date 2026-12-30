@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-Ajku4z3aCp4",
-  "created_at": "2026-12-30T19:02:34.653592+00:00",
+  "created_at": "2026-12-30T19:24:21.052300+00:00",
   "destination": "Video Generator Agent",
   "topic": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
   "hook": "Microwave khana andar se hi garam karta hai? Science ka jawab kuch aur hai.",
@@ -54,7 +54,7 @@
     "publisher": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
     "publisher_title": "",
     "published_at": "",
-    "fetched_at": "2026-12-30T19:01:45.943080+00:00",
+    "fetched_at": "2026-12-30T19:23:41.260762+00:00",
     "text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426"
   },
   "independent_evidence": [],
@@ -93,6 +93,20 @@
       "source_type": "official_university_extension",
       "link_text": "Virginia Tech — How Microwave Technology Processes Foods",
       "discovered_from": "topic-specific university source seed"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
+      "domain": "www.psu.edu",
+      "source_type": "university_research_explainer",
+      "link_text": "Penn State — How Do Microwaves Cook Food?",
+      "discovered_from": "topic-specific university source seed"
+    },
+    {
+      "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224035358mp_/https%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+      "domain": "webarchive-beta.loc.gov",
+      "source_type": "official_usda_guidance_archived",
+      "link_text": "USDA FSIS — Cooking with Microwave Ovens (Library of Congress web archive)",
+      "discovered_from": "topic-specific archived official source seed"
     }
   ],
   "primary_sources_reviewed": [
@@ -219,7 +233,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The retrieved passage explicitly states that foods with high water content, like fresh vegetables, cook faster than other foods.",
+        "explanation": "The text explicitly states that foods with a high water content, like fresh vegetables, cook faster than other foods.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -236,7 +250,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The retrieved passage explicitly states that shape, size, fat content, and sugar content influence how quickly a food is heated.",
+        "explanation": "The text explicitly states that food shape, size, fat content, and sugar content influence how quickly a food is heated.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -253,7 +267,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The retrieved passage explicitly states that microwave technology does not cook food from the inside out.",
+        "explanation": "The text explicitly refutes the claim that microwave technology cooks food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],
