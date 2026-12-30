@@ -23,9 +23,10 @@ ALLOWED = {
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
     "nasa.gov", "noaa.gov", "esa.int", "nist.gov", "nsf.gov", "usgs.gov",
-    "data.gov", "who.int", "cdc.gov", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov"
+    "data.gov", "who.int", "cdc.gov", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov",
+    "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org"
 }
-STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them".split())
+STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them japan ke yeh jo sirf wahi wahan waha kya kaise ajeeb rules hain hai tha thi aur par mein me par se ek ek".split())
 
 def publisher_domain(url):
     host = (urlparse(url).hostname or "").lower().rstrip(".")
@@ -122,7 +123,7 @@ def main():
             query_terms = list(dict.fromkeys(terms(context)))[:10]
             if len(query_terms) < 2:
                 continue
-            query = " ".join(query_terms[:6])
+            query = " ".join(query_terms[:8])
             found = []
             gdelt_total = 0
             gdelt_allowed = 0
