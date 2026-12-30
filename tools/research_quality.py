@@ -99,8 +99,27 @@ def main():
                 item.get("url") for item in independent_sources + primary_reviewed
                 if isinstance(item, dict) and urlparse(str(item.get("url", ""))).scheme == "https"
             ]
+            def every_claim_has_two_domains():
+                if not expected_claims:
+                    return False
+                for claim in expected_claims:
+                    domains = set()
+                    for source in passages_by_claim.get(claim, []):
+                        if not isinstance(source, dict) or not source.get("exact_passages"):
+                            continue
+                        parsed = urlparse(str(source.get("url", "")))
+                        if parsed.scheme != "https" or not parsed.hostname:
+                            continue
+                        host = parsed.hostname.lower().rstrip(".")
+                        if host.startswith("www."):
+                            host = host[4:]
+                        domains.add(host)
+                    if len(domains) < 2:
+                        return False
+                return True
             checks = {
                 "complete_schema": not missing,
+                "every_claim_has_two_independent_domains": every_claim_has_two_domains(),
                 "has_source_links": bool(valid_urls) and bool(evidence_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
                 "has_independent_review": bool(independent_sources),
@@ -124,6 +143,7 @@ def main():
             )
             checks["evidence_gate_pass"] = all([
                 checks["has_two_independent_sources"],
+                checks["every_claim_has_two_independent_domains"],
                 checks["has_primary_source_reviewed"],
                 checks["has_primary_research_source"],
                 checks["every_claim_supported_by_ai_review"],
