@@ -94,7 +94,18 @@ def topic_terms(value):
             if w not in STOP and not w.isdigit()}
 
 def named_anchors(value):
-    # Exclude generic headline, format and broad subject words. Otherwise a source\n    # about baboons can match a lizard/food-safety topic merely because both\n    # mention "food", "science" or "shorts". Keep distinctive entities such as\n    # "Lizard", "Pika" or named products as anchors.\n    generic = STOP | {\n        "real", "magic", "sirf", "hype", "secret", "crazy", "amazing",\n        "what", "how", "why", "when", "from", "last", "happens", "happen",\n        "falls", "fall", "into", "your", "shorts", "short", "science",\n        "documentary", "food", "video", "videos", "guide", "explained",\n        "facts", "fact", "truth", "myth", "does", "did", "can", "could",\n        "will", "would", "should", "the", "and", "for", "with", "about",\n        "if", "is", "are", "was", "were"\n    }
+    # Exclude generic headline, format and broad subject words. Otherwise a source
+    # about baboons can match a lizard/food-safety topic merely because both
+    # mention generic words such as food, science or shorts.
+    generic = STOP | {
+        "real", "magic", "sirf", "hype", "secret", "crazy", "amazing",
+        "what", "how", "why", "when", "from", "last", "happens", "happen",
+        "falls", "fall", "into", "your", "shorts", "short", "science",
+        "documentary", "food", "video", "videos", "guide", "explained",
+        "facts", "fact", "truth", "myth", "does", "did", "can", "could",
+        "will", "would", "should", "the", "and", "for", "with", "about",
+        "if", "is", "are", "was", "were"
+    }
     return {w.casefold() for w in re.findall(r"\b(?:[A-Z][a-z]{2,}|[A-Z]{2,})\b", str(value))
             if w.casefold() not in generic and len(w) >= 3}
 
