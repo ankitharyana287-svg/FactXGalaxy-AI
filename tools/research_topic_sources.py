@@ -112,7 +112,7 @@ def get_google_news(query):
 
 def save_candidate(item, related_draft, overlap, seen, target_claim=""):
     url = item.get("url") or item.get("source_url", "")
-    title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
+    title = re.sub(r"\s+", " ", item.get("title", "")).strip()
     host = item.get("publisher_domain") or publisher_domain(url)
     if not title or not url or not host:
         return False
@@ -125,7 +125,7 @@ def save_candidate(item, related_draft, overlap, seen, target_claim=""):
             claims = existing.setdefault("target_claims", [])
             if target_claim and target_claim not in claims:
                 claims.append(target_claim)
-                target_path.write_text(json.dumps(existing, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+                target_path.write_text(json.dumps(existing, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         except Exception:
             pass
         return False
@@ -141,7 +141,7 @@ def save_candidate(item, related_draft, overlap, seen, target_claim=""):
         "research_status": "needs_human_source_review",
         "note": "Discovery lead only. RSS text is an excerpt, not a complete article. Fetch the original publisher page and verify exact claim-specific passages."
     }
-    target_path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    target_path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     seen.add(url)
     return True
 def add_official_topic_sources(draft, path, seen):
@@ -336,7 +336,7 @@ def main():
     }
     Path("research-reports").mkdir(exist_ok=True)
     Path("research-reports/topic-source-diagnostics.json").write_text(
-        json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print("Topic-specific research discovery saved", saved, "allowlisted candidates.")
 
