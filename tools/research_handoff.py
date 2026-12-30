@@ -29,24 +29,43 @@ def main():
             ]
             primary_candidates = [item for item in draft.get("primary_source_candidates", []) if safe_url(item.get("url"))]
             primary_evidence = [item for item in review.get("primary_sources_reviewed", []) if safe_url(item.get("url"))]
-            claims = draft.get("claims_to_check", [])
+            claims = draft.get("claims_to_check") or draft.get("key_points", [])
+            claims = claims if isinstance(claims, list) else []
             checks = review.get("claim_checks", [])
+            passage_rows = review.get("retrieved_passages_by_claim", [])
+            passages_by_claim = {
+                str(row.get("claim", "")).strip(): [
+                    str(passage) for source in row.get("sources", []) if isinstance(source, dict)
+                    for passage in source.get("exact_passages", []) if passage
+                ]
+                for row in passage_rows if isinstance(row, dict)
+            }
             checks_by_claim = {
                 str(item.get("claim", "")).strip(): item
                 for item in checks if isinstance(item, dict)
             }
             claim_rows = []
             for claim in claims if isinstance(claims, list) else []:
+                review_row = checks_by_claim.get(str(claim).strip(), {
+                    "status": "NOT_CHECKED",
+                    "explanation": "No exact claim-level review was returned."
+                })
+                quote = " ".join(str(review_row.get("exact_quote", "")).split()).casefold()
+                retrieved = [" ".join(p.split()).casefold() for p in passages_by_claim.get(str(claim).strip(), [])]
+                quote_present = bool(quote and any(quote in passage for passage in retrieved))
                 claim_rows.append({
                     "claim": str(claim),
-                    "ai_review": checks_by_claim.get(str(claim).strip(), {
-                        "status": "NOT_CHECKED",
-                        "explanation": "No exact claim-level review was returned."
-                    })
+                    "ai_review": review_row,
+                    "exact_quote_found_in_retrieved_passage": quote_present
                 })
-            enough_evidence = bool(sources and (evidence or primary_evidence) and claim_rows and
-                                   all(row["ai_review"].get("status") == "supported" and row["ai_review"].get("exact_quote")
-                                       for row in claim_rows))
+            expected_claims = {str(x).strip() for x in claims if str(x).strip()}
+            reviewed_claims = {str(x.get("claim", "")).strip() for x in checks if isinstance(x, dict)}
+            enough_evidence = bool(sources and (evidence or primary_evidence) and expected_claims
+                                   and expected_claims == reviewed_claims
+                                   and len(claim_rows) == len(expected_claims)
+                                   and all(row["ai_review"].get("status") == "supported"
+                                           and row["exact_quote_found_in_retrieved_passage"]
+                                           for row in claim_rows))
             package = {
                 "handoff_id": path.stem,
                 "created_at": datetime.now(timezone.utc).isoformat(),
