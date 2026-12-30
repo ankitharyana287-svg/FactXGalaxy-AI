@@ -346,7 +346,9 @@ def main():
                 "Return JSON only: overall_status (CORROBORATED, MIXED, CONFLICTING, INSUFFICIENT), "
                 "claim_checks (claim, status supported/contradicted/not_mentioned, supporting_source_urls, "
                 "exact_quote copied verbatim from a supplied passage or empty string, explanation), limitations. "
-                "A claim is supported only if a passage explicitly states it. Never infer from topic similarity.\n"
+                "A claim is supported only if a passage explicitly states it. Never infer from topic similarity. "
+                "The exact_quote must itself contain the key subject and mechanism in the claim; do not combine a generic quote about molecules with a claim specifically about water molecules. "
+                "For claims containing 'water molecules', the selected quote must explicitly say water and molecules and describe vibration, rotation, or excitation producing heat.\n"
                 "CLAIMS AND RETRIEVED PASSAGES:\n" + json.dumps(passage_candidates, ensure_ascii=False) +
                 "\nTREND REFERENCE (inspiration only; not evidence):\n" + str((draft.get("trend_reference_urls") or [""])[0])
             )
