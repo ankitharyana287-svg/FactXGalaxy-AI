@@ -216,13 +216,31 @@ def main():
                 google_news_wrapper = (p.hostname or "").lower() == "news.google.com" and p.path.startswith("/rss/articles/")
                 if p.scheme != "https" or not (host_ok(p.hostname, ALLOWED_ARTICLE) or google_news_wrapper):
                     continue
-                req = urllib.request.Request(source_url, headers={"User-Agent": "FactXGalaxyPrimarySourceScout/1.0"})
+                headers = {
+                    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36 FactXGalaxyPrimarySourceScout/2.0",
+                    "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+                    "Accept-Language": "en-US,en;q=0.9",
+                    "Accept-Encoding": "identity",
+                    "Connection": "close"
+                }
                 try:
-                    with urllib.request.urlopen(req, timeout=18) as response:
-                        final_url = response.geturl()
-                        if not host_ok(urlparse(final_url).hostname, ALLOWED_ARTICLE):
-                            continue
-                        raw = response.read(1_500_000).decode("utf-8", "replace")
+                    last_error = None
+                    for attempt in range(3):
+                        try:
+                            req = urllib.request.Request(source_url, headers=headers)
+                            with urllib.request.urlopen(req, timeout=30) as response:
+                                final_url = response.geturl()
+                                if not host_ok(urlparse(final_url).hostname, ALLOWED_ARTICLE):
+                                    raise ValueError("Redirect left the approved publisher allowlist: " + final_url[:180])
+                                raw = response.read(2_000_000).decode("utf-8", "replace")
+                            last_error = None
+                            break
+                        except Exception as fetch_error:
+                            last_error = fetch_error
+                            if attempt < 2:
+                                time.sleep(2 ** attempt)
+                    if last_error:
+                        raise last_error
                     parser = Links()
                     parser.feed(raw)
                     for href, label in parser.items:
@@ -243,7 +261,7 @@ def main():
                             "discovered_from": final_url
                         })
                 except Exception as exc:
-                    print("Primary-source page unavailable:", path.name, type(exc).__name__)
+                    print("Primary-source page unavailable:", path.name, type(exc).__name__, str(exc)[:180])
             draft["primary_source_candidates"] = candidates[:12]
             draft["primary_source_scan_at"] = datetime.now(timezone.utc).isoformat()
             draft["primary_source_scan_note"] = (
