@@ -26,7 +26,7 @@ ALLOWED = {
     "data.gov", "who.int", "cdc.gov", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov",
     "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org"
 }
-STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them japan ke yeh jo sirf wahi wahan waha kya kaise ajeeb rules hain hai tha thi aur par mein me par se ek ek".split())
+STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them japan ke yeh jo sirf wahi wahan waha kya kaise ajeeb rules hain hai tha thi aur par mein me par se ek ek air invisible gas gases science scientific facts fact amazing explained video videos short shorts world new study research technology latest how what".split())
 
 def publisher_domain(url):
     host = (urlparse(url).hostname or "").lower().rstrip(".")
@@ -114,13 +114,16 @@ def main():
             title = draft.get("source_title") or draft.get("trend_reference_title") or draft.get("title", "")
             claims = draft.get("claims_to_check", [])
             key_points = draft.get("key_points", [])
-            context = " ".join([
-                str(title), str(draft.get("trend_reference_title", "")),
+            # Prefer claim/key-point terminology over promotional trend-title words.
+            # This makes queries about "fractional distillation nitrogen oxygen"
+            # rather than generic terms such as "amazing science facts".
+            focused_context = " ".join([
                 " ".join(str(x) for x in key_points[:5]),
                 " ".join(str(x) for x in claims[:3]),
-                str(draft.get("description", ""))
+                str(draft.get("source_title", "")),
+                str(title), str(draft.get("trend_reference_title", ""))
             ])
-            query_terms = list(dict.fromkeys(terms(context)))[:10]
+            query_terms = list(dict.fromkeys(terms(focused_context)))[:10]
             if len(query_terms) < 2:
                 continue
             query = " ".join(query_terms[:8])
