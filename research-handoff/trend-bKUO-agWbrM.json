@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-bKUO-agWbrM",
-  "created_at": "2026-12-30T16:05:01.283167+00:00",
+  "created_at": "2026-12-30T17:32:34.003174+00:00",
   "destination": "Video Generator Agent",
   "topic": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
   "hook": "Kya Jupiter ka yeh famous laal daag sach mein 350 saal se chal raha hai, ya kahani kuch aur hai?",
@@ -63,8 +63,8 @@
       "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
       "domain": "esa.int",
       "source_type": "independent_publisher_article",
-      "text_sha256": "4011ab84b75fad95d9e780bc8b6301ba2d2403f9bf9bfce19ce705f06f40962f",
-      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      "text_sha256": "ae13628e5ab82dfa91185777b74622b66cb05e6835dcfccde3470c84819b6c45",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
     },
     {
       "source_name": "MIT Technology Review",
@@ -72,7 +72,7 @@
       "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "domain": "technologyreview.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
+      "text_sha256": "052e746985ee96549d8c2bf17b4c4b3878fac6f8230581294940e2236941b20b",
       "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
     }
   ],
@@ -86,7 +86,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -97,7 +99,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     }
@@ -143,6 +147,7 @@
     }
   ],
   "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-ZLYlhMjhqzg",
-  "created_at": "2026-12-30T16:05:01.283715+00:00",
+  "created_at": "2026-12-30T17:32:34.002886+00:00",
   "destination": "Video Generator Agent",
   "topic": "Pika AI: Real Magic ya Sirf Hype?",
   "hook": "Kya ek text prompt se sach mein Hollywood jaisi video ban sakti hai? Let's test Pika AI!",
@@ -63,7 +63,7 @@
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "domain": "technologyreview.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "c4e7b887ab8c62532573b59801cd815a2715fab157ae8e063cd5f171496ad698",
+      "text_sha256": "0f4f501c6591bc8e7655f60acaa3198c6d668f6070e2df4b797cfef05122b0f7",
       "excerpt": "When migrants die near the border, federal surveillance could reveal how, and who was responsible. But local investigators never find out. | MIT Technology Review Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , "
     }
   ],
@@ -77,7 +77,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -88,7 +90,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     }
@@ -120,6 +124,7 @@
     }
   ],
   "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

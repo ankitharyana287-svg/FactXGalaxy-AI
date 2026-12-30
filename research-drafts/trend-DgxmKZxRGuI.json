@@ -1,0 +1,80 @@
+{
+  "title": "Movie Mistakes Jo Aapne Miss Ki Honge! 🎬",
+  "hook": "Aapne apni favorite movie kitni baar dekhi hai? Kya fir bhi ye badi mistake miss kar di?",
+  "voiceover": "Movies me VFX aur editing ke baad bhi kai baar aisi funny mistakes reh jaati hain jo hum dhyan nahi dete. Jaise kisi scene me actor ke haath ki ghadi achanak gayab ho jana, ya background me modern car ka dikh jana jab story purane zamane ki ho. Directors aur editors itne bade budget me bhi ye choti cheezein kaise miss kar dete hain? Kya ye sirf jaldbazi ka natija hai, ya film making ka ek common hissa? अगली बार movie dekho toh in galtiyon par zaroor dhyan dena. Apni favourite movie ka naam comment me batao!",
+  "key_points": [
+    "Famous movies me continuity errors aur editing mistakes aana ek aam baat hai.",
+    "Bade budget aur bada crew hone ke bawajood kai visual discrepancies screen par reh jaati hain.",
+    "Directors aur editors ki jaldbazi in oversights ka ek bada karan ho sakti hai.",
+    "Audience aksar emotional ya action sequence me itni busy hoti hai ki ye details miss ho jaati hain."
+  ],
+  "caveat": "Movie continuity errors ke ye udaharan unverified reports aur internet observations par आधारित hain; official post-production logs se inki pushti karna zaroori hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Aapne movie kitni baar dekhi hai?",
+      "visual_type": "Stock Video",
+      "visual": "Ek shakhs hairan hokar cinema screen ya laptop ki taraf dekh raha hai."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Editing aur continuity mistakes",
+      "visual_type": "Animation",
+      "visual": "Ek movie clapperboard animation par 'Error' ka stamp lagte hue dikhana."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Background ki choti galtiyan",
+      "visual_type": "Stock Video",
+      "visual": "Purane zamane ke set par galti se modern cheez ya vehicle ka shadow."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya ye jaldbazi ka natija hai?",
+      "visual_type": "Graphic",
+      "visual": "Ek bada question mark jo dheere-dheere zoom in ho raha hai."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Apni favorite movie ka naam likho!",
+      "visual_type": "Stock Video",
+      "visual": "Phone screen par comment box type hone ka animation."
+    }
+  ],
+  "description": "Kya aapne kabhi movies me chupi un funny mistakes ko notice kiya hai jo bade-bade directors se bhi ho jaati hain? Is short me hum baat karenge ki kaise editing aur continuity ki choti choti galtiyan film me reh jaati hain. Video pasand aaye tohlike aur subscribe karein!",
+  "hashtags": [
+    "#MovieMistakes",
+    "#FilmMaking",
+    "#DidYouKnow",
+    "#CinemaFacts",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Kya blockbuster movies me continuity errors sirf editing ki jaldbazi ki wajah se aate hain?",
+    "Kya filmmakers editing ke baad in mistakes ko jaan bujh kar ignore karte hain ya ye unke dhyan me nahi aati?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/DgxmKZxRGuI"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/DgxmKZxRGuI"
+  ],
+  "trend_reference_title": "Movies की मजेदार Mistakes #shorts #facts #trending",
+  "trend_reference_channel": "FactoFastz ",
+  "trend_score_at_discovery": 79.27,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-DgxmKZxRGuI",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T17:29:10.449447+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T17:31:55.023723+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

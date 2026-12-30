@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:00:05.224866+00:00",
+  "generated_at": "2026-12-30T17:30:10.100731+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -35,8 +35,19 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "formatting baad computer kuch bhi naya save karein",
+      "draft": "7331437dcb60.json",
+      "query": "microbes hide just millimeters beneath salt crust mars",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 2,
+      "bing_news_direct_publisher_urls": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-DgxmKZxRGuI.json",
+      "query": "famous movies continuity errors editing mistakes aana aam",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -46,19 +57,8 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-oHoUtSgcBm4.json",
-      "query": "rockets use retro-propulsion slow down during atmospheric descent",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 4,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift sath aapki speed bhi hoti free fall",
+      "draft": "trend-ccQ2EcsdPik.json",
+      "query": "cargo ships apne massive size weight bawajood samandar",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -68,8 +68,19 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-x3WwL4qJdfA.json",
-      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "great red spot earth size bhi bada massive",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ZLYlhMjhqzg.json",
+      "query": "pika converts text prompts and images clips aims",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,

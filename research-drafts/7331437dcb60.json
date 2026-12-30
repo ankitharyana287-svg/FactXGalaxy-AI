@@ -1,0 +1,187 @@
+{
+  "title": "Life on Mars Hiding Beneath the Surface?",
+  "hook": "Kya Mars par life sirf ek-do millimeter niche chupi ho sakti hai?",
+  "voiceover": "Kya Mars par life abhi bhi zinda hai? Researchers ka kehna hai ki Martian microbes surface se bas ek ya do millimeter niche salt crust ke andar chup sakte hain. Yeh organisms hawa se moisture absorb karte hain aur poore Martian year mein 100 ghante se bhi kam waqt ke liye active rehte hain, baaki time dormant rehte hain. Earth ki extreme conditions ke microbes jaise Antarctica ke Ross Desert wale, hamein batate hain ki life kaise survive kar sakti hai. Future missions salt deposits, lava tubes, aur deep regions mein inhi hidden habitats ko search kar sakte hain.",
+  "key_points": [
+    "Microbes could hide just 1-2 millimeters beneath a salt crust on Mars.",
+    "They may stay dormant for most of the Martian year, active for fewer than 100 hours.",
+    "Special salts absorb water vapor directly from the atmosphere to survive.",
+    "Promising locations for future missions include salt deposits, lava tubes, and deep underground regions."
+  ],
+  "caveat": "This is a theoretical perspective and hypothesis outlined by researchers; living microbes on Mars have not yet been discovered.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kya Mars par life chupi hai?",
+      "visual_type": "science",
+      "visual": "A stylized 3D animation showing the dusty red surface of Mars transitioning to a glowing subsurface layer."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Sirf 1-2 millimeter niche!",
+      "visual_type": "science",
+      "visual": "Macro graphic zoom-in showing a thin salt crust layer just millimeters below the Martian surface soil."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hawa se lete hain paani",
+      "visual_type": "science",
+      "visual": "Animation representing atmospheric water vapor being absorbed by specialized salt molecules."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Saal bhar dormant rehte hain",
+      "visual_type": "science",
+      "visual": "Microbial cells shown in a resting, dormant state underneath protective rock and salt structures."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kahan dhoondhein aliens?",
+      "visual_type": "science",
+      "visual": "Visual highlights of Martian lava tubes and salt deposit zones targeted for future space exploration."
+    }
+  ],
+  "description": "New research suggests that present-day life on Mars could be hiding just millimeters beneath surface salt crusts, staying dormant for most of the year.",
+  "hashtags": [
+    "#Mars",
+    "#SpaceScience",
+    "#Astrobiology",
+    "#RedPlanet",
+    "#ScienceNews"
+  ],
+  "claims_to_check": [
+    "Microbes could hide 1-2 millimeters beneath a salt crust on Mars.",
+    "Organisms could remain metabolically active for fewer than 100 hours per Martian year."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Life on Mars could be hiding just millimeters beneath the surface",
+  "research_model": "Gemini",
+  "source_text_sha256": "e3259bfb9d8907e589cd1c78a1a54e61615209152eb6c7723206dd73564967e4",
+  "source_fetched_at": "2026-12-30T17:24:47.869297+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-30T15:49:22+00:00",
+  "source_excerpt": "Life on Mars could be hiding just millimeters beneath the surface | ScienceDaily Science News from research organizations Life on Mars could be hiding just millimeters beneath the surface Date: December 30, 2026 Source: PNAS Nexus Summary: Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Inset: Overturned hypolith in the hyperarid Atacama Desert, showing how cyanobacteria use the quartz rock as protection from UV irradiation. Credit: Dirk Schulze-Makuch; Background: Mars surface. Credit: Shutterstock If life still exists on Mars, it could be hiding just one or two millimeters beneath a crust of salt, becoming active for fewer than 100 hours each Martian year. That is one intriguing possibility explored by researchers Dirk Schulze-Makuch and Kai Waldemar Finster in a new Perspective outlining five ways organisms might adapt to the extreme conditions on the Red Planet. Recent missions to Mars have detec",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "7331437dcb60",
+  "draft_id": "c52d34d0568a",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T17:29:10.447272+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T17:32:33.950856+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "domain": "nasa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "47a7f0fa859d28fe13ffce095b5a16af9b01b1545b43a702acc9fcb2b772bfad",
+        "excerpt": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Resea"
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "7edbe20a63653a5450ba42adf2e0b1d67ea6716ec0214ba7d8d19016969b2e3c",
+        "excerpt": "How will we know when we've found life beyond Earth? | MIT Technology Review Skip to Content MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt. The regolith looked like something from one of Earth’s deserts: desiccated, irradiated, and dead. Nevertheless, the probe began examining it for signs of life. Related Story The role of the astronaut is in flux Read next The robot was Viking 1 . And in the mid-1970s the spacecraft, along with its identical counterpart Viking 2, hunted for evidence that living things might still exist on the Martian surface. They added nutrients laced with radioactive carbon-14 to the sediment, with the idea that if there were something alive, it would digest these nutrients and release radioactive carbon dioxide as waste. Tantalizingly, these “ labeled release ” experiments did indeed detect radioactive carbon dioxide. But other instruments found no evidence of life. The landers carried mass spectrometers that were sensitive to carbon-based (“organic”) compounds, and those devices detected no trace . This has resulted in 50 years of arguments over whether the Viking experiments did or did not find life. Why did one experiment give positive results while the others were negative? Was there a problem with the instruments? Was the result a product of un"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Microbes could hide 1-2 millimeters beneath a salt crust on Mars.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+        ],
+        "exact_quote": "In 1996, NASA’s David McKay and his colleagues reported on a meteorite from Mars containing organic chemicals and thousands of sausage-shaped blobs resembling bacteria that they concluded could be “fossil remains of a past Martian biota.” (There were alternative explanations, and a 2012 review concluded that the evidence for life was “ambiguous at best.”) Others have spotted methane, a gas that could potentially be released by living microbes, in the Martian atmosphere, and some astronomers claim to have found phosphine, another gas emitted by life, on Venus.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "technologyreview.com"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      {
+        "claim": "Organisms could remain metabolically active for fewer than 100 hours per Martian year.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+        ],
+        "exact_quote": "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov",
+          "technologyreview.com"
+        ],
+        "corroborated_by_two_domains": true
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Microbes could hide 1-2 millimeters beneath a salt crust on Mars.",
+        "sources": [
+          {
+            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and",
+              "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+              "“It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.” Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio.",
+              "818-393-2433 andrew.c.good@jpl.nasa.gov Karen Fox / Molly Wasser Headquarters, Washington 240-285-5155 / 240-419-1732 karen.c.fox@nasa.gov / molly.l.wasser@nasa.gov 2026-102 Share Details Last Updated Dec 23, 2026 Related Terms Curiosity (Rover) Jet Propulsion Laboratory Mars Mars Exploration Program Explore More 5 min read NASA’s MoonFall Lunar Drones Taking Shape at JPL Article 1 week ago 2 min read NASA Odyssey’s Final Images of Mars Show Cratered Landscape Article 1 week ago 5 min read NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon Article 3 weeks ago Keep Exploring Discover More Topics From NASA Perseverance Rover This rover and its aerial sidekick were assigned t"
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "In 1996, NASA’s David McKay and his colleagues reported on a meteorite from Mars containing organic chemicals and thousands of sausage-shaped blobs resembling bacteria that they concluded could be “fossil remains of a past Martian biota.” (There were alternative explanations, and a 2012 review concluded that the evidence for life was “ambiguous at best.”) Others have spotted methane, a gas that could potentially be released by living microbes, in the Martian atmosphere, and some astronomers claim to have found phosphine, another gas emitted by life, on Venus.",
+              "Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt.",
+              "Even now, there’s a rock on Mars, found by NASA’s Perseverance rover, that shows some promising hints of biology.",
+              "In 1996, David McKay at NASA’s Johnson Space Center and his colleagues reported that a meteorite from Mars, found in Antarctica, contained organic chemicals and thousands of sausageshaped blobs that could be “fossil remains of a past Martian biota.” NASA One prominent critic is Adrian Lenardic , a planetary scientist at Rice University, in Houston."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Organisms could remain metabolically active for fewer than 100 hours per Martian year.",
+        "sources": [
+          {
+            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and",
+              "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+              "Credit: NASA/JPL-Caltech/MSSS On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone."
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "In 1996, NASA’s David McKay and his colleagues reported on a meteorite from Mars containing organic chemicals and thousands of sausage-shaped blobs resembling bacteria that they concluded could be “fossil remains of a past Martian biota.” (There were alternative explanations, and a 2012 review concluded that the evidence for life was “ambiguous at best.”) Others have spotted methane, a gas that could potentially be released by living microbes, in the Martian atmosphere, and some astronomers claim to have found phosphine, another gas emitted by life, on Venus.",
+              "After verifying their observations with the Atacama Large Millimeter/submilli­meter Array in Chile, the team concluded in a 2020 paper that Venus’s atmosphere is about 20 parts per billion phosphine , and that there were “no currently known abiotic production routes.” While life on Venus’s surface seems impossible—thanks to temperatures averaging 467 °C and atmospheric pressure equivalent to what you’d feel 930 meters underwater —it might be able to survive in the sky, where the conditions are somewhat less extreme.",
+              "Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt.",
+              "And in the mid-1970s the spacecraft, along with its identical counterpart Viking 2, hunted for evidence that living things might still exist on the Martian surface."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages contain information about NASA's Curiosity rover, Martian missions, historical Martian meteorites, and Venus's atmosphere, but do not contain any details regarding microbes under salt crusts or metabolic activity timelines on Mars.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

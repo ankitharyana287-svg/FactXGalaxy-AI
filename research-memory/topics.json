@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:55:46.942079+00:00",
+  "updated_at": "2026-12-30T17:24:20.645671+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -5475,6 +5475,137 @@
         "stolen"
       ],
       "trend_score_at_first_seen": 7.79
+    },
+    {
+      "title": "Movies की मजेदार Mistakes #shorts #facts #trending",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/DgxmKZxRGuI",
+      "source_video_id": "DgxmKZxRGuI",
+      "topic_tokens": [
+        "facts",
+        "mistakes",
+        "movies",
+        "trending",
+        "की",
+        "मजेदार"
+      ],
+      "trend_score_at_first_seen": 79.27
+    },
+    {
+      "title": "बंद चावल के अंदर कीड़ा कैसे पहुँचता है? 😳 | Rice Weevil का रहस्य#shorts#treanding #explorepage",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/xFtblsmrpCU",
+      "source_video_id": "xFtblsmrpCU",
+      "topic_tokens": [
+        "explorepage",
+        "rice",
+        "treanding",
+        "weevil",
+        "अंदर",
+        "का",
+        "कीड़ा",
+        "के",
+        "कैसे",
+        "चावल",
+        "पहुँचता",
+        "बंद",
+        "रहस्य",
+        "है"
+      ],
+      "trend_score_at_first_seen": 49.4
+    },
+    {
+      "title": "5 SHOCKING Lightning Facts You Won&#39;t Believe! ⚡😱 | Amazing Science Facts #shorts",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/IMMduPABLHk",
+      "source_video_id": "IMMduPABLHk",
+      "topic_tokens": [
+        "amazing",
+        "believe",
+        "facts",
+        "lightning",
+        "science",
+        "shocking",
+        "won",
+        "you"
+      ],
+      "trend_score_at_first_seen": 47.62
+    },
+    {
+      "title": "What Happens When You Touch a HOT Pan? 🔥 Science #Science facts #Human body #Pixel art #Shorts",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/KHU4JJj5J5s",
+      "source_video_id": "KHU4JJj5J5s",
+      "topic_tokens": [
+        "art",
+        "body",
+        "facts",
+        "happens",
+        "hot",
+        "human",
+        "pan",
+        "pixel",
+        "science",
+        "touch",
+        "you"
+      ],
+      "trend_score_at_first_seen": 42.25
+    },
+    {
+      "title": "Bees Honey Ela Prepare Chesthayo Telusa? 😱🍯 | Amazing Science Facts",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/UIjFR7fdDic",
+      "source_video_id": "UIjFR7fdDic",
+      "topic_tokens": [
+        "amazing",
+        "bees",
+        "chesthayo",
+        "ela",
+        "facts",
+        "honey",
+        "prepare",
+        "science",
+        "telusa"
+      ],
+      "trend_score_at_first_seen": 40.87
+    },
+    {
+      "title": "बिना पैसे खर्च किए AI कैसे सीखें? 😱 | Free AI Course in Hindi #Shorts",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/YoL-hh6YX5U",
+      "source_video_id": "YoL-hh6YX5U",
+      "topic_tokens": [
+        "ai",
+        "course",
+        "free",
+        "in",
+        "किए",
+        "कैसे",
+        "खर्च",
+        "पैसे",
+        "बिना",
+        "सीखें"
+      ],
+      "trend_score_at_first_seen": 40.08
+    },
+    {
+      "title": "AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts",
+      "first_seen": "2026-12-30T17:24:20.645671+00:00",
+      "source_url": "https://www.youtube.com/shorts/oYW7QTIK1pU",
+      "source_video_id": "oYW7QTIK1pU",
+      "topic_tokens": [
+        "ai",
+        "alert",
+        "amp",
+        "asia",
+        "calls",
+        "december",
+        "hacking",
+        "in",
+        "india",
+        "jump"
+      ],
+      "trend_score_at_first_seen": 29.93
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

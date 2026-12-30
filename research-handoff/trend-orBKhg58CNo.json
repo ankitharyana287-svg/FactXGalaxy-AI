@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-orBKhg58CNo",
-  "created_at": "2026-12-30T17:00:49.418850+00:00",
+  "created_at": "2026-12-30T17:32:34.000815+00:00",
   "destination": "Video Generator Agent",
   "topic": "Naam Ke Initials Aur Personality: Science Kya Kehti Hai?",
   "hook": "Kya Aapke Naam Ka Pehla Letter Aapki Personality Decide Karta Hai? Research Kuch Aur Batati Hai.",
@@ -64,12 +64,12 @@
   "independent_evidence": [
     {
       "source_name": "ScienceDaily",
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
       "domain": "sciencedaily.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "09cb4f12d0843232ef42163cb3aa9d2dc852319e517a549f9cba5bf8b92faa0a",
-      "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
+      "text_sha256": "f3c12e0b73e8557170caf96a76d3fc458cd850413456c2d4ca4e8cc517e54d0e",
+      "excerpt": "Boosting one protein helps the brain clear its own Alzheimer’s plaques | ScienceDaily Science News from research organizations Boosting one protein helps the brain clear its own Alzheimer’s plaques Date: December 21, 2026 Source: ScienceDaily.com Summary: Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have discovered how to activate the brain’s natural cleanup system to remove Alzheimer’s-related plaques and protect memory function in mice. Credit: Shutterstock The brain has a built-in cleanup system that may hold untapped potential for fighting Alzheimer's disease. Research from Baylor College of Medicine has revealed that increasing the production of a single protein can help brain cells remove existing amyloid plaques and preserve cognitive function in mice. Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease. The Baylor researchers focused on astrocytes, star-shaped cells that perform a wide range of essential functions in the brain. By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease. The findings, first published in November 2025 in Nature Neur"
     },
     {
       "source_name": "ESA",
@@ -123,19 +123,14 @@
       "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
       "ai_review": {
         "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
-        "status": "supported",
-        "supporting_source_urls": [
-          "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
-        ],
-        "exact_quote": "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
-        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
-        "corroboration_domains": [
-          "esa.int",
-          "sciencedaily.com"
-        ],
-        "corroborated_by_two_domains": true
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
-      "exact_quote_found_in_retrieved_passage": true
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
   "retrieved_passages_by_claim": [
@@ -143,10 +138,15 @@
       "claim": "Do studies of the name-letter effect measure preference for one's own initials and implicit self-esteem, rather than proving that initials determine core personality traits?",
       "sources": [
         {
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
           "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "Boosting one protein helps the brain clear its own Alzheimer’s plaques | ScienceDaily Science News from research organizations Boosting one protein helps the brain clear its own Alzheimer’s plaques Date: December 21, 2026 Source: ScienceDaily.com Summary: Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice.",
+            "Strawberry Leaves May Fight Parkinson’s Zombie Ants Have a 10-Month Death Grip Popular Sweetener May Increase Stroke Risk Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Trending Topics this week HEALTH & MEDICINE Gastrointestinal Problems Alternative Medicine Kidney Disease MIND & BRAIN Perception Behavior Dementia LIVING & WELL Skin Care Behavior Fitness Strange & Offbeat HEALTH & MEDICINE Popular Sugar Substitute Linked to Brain Cell Damage and Increased Stroke Risk The Mummy’s Curse May Be Real, but It’s Not Supernatural Stanford Scientis",
+            "\"Boosting one protein helps the brain clear its own Alzheimer’s plaques.\" ScienceDaily.",
+            "Boosting one protein helps the brain clear its own Alzheimer’s plaques."
+          ]
         },
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
@@ -160,11 +160,11 @@
       "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
       "sources": [
         {
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
           "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
           "exact_passages": [
-            "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself."
+            "Strawberry Leaves May Fight Parkinson’s Zombie Ants Have a 10-Month Death Grip Popular Sweetener May Increase Stroke Risk Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Trending Topics this week HEALTH & MEDICINE Gastrointestinal Problems Alternative Medicine Kidney Disease MIND & BRAIN Perception Behavior Dementia LIVING & WELL Skin Care Behavior Fitness Strange & Offbeat HEALTH & MEDICINE Popular Sugar Substitute Linked to Brain Cell Damage and Increased Stroke Risk The Mummy’s Curse May Be Real, but It’s Not Supernatural Stanford Scientis"
           ]
         },
         {
