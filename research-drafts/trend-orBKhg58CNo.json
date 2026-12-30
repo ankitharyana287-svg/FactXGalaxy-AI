@@ -1,47 +1,46 @@
 {
-  "title": "Kya Naam Ke Pehle Akshar Se Personality Pata Chalti Hai?",
-  "hook": "Log kehte hain naam ka pehla letter aapka future decide karta hai—kya ye sach hai ya bas ek myth?",
-  "voiceover": "Internet par yeh daava kiya jaata hai ki naam ke initials—jaise A, S ya M—insan ki personality aur behavior ko seedha asar karte hain. Kuch psychologists ise Barnum effect kehte hain, jahan hum aisi baaton par yakeen kar lete hain jo hum par bhi fit baithti hain aur doosron par bhi. Lekin kya naam aur personality ke beech sach mein koi scientific connection hai? Koi bhi solid empirical evidence is baat ko prove nahi karti ki alphabet hamari traits ko shape karta hai. Toh agli baar jab koi aapka naam sunkar aapke baare mein ajeeb assumptions banaye, toh yaad rakhiye—ye bas ek popular psychological phenomenon hai, koi scientific fact nahi.",
+  "title": "Naam Ke Initials Aur Personality: Science Kya Kehti Hai?",
+  "hook": "Kya Aapke Naam Ka Pehla Letter Aapki Personality Decide Karta Hai? Research Kuch Aur Batati Hai.",
+  "voiceover": "Research mein ek chhota sa effect study hua hai: log aksar apne naam ke letters ko doosre letters se zyada pasand karte hain. Isse name-letter effect kehte hain, aur kuch studies ise implicit self-esteem se jodti hain. Lekin yeh proof nahi hai ki A, S ya M jaise initials aapki core personality decide karte hain. Doosri taraf, Barnum effect batata hai ki vague aur general personality descriptions bhi humein personally accurate lag sakti hain. Isliye initials wali reading ko science ka final verdict mat samajhna—personality kaafi complex hoti hai.",
   "key_points": [
-    "Internet trends claim name initials like A, S, and M dictate personality traits.",
-    "This phenomenon is often explained by the Barnum effect in psychology.",
-    "There is no verified scientific evidence linking birth names to human behavior.",
-    "General personality descriptions feel personal because of cognitive biases."
+    "Name-letter effect research examines favorable evaluations of one's own name letters or initials.",
+    "Some studies connect name-letter preferences with implicit self-esteem; this is not evidence that initials determine core personality traits.",
+    "The Barnum effect describes people accepting vague, generalized personality descriptions as personally accurate."
   ],
-  "caveat": "Name-based personality claims are culturally popular observations, not scientifically validated psychological laws.",
+  "caveat": "Name-letter preferences and implicit self-esteem are limited research findings; they do not establish that initials determine a person's core personality. Applying the Barnum effect to every alphabet-reading post is an explanation, not proof that each reader experiences it.",
   "scenes": [
     {
-      "duration_seconds": 6,
-      "caption": "Kya naam ke pehle letter se personality banti hai?",
-      "visual_type": "Stock Video",
-      "visual": "A person looking thoughtfully at a phone screen displaying various alphabet letters."
-    },
-    {
-      "duration_seconds": 8,
-      "caption": "Social media par A, S, aur M letters ke bahut daave milte hain.",
+      "duration_seconds": 7,
+      "caption": "Kya naam ka pehla letter personality decide karta hai?",
       "visual_type": "Motion Graphics",
-      "visual": "Stylized neon letters A, S, and M glowing and floating against a dark background."
-    },
-    {
-      "duration_seconds": 10,
-      "caption": "Psychology mein ise Barnum Effect kaha jata hai.",
-      "visual_type": "Animation",
-      "visual": "A graphic explaining how vague personality statements feel uniquely relatable to everyone."
+      "visual": "Letters A S M appear beside a question mark; avoid assigning personality stereotypes."
     },
     {
       "duration_seconds": 8,
-      "caption": "Lekin kya iske peeche koi scientific proof hai?",
-      "visual_type": "Stock Video",
-      "visual": "A scientist or researcher shaking their head in a laboratory setting with a neutral expression."
+      "caption": "Research mein Name-Letter Effect study hua hai.",
+      "visual_type": "Motion Graphics",
+      "visual": "A person choosing their own initials among alphabet letters; neutral academic visual."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Apne letters pasand hona, personality decide hona nahi hai.",
+      "visual_type": "Animation",
+      "visual": "Separate labels for letter preference and personality traits, showing they are different concepts."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Barnum Effect: general baatein bhi personal lag sakti hain.",
+      "visual_type": "Animation",
+      "visual": "Several people reading the same broad personality statement and recognizing themselves."
     },
     {
       "duration_seconds": 7,
-      "caption": "Apne faisle khud karein, naam ke aksharon par nahi!",
-      "visual_type": "Cinematic B-Roll",
-      "visual": "A confident individual walking outdoors in daylight, looking forward with agency."
+      "caption": "Initials se personality ka final verdict nahi milta.",
+      "visual_type": "Stock Video",
+      "visual": "A person confidently walking outdoors; no letter-based labels."
     }
   ],
-  "description": "Kya naam ke pehle letter se kisi ki personality ka pata lagaya ja sakta hai? Aaiye dekhte hain iske peeche ki psychology aur kya kehti hai science. Don't forget to like and subscribe for more myth-busting shorts!",
+  "description": "Naam ke initials aur personality ke beech science kya kehti hai? Name-letter effect aur Barnum effect ko simple Hinglish mein samjhein.",
   "hashtags": [
     "#PsychologyFacts",
     "#NamePersonality",
@@ -50,8 +49,8 @@
     "#Shorts"
   ],
   "claims_to_check": [
-    "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
-    "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?"
+    "Do studies of the name-letter effect measure preference for one's own initials and implicit self-esteem, rather than proving that initials determine core personality traits?",
+    "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?"
   ],
   "sources": [
     "https://www.youtube.com/shorts/orBKhg58CNo"
@@ -63,167 +62,21 @@
   "trend_reference_channel": "Learn With Truth",
   "trend_score_at_discovery": 71.3,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "fact_status": "UNVERIFIED — fresh primary-source evidence review required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-orBKhg58CNo",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "cross_source_review": {
-    "status": "INSUFFICIENT",
-    "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:39:16.200374+00:00",
-    "independent_sources": [
-      {
-        "source_name": "ScienceDaily",
-        "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "d51f0738ecd1dedd922289c7c8c81d7b48f0bc5d41ad6608a4435f4c03f7c6f8",
-        "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
-      },
-      {
-        "source_name": "ESA",
-        "title": "Evidence stacks up: Webb details some of first stars to form",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-        "domain": "esa.int",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "4011ab84b75fad95d9e780bc8b6301ba2d2403f9bf9bfce19ce705f06f40962f",
-        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
-      }
-    ],
-    "primary_sources_reviewed": [
-      {
-        "source_name": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
-        "url": "https://www.nature.com/articles/nn.2112",
-        "domain": "nature.com",
-        "source_type": "primary_peer_reviewed_study",
-        "text_sha256": "b741d89629250c8f6c2e091642e4737cccbed3da08d6e1b1635b8dee0a7b5674",
-        "excerpt": "Unconscious determinants of free decisions in the human brain | Nature Neuroscience Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement Unconscious determinants of free decisions in the human brain Download PDF Abstract There has been a long controversy as to whether subjectively 'free' decisions are determined by brain activity ahead of time. We found that the outcome of a decision can be encoded in brain activity of prefrontal and parietal cortex up to 10 s before it enters awareness. This delay presumably reflects the operation of a network of high-level control areas that begin to prepare an upcoming decision long before it enters awareness. Download PDF Explore related subjects Discover the latest articles and news in related subjects. Neurobiological Mechanisms of Decision Making Main The impression that we are able to freely choose between different possible courses of action is fundamental to our mental life. However, it has been suggested that this subjective experience of freedom is no more than an illusion and that our actions are initiated by unconscious mental processes long before we become aware of our intention to act 1 , 2 , 3 . In a previous experiment 1 , electrical brain activity was recorded while subjects were asked to press a button as soon",
-        "claim_passages": [
-          {
-            "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
-            "exact_passages": [
-              "Third, does any leading brain activity indeed selectively predict the specific outcome of a choice ahead of time?",
-              "To rule out the idea that any leading activity merely reflects unspecific preparatory activation 13 , it is necessary to study free decisions between more than one behavioral option 11 , 14 ."
-            ]
-          },
-          {
-            "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
-            "exact_passages": [
-              "Instead, it specifically encodes how a subject is going to decide."
-            ]
-          }
-        ]
-      }
-    ],
-    "claim_checks": [
-      {
-        "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "None of the provided passages mention name initials or core personality traits."
-      },
-      {
-        "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "None of the provided passages mention the Barnum effect or alphabet-based personality readings."
-      }
-    ],
-    "retrieved_passages_by_claim": [
-      {
-        "claim": "Does scientific literature recognize any direct correlation between name initials and core personality traits?",
-        "sources": [
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
-            ]
-          },
-          {
-            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-            "domain": "esa.int",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
-          },
-          {
-            "url": "https://www.nature.com/articles/nn.2112",
-            "domain": "nature.com",
-            "source_type": "primary_peer_reviewed_study",
-            "exact_passages": [
-              "Third, does any leading brain activity indeed selectively predict the specific outcome of a choice ahead of time?",
-              "To rule out the idea that any leading activity merely reflects unspecific preparatory activation 13 , it is necessary to study free decisions between more than one behavioral option 11 , 14 ."
-            ]
-          }
-        ]
-      },
-      {
-        "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
-        "sources": [
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
-              "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
-              "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
-            ]
-          },
-          {
-            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-            "domain": "esa.int",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "The amount of metals available when stars form is important, since metals influence how bright stars are, what colour they are, and how long they live."
-            ]
-          },
-          {
-            "url": "https://www.nature.com/articles/nn.2112",
-            "domain": "nature.com",
-            "source_type": "primary_peer_reviewed_study",
-            "exact_passages": [
-              "Instead, it specifically encodes how a subject is going to decide."
-            ]
-          }
-        ]
-      }
-    ],
-    "limitations": "The provided text passages do not contain any information regarding name initials, core personality traits, or the Barnum effect.",
-    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+    "status": "NOT_REVIEWED",
+    "note": "Previous unrelated sources discarded. Fresh claim-specific review required."
   },
-  "primary_source_candidates": [
-    {
-      "url": "https://pubmed.ncbi.nlm.nih.gov/10402679/",
-      "domain": "pubmed.ncbi.nlm.nih.gov",
-      "source_type": "primary_peer_reviewed_study",
-      "link_text": "Chartrand & Bargh (1999) — The Chameleon Effect",
-      "discovered_from": "curated psychology primary-study seed"
-    },
-    {
-      "url": "https://pubmed.ncbi.nlm.nih.gov/14551436/",
-      "domain": "pubmed.ncbi.nlm.nih.gov",
-      "source_type": "primary_peer_reviewed_study",
-      "link_text": "Eisenberger et al. (2003) — Does Rejection Hurt?",
-      "discovered_from": "curated psychology primary-study seed"
-    },
-    {
-      "url": "https://www.nature.com/articles/nn.2112",
-      "domain": "www.nature.com",
-      "source_type": "primary_peer_reviewed_study",
-      "link_text": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
-      "discovered_from": "curated psychology primary-study seed"
-    }
-  ],
-  "primary_source_scan_at": "2026-12-30T09:38:06.114111+00:00",
-  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": null,
+  "primary_source_scan_note": "Previous unrelated source matches discarded. Re-scan using name-letter effect and Barnum primary studies.",
   "source_fetched_at": "2026-12-30T09:39:06.350567+00:00",
   "source_text_sha256": "b741d89629250c8f6c2e091642e4737cccbed3da08d6e1b1635b8dee0a7b5674",
   "source_name": "Soon et al. (2008) — Unconscious Determinants of Free Decisions",
-  "source_title": ""
+  "source_title": "",
+  "force_research_review": true
 }
