@@ -245,6 +245,53 @@ def repair_claim_quotes_from_passages(review, passage_candidates):
             review["overall_status"] = "MIXED"
     return review
 
+def claim_has_two_independent_domains(passages):
+    """Require claim-specific retrieved passages from two distinct allow-listed domains."""
+    found = set()
+    for source in passages if isinstance(passages, list) else []:
+        if not isinstance(source, dict) or not source.get("exact_passages"):
+            continue
+        try:
+            host = domain(str(source.get("url", "")))
+        except Exception:
+            continue
+        if host != "google-news-wrapper":
+            found.add(host)
+    return len(found) >= 2
+
+
+def annotate_claim_corroboration(review, passage_candidates):
+    """A review is CORROBORATED only when every claim has passages from 2 domains."""
+    rows = {str(row.get("claim", "")).strip(): row.get("sources", [])
+            for row in passage_candidates if isinstance(row, dict)}
+    checks = review.get("claim_checks", [])
+    expected = {claim for claim in rows if claim}
+    indexed = {str(item.get("claim", "")).strip(): item
+               for item in checks if isinstance(item, dict)}
+    all_two_source = bool(expected) and set(indexed) == expected
+    for claim in expected:
+        sources = rows.get(claim, [])
+        domains = set()
+        for source in sources:
+            if not isinstance(source, dict) or not source.get("exact_passages"):
+                continue
+            try:
+                host = domain(str(source.get("url", "")))
+            except Exception:
+                continue
+            if host != "google-news-wrapper":
+                domains.add(host)
+        check = indexed.get(claim)
+        if check is not None:
+            check["corroboration_domains"] = sorted(domains)
+            check["corroborated_by_two_domains"] = len(domains) >= 2
+        if len(domains) < 2 or not check or check.get("status") != "supported":
+            all_two_source = False
+    review["all_claims_corroborated_by_two_domains"] = all_two_source
+    if not all_two_source and review.get("overall_status") == "CORROBORATED":
+        review["overall_status"] = "INSUFFICIENT"
+    return review
+
 def prior_review_is_grounded(expected_claims, checks, passages_by_claim):
     """Only skip a prior review when every exact quote is semantic- and URL-grounded."""
     expected = {str(x).strip() for x in expected_claims if str(x).strip()}
@@ -256,6 +303,8 @@ def prior_review_is_grounded(expected_claims, checks, passages_by_claim):
         quote = " ".join(str(item.get("exact_quote", "")).split()).casefold()
         urls = set(item.get("supporting_source_urls") or [])
         if item.get("status") != "supported" or not quote or not urls:
+            return False
+        if not claim_has_two_independent_domains(passages_by_claim.get(claim, [])):
             return False
         if not claim_quote_is_semantically_specific(claim, quote):
             return False
@@ -457,6 +506,7 @@ def main():
             start, end = answer.find("{"), answer.rfind("}")
             review = json.loads(answer[start:end + 1])
             review = repair_claim_quotes_from_passages(review, passage_candidates)
+            review = annotate_claim_corroboration(review, passage_candidates)
             if review.get("overall_status") not in {"CORROBORATED", "MIXED", "CONFLICTING", "INSUFFICIENT"}:
                 raise ValueError("Invalid review status")
             draft["cross_source_review"] = {
