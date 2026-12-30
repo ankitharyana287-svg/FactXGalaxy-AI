@@ -86,7 +86,8 @@ def save_candidate(item, related_draft, overlap, seen):
         "id": ident, "source_name": item.get("source_name", host),
         "title": title, "feed_summary": item.get("summary") or item.get("feed_summary", ""),
         "source_url": url, "published": item.get("published", ""),
-        "publisher_domain": host, "discovery_quality": "topic_specific_candidate",
+        "publisher_domain": host, "source_type": item.get("source_type", "independent_publisher_article"),
+        "discovery_quality": "topic_specific_candidate",
         "related_draft": related_draft, "topic_overlap": overlap,
         "discovered_at": datetime.now(timezone.utc).isoformat(),
         "research_status": "needs_human_source_review",
@@ -116,14 +117,14 @@ def add_official_topic_sources(draft, path, seen):
     if any(term in context for term in japan_terms):
         official.extend([
             ("Japan National Tourism Organization — Public Transport Etiquette", "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", "japan.travel", "Japan National Tourism Organization"),
-            ("JR Central — Shinkansen Mobile Phone Guidance", "https://global.jr-central.co.jp/en/goldenroute/shinkansen/", "jr-central.co.jp", "Central Japan Railway Company"),
-            ("JR East — Train Desk Phone Call Guidance", "https://www.jreast.co.jp/en/traindesk/", "jreast.co.jp", "East Japan Railway Company")
+            ("JR Central — Shinkansen Mobile Phone Guidance", "https://global.jr-central.co.jp/en/goldenroute/shinkansen/", "jr-central.co.jp", "Central Japan Railway Company")
         ])
     count = 0
     for title, url, host, source_name in official:
         if save_candidate({
             "title": title, "url": url, "publisher_domain": host,
             "source_name": source_name,
+            "source_type": "official_primary_source",
             "summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification."
         }, path.name, 3, seen):
             count += 1
