@@ -18,7 +18,8 @@ def main():
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
             missing = [key for key in REQUIRED if not draft.get(key)]
-            claims = draft.get("claims_to_check", []) if isinstance(draft.get("claims_to_check"), list) else []
+            raw_claims = draft.get("claims_to_check") or draft.get("key_points", [])
+            claims = raw_claims if isinstance(raw_claims, list) else []
             urls = draft.get("sources", []) if isinstance(draft.get("sources"), list) else []
             valid_urls = [u for u in urls if urlparse(u).scheme == "https" and urlparse(u).hostname]
             title_key = re.sub(r"[^a-z0-9]+", "", str(draft.get("title", "")).lower())
@@ -36,6 +37,20 @@ def main():
             expected_claims = {str(x).strip() for x in claims if str(x).strip()}
             passage_rows = review.get("retrieved_passages_by_claim", [])
             passage_claims = {str(x.get("claim", "")).strip() for x in passage_rows if isinstance(x, dict) and any(s.get("exact_passages") for s in x.get("sources", []) if isinstance(s, dict))}
+            passages_by_claim = {
+                str(row.get("claim", "")).strip(): [
+                    " ".join(str(p).split()).casefold()
+                    for source in row.get("sources", []) if isinstance(source, dict)
+                    for p in source.get("exact_passages", []) if p
+                ]
+                for row in passage_rows if isinstance(row, dict)
+            }
+            supported_with_grounded_quotes = {
+                str(item.get("claim", "")).strip() for item in claim_checks
+                if isinstance(item, dict) and item.get("status") == "supported"
+                and (quote := " ".join(str(item.get("exact_quote", "")).split()).casefold())
+                and any(quote in passage for passage in passages_by_claim.get(str(item.get("claim", "")).strip(), []))
+            }
             primary_candidates = draft.get("primary_source_candidates", [])
             primary_reviewed = review.get("primary_sources_reviewed", [])
             checks = {
@@ -46,7 +61,7 @@ def main():
                 "has_primary_source_candidate": bool(primary_candidates),
                 "has_primary_source_reviewed": bool(primary_reviewed),
                 "every_claim_reviewed": bool(expected_claims) and expected_claims.issubset(checked_claims),
-                "every_claim_supported_by_ai_review": bool(expected_claims) and all(any(isinstance(x, dict) and str(x.get("claim", "")).strip() == claim and x.get("status") == "supported" and x.get("exact_quote") for x in claim_checks) for claim in expected_claims),
+                "every_claim_supported_by_ai_review": bool(expected_claims) and expected_claims == checked_claims and expected_claims.issubset(supported_with_grounded_quotes),
                 "every_claim_has_retrieved_passage": bool(expected_claims) and expected_claims.issubset(passage_claims),
                 "has_video_generator_handoff": (REPORTS.parent / "research-handoff" / (path.stem + ".json")).is_file(),
                 "not_duplicate_title": not duplicate,
