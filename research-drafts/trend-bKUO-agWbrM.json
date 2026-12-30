@@ -63,12 +63,12 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T17:29:13.822192+00:00",
+  "primary_source_scan_at": "2026-12-30T17:49:20.478668+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T17:32:07.733956+00:00",
+    "checked_at": "2026-12-30T17:50:33.790644+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -150,7 +150,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain information related to the claims about Jupiter's Great Red Spot or historical storm observations.",
+    "limitations": "The provided passages contain text about Webb telescope observations, GN-z11, dwarf galaxies, and satellite collision risks in low Earth orbit, which are entirely unrelated to the claims regarding Jupiter's Great Red Spot and historical storm observations.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

@@ -1,25 +1,18 @@
 # Research Signals
 
-- Trend candidates: 50
-- Rising score signals since previous run: 8
-- Cooling score signals since previous run: 30
+- Trend candidates: 0
+- Rising score signals since previous run: 0
+- Cooling score signals since previous run: 0
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### Life on Mars Hiding Beneath the Surface?
-- Language hint: English_or_Latin
+### Snowy Chicago from Space
+- Language hint: Hindi_or_Devanagari
 - Evidence coverage: 100% (not a truth probability)
 - Review disposition: HUMAN_REVIEW_REQUIRED
 - Risk flags: none detected
 - Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
-
-### Pika AI: Real Magic ya Sirf Hype?
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ### Jupiter Ka Monster Storm: Asli Sach Kya Hai?
 - Language hint: English_or_Latin
@@ -28,23 +21,30 @@
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Movie Mistakes Jo Aapne Miss Ki Honge! 🎬
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
+### Pika AI: Real Magic ya Sirf Hype?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?
+### Galti se delete hua data? Stop using this trick!
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Microwave Food Ko Kaise Garam Karta Hai? Science Explained
+- Language hint: English_or_Latin
+- Evidence coverage: 83% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
+- Language hint: English_or_Latin
+- Evidence coverage: 50% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
@@ -56,25 +56,25 @@
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Aapke phone ke andar aakhir chupa hai kitna sona?
+### Lift Free Fall Myth: Jump Karke Bach Jaoge?
+- Language hint: English_or_Latin
+- Evidence coverage: 50% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Ocean Ka Sabse Ajeeb Jeev! 🐙
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Future ke paani wale gadgets jo reality lagte hain ya sci-fi?
+### Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Ajeeb Hello! Duniya Ke Alag Greetings 🌍
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ## Limitations
