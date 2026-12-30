@@ -26,28 +26,28 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         ]
         passages = {
             "Claim A": [
-                {"url": "https://official.example/a", "exact_passages": ["evidence A here"]},
-                {"url": "https://journal.example/a", "exact_passages": ["independent evidence A here"]},
+                {"url": "https://nasa.gov/a", "exact_passages": ["evidence A here"]},
+                {"url": "https://nature.com/a", "exact_passages": ["independent evidence A here"]},
             ],
             "Claim B": [
-                {"url": "https://official.example/b", "exact_passages": ["evidence B here"]},
-                {"url": "https://journal.example/b", "exact_passages": ["independent evidence B here"]},
+                {"url": "https://noaa.gov/b", "exact_passages": ["evidence B here"]},
+                {"url": "https://reuters.com/b", "exact_passages": ["independent evidence B here"]},
             ],
         }
-        checks[0]["supporting_source_urls"] = ["https://official.example/a"]
-        checks[1]["supporting_source_urls"] = ["https://official.example/b"]
+        checks[0]["supporting_source_urls"] = ["https://nasa.gov/a"]
+        checks[1]["supporting_source_urls"] = ["https://noaa.gov/b"]
         self.assertTrue(all_claims_verified(claims, checks, passages))
 
     def test_missing_or_unsupported_claim_blocks_handoff(self):
         claims = ["Claim A", "Claim B"]
         checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "evidence A"}]
-        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://official.example/a", "exact_passages": ["evidence A"]}]}))
+        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://nasa.gov/a", "exact_passages": ["evidence A"]}]}))
 
     def test_quote_not_in_source_passage_blocks_handoff(self):
         claims = ["Claim A"]
         checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "invented quote"}]
-        checks[0]["supporting_source_urls"] = ["https://official.example/a"]
-        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://official.example/a", "exact_passages": ["real source text"]}]}))
+        checks[0]["supporting_source_urls"] = ["https://nasa.gov/a"]
+        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://nasa.gov/a", "exact_passages": ["real source text"]}]}))
 
 
     def test_generic_molecule_quote_cannot_verify_water_molecule_claim(self):
@@ -80,11 +80,11 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         check = {
             "claim": "Claim A", "status": "supported",
             "exact_quote": "evidence from B",
-            "supporting_source_urls": ["https://official.example/a"],
+            "supporting_source_urls": ["https://nasa.gov/a"],
         }
         sources = [
-            {"url": "https://official.example/a", "exact_passages": ["unrelated A passage"]},
-            {"url": "https://official.example/b", "exact_passages": ["evidence from B"]},
+            {"url": "https://nasa.gov/a", "exact_passages": ["unrelated A passage"]},
+            {"url": "https://noaa.gov/b", "exact_passages": ["evidence from B"]},
         ]
         self.assertFalse(claim_quote_is_source_grounded(check, sources))
 
@@ -93,10 +93,10 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         checks = [{
             "claim": claim, "status": "supported",
             "exact_quote": "Microwaves cause molecules in food to vibrate and generate heat.",
-            "supporting_source_urls": ["https://official.example/epa"],
+            "supporting_source_urls": ["https://epa.gov"],
         }]
         passages = {claim: [{
-            "url": "https://official.example/epa",
+            "url": "https://epa.gov",
             "exact_passages": ["Microwaves cause molecules in food to vibrate and generate heat."]
         }]}
         self.assertFalse(prior_review_is_grounded([claim], checks, passages))
@@ -106,12 +106,12 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         checks = [{
             "claim": claim, "status": "supported",
             "exact_quote": "Microwaves excite molecules such as water which rotate and generate heat.",
-            "supporting_source_urls": ["https://official.example/cfs"],
+            "supporting_source_urls": ["https://cfs.gov.hk"],
         }]
         passages = {claim: [
-            {"url": "https://official.example/epa",
+            {"url": "https://epa.gov",
              "exact_passages": ["Microwaves cause molecules in food to vibrate and generate heat."]},
-            {"url": "https://official.example/cfs",
+            {"url": "https://cfs.gov.hk",
              "exact_passages": ["Microwaves excite molecules such as water which rotate and generate heat."]},
         ]}
         self.assertTrue(prior_review_is_grounded([claim], checks, passages))
@@ -121,12 +121,12 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         checks = [{
             "claim": claim, "status": "supported",
             "exact_quote": "Microwaves excite molecules such as water which rotate and generate heat.",
-            "supporting_source_urls": ["https://official.example/epa"],
+            "supporting_source_urls": ["https://epa.gov"],
         }]
         passages = {claim: [
-            {"url": "https://official.example/epa",
+            {"url": "https://epa.gov",
              "exact_passages": ["Generic molecules vibrate and generate heat."]},
-            {"url": "https://official.example/cfs",
+            {"url": "https://cfs.gov.hk",
              "exact_passages": ["Microwaves excite molecules such as water which rotate and generate heat."]},
         ]}
         self.assertFalse(prior_review_is_grounded([claim], checks, passages))
@@ -217,16 +217,16 @@ class ResearchEvidenceGateTests(unittest.TestCase):
     def test_single_source_per_claim_cannot_pass_final_evidence_gate(self):
         claims = ["Claim A"]
         checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "evidence A",
-                   "supporting_source_urls": ["https://official.example/a"]}]
-        passages = {"Claim A": [{"url": "https://official.example/a",
+                   "supporting_source_urls": ["https://nasa.gov/a"]}]
+        passages = {"Claim A": [{"url": "https://nasa.gov/a",
                                  "exact_passages": ["evidence A appears here"]}]}
         self.assertFalse(all_claims_verified(claims, checks, passages))
 
     def test_two_distinct_domains_per_claim_can_pass_corroboration_gate(self):
         claim = "Claim A"
         passages = [{"claim": claim, "sources": [
-            {"url": "https://official.example/a", "exact_passages": ["evidence A appears here"]},
-            {"url": "https://journal.example/a", "exact_passages": ["independent evidence A appears here"]},
+            {"url": "https://nasa.gov/a", "exact_passages": ["evidence A appears here"]},
+            {"url": "https://nature.com/a", "exact_passages": ["independent evidence A appears here"]},
         ]}]
         review = {"overall_status": "CORROBORATED", "claim_checks": [
             {"claim": claim, "status": "supported"}
@@ -238,7 +238,7 @@ class ResearchEvidenceGateTests(unittest.TestCase):
     def test_corrob_status_downgraded_when_only_one_domain_per_claim(self):
         claim = "Claim A"
         passages = [{"claim": claim, "sources": [
-            {"url": "https://official.example/a", "exact_passages": ["evidence A appears here"]},
+            {"url": "https://nasa.gov/a", "exact_passages": ["evidence A appears here"]},
         ]}]
         review = {"overall_status": "CORROBORATED", "claim_checks": [
             {"claim": claim, "status": "supported"}
