@@ -57,6 +57,8 @@ def main():
             ]
             primary_candidates = [item for item in draft.get("primary_source_candidates", []) if safe_url(item.get("url"))]
             primary_evidence = [item for item in review.get("primary_sources_reviewed", []) if safe_url(item.get("url"))]
+            # Pass reviewed official sources as primary evidence; trend links are provenance only.
+            verified_primary_urls = list(dict.fromkeys(item.get("url") for item in primary_evidence))
             claims = draft.get("claims_to_check") or draft.get("key_points", [])
             claims = claims if isinstance(claims, list) else []
             checks = review.get("claim_checks", [])
@@ -102,7 +104,7 @@ def main():
                 "scenes": draft.get("scenes", []),
                 "description": draft.get("description", ""),
                 "hashtags": draft.get("hashtags", []),
-                "primary_sources": sources,
+                "primary_sources": verified_primary_urls or sources,
                 "source_provenance": {
                     "publisher": draft.get("source_name", ""),
                     "publisher_title": draft.get("source_title", ""),
