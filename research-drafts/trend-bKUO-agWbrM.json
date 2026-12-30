@@ -63,12 +63,12 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T04:10:06.087041+00:00",
+  "primary_source_scan_at": "2026-12-30T04:45:38.997896+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T04:10:28.666150+00:00",
+    "checked_at": "2026-12-30T04:46:44.110936+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -96,14 +96,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the retrieved passages contain any text discussing this claim."
+        "explanation": "The retrieved passages do not contain any text regarding this claim."
       },
       {
         "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the retrieved passages contain any text discussing this claim."
+        "explanation": "The retrieved passages do not contain any text regarding this claim."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -142,7 +142,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages contain no text (exact_passages arrays are empty), making it impossible to evaluate the claims against the sources.",
+    "limitations": "The provided retrieved passages contain no text (empty exact_passages arrays) to evaluate the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

@@ -1,40 +1,13 @@
 {
-  "generated_at": "2026-12-30T04:27:42.562418+00:00",
+  "generated_at": "2026-12-30T04:45:38.722182+00:00",
   "drafts": [
     {
-      "draft": "7730ade3648a.json",
-      "query": "moon rocks sealed since reveal chemical signature unlike",
+      "draft": "trend-XKUgmIqDwic.json",
+      "query": "how gases are extracted air amazing science facts",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 1,
       "saved_candidates": 1,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-x3WwL4qJdfA.json",
-      "query": "happens lizard falls food shorts science documentary khane",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "recover accidentally formatted files recuva vitality datarecovery techhacks",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift gir rahi jump sabse badi galti shorts",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
       "rejected_low_overlap": 0
     },
     {
@@ -45,8 +18,35 @@
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
       "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-orBKhg58CNo.json",
+      "query": "the unluckiest name letters amp personality facts shorts",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-KAET_ubouK0.json",
+      "query": "black hole andar gir gaye toh part shorts",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "jupiter great red spot saal chal raha toofan",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 1,
+      "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 1,
+  "candidates_saved_this_run": 2,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T04:26:24.381641+00:00
+- Generated: 2026-12-30T04:44:43.216117+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)](https://www.youtube.com/shorts/q4RYClbz9JM) — GENERAL FACTS XYZ | 51,763 | 3,852.4 | 0.07% | 82.63 |
-| 2 | [corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027](https://www.youtube.com/shorts/Acwqmozf-jk) — MANISH SHARMA | 386 | 414.5 | 6.74% | 67.03 |
-| 3 | [What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary](https://www.youtube.com/shorts/x3WwL4qJdfA) — Suryanxsh | 245 | 490.0 | 0.00% | 61.96 |
-| 4 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 514 | 326.6 | 1.36% | 59.28 |
-| 5 | [Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/T-HaRZruP3s) — Craft Wallah 96 | 1,212 | 314.3 | 1.49% | 59.02 |
-| 6 | [Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic](https://www.youtube.com/shorts/w21WDXFNXw4) — yash xyz 2.0 | 1,109 | 281.6 | 1.71% | 58.15 |
-| 7 | [सूरज के अंदर क्या होता है? 😱☀️ \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/skUZQwPif7E) — 2D_ABHI | 156 | 312.0 | 0.64% | 58.10 |
-| 8 | [Your Hand Moves By Itself!  \| 1 Crazy Science Experiment  #viralshorts](https://www.youtube.com/shorts/AqyH3SoB8Lg) — The curious mind  | 414 | 191.3 | 0.73% | 53.32 |
-| 9 | [The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai](https://www.youtube.com/shorts/EFKn9e5R7tM) — OBSCURE | 321 | 118.3 | 4.98% | 52.80 |
-| 10 | [CHALTI TRAIN SE GIR GAYE TO? 😱 #shorts #ytshorts #shortfeed](https://www.youtube.com/shorts/vndGsnkqUls) — Genuine Truth | 1,670 | 177.3 | 0.12% | 51.95 |
+| 1 | [Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)](https://www.youtube.com/shorts/q4RYClbz9JM) — GENERAL FACTS XYZ | 54,679 | 3,979.0 | 0.07% | 82.96 |
+| 2 | [corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027](https://www.youtube.com/shorts/Acwqmozf-jk) — MANISH SHARMA | 398 | 321.8 | 7.29% | 65.06 |
+| 3 | [सूरज के अंदर क्या होता है? 😱☀️ \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/skUZQwPif7E) — 2D_ABHI | 192 | 377.6 | 1.56% | 60.93 |
+| 4 | [What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary](https://www.youtube.com/shorts/x3WwL4qJdfA) — Suryanxsh | 279 | 425.5 | 0.00% | 60.56 |
+| 5 | [बिजली सूरज से भी 5 गुना गर्म! 😱⚡ \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/UvlZ-JvI5H8) — Science Toons | 187 | 374.0 | 1.07% | 60.34 |
+| 6 | [Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic](https://www.youtube.com/shorts/w21WDXFNXw4) — yash xyz 2.0 | 1,282 | 302.1 | 1.48% | 58.62 |
+| 7 | [Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/T-HaRZruP3s) — Craft Wallah 96 | 1,225 | 294.4 | 1.39% | 58.27 |
+| 8 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 514 | 273.5 | 1.36% | 57.51 |
+| 9 | [How 6 Gases Are Extracted From AIR! 😱 \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/XKUgmIqDwic) — Scientific Explainer Bro  | 120 | 240.0 | 0.00% | 54.85 |
+| 10 | [The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai](https://www.youtube.com/shorts/EFKn9e5R7tM) — OBSCURE | 330 | 109.3 | 4.85% | 51.88 |
 
 ## Weekly content direction
 

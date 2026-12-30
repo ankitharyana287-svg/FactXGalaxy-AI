@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:26:24.437586+00:00",
+  "updated_at": "2026-12-30T04:44:43.263886+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -2854,6 +2854,59 @@
         "youtubeshorts"
       ],
       "trend_score_at_first_seen": 31.97
+    },
+    {
+      "title": "How 6 Gases Are Extracted From AIR! 😱 | Amazing Science Facts #Shorts",
+      "first_seen": "2026-12-30T04:44:43.263886+00:00",
+      "source_url": "https://www.youtube.com/shorts/XKUgmIqDwic",
+      "source_video_id": "XKUgmIqDwic",
+      "topic_tokens": [
+        "air",
+        "amazing",
+        "are",
+        "extracted",
+        "facts",
+        "gases",
+        "how",
+        "science"
+      ],
+      "trend_score_at_first_seen": 54.85
+    },
+    {
+      "title": "Your Body Is AMAZING! 😱 Mind-Blowing Human Body Facts #shorts",
+      "first_seen": "2026-12-30T04:44:43.263886+00:00",
+      "source_url": "https://www.youtube.com/shorts/kTTsQPfwDCI",
+      "source_video_id": "kTTsQPfwDCI",
+      "topic_tokens": [
+        "amazing",
+        "blowing",
+        "body",
+        "facts",
+        "human",
+        "mind"
+      ],
+      "trend_score_at_first_seen": 0.0
+    },
+    {
+      "title": "छींकते समय आँखें खुली रखोगे तो क्या होगा? Funny Science Facts in Hindi 😂😱 | #Shorts",
+      "first_seen": "2026-12-30T04:44:43.263886+00:00",
+      "source_url": "https://www.youtube.com/shorts/ERS3hem9YtM",
+      "source_video_id": "ERS3hem9YtM",
+      "topic_tokens": [
+        "facts",
+        "funny",
+        "in",
+        "science",
+        "आँखें",
+        "क्या",
+        "खुली",
+        "छींकते",
+        "तो",
+        "रखोगे",
+        "समय",
+        "होगा"
+      ],
+      "trend_score_at_first_seen": 0.0
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

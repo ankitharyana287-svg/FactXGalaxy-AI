@@ -1,0 +1,153 @@
+{
+  "handoff_id": "trend-XKUgmIqDwic",
+  "created_at": "2026-12-30T04:47:00.877589+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Invisible Air Mein Kya Chhipa Hai? 🤯",
+  "hook": "Saanas lete ho toh sirf oxygen nahi, invisible khazaana andar ja raha hai!",
+  "voiceover": "Hawa toh hum sabhi breathe karte hain, par kya aapko pata hai ki is invisible mixture ke andar alag-alag gases chhupi hoti hain? Science kehta hai ki air ko liquid state mein cool karke, iske components ko alag kiya ja sakta hai—ise fractional distillation kehte hain. Nitrogen, oxygen, aur argon jaisi gases aise hi alag ki jaati hain. Industry mein inka use medical se lekar manufacturing tak hota hai. Par kya ye saari gases har jagah same proportion mein milti hain? Yeh ek interesting sawal hai jo humein air ki composition ke baare mein sochne par majboor karta hai.",
+  "key_points": [
+    "Hawa (air) ek gas mixture hai jisme kai gases hoti hain.",
+    "Fractional distillation method se air ki different gases ko separate kiya jata hai.",
+    "In separated gases ka use various industrial aur medical sectors mein hota hai."
+  ],
+  "caveat": "Air ki exact composition location aur altitude ke hisaab se thodi vary ho sakti hai, jise verify karna zaroori hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Invisible hawa ke andar kya hai?",
+      "visual_type": "stock_video",
+      "visual": "A person breathing deeply outdoors with abstract glowing gas particles floating in the air."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Air ko liquid mein badalna!",
+      "visual_type": "animation",
+      "visual": "An animated graphic showing air cooling down and turning from gas to a liquid state inside a futuristic container."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Fractional Distillation ka magic",
+      "visual_type": "animation",
+      "visual": "A separation column diagram showing different gases rising at different boiling points."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Industry mein hota hai use",
+      "visual_type": "stock_video",
+      "visual": "Industrial cylinders and laboratory equipment used for gas storage."
+    }
+  ],
+  "description": "Ever wondered how gases are separated from the air we breathe? Let's explore the science of fractional distillation in this quick breakdown. Remember, unverified claims should always be checked with primary sources!",
+  "hashtags": [
+    "#ScienceFacts",
+    "#Hawa",
+    "#Chemistry",
+    "#Education",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/XKUgmIqDwic"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "MIT Technology Review",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "domain": "technologyreview.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "09fbfa1d28227fde035cebd664b08c27b9777a0613ef69f6e3a45a5b7503d6a8",
+      "excerpt": "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air. But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use. Related Story Why we’re watching these climate tech companies Read next Germicidal UV light is nothing new. Hospitals, wastewater plants, and food processing facilities have used it for decades, but those systems employ light with a wavelength of 254 nanometers, which can injure human skin and eyes. That’s why air-disinfection systems typically confine the technology to ducts or aim it above people’s heads. By comparison, far-UVC has a wavelength of 222 nanometers; when filtered, that light penetrates skin and eye tissues less deeply, reducing the risk of damage. That could bring germ-killing UV closer to where people breathe, potentially interrupting transmission between individuals in a range of indoor spaces, says Lidia Morawska, a researcher at Queensland University of Technology who helped establish the role of airborne transmission in covid-19 . But she cautions that we need more independent testing in occupied buildings to be sure of far-UVC’s efficacy. So far, res"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "ce8cd8f32b292ef6845d4cd8cadfd1466ae16d6f57653f134e62823114bf8c8d",
+      "excerpt": "Strange distortions in cosmic light could unmask dark matter | ScienceDaily Science News from research organizations Strange distortions in cosmic light could unmask dark matter Date: December 28, 2026 Source: The University of Hong Kong Summary: Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Artist’s impression illustrating how wave-like density patterns produced by ultralight dark matter could warp space and alter the path of light from a distant source. As the light travels past the lensing object on its way to Earth, it follows a distorted path shaped by the surrounding mass distribution. The reflective sphere symbolizes the still-unknown nature of dark matter. The image was created using 3D computer graphics software. Credit: Amruth Alfred Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects. For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predict"
+    }
+  ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Can air be completely liquefied through cooling and pressure for fractional distillation on an industrial scale?",
+      "ai_review": {
+        "claim": "Can air be completely liquefied through cooling and pressure for fractional distillation on an industrial scale?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages mention liquefying air, cooling, pressure, or fractional distillation on an industrial scale."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "What are the exact temperature thresholds required to separate nitrogen and oxygen from liquid air?",
+      "ai_review": {
+        "claim": "What are the exact temperature thresholds required to separate nitrogen and oxygen from liquid air?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages mention temperature thresholds, nitrogen, oxygen, or separating liquid air."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Can air be completely liquefied through cooling and pressure for fractional distillation on an industrial scale?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs.",
+            "Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it.",
+            "These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air."
+          ]
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "What are the exact temperature thresholds required to separate nitrogen and oxygen from liquid air?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs.",
+            "Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it.",
+            "These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air."
+          ]
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
