@@ -66,14 +66,54 @@ def main():
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
-            if draft.get("primary_source_scan_at") and draft.get("primary_source_candidates"):
-                continue
-            candidates, seen = [], set()
             topic_context = " ".join([
                 str(draft.get("title", "")),
                 " ".join(str(x) for x in (draft.get("key_points") or [])),
                 " ".join(str(x) for x in (draft.get("claims_to_check") or []))
             ]).lower()
+            name_letter_urls = {
+                "https://pubmed.ncbi.nlm.nih.gov/18110193/",
+                "https://pubmed.ncbi.nlm.nih.gov/21315874/",
+                "https://pubmed.ncbi.nlm.nih.gov/16000270/"
+            }
+            existing_urls = {
+                str(item.get("url", "")).rstrip("/")
+                for item in (draft.get("primary_source_candidates") or [])
+                if isinstance(item, dict)
+            }
+            is_name_letter_topic = any(term in topic_context for term in (
+                "name initial", "name-letter", "name letter", "barnum effect", "alphabet-based personality"
+            ))
+            if (draft.get("primary_source_scan_at") and draft.get("primary_source_candidates")
+                    and (not is_name_letter_topic or all(url.rstrip("/") in existing_urls for url in name_letter_urls))):
+                continue
+            candidates, seen = [], set()
+            # Topic-specific research for name-letter effects and Barnum-style readings.
+            # These are candidates only; each claim still needs an exact passage match.
+            if is_name_letter_topic:
+                candidates.extend([
+                    {
+                        "url": "https://pubmed.ncbi.nlm.nih.gov/18110193/",
+                        "domain": "pubmed.ncbi.nlm.nih.gov",
+                        "source_type": "primary_peer_reviewed_study",
+                        "link_text": "Forer (1949) — The Fallacy of Personal Validation",
+                        "discovered_from": "curated name-letter/Barnum primary-study seed"
+                    },
+                    {
+                        "url": "https://pubmed.ncbi.nlm.nih.gov/21315874/",
+                        "domain": "pubmed.ncbi.nlm.nih.gov",
+                        "source_type": "primary_peer_reviewed_study",
+                        "link_text": "Mason & Budge (2011) — Schizotypy, Self-Referential Thinking and the Barnum Effect",
+                        "discovered_from": "curated name-letter/Barnum primary-study seed"
+                    },
+                    {
+                        "url": "https://pubmed.ncbi.nlm.nih.gov/16000270/",
+                        "domain": "pubmed.ncbi.nlm.nih.gov",
+                        "source_type": "primary_peer_reviewed_study",
+                        "link_text": "Hodson & Olson (2005) — Testing the Generality of the Name Letter Effect",
+                        "discovered_from": "curated name-letter/Barnum primary-study seed"
+                    }
+                ])
             # Curated peer-reviewed studies for psychology drafts. These are
             # discovery candidates only; the cross-check must fetch each paper
             # and match claim-specific passages before any evidence can count.
