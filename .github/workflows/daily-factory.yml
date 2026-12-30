@@ -51,7 +51,7 @@ concurrency:
 jobs:
   build-one-short:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
