@@ -1,14 +1,14 @@
 {
-  "title": "Microwave का Invisible Magic!",
-  "hook": "Microwave खाना बाहर से ठंडा और अंदर से उबलता हुआ कैसे कर देता है?",
-  "voiceover": "कभी सोचा है कि microwave के अंदर ऐसा क्या होता है जो सिर्फ 1 मिनट में ठंडे खाने को गर्म कर देता है? असल में, इसके अंदर एक part होता है जिसे magnetron कहते हैं। ये invisible waves छोड़ता है, जिन्हें microwaves कहा जाता है। ये waves खाने के अंदर मौजूद पानी के molecules पर सीधा वार करती हैं। जब ये waves उन molecules से टकराती हैं, तो उन्हें बहुत तेज़ speed से vibrate यानी कंपन कराने लगती हैं। इस आपसी घर्षण से heat पैदा होती है, और खाना अंदर से पकने लगता है। यही वजह है कि कभी-कभी बर्तन ठंडा रहता है लेकिन खाना खौल रहा होता है!",
+  "title": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
+  "hook": "Microwave khana andar se hi garam karta hai? Science ka jawab kuch aur hai.",
+  "voiceover": "Microwave ke andar magnetron naam ka part microwaves banata hai. Ye energy food mein absorb hoti hai—khaaskar water molecules aur food ke ions ke saath interaction ke through—jisse heat generate hoti hai. Food ki moisture, salt, fat aur sugar content heating ko affect kar sakti hai. Lekin ek common myth galat hai: microwave hamesha khana andar se bahar ki taraf nahi pakata. Waves food mein limited depth tak penetrate karti hain; thick food ka center aksar bahari garam layers se conduction ke through heat hota hai. Isliye microwave heating ka science simple hai, par 'inside-out' explanation sahi nahi.",
   "key_points": [
-    "Magnetron generates microwaves inside the appliance.",
-    "Microwaves specifically target and interact with water molecules in food.",
-    "Rapid molecular vibration and friction generate heat.",
-    "Heating occurs from the inside out, often leaving containers cooler than food."
+    "A magnetron generates microwaves inside the oven.",
+    "Microwave energy is absorbed by food; water molecules and ions contribute to dielectric and ionic heating.",
+    "Food composition, including moisture, salt, fat and sugar, affects microwave heating.",
+    "Microwaves do not cook thick food strictly from the inside out; heat reaches the center partly by conduction."
   ],
-  "caveat": "The exact efficiency of heating and wave penetration can vary depending on the food's density, moisture distribution, and container material.",
+  "caveat": "Heating and penetration depend on food composition, shape, moisture, salt, oven design and heating time. Avoid saying all food heats uniformly or strictly from the inside out.",
   "scenes": [
     {
       "duration_seconds": 6,
@@ -35,7 +35,7 @@
       "visual": "The same bowl taken out with steam rising, while the ceramic bowl feels normal to touch."
     }
   ],
-  "description": "Ever wondered what goes on behind the glass door of your microwave? Let's look at the science of invisible waves and water molecules in this quick breakdown! Remember: this draft needs fact-checking before publishing.",
+  "description": "Microwave oven ke magnetron, food mein energy absorption aur inside-out heating myth ko simple Hinglish mein samjhein. Claims official FDA, USDA aur university sources se check hone hain.",
   "hashtags": [
     "#MicrowaveScience",
     "#KitchenTech",
@@ -44,8 +44,8 @@
     "#HinglishScience"
   ],
   "claims_to_check": [
-    "Do microwaves exclusively target water molecules, or do they also interact significantly with fat and sugar molecules?",
-    "Does heating in a microwave strictly happen from the inside out for all types of food?"
+    "Do microwave ovens heat food as microwave energy is absorbed by water, fats and sugars, producing rapid molecular motion and heat?",
+    "Do microwaves penetrate food only to a limited depth, with the center of thick foods heated mainly by conduction rather than from the inside out?"
   ],
   "sources": [
     "https://www.youtube.com/shorts/Ajku4z3aCp4"
@@ -57,73 +57,22 @@
   "trend_reference_channel": "FactNovaVS",
   "trend_score_at_discovery": 53.16,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "fact_status": "UNVERIFIED — HUMAN SOURCE REVIEW REQUIRED",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-Ajku4z3aCp4",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:50:13.405477+00:00",
+  "primary_source_scan_at": null,
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
-    "status": "INSUFFICIENT",
-    "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:51:22.048707+00:00",
-    "independent_sources": [
-      {
-        "source_name": "ScienceDaily",
-        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "82273cb37edf2201ebfe980881025dd01140465a0d40c7a4b2a192700ed2c12e",
-        "excerpt": "Human skin inspires an ingenious new coating that fights fire and repels water | ScienceDaily Science News from research organizations Human skin inspires an ingenious new coating that fights fire and repels water Date: December 27, 2026 Source: Tsinghua University Press Summary: Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have developed a human skin-inspired coating that repels water, suppresses flames, and could revolutionize fire protection. Credit: AI/ScienceDaily.com Human skin has inspired scientists to develop a protective coating that combines exceptional water resistance with powerful fire protection, potentially overcoming a major weakness of conventional flame-retardant materials. Although flame-retardant coatings play an essential role in fire safety, many contain hydrophilic materials, meaning they readily attract water. Prolonged exposure to moisture or high humidity can cause these materials to dissolve, reducing their durability and effectiveness. To address this problem, a research team led by Wendong Liu at Dalian University of Technology in Dalian, China, developed a coating modeled on the two-layer structure of human skin. The material combines outstanding water repellency with the ability to suppress and extinguish flames. The findings were recent"
-      }
-    ],
+    "status": "NOT_REVIEWED",
+    "independent_sources": [],
     "primary_sources_reviewed": [],
-    "claim_checks": [
-      {
-        "claim": "Do microwaves exclusively target water molecules, or do they also interact significantly with fat and sugar molecules?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passage discusses flame-retardant coatings and hydrophilic materials attracting water, but does not mention microwaves or their interaction with water, fat, or sugar molecules."
-      },
-      {
-        "claim": "Does heating in a microwave strictly happen from the inside out for all types of food?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information about microwaves or how food heats."
-      }
-    ],
-    "retrieved_passages_by_claim": [
-      {
-        "claim": "Do microwaves exclusively target water molecules, or do they also interact significantly with fat and sugar molecules?",
-        "sources": [
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "Although flame-retardant coatings play an essential role in fire safety, many contain hydrophilic materials, meaning they readily attract water."
-            ]
-          }
-        ]
-      },
-      {
-        "claim": "Does heating in a microwave strictly happen from the inside out for all types of food?",
-        "sources": [
-          {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-            "domain": "sciencedaily.com",
-            "source_type": "independent_publisher_article",
-            "exact_passages": []
-          }
-        ]
-      }
-    ],
-    "limitations": "The provided passages contain no information regarding microwaves, how they heat food, or their interaction with water, fat, and sugar molecules.",
-    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
-  }
+    "claim_checks": [],
+    "retrieved_passages_by_claim": [],
+    "note": "Fresh topic-specific source scan required."
+  },
+  "research_priority": 100,
+  "force_research_review": true
 }
