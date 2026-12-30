@@ -5,6 +5,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from crosscheck_research import claim_quote_is_semantically_specific, domain as approved_domain
+
 DRAFTS = Path("research-drafts")
 OUT = Path("research-handoff")
 
@@ -21,27 +23,6 @@ def quote_is_grounded(quote, passages):
     ))
 
 
-def claim_quote_is_semantically_specific(claim, quote):
-    claim_text = " ".join(str(claim or "").split()).casefold()
-    quote_text = " ".join(str(quote or "").split()).casefold()
-    # A generic statement about food molecules cannot substantiate a claim
-    # specifically about water molecules. Require the named subject and mechanism.
-    if "water molecules" in claim_text:
-        return (
-            "water" in quote_text
-            and "molecul" in quote_text
-            and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
-            and "heat" in quote_text
-        )
-    if "inside out" in claim_text and "cook" in claim_text:
-        has_negation = any(phrase in quote_text for phrase in (
-            "does not cook", "do not cook", "doesn't cook",
-            "does not cook food", "not cook food"
-        ))
-        return has_negation and "inside out" in quote_text
-    return True
-
-
 def claim_quote_is_source_grounded(check, source_rows):
     claim = check.get("claim", "")
     quote = " ".join(str(check.get("exact_quote", "")).split()).casefold()
@@ -56,19 +37,21 @@ def claim_quote_is_source_grounded(check, source_rows):
     )
 
 
-def claim_has_two_independent_domains(source_rows):
-    """Require exact retrieved claim passages from two distinct HTTPS domains."""
+def claim_has_two_independent_domains(claim, source_rows):
+    """Require claim-specific passages from two distinct allow-listed publisher domains."""
     domains = set()
     for source in source_rows if isinstance(source_rows, list) else []:
         if not isinstance(source, dict) or not source.get("exact_passages"):
             continue
-        parsed = urlparse(str(source.get("url", "")))
-        if parsed.scheme != "https" or not parsed.hostname:
+        try:
+            host = approved_domain(str(source.get("url", "")))
+        except Exception:
             continue
-        host = str(source.get("domain") or parsed.hostname).lower().rstrip(".")
-        if host.startswith("www."):
-            host = host[4:]
-        domains.add(host)
+        if host != "google-news-wrapper" and any(
+            claim_quote_is_semantically_specific(claim, passage)
+            for passage in source.get("exact_passages", [])
+        ):
+            domains.add(host)
     return len(domains) >= 2
 
 def all_claims_verified(expected_claims, checks, passages_by_claim):
@@ -79,7 +62,7 @@ def all_claims_verified(expected_claims, checks, passages_by_claim):
     return all(
         indexed[claim].get("status") == "supported"
         and claim_quote_is_source_grounded(indexed[claim], passages_by_claim.get(claim, []))
-        and claim_has_two_independent_domains(passages_by_claim.get(claim, []))
+        and claim_has_two_independent_domains(claim, passages_by_claim.get(claim, []))
         for claim in expected
     )
 
