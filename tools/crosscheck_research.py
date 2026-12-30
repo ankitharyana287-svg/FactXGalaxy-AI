@@ -317,7 +317,7 @@ def main():
                 "exact_quote copied verbatim from a supplied passage or empty string, explanation), limitations. "
                 "A claim is supported only if a passage explicitly states it. Never infer from topic similarity.\n"
                 "CLAIMS AND RETRIEVED PASSAGES:\n" + json.dumps(passage_candidates, ensure_ascii=False) +
-                "\nPRIMARY SOURCE URL:\n" + str((draft.get("sources") or [""])[0])
+                "\nTREND REFERENCE (inspiration only; not evidence):\n" + str((draft.get("trend_reference_urls") or [""])[0])
             )
             used, answer = model(prompt)
             if not answer:
