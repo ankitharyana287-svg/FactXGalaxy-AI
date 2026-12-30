@@ -274,6 +274,14 @@ def main():
                 path.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 checked += 1
                 continue
+            # Record an actual fetch timestamp and source fingerprint for the
+            # draft's first official source when it was successfully fetched.
+            if primary_evidence:
+                first_primary = primary_evidence[0]
+                draft["source_fetched_at"] = datetime.now(timezone.utc).isoformat()
+                draft["source_text_sha256"] = first_primary.get("text_sha256", "")
+                draft["source_name"] = first_primary.get("source_name", draft.get("source_name", ""))
+                draft["source_title"] = first_primary.get("title", draft.get("source_title", ""))
             passage_candidates = [
                 {"claim": claim, "sources": [
                     {"url": item["url"], "domain": item["domain"],
