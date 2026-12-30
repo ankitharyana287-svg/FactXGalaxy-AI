@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-nLgTe6R49ZU",
-  "created_at": "2026-12-29T17:11:21.514479+00:00",
+  "created_at": "2026-12-30T03:56:24.169043+00:00",
   "destination": "Video Generator Agent",
   "topic": "Ajeeb Hello! Duniya Ke Alag Greetings 🌍",
   "hook": "Phone utha kar 'Hello' bolna toh aam baat hai, par socho agar koi phone par 'Ice Cream' ya 'Pig' bole toh?",
@@ -64,14 +64,16 @@
       "ai_review": {
         "status": "NOT_CHECKED",
         "explanation": "No exact claim-level review was returned."
-      }
+      },
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "Kya Italy mein phone uthate waqt 'Pronto' shabd ka vyapak roop se istemal hota hai?",
       "ai_review": {
         "status": "NOT_CHECKED",
         "explanation": "No exact claim-level review was returned."
-      }
+      },
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
   "retrieved_passages_by_claim": [],

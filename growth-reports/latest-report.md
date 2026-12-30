@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T02:58:07.659699+00:00
+- Generated: 2026-12-30T03:54:34.524853+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [What Can Pika AI Actually Do? #Shorts](https://www.youtube.com/shorts/ZLYlhMjhqzg) — Oldie AI | 6,379 | 1,149.5 | 6.04% | 76.52 |
-| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 1,033 | 1,101.8 | 1.26% | 71.31 |
-| 3 | [I Have a Video Idea. What Do I Film First? #Shorts](https://www.youtube.com/shorts/wbELdEmlpYU) — Oldie AI | 2,480 | 436.5 | 10.32% | 70.81 |
-| 4 | [Can AI Really Build a Website in 30 Seconds? #Shorts](https://www.youtube.com/shorts/VOrvqWQvUXo) — Oldie AI | 2,500 | 449.0 | 6.44% | 67.53 |
-| 5 | [A Business Website in 30 Seconds With AI? #Shorts](https://www.youtube.com/shorts/hgyPHB0u22A) — Oldie AI | 2,481 | 443.5 | 6.45% | 67.42 |
-| 6 | [The Hardest Part of Making Videos Isn&#39;t Filming #Shorts](https://www.youtube.com/shorts/x9UJ9pUMb_8) — Oldie AI | 2,505 | 440.5 | 5.91% | 66.81 |
-| 7 | [me me me!! #shorts #csmajor #college #tech #ai](https://www.youtube.com/shorts/mGx-9A0CopU) — ouckah | 1,018 | 344.3 | 1.38% | 59.82 |
-| 8 | [AI Eye Tracker Caught This Split-Second Glance! #shorts](https://www.youtube.com/shorts/Tg53nonqpWs) — ARAFAT SHIHAB | 3,859 | 387.4 | 0.10% | 59.72 |
-| 9 | [Your Hand Moves By Itself!  \| 1 Crazy Science Experiment  #viralshorts](https://www.youtube.com/shorts/AqyH3SoB8Lg) — The curious mind  | 247 | 356.7 | 0.81% | 59.61 |
-| 10 | [The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai](https://www.youtube.com/shorts/EFKn9e5R7tM) — OBSCURE | 270 | 217.4 | 5.18% | 59.05 |
+| 1 | [Chandrayaan-4 Explained in Hindi \| ISRO का Moon Sample Return Mission 🚀 #Shorts  #amazingfacts](https://www.youtube.com/shorts/0kNzNWYCfGA) — FACT WALA  2 | 691 | 219.1 | 3.04% | 56.98 |
+| 2 | [Space Ki Smell Kaisi Hoti Hai? 😳 Astronauts Ne Bataya! #shorts #spacefacts #space #astronaut #nasa](https://www.youtube.com/shorts/zqi5Uehpr0U) — Divyam  | 342 | 206.4 | 0.29% | 53.64 |
+| 3 | [Ye Cheezein Chhoti Nahi Hain! IC-1101 Dekh Ke Hosh Ud Jayenge 😱 #shorts](https://www.youtube.com/shorts/2rJNNxH5ObY) — Sattu 4.M | 1,266 | 212.1 | 0.00% | 53.62 |
+| 4 | [34,488 मंज़िल की बिल्डिंग: आखिरी फ्लैट अंतरिक्ष में! 🚀 #shorts](https://www.youtube.com/shorts/lisUsu9do6w) — BhrahmandTV | 1,354 | 170.5 | 1.33% | 52.78 |
+| 5 | [चाँद पर पैरों के निशान कभी क्यों नहीं मिटते? 🌕👣 \| Space Facts in Hindi #shorts #space](https://www.youtube.com/shorts/NqBRD13G0SM) — Fact Ki Duniya | 1,265 | 113.3 | 0.00% | 47.39 |
+| 6 | [Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts](https://www.youtube.com/shorts/4C7qXw0btaY) — RamboType | 997 | 84.8 | 1.70% | 46.22 |
+| 7 | [Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole](https://www.youtube.com/shorts/KAET_ubouK0) — Animated Explained | 649 | 56.9 | 1.08% | 41.66 |
+| 8 | [3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts](https://www.youtube.com/shorts/C4b8FOjfO4I) — Amazing facts  Facts  | 577 | 48.0 | 1.04% | 39.96 |
+| 9 | [UNIVERSE KAISE BHAAG RAHA HAI?! #Universe #BigBang #SpaceFacts #HindiFacts #Shorts #shortsfeed #quiz](https://www.youtube.com/shorts/pc50OWhyZ4w) — LEARN WITH JOURNO | 93 | 9.9 | 2.15% | 26.03 |
+| 10 | [न्यूट्रॉनि तारे का एक चम्मच कितनी भारी? ⭐ #shorts #space](https://www.youtube.com/shorts/cldHdJxakNw) — Ashwonder | 16 | 1.5 | 12.50% | 19.27 |
 
 ## Weekly content direction
 

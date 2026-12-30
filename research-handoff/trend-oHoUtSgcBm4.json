@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-oHoUtSgcBm4",
-  "created_at": "2026-12-29T17:11:21.513053+00:00",
+  "created_at": "2026-12-30T03:56:24.168758+00:00",
   "destination": "Video Generator Agent",
   "topic": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
   "hook": "Socho, hazaaron ton ka rocket aasmaan se wapas aaye aur bina kiske sahare ke seedha zameen par khada ho jaye! Yeh kaise mumkin hai?",
@@ -55,27 +55,89 @@
     "fetched_at": "",
     "text_sha256": ""
   },
-  "independent_evidence": [],
+  "independent_evidence": [
+    {
+      "source_name": "MIT Technology Review",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "domain": "technologyreview.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "9f7c31ee88fe823f7da158dba5ec49526cd07f582d8151ec9f588462665737ca",
+      "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "ce8cd8f32b292ef6845d4cd8cadfd1466ae16d6f57653f134e62823114bf8c8d",
+      "excerpt": "Strange distortions in cosmic light could unmask dark matter | ScienceDaily Science News from research organizations Strange distortions in cosmic light could unmask dark matter Date: December 28, 2026 Source: The University of Hong Kong Summary: Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Artist’s impression illustrating how wave-like density patterns produced by ultralight dark matter could warp space and alter the path of light from a distant source. As the light travels past the lensing object on its way to Earth, it follows a distorted path shaped by the surrounding mass distribution. The reflective sphere symbolizes the still-unknown nature of dark matter. The image was created using 3D computer graphics software. Credit: Amruth Alfred Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects. For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predict"
+    }
+  ],
   "primary_source_candidates": [],
   "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
-      }
+        "claim": "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages contain information about reusable orbital-class rockets, retro-propulsion, aerodynamic surfaces, or parachutes."
+      },
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
-      }
+        "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages contain information about onboard flight computers, wind shear variations, or vertical touchdowns."
+      },
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
-  "retrieved_passages_by_claim": [],
-  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

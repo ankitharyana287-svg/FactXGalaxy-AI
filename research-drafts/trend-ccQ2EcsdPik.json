@@ -65,17 +65,8 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T03:00:14.708978+00:00",
+    "checked_at": "2026-12-30T03:56:24.126903+00:00",
     "independent_sources": [
-      {
-        "source_name": "ScienceDaily",
-        "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "590ddf6f9219d7c006e015a391191d9322c92273123989ff85e8f06982a24183",
-        "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
-      },
       {
         "source_name": "MIT Technology Review",
         "title": "What’s next in space for 2027",
@@ -84,6 +75,15 @@
         "source_type": "independent_publisher_article",
         "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
         "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
+      },
+      {
+        "source_name": "NASA",
+        "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+        "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+        "domain": "nasa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "3846d7f7553316b08dd7806814a22bc49786bcd9711ca2797902a92c6bab9a5d",
+        "excerpt": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science A"
       }
     ],
     "primary_sources_reviewed": [],
@@ -93,14 +93,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided passages mention cargo ships, automated satellite navigation, or deep sea voyages."
+        "explanation": "The retrieved passages do not mention cargo ships, automated satellite navigation, or manual intervention during deep sea voyages."
       },
       {
         "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided passages mention ballast water systems or ship stability."
+        "explanation": "The retrieved passages contain no information about ballast water systems or ship stability."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -108,20 +108,17 @@
         "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           },
           {
-            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-            "domain": "technologyreview.com",
+            "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+            "domain": "nasa.gov",
             "source_type": "independent_publisher_article",
             "exact_passages": [
-              "It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite.",
-              "The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months.",
-              "Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole.",
-              "The catch is that the landers that companies are developing are still a long way from viability, says Jonathan McDowell, a space sustainability analyst and astronomer at Durham University: “You’re not getting to the moon without something to land you there."
+              "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of"
             ]
           }
         ]
@@ -130,26 +127,26 @@
         "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
         "sources": [
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           },
           {
-            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-            "domain": "technologyreview.com",
+            "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+            "domain": "nasa.gov",
             "source_type": "independent_publisher_article",
             "exact_passages": [
-              "Related Story Commercial space stations: 10 Breakthrough Technologies 2026 Read next Meanwhile, SpaceX will continue to move forward with its Starship launch vehicle, which is designed to carry both crew and cargo to the moon and Mars."
+              "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of"
             ]
           }
         ]
       }
     ],
-    "limitations": "The provided passages are entirely unrelated to the claims, discussing topics such as Sputnik, Artemis IV, lunar landers, and SpaceX's Starship instead of maritime navigation or ballast water systems.",
+    "limitations": "The retrieved passages are entirely unrelated to the claims provided, focusing instead on NASA's CSDA program, Artemis, the Curiosity rover, and NASA missions in 2026.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T03:00:05.288100+00:00",
+  "primary_source_scan_at": "2026-12-30T03:55:53.376586+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

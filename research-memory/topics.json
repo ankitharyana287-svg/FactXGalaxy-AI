@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:58:07.700769+00:00",
+  "updated_at": "2026-12-30T03:54:34.567505+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -2203,6 +2203,118 @@
         "kyun"
       ],
       "trend_score_at_first_seen": 7.97
+    },
+    {
+      "title": "ब्लैक होल के पास समय लगभग क्यों रुक जाता है #spacefacts #blackhole #universe #shorts",
+      "first_seen": "2026-12-30T03:54:34.567505+00:00",
+      "source_url": "https://www.youtube.com/shorts/I6grrGQTaqA",
+      "source_video_id": "I6grrGQTaqA",
+      "topic_tokens": [
+        "blackhole",
+        "spacefacts",
+        "universe",
+        "के",
+        "क्यों",
+        "जाता",
+        "पास",
+        "ब्लैक",
+        "रुक",
+        "लगभग",
+        "समय",
+        "है",
+        "होल"
+      ],
+      "trend_score_at_first_seen": 9.79
+    },
+    {
+      "title": "सूरज में सौर मंडल का 99.86% वज़न?! 😱 | Space Facts Hindi",
+      "first_seen": "2026-12-30T03:54:34.567505+00:00",
+      "source_url": "https://www.youtube.com/shorts/Jr1hHHXnivg",
+      "source_video_id": "Jr1hHHXnivg",
+      "topic_tokens": [
+        "facts",
+        "space",
+        "का",
+        "मंडल",
+        "में",
+        "वज़न",
+        "सूरज",
+        "सौर"
+      ],
+      "trend_score_at_first_seen": 2.43
+    },
+    {
+      "title": "अंतरिक्ष के बारे में 10 रोचक और महत्वपूर्ण जानकारियाँ 🌌 | Space GK in Hindi | Amazing Facts",
+      "first_seen": "2026-12-30T03:54:34.567505+00:00",
+      "source_url": "https://www.youtube.com/shorts/iJqPf_98QA8",
+      "source_video_id": "iJqPf_98QA8",
+      "topic_tokens": [
+        "amazing",
+        "facts",
+        "gk",
+        "in",
+        "space",
+        "अंतरिक्ष",
+        "और",
+        "के",
+        "जानकारियाँ",
+        "बारे",
+        "महत्वपूर्ण",
+        "में",
+        "रोचक"
+      ],
+      "trend_score_at_first_seen": 2.34
+    },
+    {
+      "title": "पृथ्वी कितनी तेजी से घूमती है? 😱 | Amazing Earth Facts in Hindi #shorts",
+      "first_seen": "2026-12-30T03:54:34.567505+00:00",
+      "source_url": "https://www.youtube.com/shorts/XStm68FRhis",
+      "source_video_id": "XStm68FRhis",
+      "topic_tokens": [
+        "amazing",
+        "earth",
+        "facts",
+        "in",
+        "कितनी",
+        "घूमती",
+        "तेजी",
+        "पृथ्वी",
+        "से",
+        "है"
+      ],
+      "trend_score_at_first_seen": 0.0
+    },
+    {
+      "title": "Suno! Na Kanoon Hai Ye Faslon Ka Rajgira Fact #shorts",
+      "first_seen": "2026-12-30T03:54:34.567505+00:00",
+      "source_url": "https://www.youtube.com/shorts/4MhIDB-VPf8",
+      "source_video_id": "4MhIDB-VPf8",
+      "topic_tokens": [
+        "fact",
+        "faslon",
+        "kanoon",
+        "na",
+        "rajgira",
+        "suno"
+      ],
+      "trend_score_at_first_seen": 0.0
+    },
+    {
+      "title": "अंतरिक्ष की 3 हैरान करने वाली बातें! 🚀 #shorts #facts #space",
+      "first_seen": "2026-12-30T03:54:34.567505+00:00",
+      "source_url": "https://www.youtube.com/shorts/lf7nlSshIAo",
+      "source_video_id": "lf7nlSshIAo",
+      "topic_tokens": [
+        "facts",
+        "space",
+        "अंतरिक्ष",
+        "करने",
+        "की",
+        "बातें",
+        "वाली",
+        "हैरान"
+      ],
+      "trend_score_at_first_seen": 0.0
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."
