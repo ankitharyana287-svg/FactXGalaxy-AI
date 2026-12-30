@@ -65,7 +65,7 @@ def claim_has_two_independent_domains(source_rows):
         parsed = urlparse(str(source.get("url", "")))
         if parsed.scheme != "https" or not parsed.hostname:
             continue
-        host = parsed.hostname.lower().rstrip(".")
+        host = str(source.get("domain") or parsed.hostname).lower().rstrip(".")
         if host.startswith("www."):
             host = host[4:]
         domains.add(host)
