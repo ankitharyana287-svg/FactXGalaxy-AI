@@ -216,6 +216,32 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         self.assertEqual(repaired["claim_checks"][0]["supporting_source_urls"], ["https://example.org/right"])
 
 
+    def test_two_unrelated_passages_do_not_count_as_independent_corroboration(self):
+        from research_handoff import claim_has_two_independent_domains
+        claim = "Do microwaves cause water molecules in food to vibrate and produce heat?"
+        sources = [
+            {"url": "https://epa.gov/microwave", "exact_passages": [
+                "Microwave ovens use electromagnetic waves that penetrate food."
+            ]},
+            {"url": "https://nature.com/article", "exact_passages": [
+                "A study of food packaging materials reported improved shelf life."
+            ]},
+        ]
+        self.assertFalse(claim_has_two_independent_domains(claim, sources))
+
+    def test_claim_specific_passages_from_two_domains_can_corroborate(self):
+        from research_handoff import claim_has_two_independent_domains
+        claim = "Do microwaves cause water molecules in food to vibrate and produce heat?"
+        sources = [
+            {"url": "https://cfs.gov.hk/microwave", "exact_passages": [
+                "Microwaves excite water molecules which rotate and generate heat."
+            ]},
+            {"url": "https://epa.gov/microwave", "exact_passages": [
+                "Water molecules in food vibrate and generate heat when exposed to microwaves."
+            ]},
+        ]
+        self.assertTrue(claim_has_two_independent_domains(claim, sources))
+
     def test_single_source_per_claim_cannot_pass_final_evidence_gate(self):
         claims = ["Claim A"]
         checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "evidence A",
