@@ -112,7 +112,14 @@ def main():
             draft = json.loads(path.read_text(encoding="utf-8"))
             title = draft.get("source_title") or draft.get("trend_reference_title") or draft.get("title", "")
             claims = draft.get("claims_to_check", [])
-            query_terms = list(dict.fromkeys(terms(title + " " + " ".join(str(x) for x in claims[:3]))))[:8]
+            key_points = draft.get("key_points", [])
+            context = " ".join([
+                str(title), str(draft.get("trend_reference_title", "")),
+                " ".join(str(x) for x in key_points[:5]),
+                " ".join(str(x) for x in claims[:3]),
+                str(draft.get("description", ""))
+            ])
+            query_terms = list(dict.fromkeys(terms(context)))[:10]
             if len(query_terms) < 2:
                 continue
             query = " ".join(query_terms[:6])
@@ -135,17 +142,20 @@ def main():
                         })
             except Exception as exc:
                 print("GDELT discovery unavailable:", path.name, type(exc).__name__)
-            if not found:
+            if len(found) < 3:
                 try:
-                    found = get_google_news(query)
-                    rss_total = len(found)
+                    rss_rows = get_google_news(query)
+                    rss_total = len(rss_rows)
+                    found.extend(rss_rows)
                 except Exception as exc:
                     print("Google News RSS discovery unavailable:", path.name, type(exc).__name__)
             saved_for_draft = 0
             rejected_overlap = 0
             for item in found:
                 overlap = len(set(query_terms) & set(terms(item.get("title", "") + " " + item.get("summary", ""))))
-                if overlap >= 1 and save_candidate(item, path.name, overlap, seen):
+                # Require more than a single generic keyword; one-word matches
+                # previously admitted unrelated articles into the review queue.
+                if overlap >= 2 and save_candidate(item, path.name, overlap, seen):
                     saved += 1
                     saved_for_draft += 1
                 elif overlap < 1:
