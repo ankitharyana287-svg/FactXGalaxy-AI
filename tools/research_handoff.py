@@ -21,10 +21,26 @@ def quote_is_grounded(quote, passages):
     ))
 
 
+def claim_quote_is_semantically_specific(claim, quote):
+    claim_text = " ".join(str(claim or "").split()).casefold()
+    quote_text = " ".join(str(quote or "").split()).casefold()
+    # A generic statement about food molecules cannot substantiate a claim
+    # specifically about water molecules. Require the named subject and mechanism.
+    if "water molecules" in claim_text:
+        return (
+            "water" in quote_text
+            and "molecul" in quote_text
+            and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
+            and "heat" in quote_text
+        )
+    return True
+
+
 def claim_quote_is_source_grounded(check, source_rows):
+    claim = check.get("claim", "")
     quote = " ".join(str(check.get("exact_quote", "")).split()).casefold()
     supporting_urls = set(check.get("supporting_source_urls") or [])
-    if not quote or not supporting_urls:
+    if not quote or not supporting_urls or not claim_quote_is_semantically_specific(claim, quote):
         return False
     return any(
         str(source.get("url", "")) in supporting_urls
