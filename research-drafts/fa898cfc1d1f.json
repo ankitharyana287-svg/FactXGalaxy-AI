@@ -1,0 +1,165 @@
+{
+  "title": "The Zombie Fungus From ‘The Last of Us’ Has a Disturbing Secret",
+  "hook": "The real zombie fungus behind The Last of Us just revealed a disturbing new secret that scientists never expected!",
+  "voiceover": "Kya aap jante hain ki The Last of Us ka real zombie fungus kya kar sakta hai? Scientists ne discover kiya hai ki Malaysian Borneo ke tropical forests mein, yeh fungus ants ko infect karta hai aur marne ke baad bhi unke corpses ko plants par kam se kam 10 mahine tak clinging karke rakhta hai! Is eerie death grip ki wajah se wahan creepy graveyards ban jaate hain. Iska matlab yeh ho sakta hai ki fungal outbreaks আসলে utne widespread nahi hain, balki dead bodies mahino tak wahi bachi rehti hain. Yeh discovery science ke liye ek bada twist hai!",
+  "key_points": [
+    "Zombie fungus from The Last of Us leaves dead ants clinging to plants for at least 10 months.",
+    "Discovered in the tropical forests of Malaysian Borneo by an international research team.",
+    "Infected ants use a 'death grip' on vegetation before dying, forming eerie 'graveyards'.",
+    "Accumulated dead bodies can make fungal outbreaks look more widespread than they actually are."
+  ],
+  "caveat": "Scientists do not yet know if the fungi inside these long-lasting cadavers remain active and continue releasing spores throughout the entire 10 months.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "The real zombie fungus secret",
+      "visual_type": "science",
+      "visual": "Close-up shot of a fungal stalk emerging from an infected ant."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Found in Malaysian Borneo forests",
+      "visual_type": "science",
+      "visual": "Dense tropical rainforest foliage with humidity and warmth visible."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "A 10-month death grip on plants",
+      "visual_type": "science",
+      "visual": "An ant firmly clamped onto the underside of a green tropical leaf."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Creepy fungal graveyards",
+      "visual_type": "science",
+      "visual": "Multiple insect cadavers clustered closely together on vegetation."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Why outbreaks look worse",
+      "visual_type": "science",
+      "visual": "Researcher looking closely at infected insects under a living leaf."
+    }
+  ],
+  "description": "Discover the disturbing new secret about the real zombie fungus from The Last of Us. Scientists in Malaysian Borneo found that infected ants can remain clinging to plants in a death grip for up to 10 months, creating eerie graveyards that trick researchers about outbreak rates.",
+  "hashtags": [
+    "#ZombieFungus",
+    "#TheLastOfUs",
+    "#ScienceNews",
+    "#NatureMysteries",
+    "#Borneo"
+  ],
+  "claims_to_check": [
+    "Infected ants remain clinging to plants for at least 10 months.",
+    "Over 60% of infected creatures found in the Borneo surveys were ants."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+  "research_model": "Gemini",
+  "source_text_sha256": "c0a12c1b5a9684ca58449b0f7ffe4efcd6a91dd16feb7a2bb31f961acfc5a888",
+  "source_fetched_at": "2026-12-30T02:58:22.841979+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-29T23:18:10+00:00",
+  "source_excerpt": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret | ScienceDaily Science News from research organizations The zombie fungus that inspired “The Last of Us” has a disturbing new secret Date: December 29, 2026 Source: Queen Mary University of London Summary: Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY The fungus Ophiocordyceps llyodii bursts out of an infected ant. Credit: Phil Hoenle Deep in the tropical forests of Malaysian Borneo, scientists have discovered that ants killed by a notorious fungus can remain clinging to plants for at least 10 months after death. The discovery reveals another unsettling detail about the real fungus that inspired the zombie outbreak in HBO's popular drama The Last of Us , which is set to return in 2027. Researchers found that ants infected with Ophiocordyceps unilateralis remain attached to vegetation far longer than other small creatur",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "fa898cfc1d1f",
+  "draft_id": "897006b4fad7",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T03:00:05.285391+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T03:00:56.362852+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "This invisible light could make indoor air safer",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "09fbfa1d28227fde035cebd664b08c27b9777a0613ef69f6e3a45a5b7503d6a8",
+        "excerpt": "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air. But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use. Related Story Why we’re watching these climate tech companies Read next Germicidal UV light is nothing new. Hospitals, wastewater plants, and food processing facilities have used it for decades, but those systems employ light with a wavelength of 254 nanometers, which can injure human skin and eyes. That’s why air-disinfection systems typically confine the technology to ducts or aim it above people’s heads. By comparison, far-UVC has a wavelength of 222 nanometers; when filtered, that light penetrates skin and eye tissues less deeply, reducing the risk of damage. That could bring germ-killing UV closer to where people breathe, potentially interrupting transmission between individuals in a range of indoor spaces, says Lidia Morawska, a researcher at Queensland University of Technology who helped establish the role of airborne transmission in covid-19 . But she cautions that we need more independent testing in occupied buildings to be sure of far-UVC’s efficacy. So far, res"
+      },
+      {
+        "source_name": "NASA",
+        "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+        "domain": "nasa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "944c9bf6ca6e8f19188a4e4faa587e0d946afe8744928e53de425541707dbd1b",
+        "excerpt": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeron"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Infected ants remain clinging to plants for at least 10 months.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention infected ants clinging to plants or any time duration such as 10 months."
+      },
+      {
+        "claim": "Over 60% of infected creatures found in the Borneo surveys were ants.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages contain no information regarding Borneo surveys or the percentage of infected creatures that were ants."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Infected ants remain clinging to plants for at least 10 months.",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use.",
+              "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs."
+            ]
+          },
+          {
+            "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming "
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Over 60% of infected creatures found in the Borneo surveys were ants.",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use.",
+              "This invisible light could make indoor air safer | MIT Technology Review Skip to Content Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs."
+            ]
+          },
+          {
+            "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming "
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The retrieved passages provided are completely unrelated to the claims (discussing far-UVC light and NASA's Curiosity rover instead of ants or Borneo surveys).",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

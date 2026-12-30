@@ -1,11 +1,11 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-29T17:36:42.399593+00:00
+- Generated: 2026-12-30T02:58:07.659699+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
 - Latest uploads reviewed: 10
-- Analytics period: 2026-12-01 to 2026-12-29
+- Analytics period: 2026-12-02 to 2026-12-30
 
 ## Latest videos — public metrics
 
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 14,979 | 2,934.7 | 2.77% | 82.62 |
-| 2 | [Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone](https://www.youtube.com/shorts/CENMC4MuQww) — fact by rixhu | 1,767 | 962.4 | 0.00% | 68.70 |
-| 3 | [ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts](https://www.youtube.com/shorts/CNeHeqFFJEg) — Chandu Tech Vibe | 532 | 683.3 | 0.00% | 65.28 |
-| 4 | [Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 \| Science Facts #shorts](https://www.youtube.com/shorts/24ZKKa1rhMk) — Mind Warmer  | 917 | 512.5 | 1.64% | 64.05 |
-| 5 | [Entry Level Tech Jobs AI Isn&#39;t Shrinking Yet #techjobs #ai #shorts](https://www.youtube.com/shorts/uHEre4WCHYo) — Hired Before Lunch | 842 | 454.9 | 0.47% | 61.70 |
-| 6 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 859 | 330.3 | 2.91% | 60.94 |
-| 7 | [Heart Stopped… Par Dimaag Chalta Raha! (Real 2022 EEG Study) #shorts #space #facts #3danimation](https://www.youtube.com/shorts/FQdJ2-p26HM) — Professor Wrongway | 1,492 | 370.5 | 0.80% | 59.98 |
-| 8 | [दिन में चाँद?! 🌙 #shorts #space #facts](https://www.youtube.com/shorts/UWYSBtjZ_WY) — Intelligent Brain | 1,586 | 381.4 | 0.00% | 59.46 |
-| 9 | [amazing technology in Europe 🌍#shorts #facts](https://www.youtube.com/shorts/UloDWBwa9Vk) — To Know | 1,123 | 361.3 | 0.00% | 58.92 |
-| 10 | [🚀 Rocket Space Tak Kaise Pahunchta Hai? 😱 #shorts #shorts #viral #facts #youtubeshorts](https://www.youtube.com/shorts/UVXfsdNyQdc) — Kya Hoga Agar? 3D | 1,085 | 356.2 | 0.09% | 58.88 |
+| 1 | [What Can Pika AI Actually Do? #Shorts](https://www.youtube.com/shorts/ZLYlhMjhqzg) — Oldie AI | 6,379 | 1,149.5 | 6.04% | 76.52 |
+| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 1,033 | 1,101.8 | 1.26% | 71.31 |
+| 3 | [I Have a Video Idea. What Do I Film First? #Shorts](https://www.youtube.com/shorts/wbELdEmlpYU) — Oldie AI | 2,480 | 436.5 | 10.32% | 70.81 |
+| 4 | [Can AI Really Build a Website in 30 Seconds? #Shorts](https://www.youtube.com/shorts/VOrvqWQvUXo) — Oldie AI | 2,500 | 449.0 | 6.44% | 67.53 |
+| 5 | [A Business Website in 30 Seconds With AI? #Shorts](https://www.youtube.com/shorts/hgyPHB0u22A) — Oldie AI | 2,481 | 443.5 | 6.45% | 67.42 |
+| 6 | [The Hardest Part of Making Videos Isn&#39;t Filming #Shorts](https://www.youtube.com/shorts/x9UJ9pUMb_8) — Oldie AI | 2,505 | 440.5 | 5.91% | 66.81 |
+| 7 | [me me me!! #shorts #csmajor #college #tech #ai](https://www.youtube.com/shorts/mGx-9A0CopU) — ouckah | 1,018 | 344.3 | 1.38% | 59.82 |
+| 8 | [AI Eye Tracker Caught This Split-Second Glance! #shorts](https://www.youtube.com/shorts/Tg53nonqpWs) — ARAFAT SHIHAB | 3,859 | 387.4 | 0.10% | 59.72 |
+| 9 | [Your Hand Moves By Itself!  \| 1 Crazy Science Experiment  #viralshorts](https://www.youtube.com/shorts/AqyH3SoB8Lg) — The curious mind  | 247 | 356.7 | 0.81% | 59.61 |
+| 10 | [The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai](https://www.youtube.com/shorts/EFKn9e5R7tM) — OBSCURE | 270 | 217.4 | 5.18% | 59.05 |
 
 ## Weekly content direction
 

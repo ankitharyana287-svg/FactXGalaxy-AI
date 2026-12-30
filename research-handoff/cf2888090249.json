@@ -1,0 +1,351 @@
+{
+  "handoff_id": "cf2888090249",
+  "created_at": "2026-12-30T03:01:17.154751+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "NASA Awards PAAC VI Support Services Contract",
+  "hook": "Kya NASA ne ek naya support services contract award kiya hai?",
+  "voiceover": "NASA ne X3M Systems ko Program Analysis and Control yaani PAAC VI support services contract ke liye select kiya hai! Yeh indefinite-delivery/indefinite-quantity contract hai, jiska minimum ordering value $1 million aur maximum $495 million hai. Is contract ka five-year ordering period April 1, 2027 se shuru hone ki ummeed hai. Contractor project planning, control, financial services aur associated functions provide karega NASA Headquarters Washington, Goddard Space Flight Center Maryland, aur Langley Research Center Virginia mein. Yeh work vendor facility ya dusre NASA locations par bhi ho sakta hai.",
+  "key_points": [
+    "NASA selected X3M Systems, LLC for the PAAC VI support services contract.",
+    "Contract value ranges from a minimum of $1 million to a maximum of $495 million.",
+    "Five-year ordering period anticipated to begin April 1, 2027.",
+    "Services include project planning, control, and financial services for NASA Headquarters, Goddard, and Langley."
+  ],
+  "caveat": "Yeh content sirf source text par आधारित hai aur isme unverified claims ho sakte hain.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "NASA awards contract",
+      "visual_type": "science",
+      "visual": "NASA logo or headquarters building view."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "X3M Systems selected for PAAC VI",
+      "visual_type": "science",
+      "visual": "Text graphic showing X3M Systems, LLC and PAAC VI contract."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Contract value details",
+      "visual_type": "science",
+      "visual": "Graphics displaying $1 million minimum to $495 million maximum ordering value."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Locations involved",
+      "visual_type": "science",
+      "visual": "Map or images representing NASA Headquarters, Goddard, and Langley."
+    }
+  ],
+  "description": "NASA selects X3M Systems for the Program Analysis and Control (PAAC) VI support services contract with a value up to $495 million.",
+  "hashtags": "#NASA #SpaceNews #Contract #Science #SpaceExploration",
+  "primary_sources": [
+    "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+  ],
+  "source_provenance": {
+    "publisher": "NASA",
+    "publisher_title": "NASA Awards Program Analysis, Support Services Contract",
+    "published_at": "2026-12-29T21:05:59+00:00",
+    "fetched_at": "2026-12-30T02:58:52.047729+00:00",
+    "text_sha256": "dea5403556f13dce4b1e6b7b908c8a28a97b5247ee997e2f0a8166a672dba50f"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "d51f0738ecd1dedd922289c7c8c81d7b48f0bc5d41ad6608a4435f4c03f7c6f8",
+      "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
+    }
+  ],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://plus.nasa.gov/series/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/social-media/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/events",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "url": "https://www.nasa.gov/event-type/launch-schedule/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "6be7660638bb2452a90778fca1e4ff3fa1a3746075ff740d40cd59ec50d04001",
+      "excerpt": "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Airc",
+      "claim_passages": [
+        {
+          "claim": "X3M Systems was awarded the PAAC VI contract.",
+          "exact_passages": []
+        },
+        {
+          "claim": "The contract value is between $1 million and $495 million.",
+          "exact_passages": []
+        },
+        {
+          "claim": "The contract period starts April 1, 2027.",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/news/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "dca1fd9e148ae136c0cc7a65f57397e550c075545714309d390a40b332921116",
+      "excerpt": "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA",
+      "claim_passages": [
+        {
+          "claim": "X3M Systems was awarded the PAAC VI contract.",
+          "exact_passages": []
+        },
+        {
+          "claim": "The contract value is between $1 million and $495 million.",
+          "exact_passages": []
+        },
+        {
+          "claim": "The contract period starts April 1, 2027.",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "X3M Systems was awarded the PAAC VI contract.",
+      "ai_review": {
+        "claim": "X3M Systems was awarded the PAAC VI contract.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided retrieved passages mention X3M Systems or the PAAC VI contract."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "The contract value is between $1 million and $495 million.",
+      "ai_review": {
+        "claim": "The contract value is between $1 million and $495 million.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided retrieved passages contain any information regarding contract values."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "The contract period starts April 1, 2027.",
+      "ai_review": {
+        "claim": "The contract period starts April 1, 2027.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided retrieved passages contain any information regarding the contract start date."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "X3M Systems was awarded the PAAC VI contract.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam",
+            "2026 Highlights YEAR IN REVIEW Roman’s First Images YEAR IN REVIEW Crewed Lunar Flyby YEAR IN REVIEW Supersonic Flight Research Featured News Recently Published Blog 1 Min Read Astronauts Complete Spacewalk, Restore Station Cooling Functionality Blog 1 Min Read Artemis III SLS Short Stack Arrives at Pad for Tanking Test Article 3 Min Read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission Blog 3 Min Read NASA Builds SkyFall Mission’s Heat Shield 4 Min Read NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere December 24, 2026 Article 1 Min Read LOXSAT Launches to Advance Cryogenic Technologies in Space December 23, 2026 Blog 5 Min Read NASA’s Roman Coronag"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "The contract value is between $1 million and $495 million.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "More information The Hubble Space Telescope is a project of international cooperation between ESA and NASA."
+          ]
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam",
+            "2026 Highlights YEAR IN REVIEW Roman’s First Images YEAR IN REVIEW Crewed Lunar Flyby YEAR IN REVIEW Supersonic Flight Research Featured News Recently Published Blog 1 Min Read Astronauts Complete Spacewalk, Restore Station Cooling Functionality Blog 1 Min Read Artemis III SLS Short Stack Arrives at Pad for Tanking Test Article 3 Min Read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission Blog 3 Min Read NASA Builds SkyFall Mission’s Heat Shield 4 Min Read NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere December 24, 2026 Article 1 Min Read LOXSAT Launches to Advance Cryogenic Technologies in Space December 23, 2026 Blog 5 Min Read NASA’s Roman Coronag"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "The contract period starts April 1, 2027.",
+      "sources": [
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam",
+            "2026 Highlights YEAR IN REVIEW Roman’s First Images YEAR IN REVIEW Crewed Lunar Flyby YEAR IN REVIEW Supersonic Flight Research Featured News Recently Published Blog 1 Min Read Astronauts Complete Spacewalk, Restore Station Cooling Functionality Blog 1 Min Read Artemis III SLS Short Stack Arrives at Pad for Tanking Test Article 3 Min Read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission Blog 3 Min Read NASA Builds SkyFall Mission’s Heat Shield 4 Min Read NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere December 24, 2026 Article 1 Min Read LOXSAT Launches to Advance Cryogenic Technologies in Space December 23, 2026 Blog 5 Min Read NASA’s Roman Coronag"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 7 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 6 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

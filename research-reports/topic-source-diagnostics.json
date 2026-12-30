@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-30T03:00:04.421119+00:00",
+  "drafts": [
+    {
+      "draft": "cf2888090249.json",
+      "query": "nasa awards program analysis support services",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 3,
+      "saved_candidates": 3,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "fa898cfc1d1f.json",
+      "query": "the zombie fungus inspired last has",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 1,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ZLYlhMjhqzg.json",
+      "query": "pika actually shorts generate realistic human",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "d59606c37cba.json",
+      "query": "dramatic colorful scene orion star-forming region",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 1,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ccQ2EcsdPik.json",
+      "query": "technology ship lifeboard shorts engineering facts",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "rejected_low_overlap": 0
+    }
+  ],
+  "candidates_saved_this_run": 5,
+  "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
+}\n

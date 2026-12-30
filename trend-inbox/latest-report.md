@@ -1,46 +1,46 @@
 # Fact.xGalaxy — Viral Shorts Finder
 
-- Scanned: 2026-12-29T17:36:38.867879+00:00
+- Scanned: 2026-12-30T02:58:05.150497+00:00
 - Region: India | Search focus: Hindi/Hinglish Facts, AI Tools, Science and Tech
 - Recent upload window: 72 hours
 - Maximum candidate duration: 180 seconds
-- Short-form candidates: 96
+- Short-form candidates: 59
 - Excluded safety-sensitive candidates: 1
 
 Ranked by estimated views/hour plus a capped engagement signal. This is a discovery shortlist, not a guaranteed viral ranking. YouTube's API does not expose a definitive Shorts flag, so some ordinary short videos may appear.
 
 | Rank | Short-form candidate | Views | Est. views/hour | Engagement | Score |
 |---:|---|---:|---:|---:|---:|
-| 1 | [গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts](https://www.youtube.com/shorts/cw0hP6SiLy8) — Talim lifestyle  | 14,979 | 2,934.7 | 2.77% | 82.62 |
-| 2 | [Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone](https://www.youtube.com/shorts/CENMC4MuQww) — fact by rixhu | 1,767 | 962.4 | 0.00% | 68.70 |
-| 3 | [ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts](https://www.youtube.com/shorts/CNeHeqFFJEg) — Chandu Tech Vibe | 532 | 683.3 | 0.00% | 65.28 |
-| 4 | [Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 \| Science Facts #shorts](https://www.youtube.com/shorts/24ZKKa1rhMk) — Mind Warmer  | 917 | 512.5 | 1.64% | 64.05 |
-| 5 | [Entry Level Tech Jobs AI Isn&#39;t Shrinking Yet #techjobs #ai #shorts](https://www.youtube.com/shorts/uHEre4WCHYo) — Hired Before Lunch | 842 | 454.9 | 0.47% | 61.70 |
-| 6 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 859 | 330.3 | 2.91% | 60.94 |
-| 7 | [Heart Stopped… Par Dimaag Chalta Raha! (Real 2022 EEG Study) #shorts #space #facts #3danimation](https://www.youtube.com/shorts/FQdJ2-p26HM) — Professor Wrongway | 1,492 | 370.5 | 0.80% | 59.98 |
-| 8 | [दिन में चाँद?! 🌙 #shorts #space #facts](https://www.youtube.com/shorts/UWYSBtjZ_WY) — Intelligent Brain | 1,586 | 381.4 | 0.00% | 59.46 |
-| 9 | [amazing technology in Europe 🌍#shorts #facts](https://www.youtube.com/shorts/UloDWBwa9Vk) — To Know | 1,123 | 361.3 | 0.00% | 58.92 |
-| 10 | [🚀 Rocket Space Tak Kaise Pahunchta Hai? 😱 #shorts #shorts #viral #facts #youtubeshorts](https://www.youtube.com/shorts/UVXfsdNyQdc) — Kya Hoga Agar? 3D | 1,085 | 356.2 | 0.09% | 58.88 |
-| 11 | [AI Tumhari Awaaz Ki Copy Kaise Bana Leta Hai? 😱🤖 \| Voice Cloning #Shorts ai voice cloning short](https://www.youtube.com/shorts/GPWgUk40Cdc) — WonderWalaVerse | 798 | 313.8 | 0.75% | 58.27 |
-| 12 | [Duniya ki sabse choti building mein kya khaas hai?#facts #viral #fyp #shorts #worldrecord](https://www.youtube.com/shorts/GJWkPxTgWec) — fact company | 1,399 | 338.1 | 0.00% | 58.26 |
-| 13 | [चाँद पर पैरों के निशान हज़ारों साल रहेंगे! 🌙 #shorts #facts #space #hindi](https://www.youtube.com/shorts/b13LzylIuN4) —  Ajeeb Sach | 1,025 | 284.7 | 1.66% | 58.21 |
-| 14 | [हर नई खोज से इंसान क्यों डरता है? 😳 #Shorts #AI #Technology](https://www.youtube.com/shorts/659EyxtsM10) — Real Talk By Saju  | 1,171 | 285.4 | 0.94% | 57.51 |
-| 15 | [Is AI Mind Reading Real?! 😳#ai #scaryai  #shorts](https://www.youtube.com/shorts/CCaIl6qkAbU) — Eduonix Learning Solutions | 1,056 | 246.2 | 2.08% | 57.18 |
-| 16 | [$126 Billion From NRIs: Strength or Borrowed Money? (Hindi) #shorts  #trending #facts  #upsc #money](https://www.youtube.com/shorts/vjNA2-Dp9o0) — Kautiq | 164 | 297.0 | 0.00% | 56.97 |
-| 17 | [Highway Ki Safed Aur Peeli Line Ka Asli Matlab! 🚗⚠️ #shorts #facts #hindi#viral#explore](https://www.youtube.com/shorts/0g9JzCJfLbw) — cartoon edit  | 464 | 220.4 | 2.80% | 56.80 |
-| 18 | [Meta AI Is Getting Too Powerful! 😱🔥 \| AI Technology #shorts](https://www.youtube.com/shorts/PW8BtOYlm3s) — KANHAIYA UNFILTERED | 539 | 250.2 | 1.48% | 56.75 |
-| 19 | [10 गज़ब फैक्ट्स जिन्हें सुनकर दिमाग घूम जाएगा! 🤯 #Shorts #viral #facts](https://www.youtube.com/shorts/C1Sq_edZLsk) — The Story World | 964 | 234.3 | 1.76% | 56.37 |
-| 20 | [Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts](https://www.youtube.com/shorts/4C7qXw0btaY) — RamboType | 278 | 190.5 | 3.60% | 56.15 |
-| 21 | [Sirf Bolkar 3D Model Banao! 😱 Claude AI Ka Naya Feature #shorts](https://www.youtube.com/shorts/nxbUMC-S8GI) — ByteYaar | 472 | 224.5 | 1.27% | 55.45 |
-| 22 | [7 Grah Chaand Tak Fit Ho Jayenge?! 😱 #shorts #facts #hindi](https://www.youtube.com/shorts/6XX2USmZsUs) — Roz Ka Fact | 804 | 224.5 | 1.00% | 55.18 |
-| 23 | [3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts](https://www.youtube.com/shorts/C4b8FOjfO4I) — Amazing facts  Facts  | 297 | 173.1 | 2.69% | 54.29 |
-| 24 | [लिफ़्ट की रस्सी टूट जाए तो 😱 क्या होगा?🤔(99% लोग गलत सोचते हैं! )](https://www.youtube.com/shorts/UZ6syzvXQ0U) — 2D King V-3  | 460 | 223.5 | 0.00% | 54.14 |
-| 25 | [smallest cow of world 🐮🐮 #facts #shorts #shortvideo](https://www.youtube.com/shorts/Ym2aMUm4bnM) — Fact Galaxy  | 776 | 189.1 | 1.16% | 53.64 |
-| 26 | [अगर आग न मिलती तो? 🔥 #shorts #viral #trending](https://www.youtube.com/shorts/pjPNsWqv-2c) — The Curious Line | 872 | 195.3 | 0.46% | 53.26 |
-| 27 | [AI वाले चैनल पर Monetization मिलेगा? 2027 की पूरी जानकारी #AIChannel #Monetization... #smartphone](https://www.youtube.com/shorts/TtIwzrkgDhE) — shots_vishion tech | 1,128 | 201.2 | 0.09% | 53.18 |
-| 28 | [#smartphone #tech #facts #unboxing #unboxing  #viral #phonecase #shorts  #trending #ai #short](https://www.youtube.com/shorts/EjrpuJ_voI0) — UNBOXING CHANNEL | 1,324 | 202.1 | 0.00% | 53.14 |
-| 29 | [आपका दिमाग हर सेकंड ये कैसे करता है? 🤯#shorts #viral #facts](https://www.youtube.com/shorts/fbUBw1EEDwE) — MOTION_PISTONS | 731 | 177.9 | 1.09% | 52.96 |
-| 30 | [You&#39;re Fired, Your New Boss Is a Machine. #shorts #ai](https://www.youtube.com/shorts/CQ5lTM4gZt4) — Orion Uncovered | 718 | 160.3 | 1.67% | 52.50 |
+| 1 | [What Can Pika AI Actually Do? #Shorts](https://www.youtube.com/shorts/ZLYlhMjhqzg) — Oldie AI | 6,379 | 1,149.5 | 6.04% | 76.52 |
+| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 1,033 | 1,101.8 | 1.26% | 71.31 |
+| 3 | [I Have a Video Idea. What Do I Film First? #Shorts](https://www.youtube.com/shorts/wbELdEmlpYU) — Oldie AI | 2,480 | 436.5 | 10.32% | 70.81 |
+| 4 | [Can AI Really Build a Website in 30 Seconds? #Shorts](https://www.youtube.com/shorts/VOrvqWQvUXo) — Oldie AI | 2,500 | 449.0 | 6.44% | 67.53 |
+| 5 | [A Business Website in 30 Seconds With AI? #Shorts](https://www.youtube.com/shorts/hgyPHB0u22A) — Oldie AI | 2,481 | 443.5 | 6.45% | 67.42 |
+| 6 | [The Hardest Part of Making Videos Isn&#39;t Filming #Shorts](https://www.youtube.com/shorts/x9UJ9pUMb_8) — Oldie AI | 2,505 | 440.5 | 5.91% | 66.81 |
+| 7 | [me me me!! #shorts #csmajor #college #tech #ai](https://www.youtube.com/shorts/mGx-9A0CopU) — ouckah | 1,018 | 344.3 | 1.38% | 59.82 |
+| 8 | [AI Eye Tracker Caught This Split-Second Glance! #shorts](https://www.youtube.com/shorts/Tg53nonqpWs) — ARAFAT SHIHAB | 3,859 | 387.4 | 0.10% | 59.72 |
+| 9 | [Your Hand Moves By Itself!  \| 1 Crazy Science Experiment  #viralshorts](https://www.youtube.com/shorts/AqyH3SoB8Lg) — The curious mind  | 247 | 356.7 | 0.81% | 59.61 |
+| 10 | [The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai](https://www.youtube.com/shorts/EFKn9e5R7tM) — OBSCURE | 270 | 217.4 | 5.18% | 59.05 |
+| 11 | [Chandrayaan-4 Explained in Hindi \| ISRO का Moon Sample Return Mission 🚀 #Shorts  #amazingfacts](https://www.youtube.com/shorts/0kNzNWYCfGA) — FACT WALA  2 | 549 | 248.1 | 3.28% | 58.46 |
+| 12 | [Dying Power Plant ko AI ne Bachaya! ⚡ Bijli Double se Zyada #fact #ai](https://www.youtube.com/shorts/vMQHy-Y8pjU) — Layer Funda | 249 | 311.0 | 0.00% | 57.43 |
+| 13 | [ఈ చిన్న పంపు నీటిని అంత పైకి ఎలా లేపుతుంది? 😱 #Shorts](https://www.youtube.com/shorts/UxHOfFKJ0q4) — VINURA TELUGU FACTS | 298 | 203.6 | 3.69% | 56.90 |
+| 14 | [😱 నువ్వు కూడా అంతరిక్షంలో ప్రయాణిస్తున్నావు! \| Amazing Earth Facts #shorts](https://www.youtube.com/shorts/dlplZpTYw9s) — facts for you1 | 108 | 164.5 | 4.63% | 55.72 |
+| 15 | [Why Your AI Keeps Hallucinating (And How to Fix It) #shorts](https://www.youtube.com/shorts/NZJXSjH-p74) — Beyond Tier 1 | 1,398 | 182.5 | 2.93% | 55.05 |
+| 16 | [Ye Cheezein Chhoti Nahi Hain! IC-1101 Dekh Ke Hosh Ud Jayenge 😱 #shorts](https://www.youtube.com/shorts/2rJNNxH5ObY) — Sattu 4.M | 1,225 | 243.6 | 0.00% | 55.00 |
+| 17 | [Space Ki Smell Kaisi Hoti Hai? 😳 Astronauts Ne Bataya! #shorts #spacefacts #space #astronaut #nasa](https://www.youtube.com/shorts/zqi5Uehpr0U) — Divyam  | 161 | 224.8 | 0.62% | 54.82 |
+| 18 | [34,488 मंज़िल की बिल्डिंग: आखिरी फ्लैट अंतरिक्ष में! 🚀 #shorts](https://www.youtube.com/shorts/lisUsu9do6w) — BhrahmandTV | 1,354 | 193.4 | 1.33% | 54.03 |
+| 19 | [CHALTI TRAIN SE GIR GAYE TO? 😱 #shorts #ytshorts #shortfeed](https://www.youtube.com/shorts/vndGsnkqUls) — Genuine Truth | 1,624 | 204.3 | 0.12% | 53.37 |
+| 20 | [Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 \| Science Facts #shorts](https://www.youtube.com/shorts/24ZKKa1rhMk) — Mind Warmer  | 1,638 | 146.9 | 0.92% | 50.88 |
+| 21 | [सर्दियों में कोहरा (Fog) कैसे बनता है? 😱 Science Behind Fog #shorts](https://www.youtube.com/shorts/aPmPJlX4NXg) — AbhiWhy | 1,260 | 111.9 | 3.02% | 50.29 |
+| 22 | [CCTV कैमरा अंधेरे में कैसे देखता है? 😱 \| Night Vision Explained #Shorts](https://www.youtube.com/shorts/oZ_1fNywXqE) — Wait & Know | 1,404 | 117.4 | 2.21% | 49.95 |
+| 23 | [Satellite कैसे काम करता है? 🛰️ \| Amazing Science Facts \|  #Shorts #isro #alp](https://www.youtube.com/shorts/OFAfeNAksXM) — Rakesh Verma Edutech  | 1,444 | 115.9 | 1.87% | 49.48 |
+| 24 | [How Do Traffic Cameras Detect Without Helmet Riders? 😱 \| AI Technology #shorts](https://www.youtube.com/shorts/pNgA-Aq0QZI) — NT Technology | 224 | 75.5 | 4.91% | 48.29 |
+| 25 | [चाँद पर पैरों के निशान कभी क्यों नहीं मिटते? 🌕👣 \| Space Facts in Hindi #shorts #space](https://www.youtube.com/shorts/NqBRD13G0SM) — Fact Ki Duniya | 1,262 | 123.5 | 0.00% | 48.24 |
+| 26 | [Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts](https://www.youtube.com/shorts/4C7qXw0btaY) — RamboType | 993 | 91.8 | 1.71% | 47.02 |
+| 27 | [How Did Scientists Grow Meat Inside Rice? Amazing Experiment! #shorts #shortvideo](https://www.youtube.com/shorts/0ng5wuhkgd0) — THRUKUL 2.0 | 1,300 | 108.0 | 0.00% | 46.91 |
+| 28 | [🐙 ऑक्टोपस के 3 दिल होते हैं! 😱 ये Fact जानकर हैरान रह जाओगे! #Shorts](https://www.youtube.com/shorts/uPwrj4vWWVw) — SHANVO X | 966 | 75.0 | 0.00% | 43.30 |
+| 29 | [Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole](https://www.youtube.com/shorts/KAET_ubouK0) — Animated Explained | 648 | 61.9 | 1.08% | 42.50 |
+| 30 | [3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts](https://www.youtube.com/shorts/C4b8FOjfO4I) — Amazing facts  Facts  | 571 | 51.6 | 1.05% | 40.67 |
 
 ## How the factory uses these results
 

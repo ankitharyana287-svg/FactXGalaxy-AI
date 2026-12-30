@@ -1,41 +1,41 @@
 # Research Intelligence
 
 - Candidates analysed: 50
-- New/non-duplicate candidates: 16
-- Repeat/near-duplicate candidates: 34
+- New/non-duplicate candidates: 40
+- Repeat/near-duplicate candidates: 10
 - YouTube CTR/retention metrics available: no
 - Similarity is a screening signal; human review still needed.
 
-- REPEAT (1.00): **গাছের ডাল থেকে নতুন ডাল বের করবো কীভাবে?🤔#shorts #technology #facts** — trend score 82.62; possible channel matches: 1
-- REPEAT (1.00): **Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone** — trend score 68.7; possible channel matches: 3
-- NEW (0.40): **ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts** — trend score 65.28; possible channel matches: 3
-- REPEAT (1.00): **Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 | Science Facts #shorts** — trend score 64.05; possible channel matches: 3
-- REPEAT (1.00): **Entry Level Tech Jobs AI Isn&#39;t Shrinking Yet #techjobs #ai #shorts** — trend score 61.7; possible channel matches: 3
-- REPEAT (1.00): **ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools** — trend score 60.94; possible channel matches: 3
-- REPEAT (1.00): **Heart Stopped… Par Dimaag Chalta Raha! (Real 2022 EEG Study) #shorts #space #facts #3danimation** — trend score 59.98; possible channel matches: 1
-- REPEAT (1.00): **दिन में चाँद?! 🌙 #shorts #space #facts** — trend score 59.46; possible channel matches: 3
-- REPEAT (0.72): **amazing technology in Europe 🌍#shorts #facts** — trend score 58.92; possible channel matches: 3
-- REPEAT (1.00): **🚀 Rocket Space Tak Kaise Pahunchta Hai? 😱 #shorts #shorts #viral #facts #youtubeshorts** — trend score 58.88; possible channel matches: 3
-- REPEAT (1.00): **AI Tumhari Awaaz Ki Copy Kaise Bana Leta Hai? 😱🤖 | Voice Cloning #Shorts ai voice cloning short** — trend score 58.27; possible channel matches: 3
-- REPEAT (1.00): **Duniya ki sabse choti building mein kya khaas hai?#facts #viral #fyp #shorts #worldrecord** — trend score 58.26; possible channel matches: 3
-- REPEAT (1.00): **चाँद पर पैरों के निशान हज़ारों साल रहेंगे! 🌙 #shorts #facts #space #hindi** — trend score 58.21; possible channel matches: 3
-- REPEAT (1.00): **हर नई खोज से इंसान क्यों डरता है? 😳 #Shorts #AI #Technology** — trend score 57.51; possible channel matches: 3
-- REPEAT (1.00): **Is AI Mind Reading Real?! 😳#ai #scaryai  #shorts** — trend score 57.18; possible channel matches: 3
-- NEW (0.36): **$126 Billion From NRIs: Strength or Borrowed Money? (Hindi) #shorts  #trending #facts  #upsc #money** — trend score 56.97; possible channel matches: 3
-- NEW (0.41): **Highway Ki Safed Aur Peeli Line Ka Asli Matlab! 🚗⚠️ #shorts #facts #hindi#viral#explore** — trend score 56.8; possible channel matches: 3
-- NEW (0.48): **Meta AI Is Getting Too Powerful! 😱🔥 | AI Technology #shorts** — trend score 56.75; possible channel matches: 3
-- REPEAT (1.00): **10 गज़ब फैक्ट्स जिन्हें सुनकर दिमाग घूम जाएगा! 🤯 #Shorts #viral #facts** — trend score 56.37; possible channel matches: 3
-- REPEAT (1.00): **Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts** — trend score 56.15; possible channel matches: 3
-- REPEAT (1.00): **Sirf Bolkar 3D Model Banao! 😱 Claude AI Ka Naya Feature #shorts** — trend score 55.45; possible channel matches: 3
-- REPEAT (1.00): **7 Grah Chaand Tak Fit Ho Jayenge?! 😱 #shorts #facts #hindi** — trend score 55.18; possible channel matches: 3
-- REPEAT (1.00): **3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts** — trend score 54.29; possible channel matches: 3
-- REPEAT (1.00): **लिफ़्ट की रस्सी टूट जाए तो 😱 क्या होगा?🤔(99% लोग गलत सोचते हैं! )** — trend score 54.14; possible channel matches: 2
-- REPEAT (1.00): **smallest cow of world 🐮🐮 #facts #shorts #shortvideo** — trend score 53.64; possible channel matches: 3
-- REPEAT (1.00): **अगर आग न मिलती तो? 🔥 #shorts #viral #trending** — trend score 53.26; possible channel matches: 3
-- REPEAT (1.00): **AI वाले चैनल पर Monetization मिलेगा? 2027 की पूरी जानकारी #AIChannel #Monetization... #smartphone** — trend score 53.18; possible channel matches: 1
-- REPEAT (1.00): **#smartphone #tech #facts #unboxing #unboxing  #viral #phonecase #shorts  #trending #ai #short** — trend score 53.14; possible channel matches: 3
-- REPEAT (1.00): **आपका दिमाग हर सेकंड ये कैसे करता है? 🤯#shorts #viral #facts** — trend score 52.96; possible channel matches: 3
-- REPEAT (1.00): **You&#39;re Fired, Your New Boss Is a Machine. #shorts #ai** — trend score 52.5; possible channel matches: 3
+- NEW (0.43): **What Can Pika AI Actually Do? #Shorts** — trend score 76.52; possible channel matches: 3
+- NEW (0.41): **로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)** — trend score 71.31; possible channel matches: 0
+- NEW (0.39): **I Have a Video Idea. What Do I Film First? #Shorts** — trend score 70.81; possible channel matches: 2
+- NEW (0.42): **Can AI Really Build a Website in 30 Seconds? #Shorts** — trend score 67.53; possible channel matches: 2
+- REPEAT (0.60): **A Business Website in 30 Seconds With AI? #Shorts** — trend score 67.42; possible channel matches: 3
+- NEW (0.47): **The Hardest Part of Making Videos Isn&#39;t Filming #Shorts** — trend score 66.81; possible channel matches: 3
+- NEW (0.36): **me me me!! #shorts #csmajor #college #tech #ai** — trend score 59.82; possible channel matches: 3
+- NEW (0.42): **AI Eye Tracker Caught This Split-Second Glance! #shorts** — trend score 59.72; possible channel matches: 3
+- NEW (0.42): **Your Hand Moves By Itself!  | 1 Crazy Science Experiment  #viralshorts** — trend score 59.61; possible channel matches: 3
+- NEW (0.38): **The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai** — trend score 59.05; possible channel matches: 0
+- NEW (0.40): **Chandrayaan-4 Explained in Hindi | ISRO का Moon Sample Return Mission 🚀 #Shorts  #amazingfacts** — trend score 58.46; possible channel matches: 3
+- NEW (0.36): **Dying Power Plant ko AI ne Bachaya! ⚡ Bijli Double se Zyada #fact #ai** — trend score 57.43; possible channel matches: 3
+- REPEAT (0.64): **ఈ చిన్న పంపు నీటిని అంత పైకి ఎలా లేపుతుంది? 😱 #Shorts** — trend score 56.9; possible channel matches: 0
+- REPEAT (0.67): **😱 నువ్వు కూడా అంతరిక్షంలో ప్రయాణిస్తున్నావు! | Amazing Earth Facts #shorts** — trend score 55.72; possible channel matches: 3
+- NEW (0.39): **Why Your AI Keeps Hallucinating (And How to Fix It) #shorts** — trend score 55.05; possible channel matches: 3
+- NEW (0.38): **Ye Cheezein Chhoti Nahi Hain! IC-1101 Dekh Ke Hosh Ud Jayenge 😱 #shorts** — trend score 55.0; possible channel matches: 3
+- NEW (0.40): **Space Ki Smell Kaisi Hoti Hai? 😳 Astronauts Ne Bataya! #shorts #spacefacts #space #astronaut #nasa** — trend score 54.82; possible channel matches: 3
+- NEW (0.32): **34,488 मंज़िल की बिल्डिंग: आखिरी फ्लैट अंतरिक्ष में! 🚀 #shorts** — trend score 54.03; possible channel matches: 2
+- NEW (0.42): **CHALTI TRAIN SE GIR GAYE TO? 😱 #shorts #ytshorts #shortfeed** — trend score 53.37; possible channel matches: 3
+- REPEAT (1.00): **Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 | Science Facts #shorts** — trend score 50.88; possible channel matches: 3
+- NEW (0.48): **सर्दियों में कोहरा (Fog) कैसे बनता है? 😱 Science Behind Fog #shorts** — trend score 50.29; possible channel matches: 3
+- NEW (0.42): **CCTV कैमरा अंधेरे में कैसे देखता है? 😱 | Night Vision Explained #Shorts** — trend score 49.95; possible channel matches: 3
+- REPEAT (0.58): **Satellite कैसे काम करता है? 🛰️ | Amazing Science Facts |  #Shorts #isro #alp** — trend score 49.48; possible channel matches: 3
+- NEW (0.38): **How Do Traffic Cameras Detect Without Helmet Riders? 😱 | AI Technology #shorts** — trend score 48.29; possible channel matches: 3
+- NEW (0.50): **चाँद पर पैरों के निशान कभी क्यों नहीं मिटते? 🌕👣 | Space Facts in Hindi #shorts #space** — trend score 48.24; possible channel matches: 3
+- REPEAT (1.00): **Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts** — trend score 47.02; possible channel matches: 3
+- NEW (0.45): **How Did Scientists Grow Meat Inside Rice? Amazing Experiment! #shorts #shortvideo** — trend score 46.91; possible channel matches: 3
+- NEW (0.37): **🐙 ऑक्टोपस के 3 दिल होते हैं! 😱 ये Fact जानकर हैरान रह जाओगे! #Shorts** — trend score 43.3; possible channel matches: 3
+- REPEAT (1.00): **Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole** — trend score 42.5; possible channel matches: 3
+- REPEAT (1.00): **3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts** — trend score 40.67; possible channel matches: 3
 
 ## Limits
 - Duplicate detection combines exact YouTube source IDs, normalized Hindi/English tokens, token containment and fuzzy title similarity; it can still miss paraphrases.
