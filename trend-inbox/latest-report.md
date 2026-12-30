@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Viral Shorts Finder
 
-- Scanned: 2026-12-30T06:36:44.823586+00:00
+- Scanned: 2026-12-30T06:47:34.644969+00:00
 - Region: India | Search focus: Hindi/Hinglish Facts, AI Tools, Science and Tech
 - Recent upload window: 72 hours
 - Maximum candidate duration: 180 seconds

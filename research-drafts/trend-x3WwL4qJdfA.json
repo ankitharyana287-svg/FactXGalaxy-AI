@@ -69,12 +69,12 @@
   "draft_id": "trend-x3WwL4qJdfA",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T04:27:43.072260+00:00",
+  "primary_source_scan_at": "2026-12-30T06:48:32.408974+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T04:27:52.696301+00:00",
+    "checked_at": "2026-12-30T06:48:51.612862+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -82,7 +82,7 @@
         "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
         "domain": "sciencedaily.com",
         "source_type": "independent_publisher_article",
-        "text_sha256": "7e1c13c7dc725f8cb29f02f67390b6fc94c1bb8fbd9b2e5a8b5a1d3336add291",
+        "text_sha256": "af480ff859bd114106f4b9132fd31dea3d59bf2834b75f7c1ef3dd00254b3f93",
         "excerpt": "Scientists discover a surprisingly human trait in baboons | ScienceDaily Science News from research organizations Scientists discover a surprisingly human trait in baboons Date: December 24, 2026 Source: PLOS Summary: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Guinea baboons (Papio papio) resting in their outdoor enclosure at the CNRS Primatology Station in Rousset-sur-Arc, France. The openings in the wall behind them lead to the automated touchscreen testing booths, which the baboons can enter whenever they choose. Credit: Nicolas Claidière, CC-BY 4.0 For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards. The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues. Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments "
       }
     ],
@@ -93,14 +93,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage discusses baboons and human traits from ScienceDaily, containing no information about house geckos or chemical poisons in human food."
+        "explanation": "The retrieved passages do not contain any information about house geckos, chemical poison, or human food."
       },
       {
         "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention anything about diseases caused by geckos falling into food or bacterial infections like Salmonella."
+        "explanation": "The retrieved passages do not contain any information regarding illnesses caused by geckos falling into food or bacterial infections like Salmonella."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -129,7 +129,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages are completely unrelated to the claims, as they discuss baboons giving up easy food rewards rather than house geckos, food contamination, or bacterial infections.",
+    "limitations": "The provided passages are entirely unrelated to the claims and discuss baboons and food rewards, providing no evidence to support or contradict either claim.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }
