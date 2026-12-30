@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
-from crosscheck_research import prior_review_is_grounded
+from crosscheck_research import prior_review_is_grounded, annotate_claim_corroboration
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
@@ -25,8 +25,14 @@ class ResearchEvidenceGateTests(unittest.TestCase):
             {"claim": "Claim B", "status": "supported", "exact_quote": "evidence B"},
         ]
         passages = {
-            "Claim A": [{"url": "https://official.example/a", "exact_passages": ["evidence A here"]}],
-            "Claim B": [{"url": "https://official.example/b", "exact_passages": ["evidence B here"]}],
+            "Claim A": [
+                {"url": "https://official.example/a", "exact_passages": ["evidence A here"]},
+                {"url": "https://journal.example/a", "exact_passages": ["independent evidence A here"]},
+            ],
+            "Claim B": [
+                {"url": "https://official.example/b", "exact_passages": ["evidence B here"]},
+                {"url": "https://journal.example/b", "exact_passages": ["independent evidence B here"]},
+            ],
         }
         checks[0]["supporting_source_urls"] = ["https://official.example/a"]
         checks[1]["supporting_source_urls"] = ["https://official.example/b"]
@@ -206,6 +212,40 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         ]}]
         repaired = repair_claim_quotes_from_passages(review, passages)
         self.assertEqual(repaired["claim_checks"][0]["supporting_source_urls"], ["https://example.org/right"])
+
+
+    def test_single_source_per_claim_cannot_pass_final_evidence_gate(self):
+        claims = ["Claim A"]
+        checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "evidence A",
+                   "supporting_source_urls": ["https://official.example/a"]}]
+        passages = {"Claim A": [{"url": "https://official.example/a",
+                                 "exact_passages": ["evidence A appears here"]}]}
+        self.assertFalse(all_claims_verified(claims, checks, passages))
+
+    def test_two_distinct_domains_per_claim_can_pass_corroboration_gate(self):
+        claim = "Claim A"
+        passages = [{"claim": claim, "sources": [
+            {"url": "https://official.example/a", "exact_passages": ["evidence A appears here"]},
+            {"url": "https://journal.example/a", "exact_passages": ["independent evidence A appears here"]},
+        ]}]
+        review = {"overall_status": "CORROBORATED", "claim_checks": [
+            {"claim": claim, "status": "supported"}
+        ]}
+        result = annotate_claim_corroboration(review, passages)
+        self.assertTrue(result["all_claims_corroborated_by_two_domains"])
+        self.assertEqual(result["overall_status"], "CORROBORATED")
+
+    def test_corrob_status_downgraded_when_only_one_domain_per_claim(self):
+        claim = "Claim A"
+        passages = [{"claim": claim, "sources": [
+            {"url": "https://official.example/a", "exact_passages": ["evidence A appears here"]},
+        ]}]
+        review = {"overall_status": "CORROBORATED", "claim_checks": [
+            {"claim": claim, "status": "supported"}
+        ]}
+        result = annotate_claim_corroboration(review, passages)
+        self.assertFalse(result["all_claims_corroborated_by_two_domains"])
+        self.assertEqual(result["overall_status"], "INSUFFICIENT")
 
 
 if __name__ == "__main__":
