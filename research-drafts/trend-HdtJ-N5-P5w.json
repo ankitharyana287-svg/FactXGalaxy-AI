@@ -78,7 +78,7 @@
   ],
   "source_name": "Japan National Tourism Organization — How to travel by train and bus in Japan",
   "source_title": "How to travel by train and bus in Japan",
-  "source_fetched_at": "2026-12-30T09:50:14.915136+00:00",
+  "source_fetched_at": "2026-12-30T10:05:57.269261+00:00",
   "source_text_sha256": "cac7d0075ea1f7f460ac910d9c5a3516a854c380146a4d1b86283375648e4c02",
   "force_research_review": true,
   "primary_source_scan_at": "2026-12-30T07:03:49.676663+00:00",
@@ -86,7 +86,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:50:43.829820+00:00",
+    "checked_at": "2026-12-30T10:06:04.748298+00:00",
     "independent_sources": [
       {
         "source_name": "Japan National Tourism Organization",
@@ -171,7 +171,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages from the Japan National Tourism Organization guide discuss how to travel by train and bus in Japan, but they do not contain any text advising passengers to refrain from talking on the phone. (The guideline about refraining from making voice calls appears in JR Central's materials, not the JNTO text provided.)"
+        "explanation": "The retrieved passages from the Japan National Tourism Organization discuss how to travel by train and bus in Japan, but they do not contain any text advising passengers to refrain from talking on the phone while on the train."
       },
       {
         "claim": "JR Central's Shinkansen guide recommends stepping into the deck area between cars if a passenger needs to make a voice call.",
@@ -180,7 +180,7 @@
           "https://global.jr-central.co.jp/en/goldenroute/shinkansen/"
         ],
         "exact_quote": "If you need to take a call, we recommend stepping into the deck area between the cars.",
-        "explanation": "The official JR Central Shinkansen guide explicitly states that if you need to take a call, they recommend stepping into the deck area between the cars."
+        "explanation": "JR Central's Shinkansen guide explicitly states that if you need to take a call, they recommend stepping into the deck area between the cars."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -283,7 +283,7 @@
         ]
       }
     ],
-    "limitations": "The first claim lacks supporting text within the provided JNTO passages, leading to an INSUFFICIENT overall status despite the second claim being fully supported.",
+    "limitations": "The provided passages for the Japan National Tourism Organization guide lack content regarding phone usage on trains, making it impossible to verify that specific claim from the text.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

@@ -1,0 +1,16 @@
+{
+  "id": "4e3b84d0bdd9",
+  "source_name": "USDA Food Safety and Inspection Service",
+  "title": "USDA FSIS — Cooking with Microwave Ovens",
+  "feed_summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification.",
+  "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+  "published": "",
+  "publisher_domain": "fsis.usda.gov",
+  "source_type": "official_primary_source",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-Ajku4z3aCp4.json",
+  "topic_overlap": 3,
+  "discovered_at": "2026-12-30T10:05:09.349139+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+}

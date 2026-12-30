@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:50:54.417957+00:00",
+    "checked_at": "2026-12-30T10:06:25.432319+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -98,14 +98,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not contain any information regarding the name-letter effect, initials, or core personality traits."
+        "explanation": "None of the provided passages mention the name-letter effect, initials, implicit self-esteem, or core personality traits."
       },
       {
         "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not mention the Barnum effect or generalized personality descriptions."
+        "explanation": "None of the provided passages mention the Barnum effect or people's acceptance of vague, generalized personality descriptions."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -150,7 +150,7 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages do not contain any relevant information to evaluate the validity of either claim.",
+    "limitations": "The provided retrieved passages do not contain any information addressing the claims about the name-letter effect or the Barnum effect.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

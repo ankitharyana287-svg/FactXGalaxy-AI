@@ -63,7 +63,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:38:52.565561+00:00",
+    "checked_at": "2026-12-30T10:07:44.459555+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -82,14 +82,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage does not mention jumping in a free-falling elevator."
+        "explanation": "The retrieved passage for this claim contains no exact passages or information discussing elevator jumps or relative landing velocity."
       },
       {
         "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss a 140,000-year-old Denisovan forearm bone and fossils, but do not mention jump velocity or moving reference frames."
+        "explanation": "The retrieved passages discuss a 140,000-year-old Denisovan forearm bone and fossils in Southwest China, but contain no information regarding human jump velocities relative to moving reference frames."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -121,10 +121,10 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain information related to the claims.",
+    "limitations": "The retrieved passages are entirely unrelated to the claims provided and do not contain any information to support or contradict them.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:38:06.240947+00:00",
+  "primary_source_scan_at": "2026-12-30T10:05:54.592030+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-x3WwL4qJdfA",
-  "created_at": "2026-12-30T07:04:44.947399+00:00",
+  "created_at": "2026-12-30T10:07:44.703331+00:00",
   "destination": "Video Generator Agent",
   "topic": "Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?",
   "hook": "Bachpan me sabne suna hoga ki khane me chhipkali girne se khana zehreela ho jata hai. Par kya yeh sach hai?",
@@ -83,7 +83,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage is about baboons and human traits, and does not mention house geckos or chemical poison."
+        "explanation": "The retrieved passages do not contain any information about house geckos, chemical poisons, or human food."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -94,7 +94,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage does not contain any information regarding illnesses caused by geckos falling into food or bacterial infections."
+        "explanation": "The retrieved passages do not contain any information about illnesses caused by geckos falling into food or bacterial infections like Salmonella."
       },
       "exact_quote_found_in_retrieved_passage": false
     }

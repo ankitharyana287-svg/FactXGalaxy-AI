@@ -69,12 +69,12 @@
   "draft_id": "trend-x3WwL4qJdfA",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T07:03:49.678518+00:00",
+  "primary_source_scan_at": "2026-12-30T10:05:54.594371+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T07:04:44.901109+00:00",
+    "checked_at": "2026-12-30T10:07:36.985473+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -93,14 +93,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage is about baboons and human traits, and does not mention house geckos or chemical poison."
+        "explanation": "The retrieved passages do not contain any information about house geckos, chemical poisons, or human food."
       },
       {
         "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage does not contain any information regarding illnesses caused by geckos falling into food or bacterial infections."
+        "explanation": "The retrieved passages do not contain any information about illnesses caused by geckos falling into food or bacterial infections like Salmonella."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -129,7 +129,7 @@
         ]
       }
     ],
-    "limitations": "The provided passages contain entirely unrelated information about baboons and do not address house geckos or food contamination.",
+    "limitations": "The provided retrieved passages are completely unrelated to the claims being made (they discuss baboons and human traits), providing no evidence to support or contradict the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

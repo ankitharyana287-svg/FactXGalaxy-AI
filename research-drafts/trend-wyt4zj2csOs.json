@@ -1,0 +1,79 @@
+{
+  "title": "20 मंजिला तैरता शहर: इतने बड़े जहाज़ की नींव ज़मीन पर नहीं, बल्कि पानी में या ड्राई डॉक में कैसे रखी जाती है?",
+  "hook": "एक 20 मंजिला इमारत जितना ऊंचा क्रूज़ शिप समंदर में कैसे टिक जाता है, जबकि इसका वज़न लाखों टन होता है?",
+  "voiceover": "क्या आपने कभी सोचा है कि एक 20 मंजिला इमारत जितने विशाल क्रूज़ शिप को आखिर कैसे जोड़ा जाता है? ये जहाज़ किसी एक जगह पर नहीं बनते। इनके अलग-अलग हिस्सों को दुनिया भर की अलग-अलग फैक्टरियों में तैयार किया जाता है। फिर इन्हें विशालकाय क्रेन की मदद से आपस में वेल्ड किया जाता है। लेकिन सबसे बड़ा सवाल यह है कि इतना भारी-भरकम ढांचा पानी में तैरते वक्त पलट क्यों नहीं जाता? इसके पीछे छिपा है इंजीनियरिंग का एक खास नियम, जिसे बैलास्ट टैंक और लोअर सेंटर ऑफ ग्रेविटी कहा जाता है। क्या आप जानते हैं कि इन्हें बनाने में कितना स्टील लगता है?",
+  "key_points": [
+    "क्रूज़ शिप के विशाल हिस्सों को अलग-अलग जगहों पर बनाकर एक साथ जोड़ा जाता है।",
+    "इनका वजन लाखों टन होने के बावजूद ये पानी में संतुलित रहते हैं।",
+    "संतुलन बनाए रखने के लिए जहाजों में विशेष बैलास्ट टैंक और नीचे की तरफ वजन का इस्तेमाल होता है।"
+  ],
+  "caveat": "इस वीडियो में दी गई निर्माण प्रक्रिया और डिजाइन की बातें सामान्य इंजीनियरिंग सिद्धांतों पर आधारित हैं, लेकिन हर शिपयार्ड की अपनी अलग और गोपनीय तकनीक हो सकती है।",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "एक विशाल 20 मंजिला क्रूज़ शिप का बाहरी नज़ारा।",
+      "visual_type": "stock video",
+      "visual": "A massive cruise ship sailing on the ocean, viewed from a low angle to emphasize its height."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "कारखानों में जहाजों के बड़े-बड़े हिस्सों का निर्माण।",
+      "visual_type": "animation",
+      "visual": "3D animation showing massive steel blocks of a ship being fabricated in an industrial shipyard."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "क्रेन की मदद से टुकड़ों को जोड़ना।",
+      "visual_type": "stock video",
+      "visual": "Giant cranes lifting a huge metal section of a ship and placing it into position."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "पानी में संतुलन बनाए रखने वाले बैलास्ट टैंक।",
+      "visual_type": "animation",
+      "visual": "Cross-section animation of a ship highlighting ballast tanks filled with water at the bottom."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "इंजीनियरिंग का कमाल - तैरता हुआ शहर।",
+      "visual_type": "stock video",
+      "visual": "A fully completed luxury cruise ship moving smoothly through the blue sea."
+    }
+  ],
+  "description": "जानें कैसे बनते हैं इतने बड़े 20 मंजिला क्रूज़ शिप और क्या है इनके संतुलन का राज़। वीडियो पसंद आए तो लाइक और शेयर ज़रूर करें!",
+  "hashtags": [
+    "#CruiseShip",
+    "#Engineering",
+    "#MegaStructures",
+    "#TechFacts",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "क्या आधुनिक क्रूज़ शिप के सभी हिस्से अलग-अलग देशों या फैक्टरियों में बनाकर एक ही जगह असेंबल किए जाते हैं?",
+    "क्या सभी 20 मंजिला जहाजों में स्थिरता के लिए बैलास्ट टैंक का उपयोग अनिवार्य रूप से निचले हिस्से में होता है?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/wyt4zj2csOs"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/wyt4zj2csOs"
+  ],
+  "trend_reference_title": "20 मंजिला विशाल जहाज़ कैसे बनता है? 🤯 | How a 20-Story Cruise Ship is Built  🚢🔥 #shorts #new #ai",
+  "trend_reference_channel": "Priyal Tech Tips",
+  "trend_score_at_discovery": 70.02,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-wyt4zj2csOs",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T10:05:54.587424+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T10:07:44.649236+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}
