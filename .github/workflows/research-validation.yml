@@ -29,6 +29,6 @@ jobs:
         with:
           python-version: "3.11"
       - name: Validate research scripts
-        run: python -m py_compile tools/research_scout.py tools/research_web_discovery.py tools/research_topic_sources.py tools/research_primary_sources.py tools/research_intelligence.py tools/draft_research.py tools/crosscheck_research.py tools/research_retry.py tools/research_quality.py tools/research_handoff.py
+        run: python -m py_compile tools/research_scout.py tools/research_web_discovery.py tools/research_topic_sources.py tools/research_primary_sources.py tools/research_intelligence.py tools/draft_research.py tools/crosscheck_research.py tools/research_retry.py tools/research_quality.py tools/research_handoff.py tools/research_signals.py
       - name: Test duplicate detection and source IDs
         run: python -m unittest discover -s tests -p "test_research_*.py" -v
