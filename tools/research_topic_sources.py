@@ -110,28 +110,40 @@ def get_google_news(query):
             })
     return rows
 
-def save_candidate(item, related_draft, overlap, seen):
+def save_candidate(item, related_draft, overlap, seen, target_claim=""):
     url = item.get("url") or item.get("source_url", "")
-    title = re.sub(r"\s+", " ", item.get("title", "")).strip()
+    title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
     host = item.get("publisher_domain") or publisher_domain(url)
-    if not title or not url or not host or url in seen:
+    if not title or not url or not host:
         return False
     ident = hashlib.sha256(url.encode()).hexdigest()[:12]
+    target_path = INBOX / (ident + ".json")
+    if url in seen:
+        # Preserve claim provenance when one page is discovered by multiple searches.
+        try:
+            existing = json.loads(target_path.read_text(encoding="utf-8"))
+            claims = existing.setdefault("target_claims", [])
+            if target_claim and target_claim not in claims:
+                claims.append(target_claim)
+                target_path.write_text(json.dumps(existing, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        except Exception:
+            pass
+        return False
     record = {
         "id": ident, "source_name": item.get("source_name", host),
         "title": title, "feed_summary": item.get("summary") or item.get("feed_summary", ""),
         "source_url": url, "published": item.get("published", ""),
         "publisher_domain": host, "source_type": item.get("source_type", "independent_publisher_article"),
-        "discovery_quality": "topic_specific_candidate",
+        "discovery_quality": "claim_specific_candidate" if target_claim else "topic_specific_candidate",
         "related_draft": related_draft, "topic_overlap": overlap,
+        "target_claims": [target_claim] if target_claim else [],
         "discovered_at": datetime.now(timezone.utc).isoformat(),
         "research_status": "needs_human_source_review",
-        "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+        "note": "Discovery lead only. RSS text is an excerpt, not a complete article. Fetch the original publisher page and verify exact claim-specific passages."
     }
-    (INBOX / (ident + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    target_path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     seen.add(url)
     return True
-
 def add_official_topic_sources(draft, path, seen):
     """Seed authoritative sources for clearly identified topic families; leads are not proof."""
     context = " ".join([
@@ -260,6 +272,47 @@ def main():
                     saved_for_draft += 1
                 elif overlap < 1:
                     rejected_overlap += 1
+            # Search each atomic claim independently; broad topic queries are
+            # useful for discovery but often return pages that cannot prove a claim.
+            claim_searches = []
+            for claim in claims[:8]:
+                claim_terms = list(dict.fromkeys(terms(claim)))
+                if len(claim_terms) < 2:
+                    continue
+                claim_query = " ".join(claim_terms[:8])
+                claim_rows = []
+                try:
+                    claim_rows = get_bing_news(claim_query)
+                except Exception as exc:
+                    print("Claim-specific Bing discovery unavailable:", path.name, type(exc).__name__, str(exc)[:120])
+                if len(claim_rows) < 3:
+                    try:
+                        claim_data = get_gdelt(claim_query)
+                        for row in claim_data.get("articles", []):
+                            url = row.get("url", "")
+                            host = publisher_domain(url)
+                            if host and row.get("title"):
+                                claim_rows.append({
+                                    "title": row.get("title", ""), "url": url,
+                                    "publisher_domain": host, "source_name": host,
+                                    "published": row.get("seendate", "")
+                                })
+                    except Exception as exc:
+                        print("Claim-specific GDELT fallback unavailable:", path.name, type(exc).__name__, str(exc)[:120])
+                saved_claim = 0
+                for item in claim_rows:
+                    overlap = len(set(claim_terms) & set(terms(item.get("title", "") + " " + item.get("summary", ""))))
+                    if overlap >= 2 and save_candidate(item, path.name, overlap, seen, target_claim=claim):
+                        saved += 1
+                        saved_claim += 1
+                    elif overlap >= 2:
+                        save_candidate(item, path.name, overlap, seen, target_claim=claim)
+                claim_searches.append({
+                    "claim": claim, "query": claim_query,
+                    "publisher_results": len(claim_rows),
+                    "new_candidates": saved_claim
+                })
+                time.sleep(0.25)
             diagnostics.append({
                 "draft": path.name, "query": query,
                 "gdelt_results": gdelt_total, "gdelt_allowlisted": gdelt_allowed,
@@ -267,7 +320,9 @@ def main():
                 "bing_news_direct_publisher_urls": bing_total,
                 "saved_candidates": saved_for_draft + official_seeded,
                 "official_sources_seeded": official_seeded,
-                "rejected_low_overlap": rejected_overlap
+                "rejected_low_overlap": rejected_overlap,
+                "claim_specific_searches": claim_searches,
+                "claim_specific_candidates": sum(x["new_candidates"] for x in claim_searches)
             })
             print("Topic source diagnostics:", json.dumps(diagnostics[-1], ensure_ascii=False))
         except Exception as exc:
