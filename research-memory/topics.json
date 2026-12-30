@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:09:00.344537+00:00",
+  "updated_at": "2026-12-30T11:24:15.364502+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -3861,6 +3861,54 @@
         "too"
       ],
       "trend_score_at_first_seen": 52.9
+    },
+    {
+      "title": "An Octopus Has 3 Hearts?! 🐙 | 5 Crazy Octopus Facts #oceanfacts #sciencefacts #octopus #AnimalFacts",
+      "first_seen": "2026-12-30T11:24:15.364502+00:00",
+      "source_url": "https://www.youtube.com/shorts/b1I30WZVYF8",
+      "source_video_id": "b1I30WZVYF8",
+      "topic_tokens": [
+        "an",
+        "animalfacts",
+        "crazy",
+        "facts",
+        "has",
+        "hearts",
+        "oceanfacts",
+        "octopus",
+        "sciencefacts"
+      ],
+      "trend_score_at_first_seen": 64.02
+    },
+    {
+      "title": "Kya Megalodon Aaj Bhi Zinda Hai? 🦈 #shorts #facts #whatif #hindi",
+      "first_seen": "2026-12-30T11:24:15.364502+00:00",
+      "source_url": "https://www.youtube.com/shorts/2_oY1HQT5ag",
+      "source_video_id": "2_oY1HQT5ag",
+      "topic_tokens": [
+        "aaj",
+        "bhi",
+        "facts",
+        "kya",
+        "megalodon",
+        "whatif",
+        "zinda"
+      ],
+      "trend_score_at_first_seen": 58.69
+    },
+    {
+      "title": "Venus Par Ek Din, Ek Saal Se Lamba?! 😱 #shorts #facts #hindi",
+      "first_seen": "2026-12-30T11:24:15.364502+00:00",
+      "source_url": "https://www.youtube.com/shorts/Ny8aHjzWHc8",
+      "source_video_id": "Ny8aHjzWHc8",
+      "topic_tokens": [
+        "din",
+        "facts",
+        "lamba",
+        "saal",
+        "venus"
+      ],
+      "trend_score_at_first_seen": 54.15
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

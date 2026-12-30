@@ -1,0 +1,72 @@
+{
+  "title": "Ocean Ka Sabse Ajeeb Jeev! 🐙",
+  "hook": "Kya aapko pata hai ki samundar ke is ajeeb jeev ke paas teen dil aur neela khoon hota hai?",
+  "voiceover": "Samundar ki duniya ajeeb rahasyon se bhari hai, aur octopus unmein sabse alag hai. Kya ye sach hai ki inke paas teen dil hote hain? Ek report ke mutabiq, inke paas do dil gairo ko khoon bhejne ke liye hote hain aur ek dil baaki sharir ke liye kaam karta hai. Inka khoon bhi laal nahi balki neele rang ka hota hai, jisme copper hota hai. Iske alawa, inke paas koi haddi nahi hoti, jisse ye kisi bhi chhote se chhed se nikal sakte hain. Scientists abhi bhi inke dimag aur kaam karne ke tarike ko samajhne ki koshish kar rahe hain.",
+  "key_points": [
+    "Octopus ke paas teen dil hone ka daawa kiya jata hai",
+    "Inka khoon copper-based hone ki wajah se neela hota hai",
+    "Inke sharir mein koi bhi haddi nahi hoti hai"
+  ],
+  "caveat": "Ye daawe aam scientific literature par adharit hain, lekin inke sahi biological mechanisms ke alag-alag interpretations ho sakte hain.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Samundar ki gahrayi aur ek ajeeb jeev",
+      "visual_type": "Stock Video",
+      "visual": "Cinematic underwater shot of an octopus moving gracefully near a coral reef"
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Teen dil aur neela khoon",
+      "visual_type": "Animation",
+      "visual": "A graphic animation showing three beating heart outlines and blue fluid moving through transparent veins"
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Bina haddi ka sharir",
+      "visual_type": "Stock Video",
+      "visual": "An octopus squeezing itself through a very tight gap between rocks"
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Kounsa rahasya chhupa hai?",
+      "visual_type": "B-Roll",
+      "visual": "Close up of an octopus eye blinking or shifting color against a textured background"
+    }
+  ],
+  "description": "Octopus ke baare mein kuch aisi baatein jo shayad aapko hairaan kar dein! Kya yeh sach hain ya sirf kahaniyan? Jaaniye is short mein.",
+  "hashtags": [
+    "#OceanSecrets",
+    "#AnimalFacts",
+    "#ScienceMystery",
+    "#Octopus"
+  ],
+  "claims_to_check": [
+    "Do octopus actually have three functioning hearts?",
+    "Is octopus blood strictly blue due to hemocyanin in all species?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/b1I30WZVYF8"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/b1I30WZVYF8"
+  ],
+  "trend_reference_title": "An Octopus Has 3 Hearts?! 🐙 | 5 Crazy Octopus Facts #oceanfacts #sciencefacts #octopus #AnimalFacts",
+  "trend_reference_channel": "FACT & STORY",
+  "trend_score_at_discovery": 64.02,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-b1I30WZVYF8",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T11:25:35.929170+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T11:26:39.527086+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

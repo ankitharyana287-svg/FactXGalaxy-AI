@@ -1,7 +1,7 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 64/100
+- Average completeness score: 62/100
 - Scores measure metadata/completeness only, not factual accuracy.
 - Claims fully supported by exact AI-reviewed passages: 1/7
 - Evidence gate PASS: 1/7
@@ -29,16 +29,16 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Future Job: Neural Implant Trainer
-- Completeness: 69/100
-- Independent review: INSUFFICIENT
+## Ocean Ka Sabse Ajeeb Jeev! 🐙
+- Completeness: 25/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Fastest Bolt Mystery
-- Completeness: 25/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
+## Sleep Studies Paid Me Kitna? 🛌
+- Completeness: 56/100
+- Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required

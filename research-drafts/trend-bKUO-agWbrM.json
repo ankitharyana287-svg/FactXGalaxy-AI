@@ -63,12 +63,12 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T11:10:22.985528+00:00",
+  "primary_source_scan_at": "2026-12-30T11:25:36.042613+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T11:11:17.466610+00:00",
+    "checked_at": "2026-12-30T11:26:30.971298+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -96,14 +96,16 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided passages mention the spot observed in the 17th century or the Great Red Spot on Jupiter."
+        "explanation": "None of the retrieved passages mention the spot observed in the 17th century or the Great Red Spot.",
+        "limitations": "The provided passages contain information about Webb's observations and satellite/space plans, which are completely unrelated to the claim."
       },
       {
         "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the provided passages mention historical records of Jupiter's storm observations or early astronomers like Cassini."
+        "explanation": "None of the retrieved passages mention Jupiter, storms, or early astronomers like Cassini.",
+        "limitations": "The provided passages contain information about galaxies (Hebe, GN-z11, Milky Way) and low Earth orbit satellite risks, which do not address the claim."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -146,7 +148,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain information addressing either of the claims regarding Jupiter's Great Red Spot or observations by early astronomers.",
+    "limitations": "The retrieved passages do not contain any information regarding Jupiter's Great Red Spot or historical observations by Cassini. Therefore, no claims can be supported.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

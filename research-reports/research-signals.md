@@ -1,24 +1,24 @@
 # Research Signals
 
 - Trend candidates: 50
-- Rising score signals since previous run: 14
-- Cooling score signals since previous run: 22
+- Rising score signals since previous run: 10
+- Cooling score signals since previous run: 35
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### Future Job: Neural Implant Trainer
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Fastest Bolt Mystery
+### Ocean Ka Sabse Ajeeb Jeev! 🐙
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Sleep Studies Paid Me Kitna? 🛌
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ### Jupiter Ka Monster Storm: Asli Sach Kya Hai?

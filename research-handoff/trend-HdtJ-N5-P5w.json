@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-HdtJ-N5-P5w",
-  "created_at": "2026-12-30T11:11:25.806572+00:00",
+  "created_at": "2026-12-30T11:26:39.571518+00:00",
   "destination": "Video Generator Agent",
   "topic": "Japan train etiquette: phone calls and Shinkansen deck areas",
   "hook": "Japan ki trains mein phone call karni ho toh kahan baat karni chahiye? Official travel guidance dekho.",
@@ -52,7 +52,7 @@
     "publisher": "Japan National Tourism Organization — How to travel by train and bus in Japan",
     "publisher_title": "How to travel by train and bus in Japan",
     "published_at": "",
-    "fetched_at": "2026-12-30T11:10:25.695043+00:00",
+    "fetched_at": "2026-12-30T11:25:38.362911+00:00",
     "text_sha256": "cac7d0075ea1f7f460ac910d9c5a3516a854c380146a4d1b86283375648e4c02"
   },
   "independent_evidence": [
@@ -157,7 +157,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages from the Japan National Tourism Organization (JNTO) guide discuss traveling by train and bus in Japan, but they do not contain any specific text advising passengers to refrain from talking on the phone while on the train."
+        "explanation": "The retrieved passages from Japan National Tourism Organization mention the train and bus guide page, but do not contain any text advising passengers to refrain from talking on the phone."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -170,7 +170,7 @@
           "https://global.jr-central.co.jp/en/goldenroute/shinkansen/"
         ],
         "exact_quote": "If you need to take a call, we recommend stepping into the deck area between the cars.",
-        "explanation": "The official JR Central Shinkansen guide explicitly recommends stepping into the deck area between the cars if a passenger needs to take a call."
+        "explanation": "The retrieved official rail operator guide explicitly states that passengers should step into the deck area between the cars if they need to take a call."
       },
       "exact_quote_found_in_retrieved_passage": true
     }

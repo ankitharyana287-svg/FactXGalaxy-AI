@@ -1,0 +1,164 @@
+{
+  "handoff_id": "trend-TUdeincqVCo",
+  "created_at": "2026-12-30T11:26:39.574413+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Sleep Studies Paid Me Kitna? 🛌",
+  "hook": "Sone ke badle paise? Kya yeh sach mein milte hain?",
+  "voiceover": "Kya aapko pata hai ki duniya mein aise experiments hote hain jahan log sirf bed par letne ke liye paise milne ka dawa karte hain? Inhe sleep studies kaha jata hai, jinka maqsad zero-gravity ya sleep deprivation ke asar ko samajhna hota hai. Par kya yeh itna aasan hai jitna dikhta hai? Kai baar participants ko hafton tak ek hi position mein rehna padta hai, jo body ke liye kafi challenging ho sakta hai. Kya aap bina phone aur distraction ke sirf letne ka risk loge? Iske rules aur physical impact ke baare mein sochna zaroori hai.",
+  "key_points": [
+    "Sleep studies are real scientific experiments conducted by researchers.",
+    "Participants may need to stay in bed for extended periods without normal movement.",
+    "The process tests human endurance and physiological changes during rest.",
+    "It is not as relaxing as it sounds due to strict isolation and monitoring."
+  ],
+  "caveat": "Financial compensation amounts and study conditions vary wildly by institution and are often subject to strict medical screenings.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Sone ke badle paise milne ki khabar!",
+      "visual_type": "Stock Footage",
+      "visual": "A person lying in a comfortable bed looking at a smartphone with a curious expression."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya yeh real science hai?",
+      "visual_type": "Animation",
+      "visual": "An animated medical lab icon switching to a bed icon with question marks."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Lekin yeh aasan nahi hota!",
+      "visual_type": "Stock Footage",
+      "visual": "Close-up of electrodes or sensors being placed on a person's head for a sleep study."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Hafton tak ek hi jagah rehna...",
+      "visual_type": "Stock Footage",
+      "visual": "A calendar flipping rapidly while a person lies motionless in a simulated lab room."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Soch samajh ke faisla lein.",
+      "visual_type": "Graphic",
+      "visual": "Text on screen asking 'Would you do it?' with a scale balancing money and health."
+    }
+  ],
+  "description": "Have you ever wondered if getting paid to sleep is actually a relaxing job? Let's look at what sleep studies really involve behind the headlines. Remember to verify all claims independently!",
+  "hashtags": [
+    "#SleepStudy",
+    "#ScienceFacts",
+    "#DidYouKnow",
+    "#HealthMythBust",
+    "#Curiosity"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/TUdeincqVCo"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "d51f0738ecd1dedd922289c7c8c81d7b48f0bc5d41ad6608a4435f4c03f7c6f8",
+      "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "domain": "technologyreview.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "94aa8ee1851257682c5c7dc8798d32ded339051a52ba6f2268cc7392f58cb715",
+      "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+    }
+  ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Do space agencies and medical institutions regularly pay volunteers thousands of dollars just to stay in bed?",
+      "ai_review": {
+        "claim": "Do space agencies and medical institutions regularly pay volunteers thousands of dollars just to stay in bed?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not contain any information about space agencies, medical institutions, or paying volunteers to stay in bed."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "What are the actual physical side effects reported by participants in long-term bed rest studies?",
+      "ai_review": {
+        "claim": "What are the actual physical side effects reported by participants in long-term bed rest studies?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The provided passages do not contain any information regarding physical side effects from long-term bed rest studies."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Do space agencies and medical institutions regularly pay volunteers thousands of dollars just to stay in bed?",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
+            "Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief."
+          ]
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "What are the actual physical side effects reported by participants in long-term bed rest studies?",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
+            "Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief.",
+            "Why a Human Expert Was More Convincing By the end of the conversations, participants were generally less confident in their original beliefs.",
+            "The most persuasive conversations occurred when participants believed a human expert was on the other end of the chat."
+          ]
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "( MIT Technology Review ) 8 We're starting to talk like chatbots Studies suggest AI is quietly reshaping human language."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

@@ -1,0 +1,84 @@
+{
+  "handoff_id": "trend-b1I30WZVYF8",
+  "created_at": "2026-12-30T11:26:39.574168+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Ocean Ka Sabse Ajeeb Jeev! 🐙",
+  "hook": "Kya aapko pata hai ki samundar ke is ajeeb jeev ke paas teen dil aur neela khoon hota hai?",
+  "voiceover": "Samundar ki duniya ajeeb rahasyon se bhari hai, aur octopus unmein sabse alag hai. Kya ye sach hai ki inke paas teen dil hote hain? Ek report ke mutabiq, inke paas do dil gairo ko khoon bhejne ke liye hote hain aur ek dil baaki sharir ke liye kaam karta hai. Inka khoon bhi laal nahi balki neele rang ka hota hai, jisme copper hota hai. Iske alawa, inke paas koi haddi nahi hoti, jisse ye kisi bhi chhote se chhed se nikal sakte hain. Scientists abhi bhi inke dimag aur kaam karne ke tarike ko samajhne ki koshish kar rahe hain.",
+  "key_points": [
+    "Octopus ke paas teen dil hone ka daawa kiya jata hai",
+    "Inka khoon copper-based hone ki wajah se neela hota hai",
+    "Inke sharir mein koi bhi haddi nahi hoti hai"
+  ],
+  "caveat": "Ye daawe aam scientific literature par adharit hain, lekin inke sahi biological mechanisms ke alag-alag interpretations ho sakte hain.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Samundar ki gahrayi aur ek ajeeb jeev",
+      "visual_type": "Stock Video",
+      "visual": "Cinematic underwater shot of an octopus moving gracefully near a coral reef"
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Teen dil aur neela khoon",
+      "visual_type": "Animation",
+      "visual": "A graphic animation showing three beating heart outlines and blue fluid moving through transparent veins"
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Bina haddi ka sharir",
+      "visual_type": "Stock Video",
+      "visual": "An octopus squeezing itself through a very tight gap between rocks"
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Kounsa rahasya chhupa hai?",
+      "visual_type": "B-Roll",
+      "visual": "Close up of an octopus eye blinking or shifting color against a textured background"
+    }
+  ],
+  "description": "Octopus ke baare mein kuch aisi baatein jo shayad aapko hairaan kar dein! Kya yeh sach hain ya sirf kahaniyan? Jaaniye is short mein.",
+  "hashtags": [
+    "#OceanSecrets",
+    "#AnimalFacts",
+    "#ScienceMystery",
+    "#Octopus"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/b1I30WZVYF8"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Do octopus actually have three functioning hearts?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Is octopus blood strictly blue due to hemocyanin in all species?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
