@@ -33,6 +33,12 @@ def claim_quote_is_semantically_specific(claim, quote):
             and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
             and "heat" in quote_text
         )
+    if "inside out" in claim_text and "cook" in claim_text:
+        has_negation = any(phrase in quote_text for phrase in (
+            "does not cook", "do not cook", "doesn't cook",
+            "does not cook food", "not cook food"
+        ))
+        return has_negation and "inside out" in quote_text
     return True
 
 
