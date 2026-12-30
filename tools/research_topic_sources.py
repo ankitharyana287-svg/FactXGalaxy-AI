@@ -5,6 +5,7 @@ Search results are leads only. Publisher excerpts are not treated as complete
 articles; claim support requires exact matching text and human verification.
 """
 import hashlib
+import html
 import json
 import re
 import time
@@ -40,9 +41,23 @@ def terms(value):
             if w not in STOP and not w.isdigit()]
 
 def get_text(url, limit=1_500_000):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 FactXGalaxyResearch/1.0"})
-    with urllib.request.urlopen(req, timeout=8) as response:
-        return response.read(limit)
+    """Fetch discovery feeds with browser-like headers and bounded retries."""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36 FactXGalaxyResearch/2.0",
+        "Accept": "application/rss+xml, application/atom+xml, application/json, text/html, */*",
+        "Accept-Language": "en-US,en;q=0.9"
+    }
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=18) as response:
+                return response.read(limit)
+        except Exception as exc:
+            last = exc
+            if attempt < 2:
+                time.sleep(1.5 * (attempt + 1))
+    raise last
 
 def get_gdelt(query):
     params = urllib.parse.urlencode({
@@ -50,6 +65,26 @@ def get_gdelt(query):
         "maxrecords": 10, "timespan": "30d", "sort": "HybridRel"
     })
     return json.loads(get_text("https://api.gdeltproject.org/api/v2/doc/doc?" + params).decode("utf-8", "replace"))
+
+def get_bing_news(query):
+    """Bing RSS provides direct publisher URLs that can be fetched and audited."""
+    params = urllib.parse.urlencode({"q": query, "format": "rss", "setlang": "en-US"})
+    raw = get_text("https://www.bing.com/news/search?" + params)
+    root = ET.fromstring(raw)
+    rows = []
+    for item in root.findall(".//item")[:15]:
+        title = html.unescape((item.findtext("title") or "").strip())
+        link = html.unescape((item.findtext("link") or "").strip())
+        summary = re.sub(r"<[^>]+>", " ", item.findtext("description") or "")
+        summary = re.sub(r"\\s+", " ", html.unescape(summary)).strip()
+        host = publisher_domain(link)
+        if title and link.startswith("https://") and host:
+            rows.append({
+                "title": title, "url": link, "summary": summary[:1400],
+                "publisher_domain": host, "source_name": host,
+                "published": item.findtext("pubDate") or ""
+            })
+    return rows
 
 def get_google_news(query):
     params = urllib.parse.urlencode({
@@ -182,6 +217,7 @@ def main():
             gdelt_total = 0
             gdelt_allowed = 0
             rss_total = 0
+            bing_total = 0
             try:
                 gdelt = get_gdelt(query)
                 gdelt_total = len(gdelt.get("articles", []))
@@ -197,13 +233,22 @@ def main():
                         })
             except Exception as exc:
                 print("GDELT discovery unavailable:", path.name, type(exc).__name__)
-            if len(found) < 3:
+            # Prefer direct publisher URLs from Bing RSS. Google News links may be wrappers.
+            if len(found) < 5:
+                try:
+                    bing_rows = get_bing_news(query)
+                    bing_total = len(bing_rows)
+                    found.extend(bing_rows)
+                except Exception as exc:
+                    print("Bing News RSS discovery unavailable:", path.name, type(exc).__name__, str(exc)[:160])
+            if len(found) < 5:
                 try:
                     rss_rows = get_google_news(query)
                     rss_total = len(rss_rows)
-                    found.extend(rss_rows)
+                    # Only accept direct allow-listed publisher URLs, never Google wrappers.
+                    found.extend(row for row in rss_rows if publisher_domain(row.get("url", "")))
                 except Exception as exc:
-                    print("Google News RSS discovery unavailable:", path.name, type(exc).__name__)
+                    print("Google News RSS discovery unavailable:", path.name, type(exc).__name__, str(exc)[:160])
             saved_for_draft = 0
             rejected_overlap = 0
             for item in found:
@@ -219,6 +264,7 @@ def main():
                 "draft": path.name, "query": query,
                 "gdelt_results": gdelt_total, "gdelt_allowlisted": gdelt_allowed,
                 "google_news_allowlisted": rss_total,
+                "bing_news_direct_publisher_urls": bing_total,
                 "saved_candidates": saved_for_draft + official_seeded,
                 "official_sources_seeded": official_seeded,
                 "rejected_low_overlap": rejected_overlap
