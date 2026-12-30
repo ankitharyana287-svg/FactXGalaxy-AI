@@ -155,24 +155,19 @@ def source_matches_topic(title, body, topic, anchors):
             (anchor_match and body_overlap >= 1 and bool(distinctive & body_words)))
 
 def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
+    """Return only passages that pass the same claim-specific evidence test used by the gate."""
     words = topic_terms(claim)
     anchors = anchors or set()
     topic_words = topic_words or set()
     ranked = []
-    for sentence in re.split(r"(?<=[.!?])\s+", source_text):
-        sentence_words = topic_terms(sentence)
+    for sentence in re.split(r"(?<=[.!?])\\s+", source_text):
+        candidate = sentence.strip()[:700]
+        if not candidate or not claim_quote_is_semantically_specific(claim, candidate):
+            continue
+        sentence_words = topic_terms(candidate)
         score = len(words & sentence_words)
         topic_score = len(topic_words & sentence_words)
-        has_anchor = not anchors or bool(anchors & sentence_words) or score >= 2
-        # Microwave evidence must match at least three claim terms (or two plus
-        # two topic terms); a generic magnetron/food mention cannot support claims
-        # about water molecules, composition, or penetration depth.
-        microwave_claim = bool({"microwave", "microwaves", "magnetron"} & words)
-        minimum_score = 3 if microwave_claim else 2
-        if has_anchor and (score >= minimum_score or
-                           (score >= 2 and topic_score >= 2) or
-                           (not microwave_claim and score >= 1 and topic_score >= 2)):
-            ranked.append((score + topic_score, sentence.strip()[:700]))
+        ranked.append((score + topic_score, candidate))
     ranked.sort(key=lambda item: item[0], reverse=True)
     return [sentence for _, sentence in ranked[:limit]]
 
@@ -184,6 +179,12 @@ def claim_quote_is_semantically_specific(claim, quote):
         return ("water" in quote_text and "molecul" in quote_text
                 and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
                 and "heat" in quote_text)
+    if "higher water content" in claim_text or ("water content" in claim_text and "faster" in claim_text):
+        return (any(term in quote_text for term in ("water content", "moisture content", "high-moisture"))
+                and any(term in quote_text for term in ("faster", "quick", "rapid", "heating rate", "cook faster")))
+    if "shape" in claim_text and "size" in claim_text and "fat" in claim_text and "sugar" in claim_text:
+        return (all(term in quote_text for term in ("shape", "size", "fat", "sugar"))
+                and any(term in quote_text for term in ("affect", "influence", "depend", "determin")))
     if "magnetron" in claim_text:
         return ("magnetron" in quote_text and "microwave" in quote_text
                 and any(term in quote_text for term in ("produce", "generat", "convert")))
