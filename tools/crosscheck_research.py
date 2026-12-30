@@ -184,6 +184,15 @@ def claim_quote_is_semantically_specific(claim, quote):
         return ("water" in quote_text and "molecul" in quote_text
                 and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
                 and "heat" in quote_text)
+    if "magnetron" in claim_text:
+        return ("magnetron" in quote_text and "microwave" in quote_text
+                and any(term in quote_text for term in ("produce", "generat", "convert")))
+    if "shape" in claim_text and "size" in claim_text and "fat" in claim_text and "sugar" in claim_text:
+        return (all(term in quote_text for term in ("shape", "size", "fat", "sugar"))
+                and any(term in quote_text for term in ("affect", "influence", "depend")))
+    if "penetrate" in claim_text and "conduction" in claim_text:
+        return ("penetrat" in quote_text and
+                any(term in quote_text for term in ("conduct", "heat reach", "heat transfer")))
     # Handle a negatively phrased myth-check claim. The exact source must
     # explicitly negate cooking "from the inside out"; mere topic overlap
     # or a positive statement must never count as support.
@@ -267,7 +276,12 @@ def claim_has_two_independent_domains(passages):
             host = domain(str(source.get("url", "")))
         except Exception:
             continue
-        if host != "google-news-wrapper":
+        if host != "google-news-wrapper" and any(
+            claim_quote_is_semantically_specific(
+                source.get("claim", ""), passage
+            )
+            for passage in source.get("exact_passages", [])
+        ):
             found.add(host)
     return len(found) >= 2
 
@@ -291,7 +305,10 @@ def annotate_claim_corroboration(review, passage_candidates):
                 host = domain(str(source.get("url", "")))
             except Exception:
                 continue
-            if host != "google-news-wrapper":
+            if host != "google-news-wrapper" and any(
+                claim_quote_is_semantically_specific(claim, passage)
+                for passage in source.get("exact_passages", [])
+            ):
                 domains.add(host)
         check = indexed.get(claim)
         if check is not None:
