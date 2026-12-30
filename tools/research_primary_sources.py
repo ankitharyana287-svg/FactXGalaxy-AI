@@ -17,7 +17,7 @@ ALLOWED_ARTICLE = {
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
-    "nasa.gov", "noaa.gov", "esa.int", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
+    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
 }
 PRIMARY_DOMAINS = {
     "doi.org": "doi_record", "arxiv.org": "preprint",
@@ -112,6 +112,35 @@ def main():
                         "source_type": "primary_peer_reviewed_study",
                         "link_text": "Hodson & Olson (2005) — Testing the Generality of the Name Letter Effect",
                         "discovered_from": "curated name-letter/Barnum primary-study seed"
+                    }
+                ])
+            # Official microwave-science sources. Candidates are fetched and
+            # claim-matched by crosscheck_research.py before they count as evidence.
+            is_microwave_topic = any(term in topic_context for term in (
+                "microwave", "magnetron", "microwave heating", "microwave oven"
+            ))
+            if is_microwave_topic:
+                candidates.extend([
+                    {
+                        "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+                        "domain": "www.fda.gov",
+                        "source_type": "official_primary_source",
+                        "link_text": "U.S. FDA — Microwave Ovens: Cooking with Microwaves",
+                        "discovered_from": "topic-specific official source seed"
+                    },
+                    {
+                        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+                        "domain": "www.fsis.usda.gov",
+                        "source_type": "official_primary_source",
+                        "link_text": "USDA FSIS — Cooking with Microwave Ovens",
+                        "discovered_from": "topic-specific official source seed"
+                    },
+                    {
+                        "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+                        "domain": "www.pubs.ext.vt.edu",
+                        "source_type": "official_university_extension",
+                        "link_text": "Virginia Tech — How Microwave Technology Processes Foods",
+                        "discovered_from": "topic-specific university source seed"
                     }
                 ])
             # Curated peer-reviewed studies for psychology drafts. These are
