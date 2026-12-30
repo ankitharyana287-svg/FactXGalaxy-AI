@@ -86,7 +86,7 @@ def main():
             ))
             if (draft.get("primary_source_scan_at") and draft.get("primary_source_candidates")
                     and not any(term in topic_context for term in ("microwave", "magnetron", "microwave heating", "microwave oven"))
-                    and (not is_name_letter_topic or all(url.rstrip("/") in existing_urls for url in name_letter_urls)):
+                    and (not is_name_letter_topic or all(url.rstrip("/") in existing_urls for url in name_letter_urls))):
                 continue
             candidates, seen = [], set()
             # Topic-specific research for name-letter effects and Barnum-style readings.
