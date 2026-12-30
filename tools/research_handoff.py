@@ -56,6 +56,21 @@ def claim_quote_is_source_grounded(check, source_rows):
     )
 
 
+def claim_has_two_independent_domains(source_rows):
+    """Require exact retrieved claim passages from two distinct HTTPS domains."""
+    domains = set()
+    for source in source_rows if isinstance(source_rows, list) else []:
+        if not isinstance(source, dict) or not source.get("exact_passages"):
+            continue
+        parsed = urlparse(str(source.get("url", "")))
+        if parsed.scheme != "https" or not parsed.hostname:
+            continue
+        host = parsed.hostname.lower().rstrip(".")
+        if host.startswith("www."):
+            host = host[4:]
+        domains.add(host)
+    return len(domains) >= 2
+
 def all_claims_verified(expected_claims, checks, passages_by_claim):
     expected = {str(x).strip() for x in expected_claims if str(x).strip()}
     indexed = {str(x.get("claim", "")).strip(): x for x in checks if isinstance(x, dict)}
@@ -64,6 +79,7 @@ def all_claims_verified(expected_claims, checks, passages_by_claim):
     return all(
         indexed[claim].get("status") == "supported"
         and claim_quote_is_source_grounded(indexed[claim], passages_by_claim.get(claim, []))
+        and claim_has_two_independent_domains(passages_by_claim.get(claim, []))
         for claim in expected
     )
 
@@ -152,6 +168,7 @@ def main():
                 "claim_checks": claim_rows,
                 "retrieved_passages_by_claim": review.get("retrieved_passages_by_claim", []),
                 "cross_source_status": review.get("status", "NOT_REVIEWED"),
+                "all_claims_corroborated_by_two_domains": all_claims_verified(claims, checks, passages_by_claim),
                 "handoff_status": "evidence_attached_human_review_required" if enough_evidence
                                   else "needs_more_evidence_or_human_review",
                 "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
