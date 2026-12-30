@@ -19,7 +19,7 @@ DRAFTS = Path("research-drafts")
 INBOX = Path("research-inbox")
 ALLOWED = {
     "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com",
-    "nature.com", "science.org", "sciencemag.org", "technologyreview.com", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu",
+    "nature.com", "science.org", "sciencemag.org", "technologyreview.com", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
     "nasa.gov", "noaa.gov", "esa.int", "nist.gov", "nsf.gov", "usgs.gov",
