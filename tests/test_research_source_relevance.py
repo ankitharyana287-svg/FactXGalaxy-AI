@@ -44,6 +44,15 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
             "This invisible light could make indoor air safer", body, topic, anchors
         ))
 
+    def test_claim_passage_after_large_navigation_prefix_is_retrieved(self):
+        claim = "JNTO says passengers should refrain from talking on the phone while on the train."
+        long_page = ("Navigation and footer content. " * 1400) + (
+            "One of the rules you should follow is that, if possible, "
+            "refrain from talking on the phone while on the train."
+        )
+        passages = retrieve_passages(claim, long_page, anchors={"japan"}, topic_words={"train", "phone"})
+        self.assertTrue(any("refrain from talking on the phone" in p for p in passages))
+
     def test_passage_without_topic_anchor_is_not_retrieved(self):
         topic = "Pika AI: Real Magic ya Sirf Hype?"
         anchors = named_anchors(topic)
