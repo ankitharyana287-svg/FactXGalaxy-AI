@@ -53,9 +53,20 @@ def main():
                 for row in passage_rows if isinstance(row, dict)
             }
             def quote_matches_cited_source(item):
+                claim = " ".join(str(item.get("claim", "")).split()).casefold()
                 quote = " ".join(str(item.get("exact_quote", "")).split()).casefold()
                 supporting_urls = set(item.get("supporting_source_urls") or [])
-                return bool(quote and supporting_urls) and any(
+                # Reject generic "molecules vibrate" wording when the claim
+                # specifically says water molecules; the quote itself must name water.
+                water_claim_supported = (
+                    "water molecules" not in claim
+                    or (
+                        "water" in quote and "molecul" in quote
+                        and any(term in quote for term in ("vibrat", "rotat", "excit"))
+                        and "heat" in quote
+                    )
+                )
+                return bool(quote and supporting_urls and water_claim_supported) and any(
                     str(source.get("url", "")) in supporting_urls
                     and any(quote in " ".join(str(p).split()).casefold()
                             for p in source.get("exact_passages", []) if p)
