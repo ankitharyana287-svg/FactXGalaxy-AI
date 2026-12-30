@@ -20,7 +20,7 @@ from ai_team import call_openai, call_gemini
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
-ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov", "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"}
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"}
 STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
         "first", "from", "have", "into", "more", "most", "other", "over", "same",
         "some", "than", "that", "their", "there", "these", "this", "those", "through",
@@ -137,7 +137,7 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
         sentence_words = topic_terms(sentence)
         score = len(words & sentence_words)
         topic_score = len(topic_words & sentence_words)
-        has_anchor = not anchors or bool(anchors & sentence_words)
+        has_anchor = not anchors or bool(anchors & sentence_words) or score >= 2
         if has_anchor and (score >= 2 or (score >= 1 and topic_score >= 2)):
             ranked.append((score + topic_score, sentence.strip()[:700]))
     ranked.sort(key=lambda item: item[0], reverse=True)
