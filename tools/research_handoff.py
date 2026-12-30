@@ -21,6 +21,19 @@ def quote_is_grounded(quote, passages):
     ))
 
 
+def claim_quote_is_source_grounded(check, source_rows):
+    quote = " ".join(str(check.get("exact_quote", "")).split()).casefold()
+    supporting_urls = set(check.get("supporting_source_urls") or [])
+    if not quote or not supporting_urls:
+        return False
+    return any(
+        str(source.get("url", "")) in supporting_urls
+        and any(quote in " ".join(str(p).split()).casefold()
+                for p in source.get("exact_passages", []) if p)
+        for source in source_rows if isinstance(source, dict)
+    )
+
+
 def all_claims_verified(expected_claims, checks, passages_by_claim):
     expected = {str(x).strip() for x in expected_claims if str(x).strip()}
     indexed = {str(x.get("claim", "")).strip(): x for x in checks if isinstance(x, dict)}
@@ -28,7 +41,7 @@ def all_claims_verified(expected_claims, checks, passages_by_claim):
         return False
     return all(
         indexed[claim].get("status") == "supported"
-        and quote_is_grounded(indexed[claim].get("exact_quote"), passages_by_claim.get(claim, []))
+        and claim_quote_is_source_grounded(indexed[claim], passages_by_claim.get(claim, []))
         for claim in expected
     )
 
@@ -65,8 +78,7 @@ def main():
             passage_rows = review.get("retrieved_passages_by_claim", [])
             passages_by_claim = {
                 str(row.get("claim", "")).strip(): [
-                    str(passage) for source in row.get("sources", []) if isinstance(source, dict)
-                    for passage in source.get("exact_passages", []) if passage
+                    source for source in row.get("sources", []) if isinstance(source, dict)
                 ]
                 for row in passage_rows if isinstance(row, dict)
             }
@@ -80,8 +92,8 @@ def main():
                     "status": "NOT_CHECKED",
                     "explanation": "No exact claim-level review was returned."
                 })
-                quote_present = quote_is_grounded(
-                    review_row.get("exact_quote"), passages_by_claim.get(str(claim).strip(), [])
+                quote_present = claim_quote_is_source_grounded(
+                    review_row, passages_by_claim.get(str(claim).strip(), [])
                 )
                 claim_rows.append({
                     "claim": str(claim),
