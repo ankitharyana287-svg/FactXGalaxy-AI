@@ -24,7 +24,7 @@ ALLOWED = {
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
     "nasa.gov", "noaa.gov", "esa.int", "nist.gov", "nsf.gov", "usgs.gov",
     "data.gov", "who.int", "cdc.gov", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov",
-    "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
+    "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"
 }
 STOP = set("about after again also among because being could first from have into more most other over same some than that their there these this those through under using what when where which while with would your does did can will from into have been were they them japan ke yeh jo sirf wahi wahan waha kya kaise ajeeb rules hain hai tha thi aur par mein me par se ek ek air invisible gas gases science scientific facts fact amazing explained video videos short shorts world new study research technology latest how what".split())
 
@@ -116,8 +116,7 @@ def add_official_topic_sources(draft, path, seen):
     if any(term in context for term in japan_terms):
         official.extend([
             ("Japan National Tourism Organization — Public Transport Etiquette", "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", "japan.travel", "Japan National Tourism Organization"),
-            ("Japan Ministry of Health, Labour and Welfare — Annual Working Hours Statistics", "https://www.mhlw.go.jp/toukei/youran/aramashi/syusyoku.pdf", "mhlw.go.jp", "Japan Ministry of Health, Labour and Welfare"),
-            ("Japan Ministry of Land, Infrastructure, Transport and Tourism — Autonomous Mobility Implementation", "https://www.mlit.go.jp/Road25/sogoryoku/index.html", "mlit.go.jp", "Japan Ministry of Land, Infrastructure, Transport and Tourism")
+            ("JR Central — Shinkansen Mobile Phone Guidance", "https://global.jr-central.co.jp/en/goldenroute/shinkansen/", "jr-central.co.jp", "Central Japan Railway Company")
         ])
     count = 0
     for title, url, host, source_name in official:
