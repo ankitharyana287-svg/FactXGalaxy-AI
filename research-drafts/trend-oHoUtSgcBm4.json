@@ -64,7 +64,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T09:39:03.812180+00:00",
+    "checked_at": "2026-12-30T12:43:56.504682+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -92,14 +92,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not mention whether reusable orbital-class rockets rely exclusively on retro-propulsion or if aerodynamic surfaces and parachutes are used."
+        "explanation": "The retrieved passages mention that SpaceX recovered an orbital rocket, but they contain no information regarding whether rockets rely exclusively on retro-propulsion or if aerodynamic surfaces and parachutes are used."
       },
       {
         "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages contain no information regarding onboard flight computers calculating wind shear variations during vertical touchdown."
+        "explanation": "None of the retrieved passages discuss onboard flight computers, wind shear variations, or vertical touchdown mechanisms."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -146,10 +146,10 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages discuss topics such as SpaceX recovering an orbital rocket, sodium and potassium dietary factors, diabetes, and various scientific news headlines, none of which contain information to address the specific technical claims provided.",
+    "limitations": "The provided passages lack any information addressing the specifics of rocket landing technologies, aerodynamic surfaces, retro-propulsion, or flight computer calculations regarding wind shear.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T09:38:06.238319+00:00",
+  "primary_source_scan_at": "2026-12-30T12:43:08.361739+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

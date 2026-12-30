@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T11:26:39.610019+00:00",
+  "generated_at": "2026-12-30T12:44:27.386077+00:00",
   "draft_count": 7,
-  "average_quality_score": 62,
+  "average_quality_score": 66,
   "drafts": [
     {
       "file": "research-drafts/trend-HdtJ-N5-P5w.json",
       "title": "Japan train etiquette: phone calls and Shinkansen deck areas",
-      "quality_score": 88,
+      "quality_score": 100,
       "checks": {
         "complete_schema": true,
         "has_source_links": true,
@@ -16,19 +16,19 @@
         "has_primary_source_candidate": true,
         "has_primary_source_reviewed": true,
         "every_claim_reviewed": true,
-        "every_claim_supported_by_ai_review": false,
+        "every_claim_supported_by_ai_review": true,
         "every_claim_has_retrieved_passage": true,
         "has_video_generator_handoff": true,
         "not_duplicate_title": true,
         "source_fetch_timestamp_present": true,
         "source_not_stale_30d": true,
         "has_primary_research_source": true,
-        "evidence_gate_pass": false
+        "evidence_gate_pass": true
       },
       "missing_fields": [],
       "source_age_days": 0.0,
       "source_date_basis": "fetch date fallback",
-      "cross_source_status": "INSUFFICIENT",
+      "cross_source_status": "CORROBORATED",
       "claims_expected": 2,
       "claims_reviewed": 2,
       "claims_with_passages": 2,
@@ -72,7 +72,7 @@
     {
       "file": "research-drafts/trend-Ajku4z3aCp4.json",
       "title": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
-      "quality_score": 94,
+      "quality_score": 81,
       "checks": {
         "complete_schema": true,
         "has_source_links": true,
@@ -82,17 +82,17 @@
         "has_primary_source_candidate": true,
         "has_primary_source_reviewed": true,
         "every_claim_reviewed": true,
-        "every_claim_supported_by_ai_review": true,
+        "every_claim_supported_by_ai_review": false,
         "every_claim_has_retrieved_passage": true,
         "has_video_generator_handoff": true,
         "not_duplicate_title": true,
         "source_fetch_timestamp_present": true,
         "source_not_stale_30d": true,
         "has_primary_research_source": true,
-        "evidence_gate_pass": true
+        "evidence_gate_pass": false
       },
       "missing_fields": [],
-      "source_age_days": 0.0,
+      "source_age_days": 0.1,
       "source_date_basis": "fetch date fallback",
       "cross_source_status": "CORROBORATED",
       "claims_expected": 6,
@@ -103,8 +103,41 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
-      "file": "research-drafts/trend-b1I30WZVYF8.json",
-      "title": "Ocean Ka Sabse Ajeeb Jeev! 🐙",
+      "file": "research-drafts/trend-ccQ2EcsdPik.json",
+      "title": "Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?",
+      "quality_score": 81,
+      "checks": {
+        "complete_schema": true,
+        "has_source_links": true,
+        "has_claims_to_check": true,
+        "has_independent_review": true,
+        "has_two_independent_sources": true,
+        "has_primary_source_candidate": true,
+        "has_primary_source_reviewed": true,
+        "every_claim_reviewed": true,
+        "every_claim_supported_by_ai_review": false,
+        "every_claim_has_retrieved_passage": true,
+        "has_video_generator_handoff": true,
+        "not_duplicate_title": true,
+        "source_fetch_timestamp_present": true,
+        "source_not_stale_30d": true,
+        "has_primary_research_source": false,
+        "evidence_gate_pass": false
+      },
+      "missing_fields": [],
+      "source_age_days": 0.0,
+      "source_date_basis": "fetch date fallback",
+      "cross_source_status": "INSUFFICIENT",
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_with_passages": 2,
+      "primary_source_candidates": 12,
+      "primary_sources_reviewed": 5,
+      "fact_status": "UNVERIFIED — human source review required"
+    },
+    {
+      "file": "research-drafts/trend-tAM2zdZXvPc.json",
+      "title": "Galti se delete hua data? Stop using this trick!",
       "quality_score": 25,
       "checks": {
         "complete_schema": true,
@@ -136,8 +169,8 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
-      "file": "research-drafts/trend-TUdeincqVCo.json",
-      "title": "Sleep Studies Paid Me Kitna? 🛌",
+      "file": "research-drafts/trend-oHoUtSgcBm4.json",
+      "title": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
       "quality_score": 56,
       "checks": {
         "complete_schema": true,
@@ -169,41 +202,8 @@
       "fact_status": "UNVERIFIED — human source review required"
     },
     {
-      "file": "research-drafts/trend-bKUO-agWbrM.json",
-      "title": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
-      "quality_score": 50,
-      "checks": {
-        "complete_schema": true,
-        "has_source_links": true,
-        "has_claims_to_check": true,
-        "has_independent_review": true,
-        "has_two_independent_sources": true,
-        "has_primary_source_candidate": false,
-        "has_primary_source_reviewed": false,
-        "every_claim_reviewed": true,
-        "every_claim_supported_by_ai_review": false,
-        "every_claim_has_retrieved_passage": false,
-        "has_video_generator_handoff": true,
-        "not_duplicate_title": true,
-        "source_fetch_timestamp_present": false,
-        "source_not_stale_30d": false,
-        "has_primary_research_source": false,
-        "evidence_gate_pass": false
-      },
-      "missing_fields": [],
-      "source_age_days": null,
-      "source_date_basis": "fetch date fallback",
-      "cross_source_status": "INSUFFICIENT",
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_with_passages": 1,
-      "primary_source_candidates": 0,
-      "primary_sources_reviewed": 0,
-      "fact_status": "UNVERIFIED — human source review required"
-    },
-    {
-      "file": "research-drafts/trend-ZLYlhMjhqzg.json",
-      "title": "Pika AI: Real Magic ya Sirf Hype?",
+      "file": "research-drafts/trend-phg0VPD62w4.json",
+      "title": "Lift Free Fall Myth: Jump Karke Bach Jaoge?",
       "quality_score": 44,
       "checks": {
         "complete_schema": true,

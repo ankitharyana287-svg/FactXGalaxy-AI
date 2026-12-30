@@ -63,7 +63,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T10:07:44.459555+00:00",
+    "checked_at": "2026-12-30T12:43:46.241801+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -82,14 +82,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passage for this claim contains no exact passages or information discussing elevator jumps or relative landing velocity."
+        "explanation": "The retrieved passages contain no information about jumping in a free-falling elevator or reducing relative landing velocity."
       },
       {
         "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss a 140,000-year-old Denisovan forearm bone and fossils in Southwest China, but contain no information regarding human jump velocities relative to moving reference frames."
+        "explanation": "The retrieved passages mention a 140,000-year-old human relative bone (Denisovan), but contain no information regarding maximum upward jump velocity."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -121,10 +121,10 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages are entirely unrelated to the claims provided and do not contain any information to support or contradict them.",
+    "limitations": "The provided retrieved passages are completely unrelated to the claims being evaluated, focusing instead on a 140,000-year-old Denisovan forearm bone.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T10:05:54.592030+00:00",
+  "primary_source_scan_at": "2026-12-30T12:43:08.365342+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

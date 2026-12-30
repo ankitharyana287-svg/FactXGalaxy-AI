@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-oHoUtSgcBm4",
-  "created_at": "2026-12-30T09:39:33.208073+00:00",
+  "created_at": "2026-12-30T12:44:27.328788+00:00",
   "destination": "Video Generator Agent",
   "topic": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
   "hook": "Socho, hazaaron ton ka rocket aasmaan se wapas aaye aur bina kiske sahare ke seedha zameen par khada ho jaye! Yeh kaise mumkin hai?",
@@ -85,7 +85,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not mention whether reusable orbital-class rockets rely exclusively on retro-propulsion or if aerodynamic surfaces and parachutes are used."
+        "explanation": "The retrieved passages mention that SpaceX recovered an orbital rocket, but they contain no information regarding whether rockets rely exclusively on retro-propulsion or if aerodynamic surfaces and parachutes are used."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -96,7 +96,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages contain no information regarding onboard flight computers calculating wind shear variations during vertical touchdown."
+        "explanation": "None of the retrieved passages discuss onboard flight computers, wind shear variations, or vertical touchdown mechanisms."
       },
       "exact_quote_found_in_retrieved_passage": false
     }

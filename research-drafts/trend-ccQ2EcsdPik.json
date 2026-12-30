@@ -65,16 +65,16 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T07:04:28.915760+00:00",
+    "checked_at": "2026-12-30T12:44:27.267865+00:00",
     "independent_sources": [
       {
         "source_name": "International Maritime Organization",
-        "title": "IMO Ballast Water Management",
-        "url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+        "title": "IMO Ship Design and Stability",
+        "url": "https://www.imo.org/en/ourwork/safety/pages/shipdesignandstability-default.aspx",
         "domain": "imo.org",
         "source_type": "official_primary_source",
-        "text_sha256": "b1a5aeddfdfcbc71a7a41af7fdde5005cd1a1618732521b012828e14f00280ca",
-        "excerpt": "Ballast Water Management Since the introduction of steel-hulled ships , water has been used as ballast to stabilize ships at sea. Ballast water is pumped in to maintain safe operating conditions throughout a voyage. This practice reduces stress on the hull, provides transverse stability, improves propulsion and manoeuvrability, and compensates for weight changes in various cargo load levels and due to fuel and water consumption. While ballast water is essential for safe and efficient modern shipping operations, it may pose serious ecological, economic and health problems due to the multitude of marine species carried in ships’ ballast water. These include bacteria, microbes, small invertebrates, eggs, cysts and larvae of various species. The transferred species may survive to establish a reproductive population in the host environment, becoming invasive, out-competing native species and multiplying into pest proportions. Scientists first recognized the signs of an alien species introduction after a mass occurrence of the Asian phytoplankton algae Odontella (Biddulphia sinensis) in the North Sea in 1903. But it was not until the 1970s that the scientific community began reviewing the problem in detail. In the late 1980s, Canada and Australia were among countries experiencing particular problems with invasive species, and they brought their concerns to the attention of IMO's Marine Environment Protection Committee (MEPC). The extent of the problem of invasive species in ships’ ballast water is largely due to the expanded trade and traffic volumes over the last several decades"
+        "text_sha256": "f794ec02c923840b471f3550a63aad95c46b4f7df7d6c83919ac7643aac0b113",
+        "excerpt": "Ship Design and Stability The IMO instruments governing safe ship designs The work of the IMO on ship design is mainly carried by the Sub-Committee on Ship Design and Construction (SDC) which is directed by the Maritime Safety Committee as the parent IMO organ. The safe design of a ship is primarily regulated in SOLAS chapter II-1 , parts A (General) , A-1 (structure of ships) and B (subdivision and stability), the 1966 Load Line Convention and the 1988 Protocol relating thereto, the 1969 Tonnage Measurement Convention and the International Code on Intact Stability, 2008 . SOLAS chapter II-1 SOLAS chapter II-1 requires ships to comply with safety regulations concerning the construction, structure, subdivision, stability, the machinery and electrical installations on board ships. IMO's Sub-Committee on Ship Design and Construction (SDC) is the responsible IMO body tasked to develop any necessary amendments to relevant conventions and other mandatory and non-mandatory instruments, as well as the preparation of new mandatory and non-mandatory instruments, guidelines and recommendations, for: design, construction, subdivision and stability, buoyancy, sea-keeping and arrangements, including evacuation matters, of all types of ships, vessels, craft and mobile units covered by IMO instruments; testing and approval of construction and materials; load line matters; tonnage measurement matters; safety of fishing vessels and fishermen; and survey and certification. Up 1966 Load Line Convention Introduction and history It has long been recognized that limitations on the draught to whic"
       },
       {
         "source_name": "MIT Technology Review",
@@ -106,6 +106,101 @@
             ]
           }
         ]
+      },
+      {
+        "source_name": "imo.org",
+        "url": "https://www.imo.org/en/About/Pages/Default.aspx",
+        "domain": "imo.org",
+        "source_type": "intergovernmental_maritime_authority",
+        "text_sha256": "4e95e00911c70216777bf661524986b37aea43a875565750838972b97a5d7d59",
+        "excerpt": "Introduction to IMO IMO – the International Maritime Organization – is the United Nations specialized agency with responsibility for the safety and security of shipping and the prevention of marine and atmospheric pollution by ships. IMO's work supports the UN SDGs.​ As a specialized agency of the United Nations, IMO is the global standard-setting authority for the safety, security and environmental performance of international shipping. Its main role is to create a regulatory framework for the shipping industry that is fair and effective, universally adopted and universally implemented. In other words, its role is to create a level playing-field so that ship operators cannot address their financial issues by simply cutting corners and compromising on safety, security and environmental performance. This approach also encourages innovation and efficiency. Shipping is a truly international industry, and it can only operate effectively if the regulations and standards are themselves agreed, adopted and implemented on an international basis. And IMO is the forum at which this process takes place. International shipping transports more than 80 per cent of global trade to peoples and communities all over the world. Shipping is the most efficient and cost-effective method of international transportation for most goods; it provides a dependable, low-cost means of transporting goods globally, facilitating commerce and helping to create prosperity among nations and peoples. The world relies on a safe, secure and efficient international shipping industry – and this is provided by the ",
+        "claim_passages": [
+          {
+            "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
+            "exact_passages": []
+          },
+          {
+            "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
+            "exact_passages": [
+              "IMO measures cover all aspects of international shipping – including ship design, construction, equipment, manning, operation and disposal – to ensure that this vital sector for remains safe, environmentally sound, energy efficient and secure."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "imo.org",
+        "url": "https://www.imo.org/en/About/Pages/FAQs.aspx",
+        "domain": "imo.org",
+        "source_type": "intergovernmental_maritime_authority",
+        "text_sha256": "642d5571df74c2ce615c05ab4da27c5b6b733912e1a68f3431f96f3613d02e6a",
+        "excerpt": "Frequently Asked Questions What is the International Maritime Organization (IMO)? The International Maritime Organization is a specialized agency of the United Nations which is responsible for measures to improve the safety and security of international shipping and to prevent pollution from ships. It is also involved in legal matters, including liability and compensation issues and the facilitation of international maritime traffic. It was established by means of a Convention adopted under the auspices of the United Nations in Geneva on 6 March 1948 and met for the first time in January 1959. To find out more about IMO's history and work click here (VIDEO) Who is involved in the IMO? IMO currently has 176 Member States. There are 66 intergovernmental organizations which have observer status with IMO; and 85 international non-governmental organizations in consultative status with IMO. To view the list of IMO membership click here . View the IGO list here . View the NGO application process and list of current NGOs: click here. How is IMO structured? ​ The Organization is led by the Secretary General supported by a Secretariat and around 300 international staff based at IMO headquarters in London. Secretary Generals are appointed for a maximum of two terms, each lasting four years. The current Secretary General is Mr. Arsenio Dominguez from the Republic of Panama. His term began on 1 January 2024. The IMO Assembly consists of all Member States and is the highest governing body of the Organization. It is responsible for approving the work programme, voting the budget and deter",
+        "claim_passages": [
+          {
+            "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
+            "exact_passages": [
+              "Without international shipping we would have to rely on other modes of transport which don't have the capacity to carry as much cargo as ships and are not as carbon efficient as international shipping.",
+              "Codes, conventions and guidelines touch upon every aspect of safety of life at sea, from life-saving appliances, safety of ships in polar waters, guidelines on fatigue, to communications and more.",
+              "Read more information here on IMO’s work on the regulation of automated ships.",
+              "In 2009, the Djibouti Code of Conduct was adopted, to support the Repression of Piracy and Armed Robbery against Ships in the Western Indian Ocean and the Gulf of Aden."
+            ]
+          },
+          {
+            "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
+            "exact_passages": [
+              "Without international shipping we would have to rely on other modes of transport which don't have the capacity to carry as much cargo as ships and are not as carbon efficient as international shipping.",
+              "From 1 January 2023, it is mandatory for all ships to calculate their attained Energy Efficiency Existing Ship Index (EEXI) to measure their energy efficiency and to initiate the collection of data for the reporting of their annual operational carbon intensity indicator (CII) and CII rating.",
+              "All meeting documents are provided in the three working languages.",
+              "This means food, fuel, medicine, are all delivered by seafarers."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "imo.org",
+        "url": "https://www.imo.org/en/About/HistoryOfIMO/Pages/Default.aspx",
+        "domain": "imo.org",
+        "source_type": "intergovernmental_maritime_authority",
+        "text_sha256": "7bd59267472d441dac6767431fa4620b9bbf6fa1c695bb99f7a8e79c9a80247f",
+        "excerpt": "Brief History of IMO \"Safer shipping, cleaner seas - A celebration of 75 years of IMO\" This book contains a detailed history of IMO and looks to the future. Download Introduction and Contents – click on the picture above or here . The book can be purchased at the IMO Staff Association shop on the 4th floor at IMO Headquarters, for £70. All profits go to the IMO Technical Cooperation Fund . The IMO Convention It has always been recognized that the best way of improving safety at sea is by developing international regulations that are followed by all shipping nations and from the mid-19th century onwards a number of such treaties were adopted. Several countries proposed that a permanent international body should be established to promote maritime safety more effectively, but it was not until the establishment of the United Nations itself that these hopes were realized. In 1948 an international conference in Geneva adopted a convention formally establishing IMO (the original name was the Inter-Governmental Maritime Consultative Organization, or IMCO, but the name was changed in 1982 to IMO). The IMO Convention entered into force in 1958 and the new Organization met for the first time the following year. The purposes of the Organization, as summarized by Article 1(a) of the Convention, are \"to provide machinery for cooperation among Governments in the field of governmental regulation and practices relating to technical matters of all kinds affecting shipping engaged in international trade; to encourage and facilitate the general adoption of the highest practicable standards in ",
+        "claim_passages": [
+          {
+            "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
+            "exact_passages": [
+              "The purposes of the Organization, as summarized by Article 1(a) of the Convention, are \"to provide machinery for cooperation among Governments in the field of governmental regulation and practices relating to technical matters of all kinds affecting shipping engaged in international trade; to encourage and facilitate the general adoption of the highest practicable standards in matters concerning maritime safety, efficiency of navigation and prevention and control of marine pollution from ships\".",
+              "This will be accomplished by adopting the highest practicable standards of maritime safety and security, efficiency of navigation and prevention and control of pollution from ships, as well as through consideration of the related legal matters and effective implementation of IMO’s instruments with a view to their universal and uniform application.\" IMO ship models IMO Headquarters building in London hosts a range of donated ship models and artefacts.",
+              "Satellite distress and safety communications Also in the 1970s a global search and rescue system was initiated, with the establishment of the International Mobile Satellite Organization (IMSO), which has greatly improved the provision of radio and other messages to ships.",
+              "Marine biosafety New conventions relating to the marine environment were adopted in the 2000s, including one on anti-fouling sytems ( AFS 2001 ), another on ballast water management to prevent the invasion of alien species ( BWM 2004 ) and another on ship recycling ( Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 )."
+            ]
+          },
+          {
+            "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
+            "exact_passages": [
+              "The purposes of the Organization, as summarized by Article 1(a) of the Convention, are \"to provide machinery for cooperation among Governments in the field of governmental regulation and practices relating to technical matters of all kinds affecting shipping engaged in international trade; to encourage and facilitate the general adoption of the highest practicable standards in matters concerning maritime safety, efficiency of navigation and prevention and control of marine pollution from ships\".",
+              "Marine biosafety New conventions relating to the marine environment were adopted in the 2000s, including one on anti-fouling sytems ( AFS 2001 ), another on ballast water management to prevent the invasion of alien species ( BWM 2004 ) and another on ship recycling ( Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 ).",
+              "The IMO Convention It has always been recognized that the best way of improving safety at sea is by developing international regulations that are followed by all shipping nations and from the mid-19th century onwards a number of such treaties were adopted."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "imo.org",
+        "url": "https://www.imo.org/en/About/Careers/Pages/default.aspx",
+        "domain": "imo.org",
+        "source_type": "intergovernmental_maritime_authority",
+        "text_sha256": "8c9570438bb7503cdc3d73c9ea11df724f09643ac59ebf7e2008af21f9a7a10b",
+        "excerpt": "IMO Careers Careers at IMO Make an ocean of difference (not just a drop in it) VACANCIES Joining IMO IMO AT A GLANCE How many organizations do you know that touch the lives of billions of people every day? Ours does. We regulate international shipping – an industry that transports 90% of global trade, including probably the screen you’re now looking at and the food you ate this morning. As a specialised UN agency, IMO ensures that shipping is safe and sustainable so that everyone can continue to enjoy its benefits across the globe. Vacancies are open to all qualified candidates as the paramount consideration in the recruitment and employment of staff is the necessity of securing the highest standards of efficiency, competence and integrity. IMO seeks to increase the number of women at senior levels and, therefore, qualified women are particularly encouraged to apply. IMO seeks to increase geographical diversity amongst its staff and due regard will be given to diversity considerations in the recruitment process, particularly to nationals of Member States that are currently unrepresented in the Secretariat. IMO will make every effort to facilitate the employment of persons with disabilities and reasonable accommodation for applicants with disabilities will be made to support participation in the recruitment process. In furtherance of the aforementioned objectives, when a position in the professional category is advertised externally, candidates will be considered in two tiers. First-tier candidates will be considered at the same level as internal applicants and therefore, ha",
+        "claim_passages": [
+          {
+            "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
+            "exact_passages": []
+          },
+          {
+            "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
+            "exact_passages": [
+              "Vacancies are open to all qualified candidates as the paramount consideration in the recruitment and employment of staff is the necessity of securing the highest standards of efficiency, competence and integrity."
+            ]
+          }
+        ]
       }
     ],
     "claim_checks": [
@@ -114,14 +209,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages contain no mention of cargo ships, automated satellite navigation, deep sea voyages, or manual intervention."
+        "explanation": "The provided passages do not contain any information about cargo ships relying entirely on automated satellite navigation during deep sea voyages without manual intervention."
       },
       {
         "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "While the passages state that water has been used as ballast to stabilize ships at sea, they do not state that ballast water systems are the sole mechanism or that they maintain stability in all weather conditions."
+        "explanation": "The provided passages do not state that ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -129,22 +224,60 @@
         "claim": "Cargo ships rely entirely on automated satellite navigation during deep sea voyages without manual intervention.",
         "sources": [
           {
-            "url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+            "url": "https://www.imo.org/en/ourwork/safety/pages/shipdesignandstability-default.aspx",
             "domain": "imo.org",
             "source_type": "official_primary_source",
             "exact_passages": [
-              "Ballast Water Management Since the introduction of steel-hulled ships , water has been used as ballast to stabilize ships at sea.",
-              "Marine Environment Pollution Prevention Oil Pollution Chemical Pollution Sewage Garbage Climate action and clean air in shipping Pollution Preparedness and Response Preparing for Marine Pollution Incidents Responding to Marine Pollution Incidents Information resources Ballast Water Management BWM Convention and Guidelines BWM Technologies BWM FAQ BWM Capacity Building Invasive Aquatic Species (IAS) Biofouling Common Hull Fouling Invasive Species Anti-fouling systems Ship Recycling Joint ILO/IMO/BC Working Group on Ship Scrapping Port Reception facilities Special Areas under MARPOL Particularly Sensitive Sea Areas London Convention and Protocol Compliance with the London Convention and Protoc"
+              "* Currently ship masters are advised to follow the Revised guidance to the master for avoiding dangerous situations in adverse weather and sea condition s (MSC.1/Circ.1228) Up Damage Stability In 2006, MSC 82 adopted comprehensive amendments to SOLAS chapter II-1 in relation to subdivision and damage stability requirements in order to harmonize the provisions for passenger and cargo ships.",
+              "Up Maritime Safety Cargoes and Containers Cargo Securing and Packing Cargoes in bulk Containers Dangerous Goods in packaged form Fire protection and life-saving appliances Fire Protection Life-saving appliances Fishing Vessels Safety of navigation Automatic Identification Systems (AIS) Electronic Nautical Charts (ENC) and Electronic Chart Display and Information Systems (ECDIS) E-navigation Hydrographic data, nautical charts and nautical publications Long-range identification and tracking (LRIT) Pilotage Places of refuge Preventing Collisions Ships' Routeing Standard Marine Communication Phrases Vessel Traffic Services Voyage Data Recorder (VDR) Radiocommunications and Search and Rescue Radi",
+              "IMO's Sub-Committee on Ship Design and Construction (SDC) is the responsible IMO body tasked to develop any necessary amendments to relevant conventions and other mandatory and non-mandatory instruments, as well as the preparation of new mandatory and non-mandatory instruments, guidelines and recommendations, for: design, construction, subdivision and stability, buoyancy, sea-keeping and arrangements, including evacuation matters, of all types of ships, vessels, craft and mobile units covered by IMO instruments; testing and approval of construction and materials; load line matters; tonnage measurement matters; safety of fishing vessels and fishermen; and survey and certification.",
+              "Ships intended for the carriage of timber deck cargo are assigned a smaller freeboard as the deck cargo provides protection against the impact of waves Load Lines 1966 - Annexes The Convention includes Annex I, divided into four Chapters: Chapter I - General; Chapter II - Conditions of assignment of freeboard; Chapter III - Freeboards; Chapter IV - Special requirements for ships assigned timber freeboards."
             ]
           },
           {
             "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
             "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "exact_passages": [
+              "Related Story Commercial space stations: 10 Breakthrough Technologies 2026 Read next Meanwhile, SpaceX will continue to move forward with its Starship launch vehicle, which is designed to carry both crew and cargo to the moon and Mars."
+            ]
           },
           {
             "url": "https://www.imo.org/en",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.imo.org/en/About/Pages/Default.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.imo.org/en/About/Pages/FAQs.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "Without international shipping we would have to rely on other modes of transport which don't have the capacity to carry as much cargo as ships and are not as carbon efficient as international shipping.",
+              "Codes, conventions and guidelines touch upon every aspect of safety of life at sea, from life-saving appliances, safety of ships in polar waters, guidelines on fatigue, to communications and more.",
+              "Read more information here on IMO’s work on the regulation of automated ships.",
+              "In 2009, the Djibouti Code of Conduct was adopted, to support the Repression of Piracy and Armed Robbery against Ships in the Western Indian Ocean and the Gulf of Aden."
+            ]
+          },
+          {
+            "url": "https://www.imo.org/en/About/HistoryOfIMO/Pages/Default.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "The purposes of the Organization, as summarized by Article 1(a) of the Convention, are \"to provide machinery for cooperation among Governments in the field of governmental regulation and practices relating to technical matters of all kinds affecting shipping engaged in international trade; to encourage and facilitate the general adoption of the highest practicable standards in matters concerning maritime safety, efficiency of navigation and prevention and control of marine pollution from ships\".",
+              "This will be accomplished by adopting the highest practicable standards of maritime safety and security, efficiency of navigation and prevention and control of pollution from ships, as well as through consideration of the related legal matters and effective implementation of IMO’s instruments with a view to their universal and uniform application.\" IMO ship models IMO Headquarters building in London hosts a range of donated ship models and artefacts.",
+              "Satellite distress and safety communications Also in the 1970s a global search and rescue system was initiated, with the establishment of the International Mobile Satellite Organization (IMSO), which has greatly improved the provision of radio and other messages to ships.",
+              "Marine biosafety New conventions relating to the marine environment were adopted in the 2000s, including one on anti-fouling sytems ( AFS 2001 ), another on ballast water management to prevent the invasion of alien species ( BWM 2004 ) and another on ship recycling ( Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 )."
+            ]
+          },
+          {
+            "url": "https://www.imo.org/en/About/Careers/Pages/default.aspx",
             "domain": "imo.org",
             "source_type": "intergovernmental_maritime_authority",
             "exact_passages": []
@@ -155,14 +288,14 @@
         "claim": "Ballast water systems are the sole mechanism responsible for maintaining a ship's stability in all weather conditions.",
         "sources": [
           {
-            "url": "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx",
+            "url": "https://www.imo.org/en/ourwork/safety/pages/shipdesignandstability-default.aspx",
             "domain": "imo.org",
             "source_type": "official_primary_source",
             "exact_passages": [
-              "While continuing its work towards the development of an international treaty, the Organization adopted, in November 1997, resolution A.868(20) - Guidelines for the control and management of ships' ballast water to minimize the transfer of harmful aquatic organisms and pathogens , inviting its Member States to use these new guidelines when addressing the issue of IAS.",
-              "All ships have to carry a Ballast Water Record Book and are required to carry out ballast water management procedures to a given standard.",
-              "Marine Environment Pollution Prevention Oil Pollution Chemical Pollution Sewage Garbage Climate action and clean air in shipping Pollution Preparedness and Response Preparing for Marine Pollution Incidents Responding to Marine Pollution Incidents Information resources Ballast Water Management BWM Convention and Guidelines BWM Technologies BWM FAQ BWM Capacity Building Invasive Aquatic Species (IAS) Biofouling Common Hull Fouling Invasive Species Anti-fouling systems Ship Recycling Joint ILO/IMO/BC Working Group on Ship Scrapping Port Reception facilities Special Areas under MARPOL Particularly Sensitive Sea Areas London Convention and Protocol Compliance with the London Convention and Protoc",
-              "While ballast water is essential for safe and efficient modern shipping operations, it may pose serious ecological, economic and health problems due to the multitude of marine species carried in ships’ ballast water."
+              "IMO's Sub-Committee on Ship Design and Construction (SDC) is the responsible IMO body tasked to develop any necessary amendments to relevant conventions and other mandatory and non-mandatory instruments, as well as the preparation of new mandatory and non-mandatory instruments, guidelines and recommendations, for: design, construction, subdivision and stability, buoyancy, sea-keeping and arrangements, including evacuation matters, of all types of ships, vessels, craft and mobile units covered by IMO instruments; testing and approval of construction and materials; load line matters; tonnage measurement matters; safety of fishing vessels and fishermen; and survey and certification.",
+              "* Currently ship masters are advised to follow the Revised guidance to the master for avoiding dangerous situations in adverse weather and sea condition s (MSC.1/Circ.1228) Up Damage Stability In 2006, MSC 82 adopted comprehensive amendments to SOLAS chapter II-1 in relation to subdivision and damage stability requirements in order to harmonize the provisions for passenger and cargo ships.",
+              "Up Second Generation Intact Stability Criteria Ships vary widely in type, size, operational profile and associated environmental conditions which has made it difficult to develop generic dynamic stability criteria which are applicable for all ships subject to the International Code on Intact Stability, 2008 as it has been acknowledged that some ships are more at risk of encountering critical stability in waves than others.",
+              "The damage control plan and damage control booklet, which are required by SOLAS regulation II 1/19, are intended to provide ships’ officers with clear information on the ship’s watertight subdivision and equipment related to maintaining the boundaries and effectiveness of the subdivision so that, in the event of damage to the ship causing flooding, proper precautions can be taken to prevent progressive flooding through openings therein and effective action can be taken quickly to mitigate and, where possible, recover the ship’s loss of stability."
             ]
           },
           {
@@ -180,11 +313,48 @@
             "exact_passages": [
               "FIND OUT MORE WORLD MARITIME THEME FIND OUT MORE Day of the Seafarer FIND OUT MORE IMO Awards FIND OUT MORE RESOURCES Global Integrated Shipping Information System (GISIS) Annual IOEO Summary Reports IMO Financial Statements Financial Regulations and Financial Rules IMO Code of Ethics Code of Conduct for Delegates, Observers and Other Participants at IMO Meetings, Events and Activities to Prevent Harassment including Sexual Harassment IMO Policy on Intellectual Property Women in Maritime Speakers Bureau Lessons Learned from Marine Casualties IMO Secretariat Policy On Access To Information Maritime Safety Investigation Reports ACCESS IMO DOCUMENTS IMO MEETINGS Sub-Committee on Pollution Preve"
             ]
+          },
+          {
+            "url": "https://www.imo.org/en/About/Pages/Default.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "IMO measures cover all aspects of international shipping – including ship design, construction, equipment, manning, operation and disposal – to ensure that this vital sector for remains safe, environmentally sound, energy efficient and secure."
+            ]
+          },
+          {
+            "url": "https://www.imo.org/en/About/Pages/FAQs.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "Without international shipping we would have to rely on other modes of transport which don't have the capacity to carry as much cargo as ships and are not as carbon efficient as international shipping.",
+              "From 1 January 2023, it is mandatory for all ships to calculate their attained Energy Efficiency Existing Ship Index (EEXI) to measure their energy efficiency and to initiate the collection of data for the reporting of their annual operational carbon intensity indicator (CII) and CII rating.",
+              "All meeting documents are provided in the three working languages.",
+              "This means food, fuel, medicine, are all delivered by seafarers."
+            ]
+          },
+          {
+            "url": "https://www.imo.org/en/About/HistoryOfIMO/Pages/Default.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "The purposes of the Organization, as summarized by Article 1(a) of the Convention, are \"to provide machinery for cooperation among Governments in the field of governmental regulation and practices relating to technical matters of all kinds affecting shipping engaged in international trade; to encourage and facilitate the general adoption of the highest practicable standards in matters concerning maritime safety, efficiency of navigation and prevention and control of marine pollution from ships\".",
+              "Marine biosafety New conventions relating to the marine environment were adopted in the 2000s, including one on anti-fouling sytems ( AFS 2001 ), another on ballast water management to prevent the invasion of alien species ( BWM 2004 ) and another on ship recycling ( Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 ).",
+              "The IMO Convention It has always been recognized that the best way of improving safety at sea is by developing international regulations that are followed by all shipping nations and from the mid-19th century onwards a number of such treaties were adopted."
+            ]
+          },
+          {
+            "url": "https://www.imo.org/en/About/Careers/Pages/default.aspx",
+            "domain": "imo.org",
+            "source_type": "intergovernmental_maritime_authority",
+            "exact_passages": [
+              "Vacancies are open to all qualified candidates as the paramount consideration in the recruitment and employment of staff is the necessity of securing the highest standards of efficiency, competence and integrity."
+            ]
           }
         ]
       }
     ],
-    "limitations": "The provided passages do not contain information regarding cargo ship navigation or the complete set of mechanisms responsible for a ship's stability in all weather conditions.",
+    "limitations": "The provided text excerpts lack any discussion regarding automated satellite navigation on cargo ships or the specific mechanisms responsible for maintaining ship stability in all weather conditions.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [
@@ -275,7 +445,7 @@
   ],
   "primary_source_scan_at": "2026-12-30T07:03:53.111945+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
-  "source_fetched_at": "2026-12-30T07:04:08.456031+00:00",
+  "source_fetched_at": "2026-12-30T12:44:09.975950+00:00",
   "source_text_sha256": "fd5c3fe58e0d198256b650949fbe3cbdeb58566ecb5af013e33d2cf276cf6cc9",
   "source_name": "imo.org",
   "source_title": ""

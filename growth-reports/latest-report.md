@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T11:24:15.318873+00:00
+- Generated: 2026-12-30T12:41:48.571732+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -16,7 +16,7 @@
 | [WHO WAS CALLING AARAV? 😨 \| Hindi Horror Story Part 4](https://www.youtube.com/watch?v=bPzvtSb3mkM) | 710 | 5 | 0 |
 | [Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯](https://www.youtube.com/watch?v=bIc2uAezTok) | 30 | 0 | 0 |
 | [उसके पीछे उसके पापा खड़े थे! 😨 \| Hindi Horror Story Part 3 #shorts](https://www.youtube.com/watch?v=_Kx4fXQmasE) | 153 | 2 | 0 |
-| [उसके फोन से उसी का मैसेज आया! 😨 \| 12 बजे दरवाज़े पर कौन था? PART 2 #shorts](https://www.youtube.com/watch?v=ztg9boLdcvg) | 16 | 0 | 0 |
+| [उसके फोन से उसी का मैसेज आया! 😨 \| 12 बजे दरवाज़े पर कौन था? PART 2 #shorts](https://www.youtube.com/watch?v=ztg9boLdcvg) | 15 | 0 | 0 |
 | [12 बजे दरवाज़े पर कौन था? 😨 \| Hindi Horror Story \| Anime Horror #shorts](https://www.youtube.com/watch?v=hjHlefAZEKE) | 316 | 3 | 0 |
 | [Desi Swag 🔥 \| Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic](https://www.youtube.com/watch?v=qdX_K6ICsqw) | 13 | 0 | 0 |
 | [Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong](https://www.youtube.com/watch?v=QRMFD1P89qE) | 6 | 0 | 0 |
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 22,702 | 3,572.5 | 4.67% | 86.48 |
-| 2 | [ऐसा BOLT कभी देखा है? 😱\|#shorts #factsinhindi #bolt #factson](https://www.youtube.com/shorts/9Z3tvvthV3s) — Facts On | 979 | 1,092.5 | 0.41% | 70.38 |
-| 3 | [20 मंजिला विशाल जहाज़ कैसे बनता है? 🤯 \| How a 20-Story Cruise Ship is Built  🚢🔥 #shorts #new #ai](https://www.youtube.com/shorts/wyt4zj2csOs) — Priyal Tech Tips | 860 | 484.0 | 7.91% | 69.75 |
-| 4 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 5,632 | 875.3 | 1.53% | 69.28 |
-| 5 | [जम्हाई देखकर जम्हाई क्यों आती है? 🥱 #shorts #facts](https://www.youtube.com/shorts/cZAHuzub7L8) — The Decode | 750 | 923.7 | 0.00% | 68.30 |
-| 6 | [Plastic Tho Petrol Cheyacha? 😱⛽ \| Plastic to Fuel Technology \| Telugu Facts #shorts #petrol #youtube](https://www.youtube.com/shorts/sNNtRq61ehU) — StoryVerseToons-Telugu | 419 | 643.0 | 1.43% | 66.11 |
-| 7 | [​$19,000 Sirf Bed Pe Letne Ke?! 😳 #shorts](https://www.youtube.com/shorts/TUdeincqVCo) — Raj king of AI | 786 | 734.6 | 0.00% | 66.01 |
-| 8 | [#automobile #farming #lifeisbutadream #facts #shorts #technology #agrifuture](https://www.youtube.com/shorts/NGjeHSlkRr4) — Vishnu Chauhan  | 5,841 | 640.8 | 1.04% | 65.69 |
-| 9 | [पानी में पेंसिल टेढ़ी क्यों दिखती है? 😱 \| प्रकाश का अपवर्तन \| Mystic Era #shorts #trendingshorts](https://www.youtube.com/shorts/ThZT6sMoXPI) — Mystic Era  | 809 | 691.1 | 0.00% | 65.40 |
-| 10 | [पतंग हवा में कैसे उड़ती है? 🪁 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/PzUvwGXYsqk) — Creator Bhai 2.0 | 874 | 685.5 | 0.00% | 65.32 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,098 | 3,020.4 | 4.67% | 84.80 |
+| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 6,830 | 883.9 | 1.45% | 69.30 |
+| 3 | [#automobile #farming #lifeisbutadream #facts #shorts #technology #agrifuture](https://www.youtube.com/shorts/NGjeHSlkRr4) — Vishnu Chauhan  | 9,610 | 923.3 | 0.60% | 68.89 |
+| 4 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 8,046 | 818.5 | 1.06% | 68.14 |
+| 5 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 580 | 794.5 | 0.17% | 66.96 |
+| 6 | [Pakistan Ki Desi Washing Machine 😱](https://www.youtube.com/shorts/Bsu1-f31tM0) — All FACT  | 7,039 | 628.9 | 1.98% | 66.43 |
+| 7 | [सूरज पीला नहीं है! 😱 Sun Ka Asli Color](https://www.youtube.com/shorts/IBkmMrxaxKA) — Gagan Holik  | 742 | 697.1 | 0.67% | 66.16 |
+| 8 | [इंसान की आँख कैमरे से भी ज्यादा एडवांस है! 😱👁️ \| Amazing Science Facts #shorts #viral #facts #trend](https://www.youtube.com/shorts/tyXA_yWjAFM) — Facts Mines | 723 | 563.2 | 1.11% | 64.46 |
+| 9 | [Kya Megalodon Aaj Bhi Zinda Hai? 🦈 #shorts #facts #whatif #hindi](https://www.youtube.com/shorts/2_oY1HQT5ag) — WonderDesi | 813 | 536.5 | 1.48% | 64.35 |
+| 10 | [Plastic Tho Petrol Cheyacha? 😱⛽ \| Plastic to Fuel Technology \| Telugu Facts #shorts #petrol #youtube](https://www.youtube.com/shorts/sNNtRq61ehU) — StoryVerseToons-Telugu | 882 | 453.7 | 1.25% | 62.44 |
 
 ## Weekly content direction
 
