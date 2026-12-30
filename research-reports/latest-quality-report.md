@@ -1,10 +1,10 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 60/100
+- Average completeness score: 63/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 1/7
-- Evidence gate PASS: 1/7
+- Claims fully supported by exact AI-reviewed passages: 2/7
+- Evidence gate PASS: 2/7
 - Drafts with at least one retrieved claim passage: 6/7
 - Publication allowed: NO
 
@@ -23,14 +23,14 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## Microwave Food Ko Kaise Garam Karta Hai? Science Explained
-- Completeness: 81/100
-- Independent review: MIXED
+- Completeness: 94/100
+- Independent review: CORROBORATED
 - Primary-source candidates/reviewed: 5/3
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Bina Aag Ke Wire Judte Kaise Hain?
-- Completeness: 44/100
+## Sleep Studies Paid Me Kitna? 🛌
+- Completeness: 56/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none

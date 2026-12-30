@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:48:26.732229+00:00",
+  "generated_at": "2026-12-30T16:03:44.249548+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -32,12 +32,12 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-Hh69uM5bgqk.json",
-      "query": "ultrasonic metal welding uses high-frequency sound waves instead",
+      "draft": "trend-TUdeincqVCo.json",
+      "query": "sleep studies are real experiments conducted researchers participants",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 3,
-      "saved_candidates": 2,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
@@ -72,6 +72,6 @@
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 2,
+  "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

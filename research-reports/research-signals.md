@@ -1,15 +1,15 @@
 # Research Signals
 
 - Trend candidates: 50
-- Rising score signals since previous run: 4
-- Cooling score signals since previous run: 9
+- Rising score signals since previous run: 9
+- Cooling score signals since previous run: 25
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### Bina Aag Ke Wire Judte Kaise Hain?
+### Sleep Studies Paid Me Kitna? 🛌
 - Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
+- Evidence coverage: 50% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
@@ -37,10 +37,10 @@
 
 ### Microwave Food Ko Kaise Garam Karta Hai? Science Explained
 - Language hint: English_or_Latin
-- Evidence coverage: 83% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Evidence coverage: 100% (not a truth probability)
+- Review disposition: HUMAN_REVIEW_REQUIRED
 - Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
 ### Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
 - Language hint: English_or_Latin

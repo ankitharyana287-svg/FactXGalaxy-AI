@@ -1,53 +1,15 @@
 {
-  "generated_at": "2026-12-30T15:47:09.279311+00:00",
+  "generated_at": "2026-12-30T16:02:16.253492+00:00",
   "window_hours": 72,
   "region": "IN",
   "language_hint": "Hindi/India search relevance",
   "query_count": 7,
-  "candidate_count": 119,
+  "candidate_count": 80,
   "excluded_safety_count": 0,
   "max_duration_seconds": 180,
   "ranking_method": "Estimated views/hour plus capped likes-and-comments per view; not a guarantee of virality.",
   "shorts_detection_note": "YouTube Data API has no definitive Shorts flag. These are Shorts-oriented search results up to the configured duration and may include ordinary short videos.",
   "videos": [
-    {
-      "video_id": "Hh69uM5bgqk",
-      "title": "No Fire, No Solder! How Are These Wires Connected #ultrasonicwelding #technologyfacts #shorts",
-      "channel_title": "DIDYRA",
-      "published_at": "2026-12-30T13:30:05Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/Hh69uM5bgqk",
-      "views": 5968,
-      "likes": 101,
-      "comments": 1,
-      "duration_seconds": 23,
-      "age_hours": 2.28,
-      "views_per_hour_estimate": 2612.4,
-      "engagement_rate_estimate": 0.01709,
-      "trend_score": 80.39,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "XerPMJNkTQg",
-      "title": "മരുഭൂമിയിൽ വൈക്കോൽ കുഴിച്ചിടുന്നത് എന്തിനാണെന്ന് അറിയാമോ? 😳 | China Desert Technology #facts #china",
-      "channel_title": "FACT WITH NM",
-      "published_at": "2026-12-30T13:33:19Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/XerPMJNkTQg",
-      "views": 3601,
-      "likes": 87,
-      "comments": 0,
-      "duration_seconds": 41,
-      "age_hours": 2.23,
-      "views_per_hour_estimate": 1614.3,
-      "engagement_rate_estimate": 0.02416,
-      "trend_score": 76.29,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
     {
       "video_id": "gVt2jJtUdrc",
       "title": "Ant Can&#39;t See You🤯😰😱 #facts #amazing",
@@ -57,14 +19,14 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/gVt2jJtUdrc",
-      "views": 14416,
-      "likes": 126,
+      "views": 15714,
+      "likes": 125,
       "comments": 0,
       "duration_seconds": 34,
-      "age_hours": 10.82,
-      "views_per_hour_estimate": 1332.7,
-      "engagement_rate_estimate": 0.00874,
-      "trend_score": 72.83,
+      "age_hours": 11.07,
+      "views_per_hour_estimate": 1419.7,
+      "engagement_rate_estimate": 0.00795,
+      "trend_score": 73.38,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -76,14 +38,33 @@
         "new AI technology shorts"
       ],
       "video_url": "https://www.youtube.com/shorts/Lit_WsGmvs0",
-      "views": 1195,
-      "likes": 61,
+      "views": 1327,
+      "likes": 65,
       "comments": 0,
       "duration_seconds": 34,
-      "age_hours": 2.28,
-      "views_per_hour_estimate": 525.1,
-      "engagement_rate_estimate": 0.05105,
-      "trend_score": 67.76,
+      "age_hours": 2.53,
+      "views_per_hour_estimate": 525.0,
+      "engagement_rate_estimate": 0.04898,
+      "trend_score": 67.55,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "Fd8dy95ETQc",
+      "title": "सूरज के अंदर क्या है? ☀️ Battery 1% बची! 😱 #shorts #spacefacts",
+      "channel_title": "@WhatIfKisse69\n\n",
+      "published_at": "2026-12-30T15:25:56Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/Fd8dy95ETQc",
+      "views": 391,
+      "likes": 3,
+      "comments": 0,
+      "duration_seconds": 50,
+      "age_hours": 0.61,
+      "views_per_hour_estimate": 645.6,
+      "engagement_rate_estimate": 0.00767,
+      "trend_score": 65.48,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -95,90 +76,33 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/8pJUoiCsymk",
-      "views": 916,
-      "likes": 10,
-      "comments": 0,
-      "duration_seconds": 36,
-      "age_hours": 1.25,
-      "views_per_hour_estimate": 732.1,
-      "engagement_rate_estimate": 0.01092,
-      "trend_score": 67.06,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "Jp9Krg2evlk",
-      "title": "నీ ఫోన్ నీ మనసు చదువుతుందా? 😳📱 | Shocking Technology Facts #Shorts#InstagramAlgorithm #TeluguShorts",
-      "channel_title": "Ram tech explains ",
-      "published_at": "2026-12-30T14:52:45Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/Jp9Krg2evlk",
-      "views": 621,
+      "views": 918,
       "likes": 9,
       "comments": 0,
-      "duration_seconds": 42,
-      "age_hours": 0.91,
-      "views_per_hour_estimate": 684.9,
-      "engagement_rate_estimate": 0.01449,
-      "trend_score": 66.76,
+      "duration_seconds": 36,
+      "age_hours": 1.5,
+      "views_per_hour_estimate": 610.7,
+      "engagement_rate_estimate": 0.0098,
+      "trend_score": 65.14,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "oBtKJL_Kz5g",
-      "title": "This Elevator Never Stops! 😱 | Paternoster Lift #viral #facts",
-      "channel_title": "AdilKfacts",
-      "published_at": "2026-12-30T14:39:23Z",
+      "video_id": "ub9TnYmZeuQ",
+      "title": "Ek bicycle. Ek missing wheel. AI ko kaise pata chala? #shorts #trending #new #ai #post",
+      "channel_title": "MayBeAI",
+      "published_at": "2026-12-30T15:44:35Z",
       "matched_queries": [
-        "interesting technology facts shorts"
+        "new AI technology shorts"
       ],
-      "video_url": "https://www.youtube.com/shorts/oBtKJL_Kz5g",
-      "views": 814,
-      "likes": 0,
+      "video_url": "https://www.youtube.com/shorts/ub9TnYmZeuQ",
+      "views": 279,
+      "likes": 4,
       "comments": 0,
-      "duration_seconds": 18,
-      "age_hours": 1.13,
-      "views_per_hour_estimate": 720.7,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 65.82,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "LK4AhsWrMRI",
-      "title": "हवाई जहाज की खिड़कियाँ गोल ही क्यों होती हैं? 😱✈️ | Amazing Science Facts #Shorts",
-      "channel_title": "Sari Kahaniyan",
-      "published_at": "2026-12-30T14:55:22Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/LK4AhsWrMRI",
-      "views": 523,
-      "likes": 7,
-      "comments": 0,
-      "duration_seconds": 48,
-      "age_hours": 0.86,
-      "views_per_hour_estimate": 605.9,
-      "engagement_rate_estimate": 0.01338,
-      "trend_score": 65.42,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "9JaN2BUWcwE",
-      "title": "China Ki Fake Window Ka Business 😱#ViralShorts #AmazingFacts #ChinaFacts #TechnologyFacts #shorts",
-      "channel_title": "All FACT ",
-      "published_at": "2026-12-30T13:30:08Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/9JaN2BUWcwE",
-      "views": 1010,
-      "likes": 45,
-      "comments": 0,
-      "duration_seconds": 48,
-      "age_hours": 2.28,
-      "views_per_hour_estimate": 442.3,
-      "engagement_rate_estimate": 0.04455,
-      "trend_score": 65.4,
+      "duration_seconds": 32,
+      "age_hours": 0.5,
+      "views_per_hour_estimate": 558.0,
+      "engagement_rate_estimate": 0.01434,
+      "trend_score": 64.7,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -190,14 +114,71 @@
         "new AI technology shorts"
       ],
       "video_url": "https://www.youtube.com/shorts/_aYDVJ2IA-A",
-      "views": 731,
+      "views": 845,
       "likes": 0,
       "comments": 1,
       "duration_seconds": 62,
-      "age_hours": 1.11,
-      "views_per_hour_estimate": 658.2,
-      "engagement_rate_estimate": 0.00137,
-      "trend_score": 65.05,
+      "age_hours": 1.36,
+      "views_per_hour_estimate": 620.2,
+      "engagement_rate_estimate": 0.00118,
+      "trend_score": 64.43,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "ozCJrAVvUm8",
+      "title": "Mangal par sunset NEELA hota hai! 🔵😱 #shorts #hindi #jarurijankari #space #universe #facts",
+      "channel_title": "jarurijankari",
+      "published_at": "2026-12-30T14:34:31Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ozCJrAVvUm8",
+      "views": 650,
+      "likes": 21,
+      "comments": 1,
+      "duration_seconds": 38,
+      "age_hours": 1.46,
+      "views_per_hour_estimate": 444.4,
+      "engagement_rate_estimate": 0.03385,
+      "trend_score": 64.37,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "PnTEwq2mb7E",
+      "title": "Hamara Universe Kitna Bada Hai? 😱 | Brahmand Ke 5 Rahasya | Universe Mystery #shorts",
+      "channel_title": "Sanatan Prerna",
+      "published_at": "2026-12-30T12:40:48Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/PnTEwq2mb7E",
+      "views": 917,
+      "likes": 70,
+      "comments": 3,
+      "duration_seconds": 123,
+      "age_hours": 3.36,
+      "views_per_hour_estimate": 273.1,
+      "engagement_rate_estimate": 0.07961,
+      "trend_score": 64.1,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "JjYoFs4V_YY",
+      "title": "Yahan 1 Din, 1 Saal Se LAMBA Hai! Venus Facts in Hindi",
+      "channel_title": "Learn with Ashish",
+      "published_at": "2026-12-30T15:29:18Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/JjYoFs4V_YY",
+      "views": 265,
+      "likes": 6,
+      "comments": 0,
+      "duration_seconds": 40,
+      "age_hours": 0.55,
+      "views_per_hour_estimate": 482.2,
+      "engagement_rate_estimate": 0.02264,
+      "trend_score": 64.07,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -213,181 +194,29 @@
       "likes": 0,
       "comments": 2,
       "duration_seconds": 18,
-      "age_hours": 1.37,
-      "views_per_hour_estimate": 647.5,
+      "age_hours": 1.62,
+      "views_per_hour_estimate": 547.0,
       "engagement_rate_estimate": 0.00225,
-      "trend_score": 64.97,
+      "trend_score": 63.29,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "TrWnUfT3DX8",
-      "title": "How Pressure Cooker Works | 🤯 Pressure Cooker Science #shorts #science",
-      "channel_title": "Mr MindNova",
-      "published_at": "2026-12-30T14:44:00Z",
+      "video_id": "ectX7eNMHwo",
+      "title": "Your Mouse And Keyboard May Retire Soon 🎙️💻 #shorts #ai #technology",
+      "channel_title": "TechStackD",
+      "published_at": "2026-12-30T15:00:15Z",
       "matched_queries": [
-        "amazing science facts shorts"
+        "new AI technology shorts"
       ],
-      "video_url": "https://www.youtube.com/shorts/TrWnUfT3DX8",
-      "views": 693,
-      "likes": 0,
+      "video_url": "https://www.youtube.com/shorts/ectX7eNMHwo",
+      "views": 501,
+      "likes": 2,
       "comments": 0,
-      "duration_seconds": 47,
-      "age_hours": 1.05,
-      "views_per_hour_estimate": 658.4,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 64.91,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "rKSggXZAbeI",
-      "title": "This Goat Walks Like It&#39;s Dancing! 😱🐐 #Shorts #YouTubeShorts",
-      "channel_title": "Ruhi Facts BD",
-      "published_at": "2026-12-30T13:18:39Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/rKSggXZAbeI",
-      "views": 1399,
-      "likes": 21,
-      "comments": 0,
-      "duration_seconds": 20,
-      "age_hours": 2.48,
-      "views_per_hour_estimate": 565.2,
-      "engagement_rate_estimate": 0.01501,
-      "trend_score": 64.89,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "ozCJrAVvUm8",
-      "title": "Mangal par sunset NEELA hota hai! 🔵😱 #shorts #hindi #jarurijankari #space #universe #facts",
-      "channel_title": "jarurijankari",
-      "published_at": "2026-12-30T14:34:31Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/ozCJrAVvUm8",
-      "views": 553,
-      "likes": 18,
-      "comments": 1,
-      "duration_seconds": 38,
-      "age_hours": 1.21,
-      "views_per_hour_estimate": 456.8,
-      "engagement_rate_estimate": 0.03436,
-      "trend_score": 64.7,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "PnTEwq2mb7E",
-      "title": "Hamara Universe Kitna Bada Hai? 😱 | Brahmand Ke 5 Rahasya | Universe Mystery #shorts",
-      "channel_title": "Sanatan Prerna",
-      "published_at": "2026-12-30T12:40:48Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/PnTEwq2mb7E",
-      "views": 884,
-      "likes": 68,
-      "comments": 3,
-      "duration_seconds": 123,
-      "age_hours": 3.11,
-      "views_per_hour_estimate": 284.6,
-      "engagement_rate_estimate": 0.08032,
-      "trend_score": 64.58,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "Bbwz8RrIm70",
-      "title": "😱 The Amazing Ice &amp; Salt Trick! 🧊 | Mind Blowing Science Facts #shorts",
-      "channel_title": "Fact Galaxy ",
-      "published_at": "2026-12-30T14:14:07Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/Bbwz8RrIm70",
-      "views": 876,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 30,
-      "age_hours": 1.55,
-      "views_per_hour_estimate": 564.9,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 63.38,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "6WQTB2eVCsI",
-      "title": "Insan Me Kitna haddi Hota Hai | Amazing Facts #shorts",
-      "channel_title": "Facts Nova",
-      "published_at": "2026-12-30T14:00:28Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/6WQTB2eVCsI",
-      "views": 799,
-      "likes": 13,
-      "comments": 1,
-      "duration_seconds": 64,
-      "age_hours": 1.78,
-      "views_per_hour_estimate": 449.3,
-      "engagement_rate_estimate": 0.01752,
-      "trend_score": 62.85,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "TXFKoTLA8P8",
-      "title": "Cool Drinks Bottle அடியில் 5 கால்கள் ஏன்? 😳 | Science Facts #Shorts",
-      "channel_title": "Minnanjal",
-      "published_at": "2026-12-30T15:21:02Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/TXFKoTLA8P8",
-      "views": 222,
-      "likes": 4,
-      "comments": 0,
-      "duration_seconds": 35,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 444.0,
-      "engagement_rate_estimate": 0.01802,
-      "trend_score": 62.78,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "xr7f2QCvzQQ",
-      "title": "How Do Electric Cars Charge While Braking? ⚡ #shorts #electriccar #facts",
-      "channel_title": "FactVerse Hub",
-      "published_at": "2026-12-30T14:09:37Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/xr7f2QCvzQQ",
-      "views": 856,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 31,
-      "age_hours": 1.63,
-      "views_per_hour_estimate": 526.6,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 62.68,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "tDfBdyP0Tac",
-      "title": "Space Mein Aaj Ki Coffee, Kal Ka Peshaab! 😱☕",
-      "channel_title": "Husan Factz",
-      "published_at": "2026-12-30T13:30:07Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/tDfBdyP0Tac",
-      "views": 940,
-      "likes": 18,
-      "comments": 0,
-      "duration_seconds": 61,
-      "age_hours": 2.28,
-      "views_per_hour_estimate": 411.6,
-      "engagement_rate_estimate": 0.01915,
-      "trend_score": 62.14,
+      "duration_seconds": 44,
+      "age_hours": 1.03,
+      "views_per_hour_estimate": 484.7,
+      "engagement_rate_estimate": 0.00399,
+      "trend_score": 62.25,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -399,33 +228,52 @@
         "new AI technology shorts"
       ],
       "video_url": "https://www.youtube.com/shorts/aOYkimrWzcw",
-      "views": 586,
+      "views": 654,
       "likes": 20,
       "comments": 4,
       "duration_seconds": 44,
-      "age_hours": 1.78,
-      "views_per_hour_estimate": 329.9,
-      "engagement_rate_estimate": 0.04096,
-      "trend_score": 62.11,
+      "age_hours": 2.03,
+      "views_per_hour_estimate": 322.4,
+      "engagement_rate_estimate": 0.0367,
+      "trend_score": 61.46,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "lOTW004ciwQ",
-      "title": "सबसे गहरी जगह में क्या छिपा है? 😱🌊 | Amazing Science Facts",
-      "channel_title": "Science Path",
-      "published_at": "2026-12-30T14:30:49Z",
+      "video_id": "tDfBdyP0Tac",
+      "title": "Space Mein Aaj Ki Coffee, Kal Ka Peshaab! 😱☕",
+      "channel_title": "Husan Factz",
+      "published_at": "2026-12-30T13:30:07Z",
       "matched_queries": [
-        "amazing science facts shorts"
+        "space facts shorts hindi"
       ],
-      "video_url": "https://www.youtube.com/shorts/lOTW004ciwQ",
-      "views": 466,
-      "likes": 13,
+      "video_url": "https://www.youtube.com/shorts/tDfBdyP0Tac",
+      "views": 944,
+      "likes": 17,
       "comments": 0,
-      "duration_seconds": 28,
-      "age_hours": 1.27,
-      "views_per_hour_estimate": 366.3,
-      "engagement_rate_estimate": 0.0279,
-      "trend_score": 61.85,
+      "duration_seconds": 61,
+      "age_hours": 2.54,
+      "views_per_hour_estimate": 372.3,
+      "engagement_rate_estimate": 0.01801,
+      "trend_score": 61.02,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "9nTtY7LyEsU",
+      "title": "Bro, why the hell would open AI decide - watch till the end",
+      "channel_title": "Mário Morishita",
+      "published_at": "2026-12-30T13:02:15Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/9nTtY7LyEsU",
+      "views": 736,
+      "likes": 43,
+      "comments": 0,
+      "duration_seconds": 72,
+      "age_hours": 3.0,
+      "views_per_hour_estimate": 245.3,
+      "engagement_rate_estimate": 0.05842,
+      "trend_score": 60.91,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -441,257 +289,10 @@
       "likes": 25,
       "comments": 0,
       "duration_seconds": 31,
-      "age_hours": 2.28,
-      "views_per_hour_estimate": 349.3,
+      "age_hours": 2.53,
+      "views_per_hour_estimate": 314.5,
       "engagement_rate_estimate": 0.03141,
-      "trend_score": 61.73,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "JjYoFs4V_YY",
-      "title": "Yahan 1 Din, 1 Saal Se LAMBA Hai! Venus Facts in Hindi",
-      "channel_title": "Learn with Ashish",
-      "published_at": "2026-12-30T15:29:18Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/JjYoFs4V_YY",
-      "views": 180,
-      "likes": 5,
-      "comments": 0,
-      "duration_seconds": 40,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 360.0,
-      "engagement_rate_estimate": 0.02778,
-      "trend_score": 61.67,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "Fd8dy95ETQc",
-      "title": "सूरज के अंदर क्या है? ☀️ Battery 1% बची! 😱 #shorts #spacefacts",
-      "channel_title": "@WhatIfKisse69\n\n",
-      "published_at": "2026-12-30T15:25:56Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/Fd8dy95ETQc",
-      "views": 212,
-      "likes": 1,
-      "comments": 0,
-      "duration_seconds": 50,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 424.0,
-      "engagement_rate_estimate": 0.00472,
-      "trend_score": 60.99,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "9nTtY7LyEsU",
-      "title": "Bro, why the hell would open AI decide - watch till the end",
-      "channel_title": "Mário Morishita",
-      "published_at": "2026-12-30T13:02:15Z",
-      "matched_queries": [
-        "new AI technology shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/9nTtY7LyEsU",
-      "views": 662,
-      "likes": 38,
-      "comments": 0,
-      "duration_seconds": 72,
-      "age_hours": 2.75,
-      "views_per_hour_estimate": 240.9,
-      "engagement_rate_estimate": 0.0574,
-      "trend_score": 60.62,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "ZwmTdCzsvhI",
-      "title": "इमरजेंसी में प्लेन हवा में ईंधन क्यों गिराता है? #facts #ShortsHindi",
-      "channel_title": "JIGYASAWORKS",
-      "published_at": "2026-12-30T13:24:04Z",
-      "matched_queries": [
-        "viral facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/ZwmTdCzsvhI",
-      "views": 977,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 47,
-      "age_hours": 2.38,
-      "views_per_hour_estimate": 409.7,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 60.18,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "pESRhfJmVHw",
-      "title": "Submarine Paani Ke Neeche Kaise Chalti Hai? 😱 #shorts#Hindi short#amazing gyan Hindi",
-      "channel_title": "Amazing ज्ञान हिंदी",
-      "published_at": "2026-12-30T13:02:32Z",
-      "matched_queries": [
-        "viral facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/pESRhfJmVHw",
-      "views": 882,
-      "likes": 16,
-      "comments": 0,
-      "duration_seconds": 32,
-      "age_hours": 2.74,
-      "views_per_hour_estimate": 321.5,
-      "engagement_rate_estimate": 0.01814,
-      "trend_score": 59.57,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "WevAMXOfGhM",
-      "title": "SUDDEN BLACKOUT 🤯😳#shorts #facts",
-      "channel_title": "Factio gyan",
-      "published_at": "2026-12-30T13:34:07Z",
-      "matched_queries": [
-        "viral facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/WevAMXOfGhM",
-      "views": 839,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 40,
-      "age_hours": 2.22,
-      "views_per_hour_estimate": 378.4,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 59.39,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "qKtPvzi7oLs",
-      "title": "पेट्रोल भरते समय Nozzle को कैसे पता चलता है कि टंकी Full हो गई? 😱⛽",
-      "channel_title": "FactRaaz Shorts",
-      "published_at": "2026-12-30T13:25:40Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/qKtPvzi7oLs",
-      "views": 832,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 71,
-      "age_hours": 2.36,
-      "views_per_hour_estimate": 352.8,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 58.69,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "Cf49yHwB28I",
-      "title": "How Do Divers Repair a Ship Propeller Underwater? 😱 #shorts #facts",
-      "channel_title": "Klyzor Studio",
-      "published_at": "2026-12-30T13:31:39Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/Cf49yHwB28I",
-      "views": 750,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 56,
-      "age_hours": 2.26,
-      "views_per_hour_estimate": 332.1,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 58.08,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "2_oY1HQT5ag",
-      "title": "Kya Megalodon Aaj Bhi Zinda Hai? 🦈 #shorts #facts #whatif #hindi",
-      "channel_title": "WonderDesi",
-      "published_at": "2026-12-30T11:10:50Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/2_oY1HQT5ag",
-      "views": 1278,
-      "likes": 16,
-      "comments": 3,
-      "duration_seconds": 74,
-      "age_hours": 4.61,
-      "views_per_hour_estimate": 277.5,
-      "engagement_rate_estimate": 0.01487,
-      "trend_score": 57.78,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "NyXix8ibwjM",
-      "title": "Create Minecraft Lyrics Video with AI FREE 🔥 | 1 Prompt Only! #Shorts",
-      "channel_title": "Explore AI Tech ",
-      "published_at": "2026-12-30T13:33:34Z",
-      "matched_queries": [
-        "new AI technology shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/NyXix8ibwjM",
-      "views": 641,
-      "likes": 6,
-      "comments": 1,
-      "duration_seconds": 33,
-      "age_hours": 2.23,
-      "views_per_hour_estimate": 287.9,
-      "engagement_rate_estimate": 0.01092,
-      "trend_score": 57.75,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "uI1FHY3Eb4w",
-      "title": "अगर Alien Black Hole में गिर जाए तो? 👽🕳️ #shorts",
-      "channel_title": "CuriosityWorld",
-      "published_at": "2026-12-30T12:50:22Z",
-      "matched_queries": [
-        "space facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/uI1FHY3Eb4w",
-      "views": 876,
-      "likes": 2,
-      "comments": 1,
-      "duration_seconds": 52,
-      "age_hours": 2.95,
-      "views_per_hour_estimate": 297.3,
-      "engagement_rate_estimate": 0.00342,
-      "trend_score": 57.32,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "wKUcodmqt7c",
-      "title": "How AI Actually Thinks 🧐?? #shorts #ai #knowledge #viral",
-      "channel_title": "Inder Logic",
-      "published_at": "2026-12-30T13:59:55Z",
-      "matched_queries": [
-        "new AI technology shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/wKUcodmqt7c",
-      "views": 467,
-      "likes": 6,
-      "comments": 1,
-      "duration_seconds": 75,
-      "age_hours": 1.79,
-      "views_per_hour_estimate": 261.3,
-      "engagement_rate_estimate": 0.01499,
-      "trend_score": 57.19,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "wrGngEogNa0",
-      "title": "AI Voice Scamతో కొత్త మోసం! జాగ్రత్త!🚨 #shorts #ai",
-      "channel_title": "Boss Wallah Daily Telugu",
-      "published_at": "2026-12-30T12:30:23Z",
-      "matched_queries": [
-        "new AI technology shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/wrGngEogNa0",
-      "views": 705,
-      "likes": 24,
-      "comments": 0,
-      "duration_seconds": 53,
-      "age_hours": 3.28,
-      "views_per_hour_estimate": 215.0,
-      "engagement_rate_estimate": 0.03404,
-      "trend_score": 57.16,
+      "trend_score": 60.68,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -703,71 +304,242 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/MIJlE38QGU0",
-      "views": 144,
+      "views": 225,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 133,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 288.0,
+      "age_hours": 0.53,
+      "views_per_hour_estimate": 426.0,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 56.66,
+      "trend_score": 60.57,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "ymgC00saf94",
-      "title": "Hazaaron Saal Purane Insaani Dimaag Kaise Surakshit Mile? 🧠🤯 #facts #sciencefacts #shorts",
-      "channel_title": "Brainwave ",
-      "published_at": "2026-12-30T13:00:29Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/ymgC00saf94",
-      "views": 769,
-      "likes": 0,
-      "comments": 1,
-      "duration_seconds": 61,
-      "age_hours": 2.78,
-      "views_per_hour_estimate": 276.8,
-      "engagement_rate_estimate": 0.0013,
-      "trend_score": 56.4,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "tyXA_yWjAFM",
-      "title": "इंसान की आँख कैमरे से भी ज्यादा एडवांस है! 😱👁️ | Amazing Science Facts #shorts #viral #facts #trend",
-      "channel_title": "Facts Mines",
-      "published_at": "2026-12-30T11:24:44Z",
-      "matched_queries": [
-        "viral facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/tyXA_yWjAFM",
-      "views": 1099,
-      "likes": 10,
-      "comments": 0,
-      "duration_seconds": 49,
-      "age_hours": 4.37,
-      "views_per_hour_estimate": 251.3,
-      "engagement_rate_estimate": 0.0091,
-      "trend_score": 56.22,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "yyT7gIrRIII",
-      "title": "Black Hole mein gire toh kya hoga? 😱 #shorts #spacefacts #black #blackhole #space #hindi",
-      "channel_title": "Socho Toh",
-      "published_at": "2026-12-30T11:29:38Z",
+      "video_id": "uZ1qdXDQo5o",
+      "title": "Bina Space Suit Ke Space Mein Kya Hoga? 😱 #shorts #spacefacts #hindifacts",
+      "channel_title": "Fact Duniya Hindi",
+      "published_at": "2026-12-30T15:47:59Z",
       "matched_queries": [
         "space facts shorts hindi"
       ],
-      "video_url": "https://www.youtube.com/shorts/yyT7gIrRIII",
-      "views": 1046,
-      "likes": 10,
+      "video_url": "https://www.youtube.com/shorts/uZ1qdXDQo5o",
+      "views": 191,
+      "likes": 2,
       "comments": 0,
+      "duration_seconds": 36,
+      "age_hours": 0.5,
+      "views_per_hour_estimate": 382.0,
+      "engagement_rate_estimate": 0.01047,
+      "trend_score": 60.53,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "eQoNwawQTqo",
+      "title": "100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts",
+      "channel_title": "Cutout Kisse",
+      "published_at": "2026-12-30T11:57:57Z",
+      "matched_queries": [
+        "AI tools tutorial shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/eQoNwawQTqo",
+      "views": 1561,
+      "likes": 0,
+      "comments": 9,
+      "duration_seconds": 57,
+      "age_hours": 4.07,
+      "views_per_hour_estimate": 383.3,
+      "engagement_rate_estimate": 0.00577,
+      "trend_score": 60.09,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "pXHAyi_k2D4",
+      "title": "T-Shirt Se Seedha Suit 😱 Photo Ke Kapde Badlo FREE! #aitools #photoediting #hindi",
+      "channel_title": "AI Trick Wala",
+      "published_at": "2026-12-30T14:00:39Z",
+      "matched_queries": [
+        "AI tools tutorial shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/pXHAyi_k2D4",
+      "views": 765,
+      "likes": 4,
+      "comments": 1,
       "duration_seconds": 42,
-      "age_hours": 4.29,
-      "views_per_hour_estimate": 243.7,
-      "engagement_rate_estimate": 0.00956,
-      "trend_score": 55.96,
+      "age_hours": 2.03,
+      "views_per_hour_estimate": 377.4,
+      "engagement_rate_estimate": 0.00654,
+      "trend_score": 60.01,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "uI1FHY3Eb4w",
+      "title": "अगर Alien Black Hole में गिर जाए तो? 👽🕳️ #shorts",
+      "channel_title": "CuriosityWorld",
+      "published_at": "2026-12-30T12:50:22Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/uI1FHY3Eb4w",
+      "views": 1221,
+      "likes": 2,
+      "comments": 1,
+      "duration_seconds": 52,
+      "age_hours": 3.2,
+      "views_per_hour_estimate": 381.8,
+      "engagement_rate_estimate": 0.00246,
+      "trend_score": 59.72,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "ZwmTdCzsvhI",
+      "title": "इमरजेंसी में प्लेन हवा में ईंधन क्यों गिराता है? #facts #ShortsHindi",
+      "channel_title": "JIGYASAWORKS",
+      "published_at": "2026-12-30T13:24:04Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ZwmTdCzsvhI",
+      "views": 986,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 47,
+      "age_hours": 2.64,
+      "views_per_hour_estimate": 373.9,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 59.27,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "pESRhfJmVHw",
+      "title": "Submarine Paani Ke Neeche Kaise Chalti Hai? 😱 #shorts#Hindi short#amazing gyan Hindi",
+      "channel_title": "Amazing ज्ञान हिंदी",
+      "published_at": "2026-12-30T13:02:32Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/pESRhfJmVHw",
+      "views": 899,
+      "likes": 16,
+      "comments": 0,
+      "duration_seconds": 32,
+      "age_hours": 3.0,
+      "views_per_hour_estimate": 300.1,
+      "engagement_rate_estimate": 0.0178,
+      "trend_score": 58.85,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "Acwqmozf-jk",
+      "title": "corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027",
+      "channel_title": "MANISH SHARMA",
+      "published_at": "2026-12-30T03:30:29Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/Acwqmozf-jk",
+      "views": 3001,
+      "likes": 108,
+      "comments": 0,
+      "duration_seconds": 34,
+      "age_hours": 12.53,
+      "views_per_hour_estimate": 239.5,
+      "engagement_rate_estimate": 0.03599,
+      "trend_score": 58.43,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "WevAMXOfGhM",
+      "title": "SUDDEN BLACKOUT 🤯😳#shorts #facts",
+      "channel_title": "Factio gyan",
+      "published_at": "2026-12-30T13:34:07Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/WevAMXOfGhM",
+      "views": 843,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 40,
+      "age_hours": 2.47,
+      "views_per_hour_estimate": 341.4,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 58.36,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "NyXix8ibwjM",
+      "title": "Create Minecraft Lyrics Video with AI FREE 🔥 | 1 Prompt Only! #Shorts",
+      "channel_title": "Explore AI Tech ",
+      "published_at": "2026-12-30T13:33:34Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/NyXix8ibwjM",
+      "views": 669,
+      "likes": 6,
+      "comments": 1,
+      "duration_seconds": 33,
+      "age_hours": 2.48,
+      "views_per_hour_estimate": 269.9,
+      "engagement_rate_estimate": 0.01046,
+      "trend_score": 57.07,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "wKUcodmqt7c",
+      "title": "How AI Actually Thinks 🧐?? #shorts #ai #knowledge #viral",
+      "channel_title": "Inder Logic",
+      "published_at": "2026-12-30T13:59:55Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/wKUcodmqt7c",
+      "views": 533,
+      "likes": 6,
+      "comments": 1,
+      "duration_seconds": 75,
+      "age_hours": 2.04,
+      "views_per_hour_estimate": 261.4,
+      "engagement_rate_estimate": 0.01313,
+      "trend_score": 57.01,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "wrGngEogNa0",
+      "title": "AI Voice Scamతో కొత్త మోసం! జాగ్రత్త!🚨 #shorts #ai",
+      "channel_title": "Boss Wallah Daily Telugu",
+      "published_at": "2026-12-30T12:30:23Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/wrGngEogNa0",
+      "views": 757,
+      "likes": 24,
+      "comments": 0,
+      "duration_seconds": 53,
+      "age_hours": 3.53,
+      "views_per_hour_estimate": 214.4,
+      "engagement_rate_estimate": 0.0317,
+      "trend_score": 56.89,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "sbBORShOhc8",
+      "title": "AI Will Change Your Future Forever! 🤖🔥 #AI #Technology #FutureOfAI #Shorts #ViralShorts",
+      "channel_title": "kynex",
+      "published_at": "2026-12-30T14:23:59Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/sbBORShOhc8",
+      "views": 372,
+      "likes": 7,
+      "comments": 0,
+      "duration_seconds": 16,
+      "age_hours": 1.64,
+      "views_per_hour_estimate": 227.1,
+      "engagement_rate_estimate": 0.01882,
+      "trend_score": 56.18,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -779,109 +551,71 @@
         "space facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/IBkmMrxaxKA",
-      "views": 996,
+      "views": 1102,
       "likes": 8,
       "comments": 2,
       "duration_seconds": 43,
-      "age_hours": 4.15,
-      "views_per_hour_estimate": 239.7,
-      "engagement_rate_estimate": 0.01004,
-      "trend_score": 55.84,
+      "age_hours": 4.41,
+      "views_per_hour_estimate": 250.1,
+      "engagement_rate_estimate": 0.00907,
+      "trend_score": 56.17,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "hQ2dKIGS6cU",
-      "title": "Google Gemini 4 HACKED! AI Model Code Stolen 😳 #Shorts",
-      "channel_title": "Brave Coders",
-      "published_at": "2026-12-30T10:36:40Z",
+      "video_id": "yyT7gIrRIII",
+      "title": "Black Hole mein gire toh kya hoga? 😱 #shorts #spacefacts #black #blackhole #space #hindi",
+      "channel_title": "Socho Toh",
+      "published_at": "2026-12-30T11:29:38Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/yyT7gIrRIII",
+      "views": 1105,
+      "likes": 10,
+      "comments": 0,
+      "duration_seconds": 42,
+      "age_hours": 4.54,
+      "views_per_hour_estimate": 243.2,
+      "engagement_rate_estimate": 0.00905,
+      "trend_score": 55.88,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "5OPqqjLAq0I",
+      "title": "My AI Ruined New Year&#39;s Eve 🎆",
+      "channel_title": "Fired By My AI",
+      "published_at": "2026-12-30T12:19:45Z",
       "matched_queries": [
         "new AI technology shorts"
       ],
-      "video_url": "https://www.youtube.com/shorts/hQ2dKIGS6cU",
-      "views": 1181,
-      "likes": 17,
-      "comments": 0,
-      "duration_seconds": 38,
-      "age_hours": 5.17,
-      "views_per_hour_estimate": 228.2,
-      "engagement_rate_estimate": 0.01439,
-      "trend_score": 55.79,
+      "video_url": "https://www.youtube.com/shorts/5OPqqjLAq0I",
+      "views": 722,
+      "likes": 16,
+      "comments": 2,
+      "duration_seconds": 143,
+      "age_hours": 3.71,
+      "views_per_hour_estimate": 194.7,
+      "engagement_rate_estimate": 0.02493,
+      "trend_score": 55.26,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "ldZkPuRkukA",
-      "title": "How chatbots learn manners #shorts",
-      "channel_title": "AI in a Minute",
-      "published_at": "2026-12-30T14:00:21Z",
+      "video_id": "cZAHuzub7L8",
+      "title": "जम्हाई देखकर जम्हाई क्यों आती है? 🥱 #shorts #facts",
+      "channel_title": "The Decode",
+      "published_at": "2026-12-30T10:35:29Z",
       "matched_queries": [
-        "new AI technology shorts"
+        "viral facts shorts hindi"
       ],
-      "video_url": "https://www.youtube.com/shorts/ldZkPuRkukA",
-      "views": 460,
+      "video_url": "https://www.youtube.com/shorts/cZAHuzub7L8",
+      "views": 1274,
       "likes": 0,
       "comments": 0,
-      "duration_seconds": 28,
-      "age_hours": 1.78,
-      "views_per_hour_estimate": 258.4,
+      "duration_seconds": 24,
+      "age_hours": 5.45,
+      "views_per_hour_estimate": 233.9,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 55.58,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "zukxlAUKOeM",
-      "title": "watermelon seed 😭🍉                                          #shorts #brain #funny #facts #science",
-      "channel_title": "itchy guy",
-      "published_at": "2026-12-30T14:00:04Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/zukxlAUKOeM",
-      "views": 454,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 33,
-      "age_hours": 1.78,
-      "views_per_hour_estimate": 254.4,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 55.43,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "UwPEwOvu66k",
-      "title": "ఈ AI మీ స్క్రీన్ మొత్తం చూస్తుంది! ⚠️ ChatGPT Skydive Telugu #shorts #2027 #ai #aitelugu #telugutech",
-      "channel_title": "ROY AISTUDIO",
-      "published_at": "2026-12-30T12:00:26Z",
-      "matched_queries": [
-        "new AI technology shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/UwPEwOvu66k",
-      "views": 781,
-      "likes": 13,
-      "comments": 0,
-      "duration_seconds": 50,
-      "age_hours": 3.78,
-      "views_per_hour_estimate": 206.7,
-      "engagement_rate_estimate": 0.01665,
-      "trend_score": 55.02,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "NRqcW23Z1ck",
-      "title": "Can Humans Reach the Earth&#39;s Core? 🌋 #EarthCore #Science #Shorts",
-      "channel_title": "DailyTopicwala",
-      "published_at": "2026-12-30T14:00:25Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/NRqcW23Z1ck",
-      "views": 426,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 20,
-      "age_hours": 1.78,
-      "views_per_hour_estimate": 239.5,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 54.83,
+      "trend_score": 54.59,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -893,33 +627,14 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/6kgsORHawks",
-      "views": 1539,
-      "likes": 24,
+      "views": 1532,
+      "likes": 23,
       "comments": 0,
       "duration_seconds": 47,
-      "age_hours": 8.01,
-      "views_per_hour_estimate": 192.2,
-      "engagement_rate_estimate": 0.01559,
-      "trend_score": 54.2,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "hYHl3094xYw",
-      "title": "इंसानी कान जो सुन न सकें, वो आवाज़ चीजों को हवा में कैसे रोकती है? 😱 | Ultrasonic Levitation #Shorts",
-      "channel_title": "FactZentrix ",
-      "published_at": "2026-12-30T14:30:02Z",
-      "matched_queries": [
-        "interesting technology facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/hYHl3094xYw",
-      "views": 240,
-      "likes": 3,
-      "comments": 0,
-      "duration_seconds": 73,
-      "age_hours": 1.29,
-      "views_per_hour_estimate": 186.7,
-      "engagement_rate_estimate": 0.0125,
-      "trend_score": 53.6,
+      "age_hours": 8.26,
+      "views_per_hour_estimate": 185.5,
+      "engagement_rate_estimate": 0.01501,
+      "trend_score": 53.79,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -931,33 +646,318 @@
         "space facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/PSwxXHLPGt4",
-      "views": 558,
+      "views": 613,
       "likes": 9,
       "comments": 0,
       "duration_seconds": 18,
-      "age_hours": 3.29,
-      "views_per_hour_estimate": 169.8,
-      "engagement_rate_estimate": 0.01613,
-      "trend_score": 53.02,
+      "age_hours": 3.54,
+      "views_per_hour_estimate": 173.3,
+      "engagement_rate_estimate": 0.01468,
+      "trend_score": 53.07,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "OEZw8tg5mc4",
-      "title": "Samsung Ke Ye Business Jaan Kar Ud Jayenge Hosh! 😳 #shorts",
-      "channel_title": " Zone Facts",
-      "published_at": "2026-12-30T11:54:02Z",
+      "video_id": "fR43LC9qay4",
+      "title": "7 FREE AI Tools Part 1 | Screenshot Le Lo #shorts",
+      "channel_title": "Aman Knowledge Shorts",
+      "published_at": "2026-12-30T15:30:39Z",
       "matched_queries": [
-        "interesting technology facts shorts"
+        "AI tools tutorial shorts hindi"
       ],
-      "video_url": "https://www.youtube.com/shorts/OEZw8tg5mc4",
-      "views": 750,
+      "video_url": "https://www.youtube.com/shorts/fR43LC9qay4",
+      "views": 88,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 23,
+      "age_hours": 0.53,
+      "views_per_hour_estimate": 167.0,
+      "engagement_rate_estimate": 0.01136,
+      "trend_score": 52.37,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "Yt0ZZm02h0Q",
+      "title": "Ek Chammach Ka Wazan 1 Arab Ton?! 😱 #shorts #spacefacts #hindi",
+      "channel_title": "Dhamaka Facts Hindi",
+      "published_at": "2026-12-30T13:15:27Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/Yt0ZZm02h0Q",
+      "views": 420,
+      "likes": 3,
+      "comments": 0,
+      "duration_seconds": 45,
+      "age_hours": 2.78,
+      "views_per_hour_estimate": 151.1,
+      "engagement_rate_estimate": 0.00714,
+      "trend_score": 50.96,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "P0M1WULEg4Y",
+      "title": "Google Gemini  Hacked? 😳 Here&#39;s What Actually Happened! #Shorts",
+      "channel_title": "rackoai",
+      "published_at": "2026-12-30T13:02:50Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/P0M1WULEg4Y",
+      "views": 384,
+      "likes": 6,
+      "comments": 0,
+      "duration_seconds": 41,
+      "age_hours": 2.99,
+      "views_per_hour_estimate": 128.4,
+      "engagement_rate_estimate": 0.01562,
+      "trend_score": 50.19,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "vH_gtmrIyHs",
+      "title": "Claude can create images,Use this secret trick. #Claude #Ai #shorts #tech #trending",
+      "channel_title": "Fact Techho",
+      "published_at": "2026-12-30T13:05:37Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/vH_gtmrIyHs",
+      "views": 440,
       "likes": 0,
       "comments": 0,
-      "duration_seconds": 42,
-      "age_hours": 3.89,
-      "views_per_hour_estimate": 193.0,
+      "duration_seconds": 25,
+      "age_hours": 2.94,
+      "views_per_hour_estimate": 149.4,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 52.68,
+      "trend_score": 50.14,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "28E4f59ycZg",
+      "title": "Top 3 Psychology Facts 😱 | Facts In Hindi | Human #shorts #psychology",
+      "channel_title": "Facto Gyan",
+      "published_at": "2026-12-30T07:29:03Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/28E4f59ycZg",
+      "views": 1101,
+      "likes": 0,
+      "comments": 1,
+      "duration_seconds": 20,
+      "age_hours": 8.55,
+      "views_per_hour_estimate": 128.7,
+      "engagement_rate_estimate": 0.00091,
+      "trend_score": 48.74,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "RUq4_CK_W8w",
+      "title": "ठंड में मुँह से धुआँ क्यों निकलता है? 🥶 #shorts #facts #viral #science #ytshorts",
+      "channel_title": "Kyun Duniya",
+      "published_at": "2026-12-30T06:44:01Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/RUq4_CK_W8w",
+      "views": 1207,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 63,
+      "age_hours": 9.3,
+      "views_per_hour_estimate": 129.7,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 48.73,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "DelHAp3YldI",
+      "title": "Doodh Ubalte Hi Bahar Kyu Aata Hai? #shorts #facts #science #viral #ytshorts #documentary",
+      "channel_title": "FactoVerse Hindi",
+      "published_at": "2026-12-30T05:00:28Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/DelHAp3YldI",
+      "views": 934,
+      "likes": 38,
+      "comments": 0,
+      "duration_seconds": 113,
+      "age_hours": 11.03,
+      "views_per_hour_estimate": 84.7,
+      "engagement_rate_estimate": 0.04069,
+      "trend_score": 48.57,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "iLCGTFdqHlc",
+      "title": "Ek Chhari Se Poori Zameen Kaise Naapi? 🤯🌍 #shorts #facts",
+      "channel_title": "Crazy stick clips",
+      "published_at": "2026-12-30T11:25:27Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/iLCGTFdqHlc",
+      "views": 430,
+      "likes": 9,
+      "comments": 1,
+      "duration_seconds": 49,
+      "age_hours": 4.61,
+      "views_per_hour_estimate": 93.2,
+      "engagement_rate_estimate": 0.02326,
+      "trend_score": 47.78,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "uHfniYl8dG4",
+      "title": "3 ऐसे फैक्ट्स जो आपका दिमाग़ हिला देंगे 🧠 #facts #shorts #amazingfacts #hindi",
+      "channel_title": "fact by subhansh",
+      "published_at": "2026-12-30T10:36:08Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/uHfniYl8dG4",
+      "views": 625,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 53,
+      "age_hours": 5.44,
+      "views_per_hour_estimate": 115.0,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 47.53,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "ufKPq0trQo4",
+      "title": "10 GitHub Tools for Claude AI | Must-Try AI Skills in Hindi #shorts",
+      "channel_title": "Pavan Timeline",
+      "published_at": "2026-12-30T08:27:41Z",
+      "matched_queries": [
+        "AI tools tutorial shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ufKPq0trQo4",
+      "views": 549,
+      "likes": 18,
+      "comments": 2,
+      "duration_seconds": 34,
+      "age_hours": 7.58,
+      "views_per_hour_estimate": 72.5,
+      "engagement_rate_estimate": 0.03643,
+      "trend_score": 46.61,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "Spio4rmgtgI",
+      "title": "Space Ke 3 Mind-Blowing Facts! 🚀 | TON 618 &amp; Diamond Planet #shorts",
+      "channel_title": "BHARPUR FACTS HINDI",
+      "published_at": "2026-12-30T14:30:13Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/Spio4rmgtgI",
+      "views": 138,
+      "likes": 0,
+      "comments": 1,
+      "duration_seconds": 30,
+      "age_hours": 1.53,
+      "views_per_hour_estimate": 89.9,
+      "engagement_rate_estimate": 0.00725,
+      "trend_score": 45.83,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "2U97jH2JRLE",
+      "title": "Musk: AI Is Running Out of Power #shorts",
+      "channel_title": "Media Clarity",
+      "published_at": "2026-12-30T13:00:22Z",
+      "matched_queries": [
+        "new AI technology shorts"
+      ],
+      "video_url": "https://www.youtube.com/shorts/2U97jH2JRLE",
+      "views": 176,
+      "likes": 5,
+      "comments": 2,
+      "duration_seconds": 82,
+      "age_hours": 3.03,
+      "views_per_hour_estimate": 58.1,
+      "engagement_rate_estimate": 0.03977,
+      "trend_score": 44.76,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "ErtUrgS70SY",
+      "title": "30 MB HINDI AI — ₹0 #Shorts",
+      "channel_title": "Future AI Update",
+      "published_at": "2026-12-30T11:36:02Z",
+      "matched_queries": [
+        "AI tools tutorial shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ErtUrgS70SY",
+      "views": 206,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 57,
+      "age_hours": 4.44,
+      "views_per_hour_estimate": 46.4,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 38.59,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "eDYmXdm8PHQ",
+      "title": "Mercury पर रुकना मत… सूरज पीछे है! 😨 #shorts #space #nasa #facts #hindishorts #hindi",
+      "channel_title": "Story Mint",
+      "published_at": "2026-12-30T15:00:00Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/eDYmXdm8PHQ",
+      "views": 16,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 59,
+      "age_hours": 1.04,
+      "views_per_hour_estimate": 15.4,
+      "engagement_rate_estimate": 0.0625,
+      "trend_score": 34.23,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "QEoDHqR9Vwg",
+      "title": "आप ब्रह्मांड का अतीत देख रहे हैं! 🌌 | Universe Facts in Hindi #Shorts",
+      "channel_title": "Facts' Vault",
+      "published_at": "2026-12-30T11:50:03Z",
+      "matched_queries": [
+        "space facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/QEoDHqR9Vwg",
+      "views": 59,
+      "likes": 4,
+      "comments": 0,
+      "duration_seconds": 58,
+      "age_hours": 4.2,
+      "views_per_hour_estimate": 14.0,
+      "engagement_rate_estimate": 0.0678,
+      "trend_score": 33.88,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "Ii4FhNJMFBc",
+      "title": "Free Mein Hindi AI Voiceover Kaise Banaye? 🎙️ Steps Ke Saath #shorts",
+      "channel_title": "Reality Humanity | AI Tools Hindi",
+      "published_at": "2026-12-30T13:30:34Z",
+      "matched_queries": [
+        "AI tools tutorial shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/Ii4FhNJMFBc",
+      "views": 48,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 35,
+      "age_hours": 2.53,
+      "views_per_hour_estimate": 19.0,
+      "engagement_rate_estimate": 0.02083,
+      "trend_score": 32.03,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     }
   ]

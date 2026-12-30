@@ -63,12 +63,12 @@
   "draft_id": "trend-ZLYlhMjhqzg",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T15:48:27.208533+00:00",
+  "primary_source_scan_at": "2026-12-30T16:03:44.409875+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T15:49:11.525931+00:00",
+    "checked_at": "2026-12-30T16:04:33.204851+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -123,7 +123,7 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages are entirely unrelated to the claims and discuss border surveillance and DNA samples, leaving no evidence to evaluate the claims about Pika AI.",
+    "limitations": "The provided passages are entirely unrelated to the claims, focusing instead on border surveillance and DNA samples.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

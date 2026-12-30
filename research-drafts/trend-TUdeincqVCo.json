@@ -69,12 +69,12 @@
   "draft_id": "trend-TUdeincqVCo",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T11:25:35.931068+00:00",
+  "primary_source_scan_at": "2026-12-30T16:03:44.308878+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T11:26:39.522831+00:00",
+    "checked_at": "2026-12-30T16:05:01.234076+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -99,17 +99,19 @@
     "claim_checks": [
       {
         "claim": "Do space agencies and medical institutions regularly pay volunteers thousands of dollars just to stay in bed?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The provided passages do not contain any information about space agencies, medical institutions, or paying volunteers to stay in bed."
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+        ],
+        "exact_quote": "Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL."
       },
       {
         "claim": "What are the actual physical side effects reported by participants in long-term bed rest studies?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not contain any information regarding physical side effects from long-term bed rest studies."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -160,7 +162,7 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages are entirely unrelated to the claims provided, focusing instead on AI chatbots changing false beliefs and reshaping human language, as well as venture-backed startups collecting data for AI signals.",
+    "limitations": "The provided retrieved passages do not contain any information about bed rest studies, space agencies, medical volunteers, or physical side effects.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }
