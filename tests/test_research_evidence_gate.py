@@ -125,6 +125,58 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         ]}
         self.assertFalse(prior_review_is_grounded([claim], checks, passages))
 
+    def test_generic_water_quote_is_replaced_with_verbatim_water_specific_source(self):
+        from crosscheck_research import repair_claim_quotes_from_passages
+        claim = "Do microwaves cause water molecules in food to vibrate and produce heat?"
+        review = {"overall_status": "CORROBORATED", "claim_checks": [{
+            "claim": claim, "status": "supported",
+            "exact_quote": "Microwaves cause molecules in food to vibrate and generate heat.",
+            "supporting_source_urls": ["https://example.org/epa"],
+        }]}
+        passages = [{"claim": claim, "sources": [
+            {"url": "https://example.org/epa", "exact_passages": [
+                "Microwaves cause molecules in food to vibrate and generate heat."]},
+            {"url": "https://example.org/cfs", "exact_passages": [
+                "Microwaves excite molecules inside food such as water and fat which rotate and collide with each other and generate heat."]},
+        ]}]
+        repaired = repair_claim_quotes_from_passages(review, passages)
+        check = repaired["claim_checks"][0]
+        self.assertEqual(check["status"], "supported")
+        self.assertEqual(check["supporting_source_urls"], ["https://example.org/cfs"])
+        self.assertIn("water", check["exact_quote"].lower())
+        self.assertIn("molecules", check["exact_quote"].lower())
+
+    def test_claim_is_not_supported_when_no_specific_passage_exists(self):
+        from crosscheck_research import repair_claim_quotes_from_passages
+        claim = "Do microwaves cause water molecules in food to vibrate and produce heat?"
+        review = {"overall_status": "CORROBORATED", "claim_checks": [{
+            "claim": claim, "status": "supported",
+            "exact_quote": "Microwaves cause molecules in food to vibrate and generate heat.",
+            "supporting_source_urls": ["https://example.org/epa"],
+        }]}
+        passages = [{"claim": claim, "sources": [
+            {"url": "https://example.org/epa", "exact_passages": [
+                "Microwaves cause molecules in food to vibrate and generate heat."]},
+        ]}]
+        repaired = repair_claim_quotes_from_passages(review, passages)
+        self.assertEqual(repaired["claim_checks"][0]["status"], "not_mentioned")
+        self.assertEqual(repaired["overall_status"], "MIXED")
+
+    def test_quote_from_wrong_url_is_repaired_to_actual_source(self):
+        from crosscheck_research import repair_claim_quotes_from_passages
+        claim = "Does a magnetron inside a microwave oven produce microwaves?"
+        review = {"overall_status": "CORROBORATED", "claim_checks": [{
+            "claim": claim, "status": "supported",
+            "exact_quote": "Microwave ovens convert electricity to produce microwaves using a magnetron.",
+            "supporting_source_urls": ["https://example.org/wrong"],
+        }]}
+        passages = [{"claim": claim, "sources": [
+            {"url": "https://example.org/right", "exact_passages": [
+                "Microwave ovens produce short radio waves (microwaves) using a magnetron."]},
+        ]}]
+        repaired = repair_claim_quotes_from_passages(review, passages)
+        self.assertEqual(repaired["claim_checks"][0]["supporting_source_urls"], ["https://example.org/right"])
+
 
 if __name__ == "__main__":
     unittest.main()
