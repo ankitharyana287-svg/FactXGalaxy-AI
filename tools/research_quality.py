@@ -48,24 +48,30 @@ def main():
             passage_claims = {str(x.get("claim", "")).strip() for x in passage_rows if isinstance(x, dict) and any(s.get("exact_passages") for s in x.get("sources", []) if isinstance(s, dict))}
             passages_by_claim = {
                 str(row.get("claim", "")).strip(): [
-                    " ".join(str(p).split()).casefold()
-                    for source in row.get("sources", []) if isinstance(source, dict)
-                    for p in source.get("exact_passages", []) if p
+                    source for source in row.get("sources", []) if isinstance(source, dict)
                 ]
                 for row in passage_rows if isinstance(row, dict)
             }
+            def quote_matches_cited_source(item):
+                quote = " ".join(str(item.get("exact_quote", "")).split()).casefold()
+                supporting_urls = set(item.get("supporting_source_urls") or [])
+                return bool(quote and supporting_urls) and any(
+                    str(source.get("url", "")) in supporting_urls
+                    and any(quote in " ".join(str(p).split()).casefold()
+                            for p in source.get("exact_passages", []) if p)
+                    for source in passages_by_claim.get(str(item.get("claim", "")).strip(), [])
+                )
             supported_with_grounded_quotes = {
                 str(item.get("claim", "")).strip() for item in claim_checks
                 if isinstance(item, dict) and item.get("status") == "supported"
-                and (quote := " ".join(str(item.get("exact_quote", "")).split()).casefold())
-                and any(quote in passage for passage in passages_by_claim.get(str(item.get("claim", "")).strip(), []))
+                and quote_matches_cited_source(item)
             }
             primary_candidates = draft.get("primary_source_candidates", [])
             primary_reviewed = review.get("primary_sources_reviewed", [])
             independent_sources = review.get("independent_sources", []) if isinstance(review.get("independent_sources"), list) else []
             independent_domains = {
                 str(item.get("domain") or urlparse(str(item.get("url", ""))).hostname or "").lower()
-                for item in independent_sources if isinstance(item, dict)
+                for item in independent_sources + primary_reviewed if isinstance(item, dict)
             }
             evidence_urls = [
                 item.get("url") for item in independent_sources + primary_reviewed
