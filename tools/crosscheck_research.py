@@ -182,15 +182,18 @@ def main():
                        draft.get("trend_reference_title", "") + " " + draft.get("hook", "") + " " +
                        " ".join(draft.get("key_points", []) if isinstance(draft.get("key_points"), list) else [])).strip()
             wanted = terms(primary)
+            # Build relevance from the actual subject and claims, not promotional
+            # trend headlines. The latter can contain unrelated channel/format words.
             topic_context = " ".join([
                 str(draft.get("title", "")), str(draft.get("source_title", "")),
-                str(draft.get("trend_reference_title", "")),
-                " ".join(str(x) for x in (draft.get("key_points") or []) if x)
+                " ".join(str(x) for x in (draft.get("key_points") or []) if x),
+                " ".join(str(x) for x in (draft.get("claims_to_check") or []) if x)
             ])
             topic_words = topic_terms(topic_context)
             anchors = named_anchors(" ".join([
-                str(draft.get("title", "")), str(draft.get("source_title", "")),
-                str(draft.get("trend_reference_title", ""))
+                str(draft.get("title", "")),
+                " ".join(str(x) for x in (draft.get("key_points") or []) if x),
+                " ".join(str(x) for x in (draft.get("claims_to_check") or []) if x)
             ]))
             if isinstance(draft.get("claims_to_check"), list):
                 wanted |= terms(" ".join(str(x) for x in draft["claims_to_check"]))
@@ -268,7 +271,7 @@ def main():
                 except Exception as exc:
                     print("Could not fetch candidate source:", str(exc)[:160])
             primary_evidence = []
-            for candidate in draft.get("primary_source_candidates", [])[:2]:
+            for candidate in draft.get("primary_source_candidates", [])[:8]:
                 try:
                     url = candidate.get("url", "")
                     host, body = fetch(url)
