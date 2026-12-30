@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T04:44:41.376169+00:00",
+  "generated_at": "2026-12-30T04:56:06.953905+00:00",
   "window_hours": 72,
   "region": "IN",
   "language_hint": "Hindi/India search relevance",
   "query_count": 7,
-  "candidate_count": 38,
+  "candidate_count": 19,
   "excluded_safety_count": 1,
   "max_duration_seconds": 180,
   "ranking_method": "Estimated views/hour plus capped likes-and-comments per view; not a guarantee of virality.",
@@ -19,14 +19,14 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/q4RYClbz9JM",
-      "views": 54679,
+      "views": 57975,
       "likes": 0,
-      "comments": 38,
+      "comments": 39,
       "duration_seconds": 31,
-      "age_hours": 13.74,
-      "views_per_hour_estimate": 3979.0,
-      "engagement_rate_estimate": 0.00069,
-      "trend_score": 82.96,
+      "age_hours": 13.93,
+      "views_per_hour_estimate": 4161.1,
+      "engagement_rate_estimate": 0.00067,
+      "trend_score": 83.41,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -42,67 +42,10 @@
       "likes": 29,
       "comments": 0,
       "duration_seconds": 34,
-      "age_hours": 1.24,
-      "views_per_hour_estimate": 321.8,
+      "age_hours": 1.43,
+      "views_per_hour_estimate": 278.9,
       "engagement_rate_estimate": 0.07286,
-      "trend_score": 65.06,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "skUZQwPif7E",
-      "title": "सूरज के अंदर क्या होता है? 😱☀️ | Amazing Science Facts #shorts",
-      "channel_title": "2D_ABHI",
-      "published_at": "2026-12-30T04:14:11Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/skUZQwPif7E",
-      "views": 192,
-      "likes": 3,
-      "comments": 0,
-      "duration_seconds": 35,
-      "age_hours": 0.51,
-      "views_per_hour_estimate": 377.6,
-      "engagement_rate_estimate": 0.01562,
-      "trend_score": 60.93,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "x3WwL4qJdfA",
-      "title": "What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary",
-      "channel_title": "Suryanxsh",
-      "published_at": "2026-12-30T04:05:21Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/x3WwL4qJdfA",
-      "views": 279,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 41,
-      "age_hours": 0.66,
-      "views_per_hour_estimate": 425.5,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 60.56,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "UvlZ-JvI5H8",
-      "title": "बिजली सूरज से भी 5 गुना गर्म! 😱⚡ | Amazing Science Facts #shorts",
-      "channel_title": "Science Toons",
-      "published_at": "2026-12-30T04:29:09Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/UvlZ-JvI5H8",
-      "views": 187,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 46,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 374.0,
-      "engagement_rate_estimate": 0.0107,
-      "trend_score": 60.34,
+      "trend_score": 63.63,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -118,10 +61,10 @@
       "likes": 17,
       "comments": 2,
       "duration_seconds": 66,
-      "age_hours": 4.24,
-      "views_per_hour_estimate": 302.1,
+      "age_hours": 4.43,
+      "views_per_hour_estimate": 289.1,
       "engagement_rate_estimate": 0.01482,
-      "trend_score": 58.62,
+      "trend_score": 58.18,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -137,10 +80,10 @@
       "likes": 17,
       "comments": 0,
       "duration_seconds": 34,
-      "age_hours": 4.16,
-      "views_per_hour_estimate": 294.4,
+      "age_hours": 4.35,
+      "views_per_hour_estimate": 281.5,
       "engagement_rate_estimate": 0.01388,
-      "trend_score": 58.27,
+      "trend_score": 57.82,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -152,147 +95,14 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/SdhR68l1dRg",
-      "views": 514,
-      "likes": 7,
+      "views": 543,
+      "likes": 5,
       "comments": 0,
       "duration_seconds": 42,
-      "age_hours": 1.88,
-      "views_per_hour_estimate": 273.5,
-      "engagement_rate_estimate": 0.01362,
-      "trend_score": 57.51,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "XKUgmIqDwic",
-      "title": "How 6 Gases Are Extracted From AIR! 😱 | Amazing Science Facts #Shorts",
-      "channel_title": "Scientific Explainer Bro ",
-      "published_at": "2026-12-30T04:30:01Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/XKUgmIqDwic",
-      "views": 120,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 12,
-      "age_hours": 0.5,
-      "views_per_hour_estimate": 240.0,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 54.85,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "EFKn9e5R7tM",
-      "title": "The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai",
-      "channel_title": "OBSCURE",
-      "published_at": "2026-12-30T01:43:35Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/EFKn9e5R7tM",
-      "views": 330,
-      "likes": 15,
-      "comments": 1,
-      "duration_seconds": 22,
-      "age_hours": 3.02,
-      "views_per_hour_estimate": 109.3,
-      "engagement_rate_estimate": 0.04848,
-      "trend_score": 51.88,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "vndGsnkqUls",
-      "title": "CHALTI TRAIN SE GIR GAYE TO? 😱 #shorts #ytshorts #shortfeed",
-      "channel_title": "Genuine Truth",
-      "published_at": "2026-12-29T19:01:07Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/vndGsnkqUls",
-      "views": 1624,
-      "likes": 0,
-      "comments": 2,
-      "duration_seconds": 52,
-      "age_hours": 9.73,
-      "views_per_hour_estimate": 167.0,
-      "engagement_rate_estimate": 0.00123,
-      "trend_score": 51.36,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "24ZKKa1rhMk",
-      "title": "Kya Light Mirror Se Takrakar Ruk Jaati Hai? 😱 | Science Facts #shorts",
-      "channel_title": "Mind Warmer ",
-      "published_at": "2026-12-29T15:49:17Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/24ZKKa1rhMk",
-      "views": 1638,
-      "likes": 12,
-      "comments": 3,
-      "duration_seconds": 35,
-      "age_hours": 12.92,
-      "views_per_hour_estimate": 126.7,
-      "engagement_rate_estimate": 0.00916,
-      "trend_score": 49.42,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "dlplZpTYw9s",
-      "title": "😱 నువ్వు కూడా అంతరిక్షంలో ప్రయాణిస్తున్నావు! | Amazing Earth Facts #shorts",
-      "channel_title": "facts for you1",
-      "published_at": "2026-12-30T02:18:41Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/dlplZpTYw9s",
-      "views": 240,
-      "likes": 8,
-      "comments": 0,
-      "duration_seconds": 47,
-      "age_hours": 2.43,
-      "views_per_hour_estimate": 98.6,
-      "engagement_rate_estimate": 0.03333,
-      "trend_score": 49.35,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "idjJCWmB0Vw",
-      "title": "Why Is the Sky BLUE? 🌞😲 | Amazing Science Facts! #Shorts",
-      "channel_title": "CuriousVerve",
-      "published_at": "2026-12-30T03:04:24Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/idjJCWmB0Vw",
-      "views": 204,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 25,
-      "age_hours": 1.67,
-      "views_per_hour_estimate": 122.0,
-      "engagement_rate_estimate": 0.0098,
-      "trend_score": 49.11,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "0gkNt4Tt2mk",
-      "title": "హెలికాప్టర్ గాల్లో ఎలా ఎగురుతుంది? 🚁😱 | Amazing Science Facts in Telugu #shorts #nellorenaveen",
-      "channel_title": "Nellore Naveen ",
-      "published_at": "2026-12-30T03:30:33Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/0gkNt4Tt2mk",
-      "views": 83,
-      "likes": 4,
-      "comments": 0,
-      "duration_seconds": 31,
-      "age_hours": 1.24,
-      "views_per_hour_estimate": 67.2,
-      "engagement_rate_estimate": 0.04819,
-      "trend_score": 47.04,
+      "age_hours": 2.07,
+      "views_per_hour_estimate": 262.4,
+      "engagement_rate_estimate": 0.00921,
+      "trend_score": 56.66,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -308,10 +118,10 @@
       "likes": 14,
       "comments": 0,
       "duration_seconds": 84,
-      "age_hours": 12.79,
-      "views_per_hour_estimate": 95.1,
+      "age_hours": 12.98,
+      "views_per_hour_estimate": 93.7,
       "engagement_rate_estimate": 0.0115,
-      "trend_score": 46.81,
+      "trend_score": 46.66,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -323,33 +133,33 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/I-9fQpAmmN8",
-      "views": 1280,
+      "views": 1287,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 38,
-      "age_hours": 12.24,
-      "views_per_hour_estimate": 104.6,
+      "age_hours": 12.43,
+      "views_per_hour_estimate": 103.5,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 46.59,
+      "trend_score": 46.5,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "j0aeyhUU0CY",
-      "title": "This Glass Survives a Hammer… Then Explodes 🤯 #sciencefacts  #shorts",
-      "channel_title": "Prime Cut Media",
-      "published_at": "2026-12-29T16:00:28Z",
+      "video_id": "UVXfsdNyQdc",
+      "title": "🚀 Rocket Space Tak Kaise Pahunchta Hai? 😱 #shorts #shorts #viral #facts #youtubeshorts",
+      "channel_title": "Kya Hoga Agar? 3D",
+      "published_at": "2026-12-29T14:33:53Z",
       "matched_queries": [
-        "amazing science facts shorts"
+        "viral facts shorts hindi"
       ],
-      "video_url": "https://www.youtube.com/shorts/j0aeyhUU0CY",
-      "views": 1040,
-      "likes": 13,
-      "comments": 0,
-      "duration_seconds": 31,
-      "age_hours": 12.74,
-      "views_per_hour_estimate": 81.7,
-      "engagement_rate_estimate": 0.0125,
-      "trend_score": 45.4,
+      "video_url": "https://www.youtube.com/shorts/UVXfsdNyQdc",
+      "views": 1251,
+      "likes": 0,
+      "comments": 3,
+      "duration_seconds": 37,
+      "age_hours": 14.37,
+      "views_per_hour_estimate": 87.1,
+      "engagement_rate_estimate": 0.0024,
+      "trend_score": 45.02,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -365,29 +175,10 @@
       "likes": 0,
       "comments": 2,
       "duration_seconds": 57,
-      "age_hours": 13.81,
-      "views_per_hour_estimate": 86.8,
+      "age_hours": 14.0,
+      "views_per_hour_estimate": 85.7,
       "engagement_rate_estimate": 0.00167,
-      "trend_score": 44.92,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "cmTlcSSetH0",
-      "title": "Aapka Dimaag Aapko Dhoka Deta Hai! 😱🧠 | Mind Blowing Science Facts #shorts",
-      "channel_title": "MindMystery Hindi ",
-      "published_at": "2026-12-29T15:44:32Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/cmTlcSSetH0",
-      "views": 974,
-      "likes": 15,
-      "comments": 0,
-      "duration_seconds": 48,
-      "age_hours": 13.0,
-      "views_per_hour_estimate": 74.9,
-      "engagement_rate_estimate": 0.0154,
-      "trend_score": 44.84,
+      "trend_score": 44.79,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -403,48 +194,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 75,
-      "age_hours": 13.19,
-      "views_per_hour_estimate": 85.4,
+      "age_hours": 13.38,
+      "views_per_hour_estimate": 84.1,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 44.58,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "7lP66TApmHs",
-      "title": "Samundar Ke Neeche Ek Aur Samundar?! 🤯 #facts #viral #shorts #interesting",
-      "channel_title": "BLOX x EDIT",
-      "published_at": "2026-12-29T16:16:53Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/7lP66TApmHs",
-      "views": 345,
-      "likes": 8,
-      "comments": 0,
-      "duration_seconds": 11,
-      "age_hours": 12.46,
-      "views_per_hour_estimate": 27.7,
-      "engagement_rate_estimate": 0.02319,
-      "trend_score": 35.88,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "NkW6OdonVP0",
-      "title": "♥️Human Body Ke 2 Amazing Science Facts#shorts#facts #viral #trending #youtubeshorts",
-      "channel_title": "RY FACTS",
-      "published_at": "2026-12-30T04:09:55Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/NkW6OdonVP0",
-      "views": 6,
-      "likes": 0,
-      "comments": 2,
-      "duration_seconds": 11,
-      "age_hours": 0.58,
-      "views_per_hour_estimate": 10.4,
-      "engagement_rate_estimate": 0.33333,
-      "trend_score": 34.29,
+      "trend_score": 44.44,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -460,10 +213,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
-      "age_hours": 11.69,
-      "views_per_hour_estimate": 20.4,
+      "age_hours": 11.88,
+      "views_per_hour_estimate": 20.0,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 30.62,
+      "trend_score": 30.46,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -479,10 +232,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 61,
-      "age_hours": 12.7,
-      "views_per_hour_estimate": 17.5,
+      "age_hours": 12.9,
+      "views_per_hour_estimate": 17.2,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 29.16,
+      "trend_score": 29.02,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -498,68 +251,29 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 41,
-      "age_hours": 1.85,
-      "views_per_hour_estimate": 17.3,
+      "age_hours": 2.04,
+      "views_per_hour_estimate": 15.7,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 29.06,
+      "trend_score": 28.14,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
-      "video_id": "0Wpa1i8iQtA",
-      "title": "Octopus Ke 3 Dil Hote Hain! 😱 | Amazing Facts in Hindi #shorts",
-      "channel_title": "FACT DUNIYA 2.0 • 1.6 crore • 2 month ago.........",
-      "published_at": "2026-12-29T15:09:29Z",
+      "video_id": "ipVbN9NfuFs",
+      "title": "5 Amazing Facts 😱 सबसे लंबा इंसान 272 सेंटीमीटर?! #shorts #viral #youtube #subscribe #facts #hindi",
+      "channel_title": "AH Facts",
+      "published_at": "2026-12-30T02:55:55Z",
       "matched_queries": [
         "viral facts shorts hindi"
       ],
-      "video_url": "https://www.youtube.com/shorts/0Wpa1i8iQtA",
-      "views": 119,
+      "video_url": "https://www.youtube.com/shorts/ipVbN9NfuFs",
+      "views": 10,
       "likes": 0,
       "comments": 0,
-      "duration_seconds": 16,
-      "age_hours": 13.59,
-      "views_per_hour_estimate": 8.8,
+      "duration_seconds": 43,
+      "age_hours": 2.0,
+      "views_per_hour_estimate": 5.0,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 22.78,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "MOmr0md0T2M",
-      "title": "What Happen Inside a Raindrop Before it Hits the Ground? #sciencefacts #amazingscience #raindrops",
-      "channel_title": "Priya Ranjan Sahoo ",
-      "published_at": "2026-12-29T17:12:52Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/MOmr0md0T2M",
-      "views": 14,
-      "likes": 1,
-      "comments": 2,
-      "duration_seconds": 29,
-      "age_hours": 11.53,
-      "views_per_hour_estimate": 1.2,
-      "engagement_rate_estimate": 0.21429,
-      "trend_score": 17.95,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "vGLzkKkPH6A",
-      "title": "कार का Airbag कैसे बचाता है जान? 😱 | Amazing Science Facts #shorts #trending #viral #facts",
-      "channel_title": "Andarwala Pintu ",
-      "published_at": "2026-12-30T00:30:38Z",
-      "matched_queries": [
-        "viral facts shorts hindi",
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/vGLzkKkPH6A",
-      "views": 20,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 33,
-      "age_hours": 4.23,
-      "views_per_hour_estimate": 4.7,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 17.45,
+      "trend_score": 17.9,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -571,14 +285,33 @@
         "viral facts shorts hindi"
       ],
       "video_url": "https://www.youtube.com/shorts/PxPMfoZjQKA",
-      "views": 12,
+      "views": 15,
       "likes": 3,
       "comments": 1,
       "duration_seconds": 26,
-      "age_hours": 14.03,
-      "views_per_hour_estimate": 0.9,
-      "engagement_rate_estimate": 0.33333,
-      "trend_score": 16.18,
+      "age_hours": 14.22,
+      "views_per_hour_estimate": 1.1,
+      "engagement_rate_estimate": 0.26667,
+      "trend_score": 17.2,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "vGLzkKkPH6A",
+      "title": "कार का Airbag कैसे बचाता है जान? 😱 | Amazing Science Facts #shorts #trending #viral #facts",
+      "channel_title": "Andarwala Pintu ",
+      "published_at": "2026-12-30T00:30:38Z",
+      "matched_queries": [
+        "viral facts shorts hindi"
+      ],
+      "video_url": "https://www.youtube.com/shorts/vGLzkKkPH6A",
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 33,
+      "age_hours": 4.42,
+      "views_per_hour_estimate": 4.5,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 17.08,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -594,48 +327,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 43,
-      "age_hours": 1.9,
-      "views_per_hour_estimate": 2.1,
+      "age_hours": 2.09,
+      "views_per_hour_estimate": 1.9,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 11.34,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "ipVbN9NfuFs",
-      "title": "5 Amazing Facts 😱 सबसे लंबा इंसान 272 सेंटीमीटर?! #shorts #viral #youtube #subscribe #facts #hindi",
-      "channel_title": "AH Facts",
-      "published_at": "2026-12-30T02:55:55Z",
-      "matched_queries": [
-        "viral facts shorts hindi"
-      ],
-      "video_url": "https://www.youtube.com/shorts/ipVbN9NfuFs",
-      "views": 2,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 43,
-      "age_hours": 1.81,
-      "views_per_hour_estimate": 1.1,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 7.43,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "vZf7dJ49Zbc",
-      "title": "What Is Hidden Inside the Earth? 🌍😱 | Amazing Science Facts #shorts",
-      "channel_title": "VISUAL GURU",
-      "published_at": "2026-12-30T03:01:16Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/vZf7dJ49Zbc",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 31,
-      "age_hours": 1.72,
-      "views_per_hour_estimate": 0.6,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 4.58,
+      "trend_score": 10.7,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -651,10 +346,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 11,
-      "age_hours": 12.8,
+      "age_hours": 12.99,
       "views_per_hour_estimate": 0.1,
       "engagement_rate_estimate": 0.0,
-      "trend_score": 0.75,
+      "trend_score": 0.74,
       "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
     },
     {
@@ -670,64 +365,7 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 53,
-      "age_hours": 1.24,
-      "views_per_hour_estimate": 0.0,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 0.0,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "kTTsQPfwDCI",
-      "title": "Your Body Is AMAZING! 😱 Mind-Blowing Human Body Facts #shorts",
-      "channel_title": "FACTNEXIA",
-      "published_at": "2026-12-30T04:00:02Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/kTTsQPfwDCI",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 65,
-      "age_hours": 0.74,
-      "views_per_hour_estimate": 0.0,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 0.0,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "ERS3hem9YtM",
-      "title": "छींकते समय आँखें खुली रखोगे तो क्या होगा? Funny Science Facts in Hindi 😂😱 | #Shorts",
-      "channel_title": "MystiQDunia",
-      "published_at": "2026-12-30T02:40:55Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/ERS3hem9YtM",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 31,
-      "age_hours": 2.06,
-      "views_per_hour_estimate": 0.0,
-      "engagement_rate_estimate": 0.0,
-      "trend_score": 0.0,
-      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
-    },
-    {
-      "video_id": "9wxag5HexEg",
-      "title": "समुद्र का पानी नीला क्यों होता है? 🌊😱 | Amazing Science Facts #shorts #feed #new #facts #amazing",
-      "channel_title": "Adarsh Kumar Sharma",
-      "published_at": "2026-12-30T02:10:18Z",
-      "matched_queries": [
-        "amazing science facts shorts"
-      ],
-      "video_url": "https://www.youtube.com/shorts/9wxag5HexEg",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 46,
-      "age_hours": 2.57,
+      "age_hours": 1.43,
       "views_per_hour_estimate": 0.0,
       "engagement_rate_estimate": 0.0,
       "trend_score": 0.0,

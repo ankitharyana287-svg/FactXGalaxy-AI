@@ -56,18 +56,92 @@
   "trend_reference_channel": "DOMOSAPIENS EXPLAINED ",
   "trend_score_at_discovery": 67.15,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-QuZbWraqsR4",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-29T17:11:12.549408+00:00",
-    "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T04:57:43.236886+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "9f7c31ee88fe823f7da158dba5ec49526cd07f582d8151ec9f588462665737ca",
+        "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+      },
+      {
+        "source_name": "NASA",
+        "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+        "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+        "domain": "nasa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "c200706b16c875a2129e39f7425d819c909a1bf0f9f0280b350f4139bfdfb80f",
+        "excerpt": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science A"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Does lying flat on the floor of a falling elevator statistically improve survival rates?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages mention lying flat on the floor of a falling elevator or survival rates."
+      },
+      {
+        "claim": "Are modern elevator brakes physically capable of stopping a total free-fall under all loaded conditions?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages contain information about modern elevator brakes or free-fall conditions."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Does lying flat on the floor of a falling elevator statistically improve survival rates?",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Are modern elevator brakes physically capable of stopping a total free-fall under all loaded conditions?",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages do not contain any information addressing the claims about falling elevators, survival rates, or elevator brakes.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-29T17:09:06.445008+00:00",
+  "primary_source_scan_at": "2026-12-30T04:57:08.566977+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

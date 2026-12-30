@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-LTdnRm4xevY",
-  "created_at": "2026-12-29T17:11:21.515660+00:00",
+  "created_at": "2026-12-30T04:57:56.270627+00:00",
   "destination": "Video Generator Agent",
   "topic": "Close Call! Ye Kaisa Accident Tha?",
   "hook": "Ek second ki deri aur sab kuch khatam ho sakta tha! Kya aapko pata hai achanak aisi situations mein hamara dimag kaise kaam karta hai?",
@@ -55,27 +55,68 @@
     "fetched_at": "",
     "text_sha256": ""
   },
-  "independent_evidence": [],
+  "independent_evidence": [
+    {
+      "source_name": "MIT Technology Review",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "domain": "technologyreview.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "90980ffe327385a61cc39eccded824b7e52a13965f78ef7661f38421e7be98c1",
+      "excerpt": "When migrants die near the border, federal surveillance could reveal how, and who was responsible. But local investigators never find out. | MIT Technology Review Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , "
+    }
+  ],
   "primary_source_candidates": [],
   "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Kya adrenaline release hone se exact reaction time measurable tarike se improve hota hai?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
-      }
+        "claim": "Kya adrenaline release hone se exact reaction time measurable tarike se improve hota hai?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding adrenaline release or reaction time."
+      },
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "Kya 'fight or flight' response har achanak aane wale physical danger mein ek jaise kaam karta hai?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
-      }
+        "claim": "Kya 'fight or flight' response har achanak aane wale physical danger mein ek jaise kaam karta hai?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information regarding the 'fight or flight' response."
+      },
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
-  "retrieved_passages_by_claim": [],
-  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Kya adrenaline release hone se exact reaction time measurable tarike se improve hota hai?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Kya 'fight or flight' response har achanak aane wale physical danger mein ek jaise kaam karta hai?",
+      "sources": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

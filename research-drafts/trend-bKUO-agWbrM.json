@@ -63,13 +63,22 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T04:45:38.997896+00:00",
+  "primary_source_scan_at": "2026-12-30T04:57:08.710993+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T04:46:44.110936+00:00",
+    "checked_at": "2026-12-30T04:57:34.556160+00:00",
     "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "dafc5853efdde24921e0504c4087f1e296e914c1764f246e9d2ce2050e56adfc",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      },
       {
         "source_name": "MIT Technology Review",
         "title": "What’s next in space for 2027",
@@ -78,15 +87,6 @@
         "source_type": "independent_publisher_article",
         "text_sha256": "68c45b5e55d9cae16bcd7dc1df11c2586be706a6224232144664dbba9a598f40",
         "excerpt": "What’s next in space for 2027 | MIT Technology Review Skip to Content In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. Related Story What it would take to build a city on the moon Read next Rebekah Reed, a former NASA official now at Harvard’s Belfer Center, has her eyes set on upcoming moon and Mars missions that will help pave the way for future human space exploration. It will be a “proof of concept” year, she says, “where we demonstrate that we can do the things that we need to reach our longer-term goals.” Perhaps the most prominent example is NASA’s Artemis III mission, which—for now—is scheduled for 2027. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. Artemis III may not have all the glamour of its 2026 predecessor Artemis II, which sent humans farther from Earth than ever before. Nor will it carry the same excitement as Artemis IV, currently planned for 2028 , during which crew members will land at the lunar south pole. But Artemis III wi"
-      },
-      {
-        "source_name": "ScienceDaily",
-        "title": "A bizarre contagious cancer is spreading from fish to fish",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-        "domain": "sciencedaily.com",
-        "source_type": "independent_publisher_article",
-        "text_sha256": "d59f68a5dee9779284a227182bb0d7323d1837d9bffebe9aabdf130edf592d3a",
-        "excerpt": "A bizarre contagious cancer is spreading from fish to fish | ScienceDaily Science News from research organizations A bizarre contagious cancer is spreading from fish to fish Date: December 22, 2026 Source: University of Vermont Summary: Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists in Vermont have been studying catfish with mysterious black lesions—like this one. They were surprised to learn that the lesions are melanoma skin cancer and more surprised to discover that the cancer is transmissible, moving from fish to fish like a parasite. This is the first time a transmissible cancer has been found in a freshwater animal and only the fourth time in any animal. The diseased fish were first found in Lake Memphremagog on the Vermont/Quebec border, but now the team has found fish with this cancer in other lakes in New England and Canada. Credit: Vermont Fish & Wildlife A mysterious disease that causes raised black lesions on catfish in Lake Memphremagog and other lakes across New England and Canada has turned out to be something remarkably unusual: the first known transmissible cancer in freshwater fish. Rather than developing independently in each infected fish, the cancer spreads when living tumor cells pass from one animal to another. In this way, the cancer cell"
       }
     ],
     "primary_sources_reviewed": [],
@@ -96,14 +96,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any text regarding this claim."
+        "explanation": "None of the provided retrieved passages contain any text discussing the 17th-century spot or Jupiter's Great Red Spot."
       },
       {
         "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any text regarding this claim."
+        "explanation": "None of the provided retrieved passages contain any text discussing Jupiter's storm observations or early astronomers like Cassini."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -111,14 +111,14 @@
         "claim": "Whether the spot observed in the 17th century is physically the exact same continuous storm as today's Great Red Spot.",
         "sources": [
           {
-            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-            "domain": "technologyreview.com",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           },
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           }
@@ -128,21 +128,21 @@
         "claim": "The exact timeline and historical records of Jupiter's storm observations by early astronomers like Cassini.",
         "sources": [
           {
-            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-            "domain": "technologyreview.com",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           },
           {
-            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-            "domain": "sciencedaily.com",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+            "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
             "exact_passages": []
           }
         ]
       }
     ],
-    "limitations": "The provided retrieved passages contain no text (empty exact_passages arrays) to evaluate the claims.",
+    "limitations": "The retrieved passages provided for the claims contain no text or information related to the claims, resulting in a status of 'not_mentioned' for all claims and an overall status of 'INSUFFICIENT'.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

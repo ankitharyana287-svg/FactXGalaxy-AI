@@ -1,18 +1,9 @@
 {
-  "generated_at": "2026-12-30T04:45:38.722182+00:00",
+  "generated_at": "2026-12-30T04:57:08.508420+00:00",
   "drafts": [
     {
-      "draft": "trend-XKUgmIqDwic.json",
-      "query": "how gases are extracted air amazing science facts",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 1,
-      "saved_candidates": 1,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-HdtJ-N5-P5w.json",
-      "query": "amazing technology fastfactstamil shorts public transport phone baat",
+      "draft": "trend-ccQ2EcsdPik.json",
+      "query": "cargo ships apne massive size weight bawajood samandar",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -20,8 +11,17 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-orBKhg58CNo.json",
-      "query": "the unluckiest name letters amp personality facts shorts",
+      "draft": "trend-QuZbWraqsR4.json",
+      "query": "jumping just before impact dangerous myth and won",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 0,
+      "rejected_low_overlap": 1
+    },
+    {
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "great red spot earth size bhi bada massive",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -30,7 +30,7 @@
     },
     {
       "draft": "trend-KAET_ubouK0.json",
-      "query": "black hole andar gir gaye toh part shorts",
+      "query": "event horizon baad gravity extreme asar hota spaghettification",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -38,15 +38,15 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-bKUO-agWbrM.json",
-      "query": "jupiter great red spot saal chal raha toofan",
+      "draft": "trend-LTdnRm4xevY.json",
+      "query": "achanak khatre body fight flight response activate karti",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 1,
-      "saved_candidates": 1,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 2,
+  "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n
