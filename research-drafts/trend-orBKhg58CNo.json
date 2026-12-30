@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T18:46:46.054979+00:00",
+    "checked_at": "2026-12-30T19:01:29.157745+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -101,6 +101,7 @@
         ],
         "exact_quote": "Accept all cookies Accept only essential cookies See our cookie notice Cookie preferences We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.",
         "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "limitations": "No matching information in the provided passages.",
         "corroboration_domains": [
           "esa.int"
         ],
@@ -114,6 +115,7 @@
         ],
         "exact_quote": "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Hannah, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
         "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "limitations": "No matching information in the provided passages.",
         "corroboration_domains": [
           "esa.int",
           "sciencedaily.com"
@@ -166,7 +168,7 @@
         ]
       }
     ],
-    "limitations": "None of the claims are mentioned in the provided passages.",
+    "limitations": "None of the claims are addressed by the provided passages.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

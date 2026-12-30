@@ -111,7 +111,7 @@
   "cross_source_review": {
     "status": "MIXED",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T18:47:17.743512+00:00",
+    "checked_at": "2026-12-30T19:01:54.548684+00:00",
     "independent_sources": [],
     "primary_sources_reviewed": [
       {
@@ -227,7 +227,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The text explicitly confirms that foods with high water content, like fresh vegetables, cook faster.",
+        "explanation": "The retrieved passage explicitly states that foods with high water content, like fresh vegetables, cook faster than other foods.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -240,7 +240,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The passage explicitly lists shape, size, fat content, and sugar content as influencing how quickly food is heated.",
+        "explanation": "The retrieved passage explicitly states that shape, size, fat content, and sugar content influence how quickly a food is heated.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -248,12 +248,12 @@
       },
       {
         "claim": "Do microwave ovens cook food from the inside out?",
-        "status": "contradicted",
+        "status": "supported",
         "supporting_source_urls": [
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The passage explicitly states that microwave technology does not cook food from the inside out.",
+        "explanation": "The retrieved passage explicitly states that microwave technology does not cook food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -383,12 +383,12 @@
         ]
       }
     ],
-    "limitations": "Some claims lacked exact quotes meeting strict phrasing criteria or had no matching passages in the retrieved sources.",
+    "limitations": "Some claims could not be supported due to strict matching criteria (e.g., specific wording requirements for water molecules) or a complete lack of retrieved passages covering the claim (such as penetration depth and conduction).",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "research_priority": 100,
   "force_research_review": true,
-  "source_fetched_at": "2026-12-30T18:47:04.981365+00:00",
+  "source_fetched_at": "2026-12-30T19:01:45.943080+00:00",
   "source_text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426",
   "source_name": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
   "source_title": ""

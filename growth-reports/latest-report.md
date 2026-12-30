@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T18:42:19.447692+00:00
+- Generated: 2026-12-30T18:56:43.019896+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,7 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-Trend report not available in this run.
+| 1 | [Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India](https://www.youtube.com/shorts/xsASmJtN0mU) — NexoraTech AI | 1,296 | 36.1 | 2.16% | 38.29 |
+| 2 | [AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts](https://www.youtube.com/shorts/oYW7QTIK1pU) — Toone chuaah  | 503 | 16.9 | 0.60% | 29.42 |
+| 3 | [AI Cyber Attacks in India Explained in 3 Steps 🔐](https://www.youtube.com/shorts/fsGahCOpC1Y) — Simwise  | 279 | 9.1 | 2.15% | 25.24 |
+| 4 | [The Ultimate Hinglish AI Test #Shorts](https://www.youtube.com/shorts/yRObjPRJZHU) — Tech Jugad India | 47 | 7.2 | 2.13% | 23.17 |
+| 5 | [jio payments Bank hack 3.63 3 crore gaye #shorts #trending #viralvideo #video #shortvideo #jio](https://www.youtube.com/shorts/dNbQD3OKEQk) — CRAZY RS | 462 | 8.8 | 0.22% | 23.08 |
+| 6 | [Claude AI Video Hack in 60s #Shorts](https://www.youtube.com/shorts/dFi2fIgt7uQ) — Tech Jugad India | 156 | 5.8 | 1.92% | 21.06 |
+| 7 | [क्या iPhone सच में Android से Safe है? 🔐😂 #shorts](https://www.youtube.com/shorts/cS76FQRfbUU) — Tech Ka Tola | 18 | 0.9 | 16.67% | 16.45 |
+| 8 | [Was India&#39;s Biggest Bank Hacked Last Night? #shorts](https://www.youtube.com/shorts/qZoimn5yJwM) — Root Cause | 106 | 2.9 | 1.89% | 15.62 |
+| 9 | [Who&#39;s Helping The Hackers? 🤖 #cybersecurity #technews](https://www.youtube.com/shorts/e8hMo80dUUE) — Tech Decoction | 67 | 2.6 | 1.49% | 14.37 |
+| 10 | [Hackers Copied Google&#39;s Gemini Code! 3 Big Tech Stories #Shorts](https://www.youtube.com/shorts/ryv13furVic) — REC | 4 | 0.5 | 25.00% | 14.21 |
 
 ## Weekly content direction
 
