@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-ZLYlhMjhqzg",
-  "created_at": "2026-12-30T03:01:17.155529+00:00",
+  "created_at": "2026-12-30T04:10:37.817876+00:00",
   "destination": "Video Generator Agent",
   "topic": "Pika AI: Real Magic ya Sirf Hype?",
   "hook": "Kya ek text prompt se sach mein Hollywood jaisi video ban sakti hai? Let's test Pika AI!",
@@ -77,7 +77,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss biosignatures, NASA/JPL-CALTECH/MSSS, and chemical complexity, containing no mention of Pika AI, human motion, or text prompts."
+        "explanation": "The retrieved passages do not contain any information about Pika AI generating human motion, text prompts, or artifacts."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -88,7 +88,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss biosignatures, NASA/JPL-CALTECH/MSSS, and chemical complexity, containing no mention of Pika AI or its availability and features."
+        "explanation": "The retrieved passages do not contain any information about Pika AI availability, feature sets, or rendering speeds."
       },
       "exact_quote_found_in_retrieved_passage": false
     }
@@ -101,9 +101,7 @@
           "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
           "domain": "technologyreview.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": [
-            "NASA/JPL-CALTECH/MSSS For instance, living organisms are highly organized and complex, so an environment that contains unusual chemical complexity—perhaps an anomalous buildup of certain chemicals—could be indicative of life."
-          ]
+          "exact_passages": []
         }
       ]
     },
@@ -114,9 +112,7 @@
           "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
           "domain": "technologyreview.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": [
-            "NASA/JPL-CALTECH/MSSS For instance, living organisms are highly organized and complex, so an environment that contains unusual chemical complexity—perhaps an anomalous buildup of certain chemicals—could be indicative of life."
-          ]
+          "exact_passages": []
         }
       ]
     }

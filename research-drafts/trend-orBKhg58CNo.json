@@ -71,7 +71,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T03:56:01.143979+00:00",
+    "checked_at": "2026-12-30T04:10:36.672724+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -145,10 +145,10 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages contain no text or data relevant to the claims.",
+    "limitations": "The provided retrieved passages do not contain any text or data addressing the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T03:55:53.380074+00:00",
+  "primary_source_scan_at": "2026-12-30T04:10:06.083390+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

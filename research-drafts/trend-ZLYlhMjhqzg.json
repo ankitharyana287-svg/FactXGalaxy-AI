@@ -63,12 +63,12 @@
   "draft_id": "trend-ZLYlhMjhqzg",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T03:00:05.286860+00:00",
+  "primary_source_scan_at": "2026-12-30T04:10:06.088909+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T03:00:23.422294+00:00",
+    "checked_at": "2026-12-30T04:10:14.847288+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -87,14 +87,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss biosignatures, NASA/JPL-CALTECH/MSSS, and chemical complexity, containing no mention of Pika AI, human motion, or text prompts."
+        "explanation": "The retrieved passages do not contain any information about Pika AI generating human motion, text prompts, or artifacts."
       },
       {
         "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss biosignatures, NASA/JPL-CALTECH/MSSS, and chemical complexity, containing no mention of Pika AI or its availability and features."
+        "explanation": "The retrieved passages do not contain any information about Pika AI availability, feature sets, or rendering speeds."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -105,9 +105,7 @@
             "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
             "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "NASA/JPL-CALTECH/MSSS For instance, living organisms are highly organized and complex, so an environment that contains unusual chemical complexity—perhaps an anomalous buildup of certain chemicals—could be indicative of life."
-            ]
+            "exact_passages": []
           }
         ]
       },
@@ -118,14 +116,12 @@
             "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
             "domain": "technologyreview.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": [
-              "NASA/JPL-CALTECH/MSSS For instance, living organisms are highly organized and complex, so an environment that contains unusual chemical complexity—perhaps an anomalous buildup of certain chemicals—could be indicative of life."
-            ]
+            "exact_passages": []
           }
         ]
       }
     ],
-    "limitations": "The provided retrieved passages are completely unrelated to the claims being evaluated, as they discuss astrobiology and biosignatures instead of Pika AI.",
+    "limitations": "The provided retrieved passages contain no information regarding Pika AI, its capabilities, or its availability. Therefore, no claims could be corroborated or contradicted based strictly on the text provided.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

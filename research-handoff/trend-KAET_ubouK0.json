@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-KAET_ubouK0",
-  "created_at": "2026-12-29T17:39:28.546653+00:00",
+  "created_at": "2026-12-30T04:10:37.816892+00:00",
   "destination": "Video Generator Agent",
   "topic": "Black Hole Ki Khinch: Aapka Kya Hoga?",
   "hook": "Socho agar aap ek black hole ke andar chale gaye, toh pehle kya tutegea—aapka haath ya aapke sapne?",
@@ -71,14 +71,16 @@
       "ai_review": {
         "status": "NOT_CHECKED",
         "explanation": "No exact claim-level review was returned."
-      }
+      },
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "Kya event horizon ke andar ki exact bhautik sthiti (physical state) ko aaj tak koi bhi pramanit roop se jaan paya hai?",
       "ai_review": {
         "status": "NOT_CHECKED",
         "explanation": "No exact claim-level review was returned."
-      }
+      },
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
   "retrieved_passages_by_claim": [],

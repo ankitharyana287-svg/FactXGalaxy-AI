@@ -1,31 +1,41 @@
 # Research Intelligence
 
-- Candidates analysed: 20
-- New/non-duplicate candidates: 6
-- Repeat/near-duplicate candidates: 14
+- Candidates analysed: 39
+- New/non-duplicate candidates: 27
+- Repeat/near-duplicate candidates: 12
 - YouTube CTR/retention metrics available: no
 - Similarity is a screening signal; human review still needed.
 
-- REPEAT (1.00): **Chandrayaan-4 Explained in Hindi | ISRO का Moon Sample Return Mission 🚀 #Shorts  #amazingfacts** — trend score 56.98; possible channel matches: 3
-- REPEAT (1.00): **Space Ki Smell Kaisi Hoti Hai? 😳 Astronauts Ne Bataya! #shorts #spacefacts #space #astronaut #nasa** — trend score 53.64; possible channel matches: 3
-- REPEAT (1.00): **Ye Cheezein Chhoti Nahi Hain! IC-1101 Dekh Ke Hosh Ud Jayenge 😱 #shorts** — trend score 53.62; possible channel matches: 3
-- REPEAT (1.00): **34,488 मंज़िल की बिल्डिंग: आखिरी फ्लैट अंतरिक्ष में! 🚀 #shorts** — trend score 52.78; possible channel matches: 2
-- REPEAT (1.00): **चाँद पर पैरों के निशान कभी क्यों नहीं मिटते? 🌕👣 | Space Facts in Hindi #shorts #space** — trend score 47.39; possible channel matches: 3
-- REPEAT (1.00): **Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts** — trend score 46.22; possible channel matches: 3
-- REPEAT (1.00): **Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole** — trend score 41.66; possible channel matches: 3
-- REPEAT (1.00): **3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts** — trend score 39.96; possible channel matches: 3
-- REPEAT (1.00): **UNIVERSE KAISE BHAAG RAHA HAI?! #Universe #BigBang #SpaceFacts #HindiFacts #Shorts #shortsfeed #quiz** — trend score 26.03; possible channel matches: 3
-- REPEAT (1.00): **न्यूट्रॉनि तारे का एक चम्मच कितनी भारी? ⭐ #shorts #space** — trend score 19.27; possible channel matches: 3
-- REPEAT (1.00): **space fact 🥹  🌌 🚀#HindiFacts #ScienceFacts #AmazingFacts #Space #Shorts #ViralShorts #3DAnimation** — trend score 19.09; possible channel matches: 3
-- REPEAT (1.00): **What If an Astronaut Dies in Space? 🚀 | Space Facts in Hindi #Shorts** — trend score 12.4; possible channel matches: 3
-- REPEAT (1.00): **Space ke 3 Aise Raaz Jo Aapko Shock Kar Denge! 🚀#SpaceFacts #Universe #ShortsHindi #AmazingFacts** — trend score 11.01; possible channel matches: 3
-- NEW (0.43): **ब्लैक होल के पास समय लगभग क्यों रुक जाता है #spacefacts #blackhole #universe #shorts** — trend score 9.79; possible channel matches: 3
-- REPEAT (1.00): **Din  Mein Chaand Kyun Dikhta Hai? 🌙 #shorts #hindi #facts** — trend score 6.32; possible channel matches: 3
-- NEW (0.43): **सूरज में सौर मंडल का 99.86% वज़न?! 😱 | Space Facts Hindi** — trend score 2.43; possible channel matches: 3
-- NEW (0.43): **अंतरिक्ष के बारे में 10 रोचक और महत्वपूर्ण जानकारियाँ 🌌 | Space GK in Hindi | Amazing Facts** — trend score 2.34; possible channel matches: 3
-- NEW (0.46): **पृथ्वी कितनी तेजी से घूमती है? 😱 | Amazing Earth Facts in Hindi #shorts** — trend score 0.0; possible channel matches: 3
-- NEW (0.41): **Suno! Na Kanoon Hai Ye Faslon Ka Rajgira Fact #shorts** — trend score 0.0; possible channel matches: 3
-- NEW (0.47): **अंतरिक्ष की 3 हैरान करने वाली बातें! 🚀 #shorts #facts #space** — trend score 0.0; possible channel matches: 3
+- NEW (0.34): **Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)** — trend score 81.98; possible channel matches: 3
+- NEW (0.36): **corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027** — trend score 69.12; possible channel matches: 3
+- NEW (0.49): **अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi** — trend score 60.51; possible channel matches: 3
+- NEW (0.41): **Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic** — trend score 60.14; possible channel matches: 3
+- NEW (0.45): **Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt** — trend score 59.81; possible channel matches: 3
+- REPEAT (1.00): **ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools** — trend score 51.18; possible channel matches: 3
+- NEW (0.45): **Kya Makkhi Aapke Zakhm Mein Ande De Sakti Hai? 🪰 #shorts #facts  #viral** — trend score 47.23; possible channel matches: 3
+- NEW (0.37): **कैरी मिनाटी की 7 अजीब बातें #carryminati #shorts** — trend score 46.97; possible channel matches: 3
+- REPEAT (1.00): **Sirf Bolkar 3D Model Banao! 😱 Claude AI Ka Naya Feature #shorts** — trend score 45.8; possible channel matches: 3
+- REPEAT (1.00): **ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts** — trend score 45.52; possible channel matches: 3
+- NEW (0.36): **दुनिया का सबसे बड़ा हाइड्रोइलेक्ट्रिक डैम! 😱 | Three Gorges Dam China | Facts #shorts #facts #viral** — trend score 45.52; possible channel matches: 3
+- REPEAT (1.00): **लिफ़्ट की रस्सी टूट जाए तो 😱 क्या होगा?🤔(99% लोग गलत सोचते हैं! )** — trend score 45.04; possible channel matches: 2
+- NEW (0.38): **12 Ghante Ka YouTube Lecture, 5 Din Ka Plan 📚 Free AI Tool** — trend score 40.49; possible channel matches: 3
+- REPEAT (1.00): **AI Stickman Animation Step-by-Step Tutorial Hindi | Google Flow #shorts** — trend score 39.94; possible channel matches: 3
+- REPEAT (0.65): **5 Amazing Facts 😱 केचप कभी दवाई बेचा जाता था?! #shorts #viral #youtube #subscribe #facts #hindi** — trend score 37.79; possible channel matches: 3
+- REPEAT (1.00): **AI se 10x better answers lene Smart Formula! #shorts #aitools #chatgpt #hindi#viralvideo #shortvideo** — trend score 35.02; possible channel matches: 3
+- REPEAT (1.00): **$126 Billion From NRIs: Strength or Borrowed Money? (Hindi) #shorts  #trending #facts  #upsc #money** — trend score 31.0; possible channel matches: 3
+- REPEAT (1.00): **Day121. France country Interesting Facts. #shorts #france #shortvideo #shortsfeed #viral #trending** — trend score 29.66; possible channel matches: 3
+- NEW (0.49): **Octopus Ke 3 Dil Hote Hain! 😱 | Amazing Facts in Hindi #shorts** — trend score 23.19; possible channel matches: 3
+- NEW (0.40): **Product Photo Ka Background AI Se Badlo 📸 Safed Background Trick #shorts** — trend score 21.23; possible channel matches: 3
+- NEW (0.42): **Turn PDFs into Hindi Notes with NotebookLM 📚 #Shorts** — trend score 20.46; possible channel matches: 3
+- NEW (0.39): **Roz 60 FREE AI Videos! 😱 Veo 3.1 + Grok + Seedance | 2 Websites** — trend score 19.1; possible channel matches: 1
+- NEW (0.55): **कार का Airbag कैसे बचाता है जान? 😱 | Amazing Science Facts #shorts #trending #viral #facts** — trend score 18.72; possible channel matches: 3
+- REPEAT (1.00): **Eiffel Tower Garmiyon Me Lamba Ho Jata Hai? 😲 #shorts #facts #hindi** — trend score 16.38; possible channel matches: 3
+- REPEAT (0.65): **5 Amazing Facts 😱 बीटल उबलता स्प्रे मारता है?! #shorts #viral #youtube #subscribe #facts #hindi** — trend score 15.78; possible channel matches: 2
+- NEW (0.55): **3 Free AI Tools Every Beginner Should Know in 2026 🤯 | Best AI Tools #shorts** — trend score 15.28; possible channel matches: 3
+- REPEAT (0.64): **5 Amazing Facts 😱 सबसे लंबा इंसान 272 सेंटीमीटर?! #shorts #viral #youtube #subscribe #facts #hindi** — trend score 14.57; possible channel matches: 3
+- NEW (0.47): **Hindi Voice Typing Without Internet? TinyASR AI Test! 🤯 #Shorts** — trend score 13.52; possible channel matches: 3
+- NEW (0.41): **WhatsApp AI Ke 4 Kamal Ke Uses! 🤖 Steps Ke Saath #shorts** — trend score 13.43; possible channel matches: 3
+- NEW (0.43): **FREE Sarkari AI Course 😱 Certificate Bhi Milega, Hindi Mein! #shorts** — trend score 13.3; possible channel matches: 3
 
 ## Limits
 - Duplicate detection combines exact YouTube source IDs, normalized Hindi/English tokens, token containment and fuzzy title similarity; it can still miss paraphrases.

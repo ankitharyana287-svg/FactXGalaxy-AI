@@ -1,36 +1,46 @@
 # Fact.xGalaxy — Viral Shorts Finder
 
-- Scanned: 2026-12-30T03:54:33.049270+00:00
+- Scanned: 2026-12-30T04:08:48.730889+00:00
 - Region: India | Search focus: Hindi/Hinglish Facts, AI Tools, Science and Tech
 - Recent upload window: 72 hours
 - Maximum candidate duration: 180 seconds
-- Short-form candidates: 20
-- Excluded safety-sensitive candidates: 0
+- Short-form candidates: 39
+- Excluded safety-sensitive candidates: 1
 
 Ranked by estimated views/hour plus a capped engagement signal. This is a discovery shortlist, not a guaranteed viral ranking. YouTube's API does not expose a definitive Shorts flag, so some ordinary short videos may appear.
 
 | Rank | Short-form candidate | Views | Est. views/hour | Engagement | Score |
 |---:|---|---:|---:|---:|---:|
-| 1 | [Chandrayaan-4 Explained in Hindi \| ISRO का Moon Sample Return Mission 🚀 #Shorts  #amazingfacts](https://www.youtube.com/shorts/0kNzNWYCfGA) — FACT WALA  2 | 691 | 219.1 | 3.04% | 56.98 |
-| 2 | [Space Ki Smell Kaisi Hoti Hai? 😳 Astronauts Ne Bataya! #shorts #spacefacts #space #astronaut #nasa](https://www.youtube.com/shorts/zqi5Uehpr0U) — Divyam  | 342 | 206.4 | 0.29% | 53.64 |
-| 3 | [Ye Cheezein Chhoti Nahi Hain! IC-1101 Dekh Ke Hosh Ud Jayenge 😱 #shorts](https://www.youtube.com/shorts/2rJNNxH5ObY) — Sattu 4.M | 1,266 | 212.1 | 0.00% | 53.62 |
-| 4 | [34,488 मंज़िल की बिल्डिंग: आखिरी फ्लैट अंतरिक्ष में! 🚀 #shorts](https://www.youtube.com/shorts/lisUsu9do6w) — BhrahmandTV | 1,354 | 170.5 | 1.33% | 52.78 |
-| 5 | [चाँद पर पैरों के निशान कभी क्यों नहीं मिटते? 🌕👣 \| Space Facts in Hindi #shorts #space](https://www.youtube.com/shorts/NqBRD13G0SM) — Fact Ki Duniya | 1,265 | 113.3 | 0.00% | 47.39 |
-| 6 | [Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts](https://www.youtube.com/shorts/4C7qXw0btaY) — RamboType | 997 | 84.8 | 1.70% | 46.22 |
-| 7 | [Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole](https://www.youtube.com/shorts/KAET_ubouK0) — Animated Explained | 649 | 56.9 | 1.08% | 41.66 |
-| 8 | [3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts](https://www.youtube.com/shorts/C4b8FOjfO4I) — Amazing facts  Facts  | 577 | 48.0 | 1.04% | 39.96 |
-| 9 | [UNIVERSE KAISE BHAAG RAHA HAI?! #Universe #BigBang #SpaceFacts #HindiFacts #Shorts #shortsfeed #quiz](https://www.youtube.com/shorts/pc50OWhyZ4w) — LEARN WITH JOURNO | 93 | 9.9 | 2.15% | 26.03 |
-| 10 | [न्यूट्रॉनि तारे का एक चम्मच कितनी भारी? ⭐ #shorts #space](https://www.youtube.com/shorts/cldHdJxakNw) — Ashwonder | 16 | 1.5 | 12.50% | 19.27 |
-| 11 | [space fact 🥹  🌌 🚀#HindiFacts #ScienceFacts #AmazingFacts #Space #Shorts #ViralShorts #3DAnimation](https://www.youtube.com/shorts/gtuPtATHblY) — all_videos_edits | 3 | 1.5 | 33.33% | 19.09 |
-| 12 | [What If an Astronaut Dies in Space? 🚀 \| Space Facts in Hindi #Shorts](https://www.youtube.com/shorts/PcnT1q6cxFA) — FACT FC | 3 | 0.3 | 33.33% | 12.40 |
-| 13 | [Space ke 3 Aise Raaz Jo Aapko Shock Kar Denge! 🚀#SpaceFacts #Universe #ShortsHindi #AmazingFacts](https://www.youtube.com/shorts/xkoEkGC5YOs) — SP TruthLab 2308 | 1 | 0.1 | 100.00% | 11.01 |
-| 14 | [ब्लैक होल के पास समय लगभग क्यों रुक जाता है #spacefacts #blackhole #universe #shorts](https://www.youtube.com/shorts/I6grrGQTaqA) — Adbhut Facts | 4 | 1.7 | 0.00% | 9.79 |
-| 15 | [Din  Mein Chaand Kyun Dikhta Hai? 🌙 #shorts #hindi #facts](https://www.youtube.com/shorts/25On1VTeGA4) — Kya Pata Tha? | 3 | 0.9 | 0.00% | 6.32 |
-| 16 | [सूरज में सौर मंडल का 99.86% वज़न?! 😱 \| Space Facts Hindi](https://www.youtube.com/shorts/Jr1hHHXnivg) — MindBlown Daily Facts | 1 | 0.3 | 0.00% | 2.43 |
-| 17 | [अंतरिक्ष के बारे में 10 रोचक और महत्वपूर्ण जानकारियाँ 🌌 \| Space GK in Hindi \| Amazing Facts](https://www.youtube.com/shorts/iJqPf_98QA8) — SANSKRITI KANWARIYA (संस्कृति) | 3 | 0.3 | 0.00% | 2.34 |
-| 18 | [पृथ्वी कितनी तेजी से घूमती है? 😱 \| Amazing Earth Facts in Hindi #shorts](https://www.youtube.com/shorts/XStm68FRhis) — AMAZING VISHWA | 0 | 0.0 | 0.00% | 0.00 |
-| 19 | [Suno! Na Kanoon Hai Ye Faslon Ka Rajgira Fact #shorts](https://www.youtube.com/shorts/4MhIDB-VPf8) — Delulu People | 0 | 0.0 | 0.00% | 0.00 |
-| 20 | [अंतरिक्ष की 3 हैरान करने वाली बातें! 🚀 #shorts #facts #space](https://www.youtube.com/shorts/lf7nlSshIAo) — Dilchasp Duniya | 0 | 0.0 | 0.00% | 0.00 |
+| 1 | [Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)](https://www.youtube.com/shorts/q4RYClbz9JM) — GENERAL FACTS XYZ | 47,373 | 3,604.1 | 0.07% | 81.98 |
+| 2 | [corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027](https://www.youtube.com/shorts/Acwqmozf-jk) — MANISH SHARMA | 354 | 554.2 | 5.93% | 69.12 |
+| 3 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 467 | 364.5 | 1.50% | 60.51 |
+| 4 | [Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic](https://www.youtube.com/shorts/w21WDXFNXw4) — yash xyz 2.0 | 1,283 | 351.9 | 1.48% | 60.14 |
+| 5 | [Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/T-HaRZruP3s) — Craft Wallah 96 | 1,212 | 340.1 | 1.49% | 59.81 |
+| 6 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 1,618 | 123.2 | 2.97% | 51.18 |
+| 7 | [Kya Makkhi Aapke Zakhm Mein Ande De Sakti Hai? 🪰 #shorts #facts  #viral](https://www.youtube.com/shorts/ZqDOpkP4pmE) — Archaeo | 1,210 | 99.2 | 1.16% | 47.23 |
+| 8 | [कैरी मिनाटी की 7 अजीब बातें #carryminati #shorts](https://www.youtube.com/shorts/I-9fQpAmmN8) — Wackventors | 1,265 | 108.7 | 0.00% | 46.97 |
+| 9 | [Sirf Bolkar 3D Model Banao! 😱 Claude AI Ka Naya Feature #shorts](https://www.youtube.com/shorts/nxbUMC-S8GI) — ByteYaar | 1,080 | 85.5 | 1.20% | 45.80 |
+| 10 | [ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts](https://www.youtube.com/shorts/CNeHeqFFJEg) — Chandu Tech Vibe | 1,062 | 93.9 | 0.00% | 45.52 |
+| 11 | [दुनिया का सबसे बड़ा हाइड्रोइलेक्ट्रिक डैम! 😱 \| Three Gorges Dam China \| Facts #shorts #facts #viral](https://www.youtube.com/shorts/Vp56CDW0-d8) — Fact Vision | 1,219 | 92.3 | 0.16% | 45.52 |
+| 12 | [लिफ़्ट की रस्सी टूट जाए तो 😱 क्या होगा?🤔(99% लोग गलत सोचते हैं! )](https://www.youtube.com/shorts/UZ6syzvXQ0U) — 2D King V-3  | 1,126 | 89.4 | 0.00% | 45.04 |
+| 13 | [12 Ghante Ka YouTube Lecture, 5 Din Ka Plan 📚 Free AI Tool](https://www.youtube.com/shorts/oaP36UBDPeI) — Made To Scale | AI for Business | 323 | 35.1 | 4.64% | 40.49 |
+| 14 | [AI Stickman Animation Step-by-Step Tutorial Hindi \| Google Flow #shorts](https://www.youtube.com/shorts/95-9yQTEloQ) — Ahita devi | 650 | 43.4 | 2.00% | 39.94 |
+| 15 | [5 Amazing Facts 😱 केचप कभी दवाई बेचा जाता था?! #shorts #viral #youtube #subscribe #facts #hindi](https://www.youtube.com/shorts/K7cdcJO2nkk) — AH Facts | 42 | 33.5 | 2.38% | 37.79 |
+| 16 | [AI se 10x better answers lene Smart Formula! #shorts #aitools #chatgpt #hindi#viralvideo #shortvideo](https://www.youtube.com/shorts/yNlWiaEBsak) — 1MinTechHindi | 337 | 22.3 | 3.56% | 35.02 |
+| 17 | [$126 Billion From NRIs: Strength or Borrowed Money? (Hindi) #shorts  #trending #facts  #upsc #money](https://www.youtube.com/shorts/vjNA2-Dp9o0) — Kautiq | 235 | 21.2 | 0.00% | 31.00 |
+| 18 | [Day121. France country Interesting Facts. #shorts #france #shortvideo #shortsfeed #viral #trending](https://www.youtube.com/shorts/nk7Mz8ziL5c) — Fact Sakha | 223 | 18.4 | 0.00% | 29.66 |
+| 19 | [Octopus Ke 3 Dil Hote Hain! 😱 \| Amazing Facts in Hindi #shorts](https://www.youtube.com/shorts/0Wpa1i8iQtA) — FACT DUNIYA 2.0 • 1.6 crore • 2 month ago......... | 119 | 9.2 | 0.00% | 23.19 |
+| 20 | [Product Photo Ka Background AI Se Badlo 📸 Safed Background Trick #shorts](https://www.youtube.com/shorts/DJCikI1QfxA) — Paisa Vasool AI | 104 | 7.4 | 0.00% | 21.23 |
+| 21 | [Turn PDFs into Hindi Notes with NotebookLM 📚 #Shorts](https://www.youtube.com/shorts/qbqGer84kOs) — FlyLakshayy | 50 | 3.2 | 6.00% | 20.46 |
+| 22 | [Roz 60 FREE AI Videos! 😱 Veo 3.1 + Grok + Seedance \| 2 Websites](https://www.youtube.com/shorts/SGHrWD5YH5g) — Echo Ashu | 89 | 5.8 | 0.00% | 19.10 |
+| 23 | [कार का Airbag कैसे बचाता है जान? 😱 \| Amazing Science Facts #shorts #trending #viral #facts](https://www.youtube.com/shorts/vGLzkKkPH6A) — Andarwala Pintu  | 20 | 5.5 | 0.00% | 18.72 |
+| 24 | [Eiffel Tower Garmiyon Me Lamba Ho Jata Hai? 😲 #shorts #facts #hindi](https://www.youtube.com/shorts/PxPMfoZjQKA) — Facts India  | 12 | 0.9 | 33.33% | 16.38 |
+| 25 | [5 Amazing Facts 😱 बीटल उबलता स्प्रे मारता है?! #shorts #viral #youtube #subscribe #facts #hindi](https://www.youtube.com/shorts/by4NEDM5_w8) — AH Facts | 5 | 3.8 | 0.00% | 15.78 |
+| 26 | [3 Free AI Tools Every Beginner Should Know in 2026 🤯 \| Best AI Tools #shorts](https://www.youtube.com/shorts/9Es1Ir7usbo) — Rashu Saini Digital | 51 | 3.6 | 0.00% | 15.28 |
+| 27 | [5 Amazing Facts 😱 सबसे लंबा इंसान 272 सेंटीमीटर?! #shorts #viral #youtube #subscribe #facts #hindi](https://www.youtube.com/shorts/ipVbN9NfuFs) — AH Facts | 4 | 3.3 | 0.00% | 14.57 |
+| 28 | [Hindi Voice Typing Without Internet? TinyASR AI Test! 🤯 #Shorts](https://www.youtube.com/shorts/MmiGDmaq-Q0) — Gyanesh Maurya | 28 | 2.9 | 0.00% | 13.52 |
+| 29 | [WhatsApp AI Ke 4 Kamal Ke Uses! 🤖 Steps Ke Saath #shorts](https://www.youtube.com/shorts/Me7vo_10AFc) — Reality Humanity | AI Tools Hindi | 6 | 0.4 | 16.67% | 13.43 |
+| 30 | [FREE Sarkari AI Course 😱 Certificate Bhi Milega, Hindi Mein! #shorts](https://www.youtube.com/shorts/dvRjyq4GLjw) — AI Seekho Hindi | 16 | 1.0 | 6.25% | 13.30 |
 
 ## How the factory uses these results
 

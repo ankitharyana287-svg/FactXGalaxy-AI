@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-HdtJ-N5-P5w",
-  "created_at": "2026-12-29T17:39:28.545739+00:00",
+  "created_at": "2026-12-30T04:10:37.815841+00:00",
   "destination": "Video Generator Agent",
   "topic": "Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!",
   "hook": "Kya aapko pata hai ki duniya ke ek desh mein raste par kachra fekna illegal nahi hai, par kuch aur ajeeb hi chizein hoti hain?",
@@ -61,66 +61,29 @@
     "fetched_at": "",
     "text_sha256": ""
   },
-  "independent_evidence": [
-    {
-      "source_name": "NOAA",
-      "title": "NOAA advances the future of fire detection",
-      "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
-      "domain": "noaa.gov",
-      "source_type": "publisher_rss_excerpt",
-      "text_sha256": "1e10e1951b362f484f1bc05de41a7484e91a84558af1e62d757148aab20b1410",
-      "excerpt": "NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud computing technology, NGFS products – including information on heat locations and fire intensity – are rapidly integrated into NOAA National Weather Service operations. Near-real-time NGFS products are also available to the broader user community via the NESDIS Wildland Fire Data Portal . “Satellites are critical for reducing the impacts of wildfire,” said Irene Parker, NOAA assistant administrator for the NOAA National Environmental Satellite, Data, and Information Service (NESDIS). “The Next Generation Fire System is helping firefighters detect fires earlier, which is essential to battling them before they are out of control and to saving lives and protecting property.” The groundbreaking syste"
-    }
-  ],
+  "independent_evidence": [],
   "primary_source_candidates": [],
   "primary_sources_reviewed": [],
   "claim_checks": [
     {
       "claim": "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
       "ai_review": {
-        "claim": "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding public transport or phone usage in Japan."
-      }
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?",
       "ai_review": {
-        "claim": "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding office work hours or practices in Japan."
-      }
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
-  "retrieved_passages_by_claim": [
-    {
-      "claim": "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
-      "sources": [
-        {
-          "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
-          "domain": "noaa.gov",
-          "source_type": "publisher_rss_excerpt",
-          "exact_passages": []
-        }
-      ]
-    },
-    {
-      "claim": "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?",
-      "sources": [
-        {
-          "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
-          "domain": "noaa.gov",
-          "source_type": "publisher_rss_excerpt",
-          "exact_passages": []
-        }
-      ]
-    }
-  ],
-  "cross_source_status": "INSUFFICIENT",
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

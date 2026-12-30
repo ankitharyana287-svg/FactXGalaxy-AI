@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T03:54:34.524853+00:00
+- Generated: 2026-12-30T04:08:51.005466+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [Chandrayaan-4 Explained in Hindi \| ISRO का Moon Sample Return Mission 🚀 #Shorts  #amazingfacts](https://www.youtube.com/shorts/0kNzNWYCfGA) — FACT WALA  2 | 691 | 219.1 | 3.04% | 56.98 |
-| 2 | [Space Ki Smell Kaisi Hoti Hai? 😳 Astronauts Ne Bataya! #shorts #spacefacts #space #astronaut #nasa](https://www.youtube.com/shorts/zqi5Uehpr0U) — Divyam  | 342 | 206.4 | 0.29% | 53.64 |
-| 3 | [Ye Cheezein Chhoti Nahi Hain! IC-1101 Dekh Ke Hosh Ud Jayenge 😱 #shorts](https://www.youtube.com/shorts/2rJNNxH5ObY) — Sattu 4.M | 1,266 | 212.1 | 0.00% | 53.62 |
-| 4 | [34,488 मंज़िल की बिल्डिंग: आखिरी फ्लैट अंतरिक्ष में! 🚀 #shorts](https://www.youtube.com/shorts/lisUsu9do6w) — BhrahmandTV | 1,354 | 170.5 | 1.33% | 52.78 |
-| 5 | [चाँद पर पैरों के निशान कभी क्यों नहीं मिटते? 🌕👣 \| Space Facts in Hindi #shorts #space](https://www.youtube.com/shorts/NqBRD13G0SM) — Fact Ki Duniya | 1,265 | 113.3 | 0.00% | 47.39 |
-| 6 | [Antariksh Me Awaaz Kyun Nahi Sunai Deti? 😱 #shorts](https://www.youtube.com/shorts/4C7qXw0btaY) — RamboType | 997 | 84.8 | 1.70% | 46.22 |
-| 7 | [Black Hole Ke Andar Gir Gaye Toh? 😨 Part 1 #shorts #blackhole](https://www.youtube.com/shorts/KAET_ubouK0) — Animated Explained | 649 | 56.9 | 1.08% | 41.66 |
-| 8 | [3 Amazing Space Facts 🌍 Venus,Jupiter&amp;Sun Facts in Hindi #shorts#SpaceFacts #AmazingFacts#HindiFacts](https://www.youtube.com/shorts/C4b8FOjfO4I) — Amazing facts  Facts  | 577 | 48.0 | 1.04% | 39.96 |
-| 9 | [UNIVERSE KAISE BHAAG RAHA HAI?! #Universe #BigBang #SpaceFacts #HindiFacts #Shorts #shortsfeed #quiz](https://www.youtube.com/shorts/pc50OWhyZ4w) — LEARN WITH JOURNO | 93 | 9.9 | 2.15% | 26.03 |
-| 10 | [न्यूट्रॉनि तारे का एक चम्मच कितनी भारी? ⭐ #shorts #space](https://www.youtube.com/shorts/cldHdJxakNw) — Ashwonder | 16 | 1.5 | 12.50% | 19.27 |
+| 1 | [Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)](https://www.youtube.com/shorts/q4RYClbz9JM) — GENERAL FACTS XYZ | 47,373 | 3,604.1 | 0.07% | 81.98 |
+| 2 | [corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027](https://www.youtube.com/shorts/Acwqmozf-jk) — MANISH SHARMA | 354 | 554.2 | 5.93% | 69.12 |
+| 3 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 467 | 364.5 | 1.50% | 60.51 |
+| 4 | [Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic](https://www.youtube.com/shorts/w21WDXFNXw4) — yash xyz 2.0 | 1,283 | 351.9 | 1.48% | 60.14 |
+| 5 | [Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/T-HaRZruP3s) — Craft Wallah 96 | 1,212 | 340.1 | 1.49% | 59.81 |
+| 6 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 1,618 | 123.2 | 2.97% | 51.18 |
+| 7 | [Kya Makkhi Aapke Zakhm Mein Ande De Sakti Hai? 🪰 #shorts #facts  #viral](https://www.youtube.com/shorts/ZqDOpkP4pmE) — Archaeo | 1,210 | 99.2 | 1.16% | 47.23 |
+| 8 | [कैरी मिनाटी की 7 अजीब बातें #carryminati #shorts](https://www.youtube.com/shorts/I-9fQpAmmN8) — Wackventors | 1,265 | 108.7 | 0.00% | 46.97 |
+| 9 | [Sirf Bolkar 3D Model Banao! 😱 Claude AI Ka Naya Feature #shorts](https://www.youtube.com/shorts/nxbUMC-S8GI) — ByteYaar | 1,080 | 85.5 | 1.20% | 45.80 |
+| 10 | [ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts](https://www.youtube.com/shorts/CNeHeqFFJEg) — Chandu Tech Vibe | 1,062 | 93.9 | 0.00% | 45.52 |
 
 ## Weekly content direction
 
