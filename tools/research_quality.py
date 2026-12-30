@@ -62,11 +62,17 @@ def main():
             }
             primary_candidates = draft.get("primary_source_candidates", [])
             primary_reviewed = review.get("primary_sources_reviewed", [])
+            independent_sources = review.get("independent_sources", []) if isinstance(review.get("independent_sources"), list) else []
+            independent_domains = {
+                str(item.get("domain") or urlparse(str(item.get("url", ""))).hostname or "").lower()
+                for item in independent_sources if isinstance(item, dict)
+            }
             checks = {
                 "complete_schema": not missing,
                 "has_source_links": bool(valid_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
-                "has_independent_review": bool((draft.get("cross_source_review") or {}).get("independent_sources")),
+                "has_independent_review": bool(independent_sources),
+                "has_two_independent_sources": len(independent_domains) >= 2,
                 "has_primary_source_candidate": bool(primary_candidates),
                 "has_primary_source_reviewed": bool(primary_reviewed),
                 "every_claim_reviewed": bool(expected_claims) and expected_claims == checked_claims,
@@ -77,6 +83,13 @@ def main():
                 "source_fetch_timestamp_present": age_days is not None,
                 "source_not_stale_30d": age_days is not None and age_days <= 30,
             }
+            checks["evidence_gate_pass"] = all([
+                checks["has_two_independent_sources"],
+                checks["has_primary_source_reviewed"],
+                checks["every_claim_supported_by_ai_review"],
+                checks["every_claim_has_retrieved_passage"],
+                checks["has_video_generator_handoff"]
+            ])
             score = round(100 * sum(checks.values()) / len(checks))
             row = {"file": str(path), "title": draft.get("title", ""), "quality_score": score,
                    "checks": checks, "missing_fields": missing, "source_age_days": round(age_days, 1) if age_days is not None else None,
@@ -99,6 +112,7 @@ def main():
              f"- Average completeness score: {report['average_quality_score']}/100",
              "- Scores measure metadata/completeness only, not factual accuracy.",
              f"- Claims fully supported by exact AI-reviewed passages: {sum(1 for r in rows if r.get('checks', {}).get('every_claim_supported_by_ai_review'))}/{len(rows)}",
+             f"- Evidence gate PASS: {sum(1 for r in rows if r.get('checks', {}).get('evidence_gate_pass'))}/{len(rows)}",
              f"- Drafts with at least one retrieved claim passage: {sum(1 for r in rows if r.get('claims_with_passages', 0) > 0)}/{len(rows)}",
              "- Publication allowed: NO", ""]
     for row in rows:
