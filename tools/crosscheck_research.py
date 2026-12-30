@@ -82,7 +82,7 @@ def fetch(url):
         raise last
     parser = Extractor()
     parser.feed(raw.decode("utf-8", errors="replace"))
-    body = re.sub(r"\\s+", " ", " ".join(parser.parts)).strip()
+    body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
     if len(body) < 500:
         raise ValueError("Insufficient source text after HTML extraction ({} chars)".format(len(body)))
     return final_host, body[:150000]
