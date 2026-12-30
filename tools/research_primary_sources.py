@@ -60,6 +60,30 @@ def main():
             if draft.get("primary_source_scan_at") and draft.get("primary_source_candidates"):
                 continue
             candidates, seen = [], set()
+            topic_context = " ".join([
+                str(draft.get("title", "")),
+                " ".join(str(x) for x in (draft.get("key_points") or [])),
+                " ".join(str(x) for x in (draft.get("claims_to_check") or []))
+            ]).lower()
+            # Add official, directly relevant records for Japan topics. These are
+            # candidates only; crosscheck_research.py must fetch and inspect them.
+            if any(term in topic_context for term in ("japan", "japanese", "driverless", "autonomous transport")):
+                candidates.extend([
+                    {
+                        "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+                        "domain": "www.japan.travel",
+                        "source_type": "official_tourism_guidance",
+                        "link_text": "Japan National Tourism Organization — public transport etiquette",
+                        "discovered_from": "topic-specific official source seed"
+                    },
+                    {
+                        "url": "https://www.mlit.go.jp/Road25/sogoryoku/index.html",
+                        "domain": "www.mlit.go.jp",
+                        "source_type": "official_transport_policy",
+                        "link_text": "Japan MLIT — autonomous mobility implementation",
+                        "discovered_from": "topic-specific official source seed"
+                    }
+                ])
             source_urls = list((draft.get("sources") or [])[:3])
             for lead_path in INBOX.glob("*.json"):
                 try:
