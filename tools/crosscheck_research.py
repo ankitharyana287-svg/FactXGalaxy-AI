@@ -20,7 +20,7 @@ from ai_team import call_openai, call_gemini
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
-ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"}
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org"}
 STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
         "first", "from", "have", "into", "more", "most", "other", "over", "same",
         "some", "than", "that", "their", "there", "these", "this", "those", "through",
@@ -122,11 +122,22 @@ def source_matches_topic(title, body, topic, anchors):
     distinctive = topic_words - broad
     title_overlap = len(distinctive & title_words)
     body_overlap = len(distinctive & body_words)
-    # A named anchor is only a hint. It must be accompanied by a second
-    # topic-specific term so "invisible light" cannot match "invisible air".
+    # Domain-specific guard: microwave drafts must cite pages actually about
+    # microwave ovens/food heating, not unrelated pages that merely mention water.
+    if "microwave" in topic_words or "magnetron" in topic_words:
+        microwave_context = title_words | body_words
+        subject_present = bool({"microwave", "microwaves"} & microwave_context)
+        supporting_terms = {
+            "magnetron", "oven", "ovens", "food", "molecules", "vibrate",
+            "vibration", "heating", "heated", "heat", "conduction", "penetrate"
+        }
+        subject_detail = len(supporting_terms & body_words)
+        return subject_present and subject_detail >= 2
+    # A named anchor is only a hint. It must be accompanied by multiple
+    # topic-specific terms so an unrelated water article cannot match.
     anchor_match = bool(anchors & (title_words | body_words))
     return (title_overlap >= 2 or body_overlap >= 3 or
-            (anchor_match and body_overlap >= 1 and bool(distinctive & body_words)))
+            (anchor_match and body_overlap >= 2 and bool(distinctive & body_words)))
 
 def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
     words = topic_terms(claim)
@@ -138,7 +149,14 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
         score = len(words & sentence_words)
         topic_score = len(topic_words & sentence_words)
         has_anchor = not anchors or bool(anchors & sentence_words) or score >= 2
-        if has_anchor and (score >= 2 or (score >= 1 and topic_score >= 2)):
+        # Microwave evidence must match at least three claim terms (or two plus
+        # two topic terms); a generic magnetron/food mention cannot support claims
+        # about water molecules, composition, or penetration depth.
+        microwave_claim = bool({"microwave", "microwaves", "magnetron"} & words)
+        minimum_score = 3 if microwave_claim else 2
+        if has_anchor and (score >= minimum_score or
+                           (score >= 2 and topic_score >= 2) or
+                           (not microwave_claim and score >= 1 and topic_score >= 2)):
             ranked.append((score + topic_score, sentence.strip()[:700]))
     ranked.sort(key=lambda item: item[0], reverse=True)
     return [sentence for _, sentence in ranked[:limit]]
