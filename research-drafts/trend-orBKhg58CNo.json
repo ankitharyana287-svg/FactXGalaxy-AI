@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T16:22:57.014600+00:00",
+    "checked_at": "2026-12-30T17:00:18.452133+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -157,7 +157,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain any information relevant to the claims about the name-letter effect or the Barnum effect.",
+    "limitations": "The provided retrieved passages contain no information relevant to either of the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

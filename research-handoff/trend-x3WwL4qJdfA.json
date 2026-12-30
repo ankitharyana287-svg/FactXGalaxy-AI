@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-x3WwL4qJdfA",
-  "created_at": "2026-12-30T13:16:19.039316+00:00",
+  "created_at": "2026-12-30T17:00:49.422231+00:00",
   "destination": "Video Generator Agent",
   "topic": "Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?",
   "hook": "Bachpan me sabne suna hoga ki khane me chhipkali girne se khana zehreela ho jata hai. Par kya yeh sach hai?",
@@ -69,7 +69,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
       "domain": "sciencedaily.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "af480ff859bd114106f4b9132fd31dea3d59bf2834b75f7c1ef3dd00254b3f93",
+      "text_sha256": "02ec173a2d36d7ec613e9061452a1da98f0858b28ad78f66cbd5cb0c690bb344",
       "excerpt": "Scientists discover a surprisingly human trait in baboons | ScienceDaily Science News from research organizations Scientists discover a surprisingly human trait in baboons Date: December 24, 2026 Source: PLOS Summary: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Guinea baboons (Papio papio) resting in their outdoor enclosure at the CNRS Primatology Station in Rousset-sur-Arc, France. The openings in the wall behind them lead to the automated touchscreen testing booths, which the baboons can enter whenever they choose. Credit: Nicolas Claidière, CC-BY 4.0 For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards. The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues. Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments "
     }
   ],
@@ -83,7 +83,11 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention House Geckos, chemical poison, or human food."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [
+          "sciencedaily.com"
+        ],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -94,7 +98,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding illnesses caused by geckos falling into food, bacterial infections, or Salmonella."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     }
@@ -126,6 +132,7 @@
     }
   ],
   "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

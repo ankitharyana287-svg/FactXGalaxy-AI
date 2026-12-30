@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T16:20:30.165158+00:00
+- Generated: 2026-12-30T16:55:46.892951+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,7 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [No Fire, No Solder! How Are These Wires Connected #ultrasonicwelding #technologyfacts #shorts](https://www.youtube.com/shorts/Hh69uM5bgqk) — DIDYRA | 7,702 | 2,712.2 | 1.66% | 80.72 |
-| 2 | [മരുഭൂമിയിൽ വൈക്കോൽ കുഴിച്ചിടുന്നത് എന്തിനാണെന്ന് അറിയാമോ? 😳 \| China Desert Technology #facts #china](https://www.youtube.com/shorts/XerPMJNkTQg) — FACT WITH NM | 5,495 | 1,972.5 | 2.00% | 77.88 |
-| 3 | [Why India&#39;s New Foldable Drones Are a Game Changer! #technology #shorts](https://www.youtube.com/shorts/Lit_WsGmvs0) — Decoding by Chirag | 1,413 | 499.1 | 5.52% | 67.67 |
-| 4 | [China Ki Fake Window Ka Business 😱#ViralShorts #AmazingFacts #ChinaFacts #TechnologyFacts #shorts](https://www.youtube.com/shorts/9JaN2BUWcwE) — All FACT  | 1,209 | 425.9 | 4.14% | 64.70 |
-| 5 | [This Goat Walks Like It&#39;s Dancing! 😱🐐 #Shorts #YouTubeShorts](https://www.youtube.com/shorts/rKSggXZAbeI) — Ruhi Facts BD | 1,655 | 546.2 | 1.57% | 64.62 |
-| 6 | [Ek bicycle. Ek missing wheel. AI ko kaise pata chala? #shorts #trending #new #ai #post](https://www.youtube.com/shorts/ub9TnYmZeuQ) — MayBeAI | 290 | 484.9 | 1.38% | 63.24 |
-| 7 | [నీ ఫోన్ నీ మనసు చదువుతుందా? 😳📱 \| Shocking Technology Facts #Shorts#InstagramAlgorithm #TeluguShorts](https://www.youtube.com/shorts/Jp9Krg2evlk) — Ram tech explains  | 682 | 466.5 | 1.32% | 62.79 |
-| 8 | [This Elevator Never Stops! 😱 \| Paternoster Lift #viral #facts](https://www.youtube.com/shorts/oBtKJL_Kz5g) — AdilKfacts | 814 | 483.2 | 0.00% | 61.82 |
-| 9 | [1990s Ka Computer vs Aaj Ka AI — Waqt Badal Gaya Hai! #shorts](https://www.youtube.com/shorts/LnYOcRNmZlk) — HowItWork | 234 | 468.0 | 0.00% | 61.51 |
-| 10 | [Claude AI Spying on Users? Hidden Software Raises Alarm! @infoaddawithswati  #shorts #claude #ai](https://www.youtube.com/shorts/aOYkimrWzcw) — Infoaddawithswati  | 662 | 283.9 | 3.62% | 60.15 |
+Trend report not available in this run.
 
 ## Weekly content direction
 

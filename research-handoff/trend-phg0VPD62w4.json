@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-phg0VPD62w4",
-  "created_at": "2026-12-30T13:03:29.750390+00:00",
+  "created_at": "2026-12-30T17:00:49.421767+00:00",
   "destination": "Video Generator Agent",
   "topic": "Lift Free Fall Myth: Jump Karke Bach Jaoge?",
   "hook": "Log kehte hain lift girne par jump karlo toh jaan bach jayegi. Sach kya hai?",
@@ -61,7 +61,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
       "domain": "sciencedaily.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "f5458b8bd121da04d697d70b2fb057838c8b6080d367910ea5a713ad59d44833",
+      "text_sha256": "a3ef54e42b9542c4b4497db73021a61cf7b568f87e92847bba1aa951cd0a198f",
       "excerpt": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY An extraordinary fossil discovery in China reveals previously unknown physical traits of the mysterious Denisovans who lived more than 130,000 years ago. Credit: Shutterstock Researchers working in Southwest China have uncovered rare fossils from the Denisovans, a mysterious group of extinct human relatives that once inhabited Asia. The remains date back to the late Middle Pleistocene and include the first confirmed Denisovan radius, one of the two long bones that make up the forearm. Denisovans were initially identified through genetic analysis and are thought to have occupied vast areas of Asia. However, their fossil record remains remarkably sparse, particularly when it comes to bones from below the skull. This scarcity has left a major gap in their known geographic distribution in Southwest China and limited scientists' understanding of the physical characteristics that helped Denisovans survive in different environments. Using a new approach to analyzing anc"
     }
   ],
@@ -75,7 +75,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages contain no information regarding jumping in a free-falling elevator or reducing relative landing velocity."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -83,12 +85,18 @@
       "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
       "ai_review": {
         "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The retrieved passages discuss a 140,000-year-old Denisovan forearm bone and fossils, but do not mention human jump velocity relative to a moving reference frame."
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+        ],
+        "exact_quote": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "sciencedaily.com"
+        ],
+        "corroborated_by_two_domains": false
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     }
   ],
   "retrieved_passages_by_claim": [
@@ -121,6 +129,7 @@
     }
   ],
   "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

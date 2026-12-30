@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:22:43.615824+00:00",
+  "generated_at": "2026-12-30T17:00:05.224866+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -7,6 +7,7 @@
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 2,
+      "bing_news_direct_publisher_urls": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
@@ -17,6 +18,7 @@
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
@@ -27,27 +29,8 @@
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
       "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "5be171d5db4c.json",
-      "query": "nearly percent people yearlong still sticking year resolutions",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 1,
-      "saved_candidates": 1,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "9fdfa66d4198.json",
-      "query": "strawberry leaves contain antioxidant polyphenols the fruit itself",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 1,
-      "saved_candidates": 1,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
@@ -57,6 +40,7 @@
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
@@ -67,11 +51,34 @@
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 4,
+      "bing_news_direct_publisher_urls": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
-      "rejected_low_overlap": 3
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-phg0VPD62w4.json",
+      "query": "lift sath aapki speed bhi hoti free fall",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-x3WwL4qJdfA.json",
+      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 2,
+  "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n
