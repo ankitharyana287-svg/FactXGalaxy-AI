@@ -14,6 +14,15 @@ def main():
     REPORTS.mkdir(exist_ok=True)
     rows, seen = [], {}
     recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
+    # Always include drafts explicitly queued for a focused evidence audit.
+    priority = []
+    for candidate in DRAFTS.glob("*.json"):
+        try:
+            if json.loads(candidate.read_text(encoding="utf-8")).get("force_research_review"):
+                priority.append(candidate)
+        except Exception:
+            pass
+    recent = list(dict.fromkeys(priority + recent))
     for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
