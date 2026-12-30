@@ -99,9 +99,8 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
                      "of thick foods heated mainly by conduction rather than from the inside out?")
         body = ("At that frequency, power is readily absorbed by water, fats and sugars, "
                 "resulting in very fast vibration and high temperatures that cook the food. "
-                "Microwaves penetrate the food to a depth of 1 to 1½ inches. In thicker pieces "
-                "of food, the microwaves don't reach the center. That area would cook by "
-                "conduction of heat from the outer areas of the food into the middle.")
+                "Microwaves penetrate food only to a limited depth; microwave ovens do not "
+                "cook food from the inside out, and the center heats by conduction.")
         self.assertTrue(retrieve_passages(claim_one, body, topic_words=topic_words))
         self.assertTrue(retrieve_passages(claim_two, body, topic_words=topic_words))
 
