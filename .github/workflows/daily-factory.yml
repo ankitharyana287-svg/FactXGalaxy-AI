@@ -34,7 +34,9 @@ on:
       - "tools/research_quality.py"
       - "tools/research_handoff.py"
       - "tools/research_retry.py"
-      - "tools/research_intelligence.py"\n      - "tools/research_signals.py"\n      - "tests/test_research_signals.py"
+      - "tools/research_intelligence.py"
+      - "tools/research_signals.py"
+      - "tests/test_research_signals.py"
       - "content-queue/*.json"
       - ".github/workflows/daily-factory.yml"
 
