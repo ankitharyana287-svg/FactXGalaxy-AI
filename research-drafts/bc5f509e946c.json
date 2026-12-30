@@ -1,0 +1,313 @@
+{
+  "title": "Geminids Above the Road to a New Year",
+  "hook": "Dekho kaise Geminids meteor shower ne southern China ke aasmaan ko roshan kiya!",
+  "voiceover": "Kya aapko pata hai Earth kaise meteor shower se guzarti hai? December 15th, 2026 ko capture kiya gaya yeh composite picture dikhata hai ki kaise Geminids Meteor Shower aasmaan mein streak karta hai. Jab Earth Sun ke orbit mein chalti hai, toh yeh comets aur asteroids ke chode hue dust aur rock se pass hoti hai. Geminids ke liye parent body asteroid 3200 Phaethon hai. Har grain atmosphere mein fast speed se slam karta hai aur air ko heat karke glow karta hai. Horizon ke paas Carina Nebula aur Milky Way bhi dikhte hain. New Year mein Quadrantids January 3rd ke aaspaas peak karega!",
+  "key_points": [
+    "Composite picture captures the Geminids Meteor Shower over southern China on December 15th, 2026.",
+    "Parent body for the Geminids is asteroid 3200 Phaethon.",
+    "Grains slam into Earth's atmosphere, heating the air and glowing briefly.",
+    "Carina Nebula and the Milky Way appear along the horizon.",
+    "The Quadrantids meteor shower will peak around January 3rd in the New Year."
+  ],
+  "caveat": "This YouTube Shorts draft is UNVERIFIED and created strictly from the provided APOD text source without independent fact-checking.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Geminids Meteor Shower Over Southern China",
+      "visual_type": "science",
+      "visual": "Composite picture showing Geminids streaking across the sky over 40 minutes on December 15th, 2026."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Asteroid 3200 Phaethon's Trail",
+      "visual_type": "science",
+      "visual": "Illustration or simulation of Earth orbiting the Sun and passing through asteroid and comet debris."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Atmospheric Entry and Glowing Air",
+      "visual_type": "science",
+      "visual": "Close-up animation of space dust slamming into Earth's atmosphere and glowing."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Carina Nebula and Milky Way",
+      "visual_type": "science",
+      "visual": "View of the horizon where the road meets the sky featuring the Carina Nebula and Milky Way."
+    },
+    {
+      "duration_seconds": 5,
+      "caption": "Look for Quadrantids in the New Year",
+      "visual_type": "science",
+      "visual": "Starry night sky graphic pointing to upcoming meteor shower peaks around January 3rd."
+    }
+  ],
+  "description": "Explore the APOD for December 30, 2026 featuring the Geminids meteor shower above the road to a New Year, captured over southern China from asteroid 3200 Phaethon's debris.",
+  "hashtags": [
+    "#NASA",
+    "#APOD",
+    "#Geminids",
+    "#MeteorShower",
+    "#Astronomy",
+    "#Space"
+  ],
+  "claims_to_check": [
+    "Geminids Meteor Shower parent body is asteroid 3200 Phaethon.",
+    "Quadrantids peak around January 3rd with limited interference from moonlight."
+  ],
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+  ],
+  "source_name": "nasa.gov",
+  "source_title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+  "research_model": "Gemini",
+  "source_text_sha256": "d0cd9b1f2bdd9859eecda341320604fad9d9ba4bd93d96d5589c90cf0ea93218",
+  "source_fetched_at": "2026-12-30T06:39:01.008885+00:00",
+  "source_domain": "science.nasa.gov",
+  "source_published": "2026-12-30T05:05:00+00:00",
+  "source_excerpt": "APOD: 2026 December 30 - Geminids Above the Road to a New Year - NASA Science Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "bc5f509e946c",
+  "draft_id": "ad62ca1592af",
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/plus/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/socialmedia/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/nasa-media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/multimedia/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://plus.nasa.gov/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    },
+    {
+      "url": "https://www.nasa.gov/images/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+    }
+  ],
+  "primary_source_scan_at": "2026-12-30T06:38:18.095879+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T06:39:11.695439+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ESA",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "domain": "esa.int",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "cdad583db4f670aca7439ba3de60cd57e9200adfcb0e9df205b4b4f5722fc6ac",
+        "excerpt": "Gaia unveils two-billion-star map of our galaxy and beyond Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Gaia ] [ Science ] Gaia unveils two-billion-star map of our galaxy and beyond 02 DEC. 2026 publication date The European Space Agency ’s Milky Way-mapper, Gaia , has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings. There have been several intermediate Gaia data releases over the past decade, each of which has fundamentally changed our view of the Milky Way galaxy and wider cosmos. Yet despite their profound scientific impact, these were previews of the main event: Gaia Data Release 4, the mission’s first principal data release. Media modal copy url 0 favorites publication date 0 Views The Milky Way galaxy and its neighbours (edge-on) Explore The Milky Way in full colour from Gaia’s Data Release 4 Explore The Milky Way galaxy and its neighbours (face-on) Explore Released today, this dataset is what Gaia was built for. Gathered over 66 months, it contains more than 400 TB of new information about our cosmic surroundings: a colossal 1.5 trillion observations of 2.8 billion stars and other celestial objects in our galaxy and beyond. "
+      },
+      {
+        "source_name": "ScienceDaily",
+        "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "110b8ceac5e43440fe186b5c6b20207c0f1ad3a0bebd795525a295c2d70a0813",
+        "excerpt": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY An extraordinary fossil discovery in China reveals previously unknown physical traits of the mysterious Denisovans who lived more than 130,000 years ago. Credit: Shutterstock Researchers working in Southwest China have uncovered rare fossils from the Denisovans, a mysterious group of extinct human relatives that once inhabited Asia. The remains date back to the late Middle Pleistocene and include the first confirmed Denisovan radius, one of the two long bones that make up the forearm. Denisovans were initially identified through genetic analysis and are thought to have occupied vast areas of Asia. However, their fossil record remains remarkably sparse, particularly when it comes to bones from below the skull. This scarcity has left a major gap in their known geographic distribution in Southwest China and limited scientists' understanding of the physical characteristics that helped Denisovans survive in different environments. Using a new approach to analyzing anc"
+      }
+    ],
+    "primary_sources_reviewed": [
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "d0cd9b1f2bdd9859eecda341320604fad9d9ba4bd93d96d5589c90cf0ea93218",
+        "excerpt": "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Airc",
+        "claim_passages": [
+          {
+            "claim": "Geminids Meteor Shower parent body is asteroid 3200 Phaethon.",
+            "exact_passages": []
+          },
+          {
+            "claim": "Quadrantids peak around January 3rd with limited interference from moonlight.",
+            "exact_passages": [
+              "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam"
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/news/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "eb2d8251761fd2727a78a9bb0b1db718d4ebb9cd5de3d1db6bafb22584e83262",
+        "excerpt": "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA",
+        "claim_passages": [
+          {
+            "claim": "Geminids Meteor Shower parent body is asteroid 3200 Phaethon.",
+            "exact_passages": []
+          },
+          {
+            "claim": "Quadrantids peak around January 3rd with limited interference from moonlight.",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Geminids Meteor Shower parent body is asteroid 3200 Phaethon.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided retrieved passages mention the Geminids Meteor Shower or asteroid 3200 Phaethon."
+      },
+      {
+        "claim": "Quadrantids peak around January 3rd with limited interference from moonlight.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided retrieved passages mention the Quadrantids or their peak date and moonlight conditions."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Geminids Meteor Shower parent body is asteroid 3200 Phaethon.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "domain": "esa.int",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "The dataset contains new observations of asteroids and comets in the Solar System (including the biggest-ever catalogue of asteroid spectra , suspected asteroid moons, and the most precise comet on-sky positions ever measured), the largest-ever catalogue of millions of binary and multiple star systems, star clusters, microlensing events in our galaxy (some revealing possible stellar-mass black holes), millions of galaxies and quasars that help anchor our map of the sky – and more."
+            ]
+          },
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/news/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "Quadrantids peak around January 3rd with limited interference from moonlight.",
+        "sources": [
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "domain": "esa.int",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Media modal copy url 0 favorites publication date 0 Views Gaia’s new data release reveals 23 dormant black holes explore (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views A pile-up of temperate giant exoplanets Thousands of new possible exoplanets The release enables the first comprehensive census of temperate giant planets – worlds more massive than Jupiter – around other stars in the Milky Way.",
+              "This exciting discovery, made possible by how the black holes make their companion stars ‘wobble’, includes two new record-breakers: the most massive dormant black hole ever found (as massive as 37 Suns) and the closest known one to Earth (still safely distant, at around 650 light-years away).",
+              "It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings."
+            ]
+          },
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam"
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/news/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages do not contain information addressing either of the claims.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}

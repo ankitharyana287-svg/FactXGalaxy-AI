@@ -1,0 +1,15 @@
+{
+  "id": "c098d52184ec",
+  "source_name": "East Japan Railway Company",
+  "title": "JR East — Train Desk Phone Call Guidance",
+  "feed_summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification.",
+  "source_url": "https://www.jreast.co.jp/en/traindesk/",
+  "published": "",
+  "publisher_domain": "jreast.co.jp",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-HdtJ-N5-P5w.json",
+  "topic_overlap": 3,
+  "discovered_at": "2026-12-30T06:37:24.088256+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+}

@@ -71,7 +71,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T05:09:13.680004+00:00",
+    "checked_at": "2026-12-30T06:38:44.278560+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -99,14 +99,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information addressing whether scientific literature recognizes a correlation between name initials and core personality traits."
+        "explanation": "None of the provided passages mention name initials or core personality traits."
       },
       {
         "claim": "How does the Barnum effect specifically influence people's belief in alphabet-based personality readings?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not mention the Barnum effect or alphabet-based personality readings."
+        "explanation": "None of the provided passages mention the Barnum effect or alphabet-based personality readings."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -134,7 +134,10 @@
             "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
-            "exact_passages": []
+            "exact_passages": [
+              "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief.",
+              "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself."
+            ]
           },
           {
             "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
@@ -145,10 +148,10 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages do not contain any text or exact passages addressing the claims, leaving the information completely insufficient to evaluate them.",
+    "limitations": "The provided retrieved passages do not contain information addressing either of the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T05:08:08.591837+00:00",
+  "primary_source_scan_at": "2026-12-30T06:38:18.313592+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

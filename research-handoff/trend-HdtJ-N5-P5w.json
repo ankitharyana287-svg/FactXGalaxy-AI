@@ -1,49 +1,42 @@
 {
   "handoff_id": "trend-HdtJ-N5-P5w",
-  "created_at": "2026-12-30T05:09:14.907125+00:00",
+  "created_at": "2026-12-30T06:39:11.746647+00:00",
   "destination": "Video Generator Agent",
-  "topic": "Japan ke yeh 3 ajeeb rules jo sirf wahi hote hain!",
-  "hook": "Kya aapko pata hai ki duniya ke ek desh mein raste par kachra fekna illegal nahi hai, par kuch aur ajeeb hi chizein hoti hain?",
-  "voiceover": "Japan apni unique technology aur lifestyle ke liye jana jata hai, lekin wahan ke kuch social rules baaki duniya se bilkul alag hain. Wahan public transport mein zorr se baat karna ya phone par call sunna rude maana jata hai. Kuch reports kehti hain ki office culture mein bhi wahan extra hours kaam karna ek common habit hai. Iske alawa, wahan bina driver ke chalne wali public transport services par bhi tezi se kaam chal raha hai. Kya aap aise desh mein rehna pasand karenge jahan itne strict social codes ho? Comment mein batao!",
+  "topic": "Japan ke public transport ke 2 interesting rules!",
+  "hook": "Japan ki trains mein phone call karne ke rules interesting hain—aur Shinkansen mein ek khaas exception bhi hai!",
+  "voiceover": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye. Lekin Shinkansen ke liye JR Central ki official guide ek useful detail batati hai: apni seat par voice call na karein. Zaroori call karni ho, to cars ke beech wale deck area mein ja sakte hain. Yaani har train operator ki guidance ek jaisi nahi hoti. Japan travel karte waqt local instructions follow karna best hai.",
   "key_points": [
-    "Japan mein public transport mein phone par baat karna ya shor machana anuchit maana jata hai.",
-    "Wahan ke corporate culture mein lambe working hours ek common practice batayi jati hai.",
-    "Autonomous yaani driverless public transport par wahan kafi experiment ho rahe hain."
+    "Japan National Tourism Organization ke mutabik, trains aur buses mein phone par baat karne se bachna aur awaaz dheemi rakhna achhe manners ka hissa hai.",
+    "JR Central ki official Shinkansen guide ke mutabik, seat par voice call nahi karni chahiye; zaroori call ke liye cars ke beech deck area ka use karne ki salah di gayi hai."
   ],
-  "caveat": "Yeh sabhi baatein general observations aur media reports par aadharit hain, har Japanese citizen ya city par yeh same rule laagu ho yeh zaroori nahi.",
+  "caveat": "Yeh travel-etiquette guidance hai, Japan bhar mein lagu koi ek universal criminal law nahi. Train operators aur services ke rules alag ho sakte hain.",
   "scenes": [
     {
       "duration_seconds": 6,
-      "caption": "Japan ki ek busy street ya subway ka shot",
+      "caption": "Japan ki train aur busy station",
       "visual_type": "Stock Video",
-      "visual": "Tokyo ki shant subah ya subway station ka wide angle shot jahan log chupchaap chal rahe hain."
-    },
-    {
-      "duration_seconds": 7,
-      "caption": "Public transport etiquette",
-      "visual_type": "Stock Animation",
-      "visual": "Ek phone icon par cross ka sign aur ek shant vyakti ka animated icon."
-    },
-    {
-      "duration_seconds": 7,
-      "caption": "Office culture",
-      "visual_type": "Stock Video",
-      "visual": "Office desk par laptop ke sath kaam karte hue log, rat ke samay roshni mein."
+      "visual": "Tokyo station ya Japan train platform ka wide cinematic shot."
     },
     {
       "duration_seconds": 8,
-      "caption": "Future tech and transport",
+      "caption": "Phone silent rakhein, call avoid karein",
+      "visual_type": "Stock Animation",
+      "visual": "Train passenger phone silent mode par set karta hua, quiet carriage atmosphere."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Shinkansen mein call ka exception",
       "visual_type": "Stock Video",
-      "visual": "Ek futuristic train ya automated bus sadak par chalti hui."
+      "visual": "Shinkansen train interior aur cars ke beech deck/corridor ka shot."
     },
     {
       "duration_seconds": 7,
-      "caption": "Aapki kya rai hai?",
+      "caption": "Local instructions follow karein",
       "visual_type": "Text Motion Graphics",
-      "visual": "Bold text on screen: 'Would you live here?' with comment icon flashing."
+      "visual": "On-screen text: Respect local train etiquette."
     }
   ],
-  "description": "Japan ke kuch unique social norms aur futuristic technologies ke baare mein jaaniye is short video mein. Yeh draft unverified hai aur iski satyata ki pushti primary sources se karni zaroori hai.",
+  "description": "Japan ke public transport etiquette par do official travel/railway guides se sourced facts. Phone-call guidance service ke hisaab se vary kar sakti hai.",
   "hashtags": [
     "#JapanCulture",
     "#TechFacts",
@@ -52,38 +45,290 @@
     "#WorldFacts"
   ],
   "primary_sources": [
-    "https://www.youtube.com/shorts/HdtJ-N5-P5w"
+    "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
   ],
   "source_provenance": {
-    "publisher": "",
-    "publisher_title": "",
+    "publisher": "Japan National Tourism Organization — public transport etiquette",
+    "publisher_title": "Understanding and Mastering Japanese Manners and Etiquette",
     "published_at": "",
-    "fetched_at": "",
-    "text_sha256": ""
+    "fetched_at": "2026-12-30T06:38:22.046845+00:00",
+    "text_sha256": "f5b6f9b776beb2fd1ff8b56bf09fa9101b687fe2b31a381c86778c84f514ea65"
   },
-  "independent_evidence": [],
-  "primary_source_candidates": [],
-  "primary_sources_reviewed": [],
+  "independent_evidence": [
+    {
+      "source_name": "Central Japan Railway Company",
+      "title": "JR Central — Shinkansen Mobile Phone Guidance",
+      "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+      "domain": "jr-central.co.jp",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "79f1ce114974cbfbe58824206f4ff05ff3238fbd670fc81dc0cef9f36086454c",
+      "excerpt": "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen? How to buy tickets? Where to put luggage? How to read signs? Read this, and you will become a \"Shinkansen Master\"! Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route. The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route. Since 1964, we have maintained a perfect safety record with on board passenger fatalities, uniting the nation’s economy and culture. Dedicated to safety, precision, and comfort, we ensure every guest enjoys a flawless journey. Let the Tokaido Shinkansen—where tradition meets innovation—become an unforgettable part of your story. Why Choose Shinkansen? Where Moving Becomes a Moving Memory The Shinkansen is more than just a high-speed train; it is a space where Japanese culture and Omotenashi (hospitality) come together. We turn the time between cities into a highlight of your adventure, ensuring that the journey itself is as enriching as the destination. Discover how we elevate your travel experience. Watch the film Direct City-to-City Access Skip the airport transfers and long security lines. Travel from Tokyo Station to Shin-Osaka in just 2 hours 21 minutes. Since stations are in the city center, your sightseeing adventure begins the moment you arrive. Unmatched Frequency & Punctuality With \"Nozomi\" trains departing every few minutes during peak times, your schedule stays "
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "domain": "technologyreview.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "90980ffe327385a61cc39eccded824b7e52a13965f78ef7661f38421e7be98c1",
+      "excerpt": "When migrants die near the border, federal surveillance could reveal how, and who was responsible. But local investigators never find out. | MIT Technology Review Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , "
+    }
+  ],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "Japan National Tourism Organization — public transport etiquette",
+      "discovered_from": "topic-specific official source seed"
+    },
+    {
+      "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+      "domain": "global.jr-central.co.jp",
+      "source_type": "official_rail_operator",
+      "link_text": "JR Central — Shinkansen mobile phone guidance",
+      "discovered_from": "topic-specific official source seed"
+    },
+    {
+      "url": "https://www.japan.travel/en/us/trade",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/us/newsletter/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/news/coronavirus/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/hokkaido/hokkaido/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/tohoku/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/tohoku/aomori/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/tohoku/akita/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/tohoku/iwate/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    },
+    {
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/destinations/tohoku/yamagata/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "",
+      "discovered_from": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "Japan National Tourism Organization — public transport etiquette",
+      "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+      "domain": "japan.travel",
+      "source_type": "official_tourism_guidance",
+      "text_sha256": "f5b6f9b776beb2fd1ff8b56bf09fa9101b687fe2b31a381c86778c84f514ea65",
+      "excerpt": "Understanding and Mastering Japanese Manners and Etiquette | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) HOME Back Destinations All Hokkaido Tohoku Aomori Akita Iwate Yamagata Miyagi Fukushima Hokuriku Shinetsu Niigata Toyama Ishikawa Fukui Nagano Kanto Tokyo Kanagawa Chiba Saitama Ibaraki Tochigi Gunma Tokai Yamanashi Shizuoka Gifu Aichi Mie Kansai Kyoto Osaka Shiga Hyogo Nara Wakayama Chugoku Tottori Shimane Okayama Hiroshima Yamaguchi Shikoku Tokushima Kagawa Ehime Kochi Kyushu Fukuoka Saga Nagasaki Oita Kumamoto Miyazaki Kagoshima Okinawa Major cities Hokkaido Sapporo Asahikawa Hakodate Kushiro Tohoku Sendai Aomori Akita Morioka Tsuruoka Fukushima Hokuriku Shinetsu Kanazawa Niigata Toyama Nagano Matsumoto Fukui Kanto",
+      "claim_passages": [
+        {
+          "claim": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye.",
+          "exact_passages": [
+            "Understanding and Mastering Japanese Manners and Etiquette | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (Eng",
+            "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+            "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE Understanding and Mastering Japanese Manners and Etiquette OVERVIEW KEYWORDS HOME Stories & Guides Understanding and Mastering Japanese Manners and Etiquette The Japan Tourism Agency has published \"Travel Etiquette for the future\".",
+            "Basic Etiquette Japan has many culturally unique social customs and forms of showing respect."
+          ]
+        },
+        {
+          "claim": "JR Central ki official Shinkansen guide ke mutabik, passengers ko apni seat par voice calls se bachna chahiye aur zaroori call ke liye cars ke beech deck area mein jaana chahiye.",
+          "exact_passages": [
+            "Understanding and Mastering Japanese Manners and Etiquette | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (Eng",
+            "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE Understanding and Mastering Japanese Manners and Etiquette OVERVIEW KEYWORDS HOME Stories & Guides Understanding and Mastering Japanese Manners and Etiquette The Japan Tourism Agency has published \"Travel Etiquette for the future\".",
+            "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "JR Central — Shinkansen mobile phone guidance",
+      "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+      "domain": "jr-central.co.jp",
+      "source_type": "official_rail_operator",
+      "text_sha256": "79f1ce114974cbfbe58824206f4ff05ff3238fbd670fc81dc0cef9f36086454c",
+      "excerpt": "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen? How to buy tickets? Where to put luggage? How to read signs? Read this, and you will become a \"Shinkansen Master\"! Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route. The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route. Since 1964, we have maintained a perfect safety record with on board passenger fatalities, uniting the nation’s economy and culture. Dedicated to safety, precision, and comfort, we ensure every guest enjoys a flawless journey. Let the Tokaido Shinkansen—where tradition meets innovation—become an unforgettable part of your story. Why Choose Shinkansen? Where Moving Becomes a Moving Memory The Shinkansen is more than just a high-speed train; it is a space where Japanese culture and Omotenashi (hospitality) come together. We turn the time between cities into a highlight of your adventure, ensuring that the journey itself is as enriching as the destination. Discover how we elevate your travel experience. Watch the film Direct City-to-City Access Skip the airport transfers and long security lines. Travel from Tokyo Station to Shin-Osaka in just 2 hours 21 minutes. Since stations are in the city center, your sightseeing adventure begins the moment you arrive. Unmatched Frequency & Punctuality With \"Nozomi\" trains departing every few minutes during peak times, your schedule stays ",
+      "claim_passages": [
+        {
+          "claim": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye.",
+          "exact_passages": [
+            "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route.",
+            "Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route."
+          ]
+        },
+        {
+          "claim": "JR Central ki official Shinkansen guide ke mutabik, passengers ko apni seat par voice calls se bachna chahiye aur zaroori call ke liye cars ke beech deck area mein jaana chahiye.",
+          "exact_passages": [
+            "If you need to take a call, we recommend stepping into the deck area between the cars.",
+            "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+            "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route.",
+            "For a trip between Tokyo and Osaka, the Shinkansen consumes about 1/8th the energy and emits only 1/12th the CO2 per seat compared to airplanes."
+          ]
+        }
+      ]
+    }
+  ],
   "claim_checks": [
     {
-      "claim": "Kya Japan ke saare public transport mein phone par baat karna kanooni ya samajik taur par puri tarah pratibandhit hai?",
+      "claim": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye.",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
+        "claim": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages from the Japan National Tourism Organization guide discuss Japanese manners and etiquette generally, but do not contain any specific statements about avoiding phone calls or keeping voices low in trains and buses."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
     {
-      "claim": "Kya Japan ke sabhi offices mein extra working hours compulsory ya standard practice hain?",
+      "claim": "JR Central ki official Shinkansen guide ke mutabik, passengers ko apni seat par voice calls se bachna chahiye aur zaroori call ke liye cars ke beech deck area mein jaana chahiye.",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
+        "claim": "JR Central ki official Shinkansen guide ke mutabik, passengers ko apni seat par voice calls se bachna chahiye aur zaroori call ke liye cars ke beech deck area mein jaana chahiye.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://global.jr-central.co.jp/en/goldenroute/shinkansen/"
+        ],
+        "exact_quote": "If you need to take a call, we recommend stepping into the deck area between the cars.",
+        "explanation": "The JR Central official rail operator guide explicitly states that if passengers need to take a call, they recommend stepping into the deck area between the cars."
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     }
   ],
-  "retrieved_passages_by_claim": [],
-  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Japan National Tourism Organization ke guide ke mutabik, trains aur buses mein phone par baat karne se bachna chahiye aur awaaz dheemi rakhni chahiye.",
+      "sources": [
+        {
+          "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+          "domain": "jr-central.co.jp",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route.",
+            "Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route."
+          ]
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+          "domain": "japan.travel",
+          "source_type": "official_tourism_guidance",
+          "exact_passages": [
+            "Understanding and Mastering Japanese Manners and Etiquette | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (Eng",
+            "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko",
+            "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE Understanding and Mastering Japanese Manners and Etiquette OVERVIEW KEYWORDS HOME Stories & Guides Understanding and Mastering Japanese Manners and Etiquette The Japan Tourism Agency has published \"Travel Etiquette for the future\".",
+            "Basic Etiquette Japan has many culturally unique social customs and forms of showing respect."
+          ]
+        },
+        {
+          "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+          "domain": "jr-central.co.jp",
+          "source_type": "official_rail_operator",
+          "exact_passages": [
+            "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route.",
+            "Book Shinkansen The Heart of Japan: Pulsing Through the Golden Route."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "JR Central ki official Shinkansen guide ke mutabik, passengers ko apni seat par voice calls se bachna chahiye aur zaroori call ke liye cars ke beech deck area mein jaana chahiye.",
+      "sources": [
+        {
+          "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+          "domain": "jr-central.co.jp",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "If you need to take a call, we recommend stepping into the deck area between the cars.",
+            "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+            "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route.",
+            "For a trip between Tokyo and Osaka, the Shinkansen consumes about 1/8th the energy and emits only 1/12th the CO2 per seat compared to airplanes."
+          ]
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "domain": "technologyreview.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "| MIT Technology Review Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office."
+          ]
+        },
+        {
+          "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+          "domain": "japan.travel",
+          "source_type": "official_tourism_guidance",
+          "exact_passages": [
+            "Understanding and Mastering Japanese Manners and Etiquette | Guide | Travel Japan - Japan National Tourism Organization (Official Site) Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (Eng",
+            "Share your travel photos with us by hashtagging your images with #visitjapanjp GUIDE Understanding and Mastering Japanese Manners and Etiquette OVERVIEW KEYWORDS HOME Stories & Guides Understanding and Mastering Japanese Manners and Etiquette The Japan Tourism Agency has published \"Travel Etiquette for the future\".",
+            "Fuji Tokyo Island Zao Yakushima Japan Alps Towada Outdoors Niseko Minakami Nagano Miyazaki Miyako Ishigaki Island Tradition Kyoto Hongu Kiso Koka & Shigaraki Nara Hida Takayama Cuisine Fukuoka Osaka Sapporo Ginza, Nihonbashi Ise Kanazawa Art Kanazawa Setouchi Kiyosato Hakone Roppongi Relaxation Beppu & Yufuin (Onsen) Miyako Island Suwa Ginzan Onsen Nagasaki Islands Cities Yokohama Sendai Osaka Hiroshima Vacation Style New Discoveries or Slow Travel Kumano Kodo Fukui Shimane Shonai Shikoku Karst Island Adventure Oki Amami Oshima Nagasaki Sado Hot Spring Retreat Beppu Hakone Kusatsu Kinosaki Hachimantai Culture Travel Kyoto Nikko Nara Kanazawa Omihachiman Aizuwakamatsu National Parks Shiretoko"
+          ]
+        },
+        {
+          "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+          "domain": "jr-central.co.jp",
+          "source_type": "official_rail_operator",
+          "exact_passages": [
+            "If you need to take a call, we recommend stepping into the deck area between the cars.",
+            "Shinkansen Perfect Guide: Tickets & Tips | Golden Route with the Shinkansen Shinkansen PERFECT GUIDE v.1.1 Make Your Journey the Highlight of Your Trip Shinkansen Perfect Guide Do you have any anxiety about riding the Shinkansen?",
+            "The Tokaido Shinkansen is more than transport; it is the vital artery of Japan’s Golden Route.",
+            "For a trip between Tokyo and Osaka, the Shinkansen consumes about 1/8th the energy and emits only 1/12th the CO2 per seat compared to airplanes."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "MIXED",
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

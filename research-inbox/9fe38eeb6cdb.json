@@ -1,0 +1,15 @@
+{
+  "id": "9fe38eeb6cdb",
+  "source_name": "Japan National Tourism Organization",
+  "title": "Japan National Tourism Organization — Public Transport Etiquette",
+  "feed_summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification.",
+  "source_url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+  "published": "",
+  "publisher_domain": "japan.travel",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-HdtJ-N5-P5w.json",
+  "topic_overlap": 3,
+  "discovered_at": "2026-12-30T06:37:24.087981+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a full article. Verify original publisher source and every claim."
+}
