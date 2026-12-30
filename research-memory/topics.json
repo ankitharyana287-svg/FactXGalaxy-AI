@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:08:51.051233+00:00",
+  "updated_at": "2026-12-30T04:26:24.437586+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -2776,6 +2776,84 @@
         "ही"
       ],
       "trend_score_at_first_seen": 0.0
+    },
+    {
+      "title": "What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary",
+      "first_seen": "2026-12-30T04:26:24.437586+00:00",
+      "source_url": "https://www.youtube.com/shorts/x3WwL4qJdfA",
+      "source_video_id": "x3WwL4qJdfA",
+      "topic_tokens": [
+        "documentary",
+        "falls",
+        "food",
+        "happens",
+        "if",
+        "lizard",
+        "science"
+      ],
+      "trend_score_at_first_seen": 61.96
+    },
+    {
+      "title": "This Glass Survives a Hammer… Then Explodes 🤯 #sciencefacts  #shorts",
+      "first_seen": "2026-12-30T04:26:24.437586+00:00",
+      "source_url": "https://www.youtube.com/shorts/j0aeyhUU0CY",
+      "source_video_id": "j0aeyhUU0CY",
+      "topic_tokens": [
+        "explodes",
+        "glass",
+        "hammer",
+        "sciencefacts",
+        "survives",
+        "then"
+      ],
+      "trend_score_at_first_seen": 45.64
+    },
+    {
+      "title": "Aapka Dimaag Aapko Dhoka Deta Hai! 😱🧠 | Mind Blowing Science Facts #shorts",
+      "first_seen": "2026-12-30T04:26:24.437586+00:00",
+      "source_url": "https://www.youtube.com/shorts/cmTlcSSetH0",
+      "source_video_id": "cmTlcSSetH0",
+      "topic_tokens": [
+        "aapka",
+        "aapko",
+        "blowing",
+        "deta",
+        "dhoka",
+        "dimaag",
+        "facts",
+        "mind",
+        "science"
+      ],
+      "trend_score_at_first_seen": 45.07
+    },
+    {
+      "title": "Samundar Ke Neeche Ek Aur Samundar?! 🤯 #facts #viral #shorts #interesting",
+      "first_seen": "2026-12-30T04:26:24.437586+00:00",
+      "source_url": "https://www.youtube.com/shorts/7lP66TApmHs",
+      "source_video_id": "7lP66TApmHs",
+      "topic_tokens": [
+        "facts",
+        "interesting",
+        "neeche",
+        "samundar"
+      ],
+      "trend_score_at_first_seen": 36.12
+    },
+    {
+      "title": "♥️Human Body Ke 2 Amazing Science Facts#shorts#facts #viral #trending #youtubeshorts",
+      "first_seen": "2026-12-30T04:26:24.437586+00:00",
+      "source_url": "https://www.youtube.com/shorts/NkW6OdonVP0",
+      "source_video_id": "NkW6OdonVP0",
+      "topic_tokens": [
+        "amazing",
+        "body",
+        "facts",
+        "human",
+        "science",
+        "trending",
+        "youtubeshorts"
+      ],
+      "trend_score_at_first_seen": 31.97
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

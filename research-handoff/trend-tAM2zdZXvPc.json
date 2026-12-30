@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-tAM2zdZXvPc",
-  "created_at": "2026-12-29T17:11:21.512722+00:00",
+  "created_at": "2026-12-30T04:28:07.104976+00:00",
   "destination": "Video Generator Agent",
   "topic": "Galti se delete hua data? Stop using this trick!",
   "hook": "Galti se important file delete ya format kar di? Ruko, pehle yeh jaan lo!",
@@ -65,14 +65,16 @@
       "ai_review": {
         "status": "NOT_CHECKED",
         "explanation": "No exact claim-level review was returned."
-      }
+      },
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "Kya Recuva jaise free tools sabhi prakar ke formatted drives se 100% data recover kar sakte hain?",
       "ai_review": {
         "status": "NOT_CHECKED",
         "explanation": "No exact claim-level review was returned."
-      }
+      },
+      "exact_quote_found_in_retrieved_passage": false
     }
   ],
   "retrieved_passages_by_claim": [],

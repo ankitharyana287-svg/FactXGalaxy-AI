@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T04:08:51.005466+00:00
+- Generated: 2026-12-30T04:26:24.381641+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)](https://www.youtube.com/shorts/q4RYClbz9JM) — GENERAL FACTS XYZ | 47,373 | 3,604.1 | 0.07% | 81.98 |
-| 2 | [corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027](https://www.youtube.com/shorts/Acwqmozf-jk) — MANISH SHARMA | 354 | 554.2 | 5.93% | 69.12 |
-| 3 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 467 | 364.5 | 1.50% | 60.51 |
-| 4 | [Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic](https://www.youtube.com/shorts/w21WDXFNXw4) — yash xyz 2.0 | 1,283 | 351.9 | 1.48% | 60.14 |
-| 5 | [Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/T-HaRZruP3s) — Craft Wallah 96 | 1,212 | 340.1 | 1.49% | 59.81 |
-| 6 | [ElevenLabs Use Karna Band Kar Do 🛑 100% FREE AI Voice Cloning (Hindi!) #shorts #aitools](https://www.youtube.com/shorts/Rzn-6YyXCp8) — BuildWithKodo | 1,618 | 123.2 | 2.97% | 51.18 |
-| 7 | [Kya Makkhi Aapke Zakhm Mein Ande De Sakti Hai? 🪰 #shorts #facts  #viral](https://www.youtube.com/shorts/ZqDOpkP4pmE) — Archaeo | 1,210 | 99.2 | 1.16% | 47.23 |
-| 8 | [कैरी मिनाटी की 7 अजीब बातें #carryminati #shorts](https://www.youtube.com/shorts/I-9fQpAmmN8) — Wackventors | 1,265 | 108.7 | 0.00% | 46.97 |
-| 9 | [Sirf Bolkar 3D Model Banao! 😱 Claude AI Ka Naya Feature #shorts](https://www.youtube.com/shorts/nxbUMC-S8GI) — ByteYaar | 1,080 | 85.5 | 1.20% | 45.80 |
-| 10 | [ChatGPT Se Ek Word unlimited Baar Repeat Kaise Karwaye? 😱🔥 #Shorts](https://www.youtube.com/shorts/CNeHeqFFJEg) — Chandu Tech Vibe | 1,062 | 93.9 | 0.00% | 45.52 |
+| 1 | [Agar In Janwaron Ki Aankhein Samne Hoti! 😂👀 (Part 1)](https://www.youtube.com/shorts/q4RYClbz9JM) — GENERAL FACTS XYZ | 51,763 | 3,852.4 | 0.07% | 82.63 |
+| 2 | [corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027](https://www.youtube.com/shorts/Acwqmozf-jk) — MANISH SHARMA | 386 | 414.5 | 6.74% | 67.03 |
+| 3 | [What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary](https://www.youtube.com/shorts/x3WwL4qJdfA) — Suryanxsh | 245 | 490.0 | 0.00% | 61.96 |
+| 4 | [अगर बाइक में 100 पहिए लगा दें तो? 😱🏍️ #Shorts #Bike #Viral #Facts #Hindi](https://www.youtube.com/shorts/SdhR68l1dRg) — Enjoyly | 514 | 326.6 | 1.36% | 59.28 |
+| 5 | [Best Steel Nail Life Hacks 🤯 #short #viral #shorts #trending #facts #hindi #ytshorts #yt](https://www.youtube.com/shorts/T-HaRZruP3s) — Craft Wallah 96 | 1,212 | 314.3 | 1.49% | 59.02 |
+| 6 | [Why Only Red Ant Bite 🐜😲।                    #viral #facts #factshorts #factholic](https://www.youtube.com/shorts/w21WDXFNXw4) — yash xyz 2.0 | 1,109 | 281.6 | 1.71% | 58.15 |
+| 7 | [सूरज के अंदर क्या होता है? 😱☀️ \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/skUZQwPif7E) — 2D_ABHI | 156 | 312.0 | 0.64% | 58.10 |
+| 8 | [Your Hand Moves By Itself!  \| 1 Crazy Science Experiment  #viralshorts](https://www.youtube.com/shorts/AqyH3SoB8Lg) — The curious mind  | 414 | 191.3 | 0.73% | 53.32 |
+| 9 | [The terrifying truth about the smell of grass 🧪 #science #facts #interesting - 11.ai](https://www.youtube.com/shorts/EFKn9e5R7tM) — OBSCURE | 321 | 118.3 | 4.98% | 52.80 |
+| 10 | [CHALTI TRAIN SE GIR GAYE TO? 😱 #shorts #ytshorts #shortfeed](https://www.youtube.com/shorts/vndGsnkqUls) — Genuine Truth | 1,670 | 177.3 | 0.12% | 51.95 |
 
 ## Weekly content direction
 

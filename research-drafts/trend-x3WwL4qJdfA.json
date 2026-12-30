@@ -1,0 +1,135 @@
+{
+  "title": "Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?",
+  "hook": "Bachpan me sabne suna hoga ki khane me chhipkali girne se khana zehreela ho jata hai. Par kya yeh sach hai?",
+  "voiceover": "Bachpan se hum sunte aaye hain ki agar khane me chhipkali ya lizard gir jaye, toh woh khana poori tarah poisonous ho jata hai aur use khane se maut bhi ho sakti hai. Par science is baare me kya kehti hai? Kya chhipkali ke andar koi instant poison hota hai jo pure khane me ghul jata hai? Ya phir yeh sirf ek common myth hai aur असली khatra kisi aur cheez se hota hai? Chaliye pata lagate hain is short me ki jab aisa kuch hota hai, toh asal me hamari body aur food safety ke hisab se kya hota hai.",
+  "key_points": [
+    "Khane me chhipkali girne ke ithihaasik aur social darr.",
+    "Kya chhipkali ke paas aisa koi direct venom hota hai jo khane ko zehreela kare?",
+    "Food contamination ke asli kaaran jaise ki bacteria aur pathogens.",
+    "Aise halaat me medical guidelines kya kehti hain."
+  ],
+  "caveat": "Yeh video sirf ek general awareness aur scientific perspective ke liye hai. Agar aisi koi ghatna ho, toh bina kisi risk ke medical help leni chahiye.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Bachpan ki darrani kahaniyan",
+      "visual_type": "Stock Animation",
+      "visual": "Ek ghar ki thali aur uske paas ek chhipkali ka darrane wala cartoon animation."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya chhipkali sach me zehreeli hoti hai?",
+      "visual_type": "Macro Shot",
+      "visual": "Ek aam gharelu chhipkali ki nazdeeki tasveer bina kisi effect ke."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Science ka perspective",
+      "visual_type": "Infographic",
+      "visual": "Ek split screen jisme ek taraf food safety icon aur dusri taraf question mark ho."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Asli khatra: Bacteria",
+      "visual_type": "3D Graphic",
+      "visual": "Khane par microscopic bacteria ke badhte hue animated spots."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Hamesha safety pehle",
+      "visual_type": "Live Action",
+      "visual": "Ek doctor ya expert ka silhouette ya general safety warning sign."
+    }
+  ],
+  "description": "Kya khane me chhipkali girne se sach me zeher phailta hai? Jaaniye iske piche ki scientific sachai aur safety tips ke baare me is quick educational shorts me. #ScienceFacts #FoodSafety #HealthMyth #Shorts",
+  "hashtags": [
+    "#ScienceFacts",
+    "#FoodSafety",
+    "#HealthMyth",
+    "#Shorts",
+    "#Awareness"
+  ],
+  "claims_to_check": [
+    "Kya aam gharelu chhipkaliyon (House Geckos) ke andar aisa koi chemical poison hota hai jo human food ko turant lethal bana de?",
+    "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/x3WwL4qJdfA"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/x3WwL4qJdfA"
+  ],
+  "trend_reference_title": "What Happens If a Lizard Falls Into Your Food? #shorts #science #documentary",
+  "trend_reference_channel": "Suryanxsh",
+  "trend_score_at_discovery": 61.96,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-x3WwL4qJdfA",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T04:27:43.072260+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T04:27:52.696301+00:00",
+    "independent_sources": [
+      {
+        "source_name": "ScienceDaily",
+        "title": "Scientists discover a surprisingly human trait in baboons",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+        "domain": "sciencedaily.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "7e1c13c7dc725f8cb29f02f67390b6fc94c1bb8fbd9b2e5a8b5a1d3336add291",
+        "excerpt": "Scientists discover a surprisingly human trait in baboons | ScienceDaily Science News from research organizations Scientists discover a surprisingly human trait in baboons Date: December 24, 2026 Source: PLOS Summary: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Guinea baboons (Papio papio) resting in their outdoor enclosure at the CNRS Primatology Station in Rousset-sur-Arc, France. The openings in the wall behind them lead to the automated touchscreen testing booths, which the baboons can enter whenever they choose. Credit: Nicolas Claidière, CC-BY 4.0 For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards. The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues. Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments "
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Kya aam gharelu chhipkaliyon (House Geckos) ke andar aisa koi chemical poison hota hai jo human food ko turant lethal bana de?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passage discusses baboons and human traits from ScienceDaily, containing no information about house geckos or chemical poisons in human food."
+      },
+      {
+        "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not mention anything about diseases caused by geckos falling into food or bacterial infections like Salmonella."
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Kya aam gharelu chhipkaliyon (House Geckos) ke andar aisa koi chemical poison hota hai jo human food ko turant lethal bana de?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Scientists discover a surprisingly human trait in baboons | ScienceDaily Science News from research organizations Scientists discover a surprisingly human trait in baboons Date: December 24, 2026 Source: PLOS Summary: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
+        "sources": [
+          {
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+            "domain": "sciencedaily.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided retrieved passages are completely unrelated to the claims, as they discuss baboons giving up easy food rewards rather than house geckos, food contamination, or bacterial infections.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  }
+}
