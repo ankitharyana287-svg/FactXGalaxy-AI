@@ -66,7 +66,18 @@ def main():
                         and "heat" in quote
                     )
                 )
-                return bool(quote and supporting_urls and water_claim_supported) and any(
+                inside_out_claim_supported = (
+                    "inside out" not in claim or "cook" not in claim
+                    or (
+                        any(phrase in quote for phrase in (
+                            "does not cook", "do not cook", "doesn't cook",
+                            "does not cook food", "not cook food"
+                        ))
+                        and "inside out" in quote
+                    )
+                )
+                return bool(quote and supporting_urls and water_claim_supported
+                            and inside_out_claim_supported) and any(
                     str(source.get("url", "")) in supporting_urls
                     and any(quote in " ".join(str(p).split()).casefold()
                             for p in source.get("exact_passages", []) if p)
