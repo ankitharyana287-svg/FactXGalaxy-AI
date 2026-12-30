@@ -106,5 +106,41 @@ class ResearchSourceRelevanceTests(unittest.TestCase):
         self.assertTrue(retrieve_passages(claim_two, body, topic_words=topic_words))
 
 
+    def test_unrelated_water_article_cannot_match_microwave_topic(self):
+        topic = ("Microwave Food Ko Kaise Garam Karta Hai? Magnetron, water molecules, "
+                 "fat, sugar, heating and penetration depth.")
+        anchors = named_anchors(topic)
+        body = ("A new coating repels water and reduces heat release. "
+                "Researchers describe hydrophilic materials and food-safe packaging.")
+        self.assertFalse(source_matches_topic(
+            "Human skin inspires a coating that repels water", body, topic, anchors
+        ))
+
+    def test_microwave_source_requires_actual_microwave_food_context(self):
+        topic = "Microwave food heating: magnetron, water molecules and heat."
+        anchors = named_anchors(topic)
+        body = ("Microwave ovens use a magnetron. Water-repellent coatings are also discussed.")
+        self.assertFalse(source_matches_topic(
+            "Unrelated materials science", body, topic, anchors
+        ))
+
+    def test_magnetron_sentence_cannot_verify_water_molecule_claim(self):
+        claim = "Do microwaves cause water molecules in food to vibrate, producing heat?"
+        passages = retrieve_passages(
+            claim, "Microwave ovens are produced by an electron tube called a magnetron.",
+            anchors={"microwave"}, topic_words={"microwave", "water", "molecules", "food", "heat"}
+        )
+        self.assertEqual(passages, [])
+
+    def test_microwave_water_molecule_claim_retrieves_matching_sentence(self):
+        claim = "Do microwaves cause water molecules in food to vibrate, producing heat?"
+        body = "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food."
+        passages = retrieve_passages(
+            claim, body, anchors={"microwave"},
+            topic_words={"microwave", "water", "molecules", "food", "heat"}
+        )
+        self.assertTrue(any("water molecules" in p for p in passages))
+
+
 if __name__ == "__main__":
     unittest.main()
