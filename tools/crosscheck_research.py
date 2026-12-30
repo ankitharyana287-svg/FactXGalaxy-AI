@@ -132,7 +132,10 @@ def source_matches_topic(title, body, topic, anchors):
             "vibration", "heating", "heated", "heat", "conduction", "penetrate"
         }
         subject_detail = len(supporting_terms & body_words)
-        return subject_present and subject_detail >= 2
+        food_context = bool({
+            "food", "foods", "cooking", "cook", "cooked", "heating", "heated"
+        } & body_words)
+        return subject_present and food_context and subject_detail >= 2
     # A named anchor is only a hint. It must be accompanied by multiple
     # topic-specific terms so an unrelated water article cannot match.
     anchor_match = bool(anchors & (title_words | body_words))
