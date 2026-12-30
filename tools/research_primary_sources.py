@@ -17,7 +17,7 @@ ALLOWED_ARTICLE = {
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
-    "nasa.gov", "noaa.gov", "esa.int"
+    "nasa.gov", "noaa.gov", "esa.int", "japan.travel", "jreast.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org"
 }
 PRIMARY_DOMAINS = {
     "doi.org": "doi_record", "arxiv.org": "preprint",
@@ -30,7 +30,10 @@ PRIMARY_DOMAINS = {
     "sciencemag.org": "journal_or_research", "cell.com": "journal_or_research",
     "pnas.org": "journal_or_research", "royalsocietypublishing.org": "journal_or_research",
     "ieee.org": "technical_research", "acm.org": "technical_research",
-    "who.int": "official_agency", "cdc.gov": "official_agency"
+    "who.int": "official_agency", "cdc.gov": "official_agency",
+    "japan.travel": "official_tourism_guidance", "jreast.co.jp": "official_rail_operator",
+    "mhlw.go.jp": "official_labour_statistics", "mlit.go.jp": "official_transport_policy",
+    "oecd.org": "international_statistics"
 }
 
 def host_ok(host, domains):
