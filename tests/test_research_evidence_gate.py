@@ -19,19 +19,22 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         ]))
 
     def test_every_claim_must_have_exact_supported_quote(self):
-        claims = ["Claim A", "Claim B"]
+        claims = [
+            "NASA researchers report a telescope discovered a planet",
+            "NOAA researchers measure ocean temperature changes",
+        ]
         checks = [
-            {"claim": "Claim A", "status": "supported", "exact_quote": "evidence A"},
-            {"claim": "Claim B", "status": "supported", "exact_quote": "evidence B"},
+            {"claim": claims[0], "status": "supported", "exact_quote": "NASA telescope discovered a planet"},
+            {"claim": claims[1], "status": "supported", "exact_quote": "NOAA measures ocean temperature changes"},
         ]
         passages = {
-            "Claim A": [
-                {"url": "https://nasa.gov/a", "exact_passages": ["evidence A here"]},
-                {"url": "https://nature.com/a", "exact_passages": ["independent evidence A here"]},
+            claims[0]: [
+                {"url": "https://nasa.gov/a", "exact_passages": ["NASA telescope discovered a planet around a distant star"]},
+                {"url": "https://nature.com/a", "exact_passages": ["Independent telescope observations confirmed a planet"]},
             ],
-            "Claim B": [
-                {"url": "https://noaa.gov/b", "exact_passages": ["evidence B here"]},
-                {"url": "https://reuters.com/b", "exact_passages": ["independent evidence B here"]},
+            claims[1]: [
+                {"url": "https://noaa.gov/b", "exact_passages": ["NOAA measures ocean temperature changes across regions"]},
+                {"url": "https://reuters.com/b", "exact_passages": ["Ocean temperature changes were measured by researchers"]},
             ],
         }
         checks[0]["supporting_source_urls"] = ["https://nasa.gov/a"]
