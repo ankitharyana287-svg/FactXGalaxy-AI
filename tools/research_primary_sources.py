@@ -79,10 +79,10 @@ def main():
             if any(term in topic_context for term in ("japan", "japanese", "driverless", "autonomous transport")):
                 candidates.extend([
                     {
-                        "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+                        "url": "https://www.japan.travel/en/faq/",
                         "domain": "www.japan.travel",
                         "source_type": "official_tourism_guidance",
-                        "link_text": "Japan National Tourism Organization — public transport etiquette",
+                        "link_text": "Japan National Tourism Organization — Rules and Manners FAQ",
                         "discovered_from": "topic-specific official source seed"
                     },
                     {
