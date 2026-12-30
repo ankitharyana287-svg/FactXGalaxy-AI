@@ -6,6 +6,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from crosscheck_research import claim_quote_is_semantically_specific, domain as approved_domain
+
 DRAFTS = Path("research-drafts")
 REPORTS = Path("research-reports")
 REQUIRED = ("title", "hook", "voiceover", "key_points", "caveat", "scenes", "description", "hashtags", "claims_to_check")
@@ -107,13 +109,15 @@ def main():
                     for source in passages_by_claim.get(claim, []):
                         if not isinstance(source, dict) or not source.get("exact_passages"):
                             continue
-                        parsed = urlparse(str(source.get("url", "")))
-                        if parsed.scheme != "https" or not parsed.hostname:
+                        try:
+                            host = approved_domain(str(source.get("url", "")))
+                        except Exception:
                             continue
-                        host = str(source.get("domain") or parsed.hostname).lower().rstrip(".")
-                        if host.startswith("www."):
-                            host = host[4:]
-                        domains.add(host)
+                        if host != "google-news-wrapper" and any(
+                            claim_quote_is_semantically_specific(claim, passage)
+                            for passage in source.get("exact_passages", [])
+                        ):
+                            domains.add(host)
                     if len(domains) < 2:
                         return False
                 return True
@@ -122,7 +126,7 @@ def main():
                 "every_claim_has_two_independent_domains": every_claim_has_two_domains(),
                 "has_source_links": bool(valid_urls) and bool(evidence_urls),
                 "has_claims_to_check": bool(draft.get("claims_to_check")),
-                "has_independent_review": bool(independent_sources),
+                "has_independent_review": bool(independent_sources) or len({str(item.get("domain") or urlparse(str(item.get("url", ""))).hostname or "").lower().removeprefix("www.") for item in primary_reviewed if isinstance(item, dict)}) >= 2,
                 "has_two_independent_sources": len(independent_domains) >= 2,
                 "has_primary_source_candidate": bool(primary_candidates),
                 "has_primary_source_reviewed": bool(primary_reviewed),
