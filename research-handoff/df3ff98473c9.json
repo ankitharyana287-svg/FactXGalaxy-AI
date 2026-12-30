@@ -1,0 +1,157 @@
+{
+  "handoff_id": "df3ff98473c9",
+  "created_at": "2026-12-30T10:37:37.601775+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "MIT Technology Review के 2027 के 10 Breakthrough Technologies!",
+  "hook": "Kya aap taiyar hain 2027 ki sabse badi breakthrough technologies ke liye?",
+  "voiceover": "Doston, MIT Technology Review lekar aa raha hai 2027 ke top ten breakthrough technologies ka annual list! Editor in chief Mat Honan, executive editor Amy Nordrum aur editorial director Corinne Iozzio ke sath join karein ek live roundtable, jahan woh batayenge ki kaise yeh advances hamare jeene aur kaam karne ke tarike ko badal dengi—chahe achhe ke liye ho ya bure ke liye. Yeh event live hoga 19:30 GMT par. Ismein hum dekhenge ki kaise biotechnology, health aur AI hamari duniya ko shape kar rahe hain. Toh jald hi register karein aur aane wale saalon ke badlav ke liye taiyar ho jayein!",
+  "key_points": [
+    "MIT Technology Review publishes annual top 10 breakthrough technologies for 2027.",
+    "Hosted by Editor in Chief Mat Honan, Executive Editor Amy Nordrum, and Editorial Director Corinne Iozzio.",
+    "Live event scheduled for 19:30 GMT / 2:30pm EST / 11:30am PST.",
+    "Focuses on advances driving progress or change in how we live and work."
+  ],
+  "caveat": "Yeh details sirf MIT Technology Review ke source text par adharit hain; event ya technologies ke final unverified claims ko khud verify karein.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "2027 Breakthrough Technologies",
+      "visual_type": "science",
+      "visual": "A futuristic digital screen displaying 2027 breakthrough technologies title."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "MIT Technology Review Live Event",
+      "visual_type": "science",
+      "visual": "Editors Mat Honan, Amy Nordrum, and Corinne Iozzio in a virtual roundtable setup."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Shaping How We Live and Work",
+      "visual_type": "science",
+      "visual": "Abstract animation showing future digital transformations and progress."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Register Now for 19:30 GMT",
+      "visual_type": "science",
+      "visual": "A countdown clock and a registration button graphic on screen."
+    }
+  ],
+  "description": "MIT Technology Review reveals the top 10 breakthrough technologies of 2027. Watch the live roundtable with editors Mat Honan, Amy Nordrum, and Corinne Iozzio.",
+  "hashtags": [
+    "#TechTrends2027",
+    "#MITTechReview",
+    "#FutureTech",
+    "#BreakthroughTechnologies"
+  ],
+  "primary_sources": [
+    "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+  ],
+  "source_provenance": {
+    "publisher": "MIT Technology Review",
+    "publisher_title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "published_at": "2026-12-30T10:00:00+00:00",
+    "fetched_at": "2026-12-30T10:33:52.316775+00:00",
+    "text_sha256": "5c9d1ce00bdf60c6fa07f2201fb58b7044029bd7294814b7193b2b855663e461"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "Virginia Cooperative Extension at Virginia Tech",
+      "title": "Virginia Tech — How is Microwave Technology Used to Process Foods?",
+      "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+      "domain": "vt.edu",
+      "source_type": "official_primary_source",
+      "text_sha256": "f345b604817035d4f9873e582dae699f4ca70ffc49194a9ac4cfa5a32b2a93f4",
+      "excerpt": "How is Microwave Technology Used to Process Foods? | VCE Publications | Virginia Tech How is Microwave Technology Used to Process Foods? ID FST-324P Authors as Published Authored by Nicole Arnold, Doctoral Student, Virginia Tech, Food Science and Technology; Lily Yang, Postdoctoral Researcher, Virginia Tech, Food Science and Technology; Renee Boyer, Professor, Virginia Tech, Food Science and Technology; and Tommy Saunders, Associate Extension Specialist, Virginia Tech, Food Science and Technology. Reviewed by H. Lester Schonberger, Associate Extension Specialist, Department of Food Science and Technology, Virginia Tech. First published April 2019, last reviewed October 2025. EXPERT REVIEWED Background Microwave ovens are a staple in American homes. The same technology used in consumer household microwave ovens is also commonly used in food processing at the commercial level. Microwave technology is used to cook, thaw, melt, dry, render, and blanch foods (Fellows 2009). How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products. These quick vibrations generate heat that warms or cooks the product. The heating rate of food depends on its composition. For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source t"
+    },
+    {
+      "source_name": "ESA",
+      "title": "First images from Roman space telescope unveiled",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "domain": "esa.int",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "5b1fbaaea1a81bd435947888f79c90fb003113c724260ee550eface811a8cebf",
+      "excerpt": "First images from Roman space telescope unveiled Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Science ] [ Universe ] First images from Roman space telescope unveiled 08 DEC. 2026 publication date Seven new views from the NASA-led Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System. Media modal copy url 0 favorites publication date 0 Views Roman in a nutshell Explore infographic (Opens in a new window) Roman launched on 30 August , beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed. Roman is a NASA-led mission to which the European Space Agency (ESA) contributed star trackers, batteries, and detectors for the coronagraph instrument. ESA also provides communications support through its deep-space ground station network, and enables data download using its 35-metre antenna in New Norcia, Australia. Roman’s first images, the largest of which contains more than 10 billion pixels, show how seeing the bigger picture with Roman offers cosmic context in ways that have never been possible before. These first images were unveiled on Monday 7 December at the American Geophysical Union Annual Meeting in San Francisco, USA. \"We are witnessing a revolution in astrophysics, driven by missions tra"
+    }
+  ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "The roundtable event goes live at 19:30 GMT / 2:30pm EST / 11:30am PST on January 12, 2027.",
+      "ai_review": {
+        "claim": "The roundtable event goes live at 19:30 GMT / 2:30pm EST / 11:30am PST on January 12, 2027.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages do not contain any information about a roundtable event or its broadcast time.",
+        "limitations": "No matching text found in sources."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "The 10 breakthrough technologies will define the top impacts on how we live and work.",
+      "ai_review": {
+        "claim": "The 10 breakthrough technologies will define the top impacts on how we live and work.",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "The retrieved passages mention microwave technology and new technologies for the Roman Space Telescope, but do not mention 10 breakthrough technologies defining impacts on how we live and work.",
+        "limitations": "No matching text found in sources."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "The roundtable event goes live at 19:30 GMT / 2:30pm EST / 11:30am PST on January 12, 2027.",
+      "sources": [
+        {
+          "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+          "domain": "vt.edu",
+          "source_type": "official_primary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "The 10 breakthrough technologies will define the top impacts on how we live and work.",
+      "sources": [
+        {
+          "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+          "domain": "vt.edu",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "How is Microwave Technology Used to Process Foods?",
+            "| VCE Publications | Virginia Tech How is Microwave Technology Used to Process Foods?",
+            "How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products.",
+            "Publication Date November 4, 2019 Share this Share on Facebook Share on LinkedIn Share on Threads Share on X Share on BlueSky Email this link Copy this link Available As How is Microwave Technology Used to Process Foods?"
+          ]
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "2026 publication date Seven new views from the NASA-led Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+            "Roman's survey will also work hand in hand with Euclid's detailed photo of our galactic centre, revealed in June, which captured the same region of sky years before Roman's observations began.",
+            "This will allow scientists to probe the Universe’s invisible dark matter underpinnings and see how dark energy is pushing galaxies apart.",
+            "Capturing and comparing different cosmic eras will provide never-before-seen cosmic context that shows how the Universe is evolving."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

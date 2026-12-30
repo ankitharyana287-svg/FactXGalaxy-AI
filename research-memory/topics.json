@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:04:09.639434+00:00",
+  "updated_at": "2026-12-30T10:33:39.944025+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -3624,6 +3624,49 @@
         "हैरान"
       ],
       "trend_score_at_first_seen": 50.95
+    },
+    {
+      "title": "​$19,000 Sirf Bed Pe Letne Ke?! 😳 #shorts",
+      "first_seen": "2026-12-30T10:33:39.944025+00:00",
+      "source_url": "https://www.youtube.com/shorts/TUdeincqVCo",
+      "source_video_id": "TUdeincqVCo",
+      "topic_tokens": [
+        "bed",
+        "letne",
+        "pe",
+        "sirf"
+      ],
+      "trend_score_at_first_seen": 60.66
+    },
+    {
+      "title": "😱 सिर्फ 1 Prompt से बनाओ Amazing AI Video 🔥 | Free AI Video Prompt #shorts",
+      "first_seen": "2026-12-30T10:33:39.944025+00:00",
+      "source_url": "https://www.youtube.com/shorts/hsXX_2YM3Zs",
+      "source_video_id": "hsXX_2YM3Zs",
+      "topic_tokens": [
+        "ai",
+        "amazing",
+        "free",
+        "prompt",
+        "बनाओ",
+        "सिर्फ",
+        "से"
+      ],
+      "trend_score_at_first_seen": 60.63
+    },
+    {
+      "title": "Alien Ne Signal Bheja Tha?! 👽wow signal",
+      "first_seen": "2026-12-30T10:33:39.944025+00:00",
+      "source_url": "https://www.youtube.com/shorts/fBhKM0ucdto",
+      "source_video_id": "fBhKM0ucdto",
+      "topic_tokens": [
+        "alien",
+        "bheja",
+        "ne",
+        "signal",
+        "wow"
+      ],
+      "trend_score_at_first_seen": 48.47
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

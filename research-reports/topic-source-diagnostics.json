@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:05:53.477946+00:00",
+  "generated_at": "2026-12-30T10:35:59.116939+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -23,17 +23,7 @@
     },
     {
       "draft": "trend-Ajku4z3aCp4.json",
-      "query": "magnetron generates microwaves inside the oven microwave energy",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 2,
-      "saved_candidates": 4,
-      "official_sources_seeded": 3,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-wyt4zj2csOs.json",
-      "query": "story cruise ship built",
+      "query": "magnetron generates microwaves inside the oven absorbed food",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -42,24 +32,34 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "formatting baad computer kuch bhi naya save karein",
+      "draft": "d71fd2ebd06b.json",
+      "query": "global greenhouse-gas emissions are projected fall renewable power",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
+      "google_news_allowlisted": 5,
+      "saved_candidates": 5,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift sath aapki speed bhi hoti free fall",
+      "draft": "df3ff98473c9.json",
+      "query": "mit review publishes annual top breakthrough technologies for",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
+      "google_news_allowlisted": 9,
+      "saved_candidates": 9,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-TUdeincqVCo.json",
+      "query": "sleep studies are real experiments conducted researchers participants",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 1
     },
     {
       "draft": "trend-x3WwL4qJdfA.json",
@@ -72,6 +72,6 @@
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 1,
+  "candidates_saved_this_run": 14,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

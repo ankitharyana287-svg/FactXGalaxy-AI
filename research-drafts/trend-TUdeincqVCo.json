@@ -1,0 +1,74 @@
+{
+  "title": "Sleep Studies Paid Me Kitna? 🛌",
+  "hook": "Sone ke badle paise? Kya yeh sach mein milte hain?",
+  "voiceover": "Kya aapko pata hai ki duniya mein aise experiments hote hain jahan log sirf bed par letne ke liye paise milne ka dawa karte hain? Inhe sleep studies kaha jata hai, jinka maqsad zero-gravity ya sleep deprivation ke asar ko samajhna hota hai. Par kya yeh itna aasan hai jitna dikhta hai? Kai baar participants ko hafton tak ek hi position mein rehna padta hai, jo body ke liye kafi challenging ho sakta hai. Kya aap bina phone aur distraction ke sirf letne ka risk loge? Iske rules aur physical impact ke baare mein sochna zaroori hai.",
+  "key_points": [
+    "Sleep studies are real scientific experiments conducted by researchers.",
+    "Participants may need to stay in bed for extended periods without normal movement.",
+    "The process tests human endurance and physiological changes during rest.",
+    "It is not as relaxing as it sounds due to strict isolation and monitoring."
+  ],
+  "caveat": "Financial compensation amounts and study conditions vary wildly by institution and are often subject to strict medical screenings.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Sone ke badle paise milne ki khabar!",
+      "visual_type": "Stock Footage",
+      "visual": "A person lying in a comfortable bed looking at a smartphone with a curious expression."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya yeh real science hai?",
+      "visual_type": "Animation",
+      "visual": "An animated medical lab icon switching to a bed icon with question marks."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Lekin yeh aasan nahi hota!",
+      "visual_type": "Stock Footage",
+      "visual": "Close-up of electrodes or sensors being placed on a person's head for a sleep study."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Hafton tak ek hi jagah rehna...",
+      "visual_type": "Stock Footage",
+      "visual": "A calendar flipping rapidly while a person lies motionless in a simulated lab room."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Soch samajh ke faisla lein.",
+      "visual_type": "Graphic",
+      "visual": "Text on screen asking 'Would you do it?' with a scale balancing money and health."
+    }
+  ],
+  "description": "Have you ever wondered if getting paid to sleep is actually a relaxing job? Let's look at what sleep studies really involve behind the headlines. Remember to verify all claims independently!",
+  "hashtags": [
+    "#SleepStudy",
+    "#ScienceFacts",
+    "#DidYouKnow",
+    "#HealthMythBust",
+    "#Curiosity"
+  ],
+  "claims_to_check": [
+    "Do space agencies and medical institutions regularly pay volunteers thousands of dollars just to stay in bed?",
+    "What are the actual physical side effects reported by participants in long-term bed rest studies?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/TUdeincqVCo"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/TUdeincqVCo"
+  ],
+  "trend_reference_title": "​$19,000 Sirf Bed Pe Letne Ke?! 😳 #shorts",
+  "trend_reference_channel": "Raj king of AI",
+  "trend_score_at_discovery": 60.66,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-TUdeincqVCo",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T10:36:02.584107+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+}

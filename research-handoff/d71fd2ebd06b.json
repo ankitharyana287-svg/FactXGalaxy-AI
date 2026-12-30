@@ -1,0 +1,262 @@
+{
+  "handoff_id": "d71fd2ebd06b",
+  "created_at": "2026-12-30T10:37:37.601305+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "2026 के Climate Highs और Lows!",
+  "hook": "2026 में climate change को लेकर good news भी मिली और bad news भी!",
+  "voiceover": "2026 climate change के लिए एक whiplash-inducing साल रहा! अच्छी खबर ये है कि global greenhouse-gas emissions इस साल लगभग 0.4% गिरने की उम्मीद है, और renewable power जैसे solar और wind ने records तोड़ दिए हैं। Geothermal और nuclear energy में भी नए milestones हासिल हुए। लेकिन बुरी खबर ये है कि Europe में भयंकर heat wave आई, नेपाल में flash floods से हजारों की मौत हुई, और AI data centers की वजह से tech companies जैसे Google और Microsoft के emissions में भारी उछाल आया है। साथ ही, political setbacks ने global climate action को धीमा कर दिया है!",
+  "key_points": [
+    "Global greenhouse-gas emissions are projected to fall by about 0.4% in 2026.",
+    "Renewable power smashed records, and cheap energy tech is expanding.",
+    "Big tech companies like Google and Microsoft saw emissions surge due to AI data centers.",
+    "Severe climate impacts included a European heat wave and deadly Nepal flash floods.",
+    "Political shifts and rising authoritarianism created setbacks for climate policies."
+  ],
+  "caveat": "Emissions decline is largely a short-term effect of energy shocks rather than a permanent fix.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "2026: Climate Highs and Lows",
+      "visual_type": "science",
+      "visual": "Text overlay on a split screen showing green nature on one side and factory smoke on the other."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Emissions dropping slightly",
+      "visual_type": "science",
+      "visual": "A digital graph showing a slight dip in global greenhouse-gas emissions."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Renewable energy booming",
+      "visual_type": "science",
+      "visual": "Footage of modern solar panels and wind turbines spinning under clear skies."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "AI data centers spike emissions",
+      "visual_type": "science",
+      "visual": "Server racks glowing in a high-tech data center with a rising emissions counter."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Extreme weather impacts",
+      "visual_type": "science",
+      "visual": "Clips representing cracked dry earth from a heat wave and rushing flood waters."
+    }
+  ],
+  "description": "MIT Technology Review के अनुसार 2026 के climate highs और lows जानिए इस short में।",
+  "hashtags": [
+    "#ClimateChange",
+    "#2026",
+    "#GlobalWarming",
+    "#RenewableEnergy",
+    "#TechNews"
+  ],
+  "primary_sources": [
+    "https://www.nature.com/articles/s41558-026-02821-8",
+    "https://www.nature.com/immersive/d41586-026-00088-9/index.html?st_source=ai_overview"
+  ],
+  "source_provenance": {
+    "publisher": "nature.com",
+    "publisher_title": "Here are the climate highs and lows of 2026",
+    "published_at": "2026-12-30T10:00:00+00:00",
+    "fetched_at": "2026-12-30T10:37:30.130904+00:00",
+    "text_sha256": "bb9ed6369dc9ad46424d3bb9cc1e61bfa55ea8253f7839c04d6fee2e062c1947"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "NASA",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "domain": "nasa.gov",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "4db037cc10dc6da3ef3c02112c1745e35e5dd485cbce5524c989af780b7525d1",
+      "excerpt": "Dramatic, Colorful Scene in Orion A - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Ae"
+    },
+    {
+      "source_name": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "domain": "esa.int",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "4011ab84b75fad95d9e780bc8b6301ba2d2403f9bf9bfce19ce705f06f40962f",
+      "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+    }
+  ],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nature.com/articles/s41558-026-02821-8",
+      "domain": "www.nature.com",
+      "source_type": "journal_or_research",
+      "link_text": "",
+      "discovered_from": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+    },
+    {
+      "url": "https://www.nature.com/immersive/d41586-026-00088-9/index.html?st_source=ai_overview",
+      "domain": "www.nature.com",
+      "source_type": "journal_or_research",
+      "link_text": "",
+      "discovered_from": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "nature.com",
+      "url": "https://www.nature.com/articles/s41558-026-02821-8",
+      "domain": "nature.com",
+      "source_type": "journal_or_research",
+      "text_sha256": "bb9ed6369dc9ad46424d3bb9cc1e61bfa55ea8253f7839c04d6fee2e062c1947",
+      "excerpt": "A further acceleration of clean energy is needed for global CO2 emissions to peak and decline | Nature Climate Change Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement A further acceleration of clean energy is needed for global CO 2 emissions to peak and decline Download PDF Download PDF Abstract Global fossil fuel CO 2 emissions have grown 0.8% per year on average between 2019 and 2025. Here we project a decrease of 0.4% in 2026, probably as a short-term response to the energy shock triggered by the Iran conflict. Electric vehicles and solar and wind power offset about 64–79% of increasing emissions from demand growth through 2028; acceleration in clean technology deployment is needed to guarantee emissions peak and subsequent decline. Explore related subjects Discover the latest articles and news in related subjects. Energy policy Projection and prediction Greenhouse Gas Emissions and Climate Change Mitigation Main Efforts to tackle climate change are taking place amidst a background of profound changes, with wars leading to upheavals in global energy markets, a shift in government priorities towards defence, high capital costs, barriers to trade, the boom in artificial intelligence (AI) and new data centres and also a retrenchment in some places from climate",
+      "claim_passages": [
+        {
+          "claim": "Global greenhouse-gas emissions projected to fall by about 0.4% in 2026",
+          "exact_passages": [
+            "Energy policy Projection and prediction Greenhouse Gas Emissions and Climate Change Mitigation Main Efforts to tackle climate change are taking place amidst a background of profound changes, with wars leading to upheavals in global energy markets, a shift in government priorities towards defence, high capital costs, barriers to trade, the boom in artificial intelligence (AI) and new data centres and also a retrenchment in some places from climate targets.",
+            "Despite the expansion of the energy transition 1 , 2 , 3 , global fossil CO 2 emissions continued to rise in 2025 (1.2%) 10 , but they are projected to decrease by 0.4% in 2026 (Fig.",
+            "For gas, the effect of renewable energy (0.11 GtCO 2 ) more than accounts for the projected decrease in emissions (0.3%; 0.03 GtCO 2 ).",
+            "Changes are shown for actual emissions (in black), including the Global Carbon Budget projection for 2026, and for counterfactual emissions (in grey) calculated from the actual and projected 2026 emissions minus the emissions avoided from the deployment of solar and wind power and electric vehicles."
+          ]
+        },
+        {
+          "claim": "Google and Microsoft reported climate pollution jumped 18% and 25% from 2024 to 2025",
+          "exact_passages": [
+            "Energy policy Projection and prediction Greenhouse Gas Emissions and Climate Change Mitigation Main Efforts to tackle climate change are taking place amidst a background of profound changes, with wars leading to upheavals in global energy markets, a shift in government priorities towards defence, high capital costs, barriers to trade, the boom in artificial intelligence (AI) and new data centres and also a retrenchment in some places from climate targets.",
+            "A further acceleration of clean energy is needed for global CO2 emissions to peak and decline | Nature Climate Change Skip to main content Thank you for visiting nature.com.",
+            "Reduction in greenhouse gas emissions from national climate legislation.",
+            "A comprehensive well-to-wheel assessment of different sport utility vehicle powertrain-fuel combinations in European countries focusing on climate change indicators."
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "nature.com",
+      "url": "https://www.nature.com/immersive/d41586-026-00088-9/index.html?st_source=ai_overview",
+      "domain": "nature.com",
+      "source_type": "journal_or_research",
+      "text_sha256": "b516c14e05076bfd94c6dd237c9e35fd85fa0fba072d73c9c2408e1e95d58c22",
+      "excerpt": "US science after a year of Trump: what has been lost and what remains LinkedIn Twitter Facebook US science after a year of Trump A series of graphics reveals how the Trump administration has sought historic cuts to science and the research workforce. 20 January 2026 By Max Kozlov, Jeff Tollefson and Dan Garisto Grant termination data analysis and visualization by Kim Albrecht More than 7,800 research grants terminated or frozen. Some 25,000 scientists and personnel gone from agencies that oversee research. Proposed budget cuts of 35% — amounting to US$32 billion. These are just a few of the ways in which Donald Trump has downsized and disrupted US science since returning to the White House last January. As his administration seeks to reshape US research and development, it has substantially scaled back and restricted what science the country pursues and the workforce that runs the federal scientific enterprise. A year into Trump’s second presidential term, Nature presents a series of graphics that reveal the impact of his administration on science. Cancelled grants In an unprecedented move, officials began terminating already-funded grants at the National Institutes of Health (NIH) in February, and later at the National Science Foundation (NSF), two of the largest public supporters of scientific research in the United States. A total of 5,844 NIH grants and 1,996 NSF grants were cancelled or suspended. The Trump administration disproportionally cancelled or froze projects on topics it disfavours, such as misinformation, vaccine hesitancy, infectious diseases and research on",
+      "claim_passages": [
+        {
+          "claim": "Global greenhouse-gas emissions projected to fall by about 0.4% in 2026",
+          "exact_passages": []
+        },
+        {
+          "claim": "Google and Microsoft reported climate pollution jumped 18% and 25% from 2024 to 2025",
+          "exact_passages": [
+            "Among the hardest hit are the Environmental Protection Agency and NASA, both of which have been targets of the Trump administration’s attacks on climate science."
+          ]
+        }
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Global greenhouse-gas emissions projected to fall by about 0.4% in 2026",
+      "ai_review": {
+        "claim": "Global greenhouse-gas emissions projected to fall by about 0.4% in 2026",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nature.com/articles/s41558-026-02821-8"
+        ],
+        "exact_quote": "Despite the expansion of the energy transition 1 , 2 , 3 , global fossil CO 2 emissions continued to rise in 2025 (1.2%) 10 , but they are projected to decrease by 0.4% in 2026 (Fig.",
+        "explanation": "The retrieved passage from Nature Climate Change explicitly states that global fossil CO2 emissions are projected to decrease by 0.4% in 2026."
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    },
+    {
+      "claim": "Google and Microsoft reported climate pollution jumped 18% and 25% from 2024 to 2025",
+      "ai_review": {
+        "claim": "Google and Microsoft reported climate pollution jumped 18% and 25% from 2024 to 2025",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "None of the provided passages mention reports from Google or Microsoft regarding climate pollution jumping 18% and 25% from 2024 to 2025."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Global greenhouse-gas emissions projected to fall by about 0.4% in 2026",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "domain": "nasa.gov",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "Dramatic, Colorful Scene in Orion A - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets C"
+          ]
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang."
+          ]
+        },
+        {
+          "url": "https://www.nature.com/articles/s41558-026-02821-8",
+          "domain": "nature.com",
+          "source_type": "journal_or_research",
+          "exact_passages": [
+            "Energy policy Projection and prediction Greenhouse Gas Emissions and Climate Change Mitigation Main Efforts to tackle climate change are taking place amidst a background of profound changes, with wars leading to upheavals in global energy markets, a shift in government priorities towards defence, high capital costs, barriers to trade, the boom in artificial intelligence (AI) and new data centres and also a retrenchment in some places from climate targets.",
+            "Despite the expansion of the energy transition 1 , 2 , 3 , global fossil CO 2 emissions continued to rise in 2025 (1.2%) 10 , but they are projected to decrease by 0.4% in 2026 (Fig.",
+            "For gas, the effect of renewable energy (0.11 GtCO 2 ) more than accounts for the projected decrease in emissions (0.3%; 0.03 GtCO 2 ).",
+            "Changes are shown for actual emissions (in black), including the Global Carbon Budget projection for 2026, and for counterfactual emissions (in grey) calculated from the actual and projected 2026 emissions minus the emissions avoided from the deployment of solar and wind power and electric vehicles."
+          ]
+        },
+        {
+          "url": "https://www.nature.com/immersive/d41586-026-00088-9/index.html?st_source=ai_overview",
+          "domain": "nature.com",
+          "source_type": "journal_or_research",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Google and Microsoft reported climate pollution jumped 18% and 25% from 2024 to 2025",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "domain": "nasa.gov",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "Dramatic, Colorful Scene in Orion A - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 7 days ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets C"
+          ]
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "domain": "esa.int",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nature.com/articles/s41558-026-02821-8",
+          "domain": "nature.com",
+          "source_type": "journal_or_research",
+          "exact_passages": [
+            "Energy policy Projection and prediction Greenhouse Gas Emissions and Climate Change Mitigation Main Efforts to tackle climate change are taking place amidst a background of profound changes, with wars leading to upheavals in global energy markets, a shift in government priorities towards defence, high capital costs, barriers to trade, the boom in artificial intelligence (AI) and new data centres and also a retrenchment in some places from climate targets.",
+            "A further acceleration of clean energy is needed for global CO2 emissions to peak and decline | Nature Climate Change Skip to main content Thank you for visiting nature.com.",
+            "Reduction in greenhouse gas emissions from national climate legislation.",
+            "A comprehensive well-to-wheel assessment of different sport utility vehicle powertrain-fuel combinations in European countries focusing on climate change indicators."
+          ]
+        },
+        {
+          "url": "https://www.nature.com/immersive/d41586-026-00088-9/index.html?st_source=ai_overview",
+          "domain": "nature.com",
+          "source_type": "journal_or_research",
+          "exact_passages": [
+            "Among the hardest hit are the Environmental Protection Agency and NASA, both of which have been targets of the Trump administration’s attacks on climate science."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "MIXED",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

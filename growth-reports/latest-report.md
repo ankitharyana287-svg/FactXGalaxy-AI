@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T10:04:09.592452+00:00
+- Generated: 2026-12-30T10:33:39.895099+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 21,866 | 4,356.0 | 4.70% | 88.49 |
-| 2 | [로봇과 나란히 일하는 시대‥첫 안전지침 마련 #Shorts (MBC뉴스)](https://www.youtube.com/shorts/92VukloAJVs) — MBCNEWS | 10,525 | 1,309.4 | 0.90% | 72.68 |
-| 3 | [Why Apple Never Launched iPhone 2 &amp; iPhone 9? 😱#facts #iphone](https://www.youtube.com/shorts/CENMC4MuQww) — fact by rixhu | 24,010 | 1,312.5 | 0.00% | 71.80 |
-| 4 | [কাঠ তোলার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/b2yqWz0XgOs) — Isa Ahamed's funn | 855 | 1,126.5 | 0.23% | 70.51 |
-| 5 | [20 मंजिला विशाल जहाज़ कैसे बनता है? 🤯 \| How a 20-Story Cruise Ship is Built  🚢🔥 #shorts #new #ai](https://www.youtube.com/shorts/wyt4zj2csOs) — Priyal Tech Tips | 228 | 456.0 | 8.77% | 70.02 |
-| 6 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,706 | 493.8 | 2.70% | 64.74 |
-| 7 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,847 | 536.7 | 0.65% | 63.52 |
-| 8 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 1,083 | 473.2 | 1.66% | 63.28 |
-| 9 | [महाभारत का पुराना नाम क्या था? 🤯 #shorts #sanatandharma #dharma](https://www.youtube.com/shorts/w6p82TJ7qvE) — Sanatan in 60 Seconds | 224 | 448.0 | 1.34% | 62.41 |
-| 10 | [How Do Octopuses Change Color in Seconds? 🐙 #shorts #viral #trending](https://www.youtube.com/shorts/2E0zbTLuOVc) — SS_knows_yt | 793 | 502.1 | 0.00% | 62.21 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 22,067 | 4,003.8 | 4.70% | 87.66 |
+| 2 | [20 मंजिला विशाल जहाज़ कैसे बनता है? 🤯 \| How a 20-Story Cruise Ship is Built  🚢🔥 #shorts #new #ai](https://www.youtube.com/shorts/wyt4zj2csOs) — Priyal Tech Tips | 515 | 551.6 | 8.54% | 71.69 |
+| 3 | [What Can Pika AI Actually Do? #Shorts](https://www.youtube.com/shorts/ZLYlhMjhqzg) — Oldie AI | 7,576 | 576.5 | 5.08% | 68.67 |
+| 4 | [पतंग हवा में कैसे उड़ती है? 🪁 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/PzUvwGXYsqk) — Creator Bhai 2.0 | 397 | 794.0 | 0.00% | 66.78 |
+| 5 | [কাঠ তোলার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/b2yqWz0XgOs) — Isa Ahamed's funn | 879 | 702.8 | 0.34% | 65.91 |
+| 6 | [Recover accidentally formatted files with Recuva#Vitality#DataRecovery#TechHacks#PCSetup#ShortsIndia](https://www.youtube.com/shorts/tAM2zdZXvPc) — TechLab of Kachave | 21,716 | 488.6 | 2.70% | 64.63 |
+| 7 | [महाभारत का पुराना नाम क्या था? 🤯 #shorts #sanatandharma #dharma](https://www.youtube.com/shorts/w6p82TJ7qvE) — Sanatan in 60 Seconds | 435 | 521.2 | 0.92% | 63.50 |
+| 8 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 1,322 | 475.5 | 1.36% | 63.03 |
+| 9 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 1,847 | 469.6 | 0.65% | 62.19 |
+| 10 | [Rocket Space Mein Kaise Jaata Hai? 🚀 Step by Step 3D Mein #shorts#shortsfeed](https://www.youtube.com/shorts/X8THYEmu9UU) — A.B.C Status 2.0 | 1,055 | 346.6 | 2.65% | 61.16 |
 
 ## Weekly content direction
 
