@@ -164,39 +164,76 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     ranked.sort(key=lambda item: item[0], reverse=True)
     return [sentence for _, sentence in ranked[:limit]]
 
-def repair_semantically_weak_quotes(review, passage_candidates):
-    """Replace a generic AI quote only with a verbatim, claim-specific fetched passage."""
+def claim_quote_is_semantically_specific(claim, quote):
+    """Require claim-specific language; water-molecule claims need explicit water evidence."""
+    claim_text = " ".join(str(claim or "").split()).casefold()
+    quote_text = " ".join(str(quote or "").split()).casefold()
+    if "water molecules" in claim_text:
+        return ("water" in quote_text and "molecul" in quote_text
+                and any(term in quote_text for term in ("vibrat", "rotat", "excit"))
+                and "heat" in quote_text)
+    stop = STOP | {"does", "do", "did", "make", "like", "such", "inside", "from",
+                   "food", "foods", "microwave", "microwaves", "oven", "ovens"}
+    words = [w for w in re.findall(r"[a-z0-9]{3,}", claim_text)
+             if w not in stop and not w.isdigit()]
+    quote_words = re.findall(r"[a-z0-9]{3,}", quote_text)
+    matched = {w for w in words if any(
+        q.startswith(w[:5]) or w.startswith(q[:5]) for q in quote_words
+        if len(w) >= 4 and len(q) >= 4
+    )}
+    return len(matched) >= 2
+
+
+def repair_claim_quotes_from_passages(review, passage_candidates):
+    """Keep a claim supported only when its exact quote is in its cited URL's fetched passages."""
     by_claim = {str(row.get("claim", "")).strip(): row.get("sources", [])
                 for row in passage_candidates if isinstance(row, dict)}
     for item in review.get("claim_checks", []):
         if not isinstance(item, dict):
             continue
-        claim = str(item.get("claim", "")).casefold()
-        if "water molecules" not in claim:
+        claim = str(item.get("claim", "")).strip()
+        quote = " ".join(str(item.get("exact_quote", "")).split())
+        urls = set(item.get("supporting_source_urls") or [])
+        quote_folded = quote.casefold()
+        already_grounded = bool(quote and claim_quote_is_semantically_specific(claim, quote)
+            and any(str(source.get("url", "")) in urls
+                and any(quote_folded in " ".join(str(p).split()).casefold()
+                        for p in source.get("exact_passages", []) if p)
+                for source in by_claim.get(claim, []) if isinstance(source, dict)))
+        if already_grounded:
             continue
-        quote = " ".join(str(item.get("exact_quote", "")).split()).casefold()
-        quote_ok = ("water" in quote and "molecul" in quote
-                    and any(x in quote for x in ("vibrat", "rotat", "excit"))
-                    and "heat" in quote)
-        if quote_ok:
-            continue
-        for source in by_claim.get(str(item.get("claim", "")).strip(), []):
+
+        replacement = None
+        for source in by_claim.get(claim, []):
+            if not isinstance(source, dict):
+                continue
             for passage in source.get("exact_passages", []):
                 candidate = " ".join(str(passage).split())
-                folded = candidate.casefold()
-                if ("water" in folded and "molecul" in folded
-                    and any(x in folded for x in ("vibrat", "rotat", "excit"))
-                    and "heat" in folded):
-                    item["exact_quote"] = candidate
-                    item["supporting_source_urls"] = [source.get("url", "")]
-                    item["status"] = "supported"
-                    item["explanation"] = (
-                        "Replaced the generic AI quote with this verbatim passage from the cited "
-                        "retrieved source; it explicitly names water molecules and the heating mechanism."
-                    )
+                if candidate and claim_quote_is_semantically_specific(claim, candidate):
+                    replacement = (candidate, str(source.get("url", "")))
                     break
-            if item.get("supporting_source_urls") == [source.get("url", "")] and item.get("exact_quote"):
+            if replacement:
                 break
+
+        if replacement and replacement[1]:
+            item["exact_quote"] = replacement[0]
+            item["supporting_source_urls"] = [replacement[1]]
+            item["status"] = "supported"
+            item["explanation"] = (
+                "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL."
+            )
+        else:
+            item["exact_quote"] = ""
+            item["supporting_source_urls"] = []
+            item["status"] = "not_mentioned"
+            item["explanation"] = (
+                "No retrieved passage both matched this claim specifically and verified against a cited URL."
+            )
+
+    if any(isinstance(item, dict) and item.get("status") != "supported"
+           for item in review.get("claim_checks", [])):
+        if review.get("overall_status") == "CORROBORATED":
+            review["overall_status"] = "MIXED"
     return review
 
 def prior_review_is_grounded(expected_claims, checks, passages_by_claim):
@@ -410,7 +447,7 @@ def main():
                 continue
             start, end = answer.find("{"), answer.rfind("}")
             review = json.loads(answer[start:end + 1])
-            review = repair_semantically_weak_quotes(review, passage_candidates)
+            review = repair_claim_quotes_from_passages(review, passage_candidates)
             if review.get("overall_status") not in {"CORROBORATED", "MIXED", "CONFLICTING", "INSUFFICIENT"}:
                 raise ValueError("Invalid review status")
             draft["cross_source_review"] = {
