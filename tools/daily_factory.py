@@ -13,6 +13,21 @@ def run(command):
     subprocess.run(command, check=True)
 
 
+
+def draft_priority(data, modified_time, path):
+    """Focused evidence-audit drafts outrank generic trend previews."""
+    try:
+        research_priority = int(data.get("research_priority", 0) or 0)
+    except (TypeError, ValueError):
+        research_priority = 0
+    return (
+        research_priority,
+        1 if data.get("force_research_review") else 0,
+        1 if data.get("trend_reference_urls") else 0,
+        modified_time,
+        str(path),
+    )
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--brief", help="Use a specific JSON brief instead of the pending queue.")
@@ -43,10 +58,9 @@ def main():
                 except (OSError, json.JSONDecodeError):
                     continue
                 if data.get("queue_status") == "draft_only" and data.get("fact_status", "").startswith("UNVERIFIED"):
-                    # Prefer topics discovered by the YouTube trend scanner, then newest drafts.
-                    trend_priority = 1 if data.get("trend_reference_urls") else 0
-                    draft_candidates.append((trend_priority, path.stat().st_mtime, path))
-            drafts = [item[2] for item in sorted(draft_candidates, reverse=True)]
+                    # Explicit evidence-audit priority wins over generic trend recency.
+                    draft_candidates.append((draft_priority(data, path.stat().st_mtime, path), path))
+            drafts = [item[1] for item in sorted(draft_candidates, reverse=True)]
             if not drafts:
                 raise SystemExit("No pending briefs or eligible research drafts. Nothing to render today.")
             brief_path = drafts[0]
