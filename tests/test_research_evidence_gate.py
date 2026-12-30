@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
-from crosscheck_research import prior_review_is_grounded, annotate_claim_corroboration
+from crosscheck_research import prior_review_is_grounded, annotate_claim_corroboration, claim_quote_is_semantically_specific, retrieve_passages
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
@@ -278,6 +278,27 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         self.assertFalse(result["all_claims_corroborated_by_two_domains"])
         self.assertEqual(result["overall_status"], "INSUFFICIENT")
 
+
+
+    def test_magnetron_claim_rejects_sources_that_only_mention_microwaves(self):
+        claim = "Does a magnetron inside a microwave oven produce microwaves?"
+        self.assertFalse(claim_quote_is_semantically_specific(claim, "Microwave ovens use electromagnetic waves to heat food."))
+        self.assertTrue(claim_quote_is_semantically_specific(claim, "A magnetron generates microwaves inside a microwave oven."))
+
+    def test_higher_water_content_claim_needs_comparative_heating_evidence(self):
+        claim = "Does higher water content make foods cook faster in a microwave?"
+        self.assertFalse(claim_quote_is_semantically_specific(claim, "Microwaves excite water molecules and generate heat."))
+        self.assertTrue(claim_quote_is_semantically_specific(claim, "Foods with higher water content generally cook faster during microwave heating."))
+
+    def test_shape_size_fat_sugar_claim_needs_all_four_factors(self):
+        claim = "Do food shape, size, fat content and sugar content affect microwave heating rate?"
+        self.assertFalse(claim_quote_is_semantically_specific(claim, "Food composition affects microwave heating rate."))
+        self.assertTrue(claim_quote_is_semantically_specific(claim, "Food shape, size, fat content and sugar content affect microwave heating rate."))
+
+    def test_passage_retrieval_drops_topic_related_but_claim_irrelevant_sentences(self):
+        claim = "Does a magnetron inside a microwave oven produce microwaves?"
+        passages = retrieve_passages(claim, "Microwave ovens heat food using electromagnetic waves. A magnetron generates microwaves inside the oven.")
+        self.assertEqual(passages, ["A magnetron generates microwaves inside the oven."])
 
 if __name__ == "__main__":
     unittest.main()
