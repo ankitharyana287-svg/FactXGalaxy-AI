@@ -4,7 +4,8 @@
 GDELT is a discovery index, not an authority or a fact checker. Results are
 restricted to an explicit publisher allowlist before they enter the research inbox.
 """
-import hashlib, json, re, time, urllib.parse, urllib.request
+import hashlib, html, json, re, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -44,6 +45,30 @@ def get_json(url):
                 time.sleep(2 ** attempt)
     raise last
 
+def bing_articles(query):
+    """Return direct allow-listed publisher URLs from Bing News RSS."""
+    params = urllib.parse.urlencode({"q": query, "format": "rss", "setlang": "en-US"})
+    req = urllib.request.Request(
+        "https://www.bing.com/news/search?" + params,
+        headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36 FactXGalaxyDiscovery/2.0",
+            "Accept": "application/rss+xml, application/xml, */*",
+            "Accept-Language": "en-US,en;q=0.9"
+        }
+    )
+    with urllib.request.urlopen(req, timeout=12) as response:
+        root = ET.fromstring(response.read(1_500_000))
+    rows = []
+    for item in root.findall(".//item")[:15]:
+        title = html.unescape((item.findtext("title") or "").strip())
+        url = html.unescape((item.findtext("link") or "").strip())
+        if title and url.startswith("https://") and allowed(url):
+            rows.append({
+                "title": title, "url": url,
+                "published": item.findtext("pubDate") or ""
+            })
+    return rows
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     seen = set()
@@ -55,34 +80,51 @@ def main():
             pass
     saved = 0
     for query in QUERIES:
-        params = urllib.parse.urlencode({
-            "query": query, "mode": "ArtList", "format": "json",
-            "maxrecords": 25, "timespan": "7d", "sort": "HybridRel"
-        })
+        items = []
         try:
-            data = get_json("https://api.gdeltproject.org/api/v2/doc/doc?" + params)
-            for item in data.get("articles", []):
-                url = item.get("url", "")
-                title = re.sub(r"\s+", " ", item.get("title", "")).strip()
-                if not title or not allowed(url) or url in seen:
-                    continue
-                domain = (urlparse(url).hostname or "").lower()
-                stamp = item.get("seendate", "")
-                ident = hashlib.sha256(url.encode()).hexdigest()[:12]
-                record = {
-                    "id": ident, "source_name": domain, "title": title,
-                    "feed_summary": "", "source_url": url,
-                    "published": stamp, "publisher_domain": domain,
-                    "discovery_quality": "gdelt_recent_web_discovery",
-                    "discovered_at": datetime.now(timezone.utc).isoformat(),
-                    "research_status": "needs_human_source_review",
-                    "note": "GDELT discovery result only. Open the publisher page and verify its content."
-                }
-                (OUT / (ident + ".json")).write_text(
-                    json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-                seen.add(url); saved += 1
+            items = bing_articles(query)
+            print("Bing RSS direct publisher leads:", query, len(items))
         except Exception as exc:
-            print("GDELT query unavailable:", query, type(exc).__name__, str(exc)[:180])
+            print("Bing RSS unavailable:", query, type(exc).__name__, str(exc)[:160])
+        # GDELT remains a secondary fallback, not a single point of failure.
+        if len(items) < 3:
+            params = urllib.parse.urlencode({
+                "query": query, "mode": "ArtList", "format": "json",
+                "maxrecords": 15, "timespan": "7d", "sort": "HybridRel"
+            })
+            try:
+                data = get_json("https://api.gdeltproject.org/api/v2/doc/doc?" + params)
+                for item in data.get("articles", []):
+                    url = item.get("url", "")
+                    title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
+                    if title and allowed(url):
+                        items.append({
+                            "title": title, "url": url,
+                            "published": item.get("seendate", "")
+                        })
+            except Exception as exc:
+                print("GDELT fallback unavailable:", query, type(exc).__name__, str(exc)[:160])
+        for item in items:
+            url = item["url"]
+            title = item["title"]
+            if url in seen:
+                continue
+            domain = (urlparse(url).hostname or "").lower()
+            stamp = item.get("published", "")
+            ident = hashlib.sha256(url.encode()).hexdigest()[:12]
+            record = {
+                "id": ident, "source_name": domain, "title": title,
+                "feed_summary": "", "source_url": url,
+                "published": stamp, "publisher_domain": domain,
+                "discovery_quality": "direct_publisher_rss_or_gdelt_lead",
+                "discovered_at": datetime.now(timezone.utc).isoformat(),
+                "research_status": "needs_human_source_review",
+                "note": "Discovery result only. Fetch the original publisher page and verify each claim against exact passages."
+            }
+            (OUT / (ident + ".json")).write_text(
+                json.dumps(record, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+            seen.add(url)
+            saved += 1
     print("GDELT discovery saved", saved, "allowlisted recent publisher leads.")
 
 if __name__ == "__main__":
