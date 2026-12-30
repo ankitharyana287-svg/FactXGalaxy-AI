@@ -14,6 +14,25 @@ def safe_url(value):
     return parsed.scheme == "https" and bool(parsed.hostname)
 
 
+def quote_is_grounded(quote, passages):
+    normalized = " ".join(str(quote or "").split()).casefold()
+    return bool(normalized and any(
+        normalized in " ".join(str(p).split()).casefold() for p in passages
+    ))
+
+
+def all_claims_verified(expected_claims, checks, passages_by_claim):
+    expected = {str(x).strip() for x in expected_claims if str(x).strip()}
+    indexed = {str(x.get("claim", "")).strip(): x for x in checks if isinstance(x, dict)}
+    if not expected or set(indexed) != expected:
+        return False
+    return all(
+        indexed[claim].get("status") == "supported"
+        and quote_is_grounded(indexed[claim].get("exact_quote"), passages_by_claim.get(claim, []))
+        for claim in expected
+    )
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     made = 0
@@ -50,9 +69,9 @@ def main():
                     "status": "NOT_CHECKED",
                     "explanation": "No exact claim-level review was returned."
                 })
-                quote = " ".join(str(review_row.get("exact_quote", "")).split()).casefold()
-                retrieved = [" ".join(p.split()).casefold() for p in passages_by_claim.get(str(claim).strip(), [])]
-                quote_present = bool(quote and any(quote in passage for passage in retrieved))
+                quote_present = quote_is_grounded(
+                    review_row.get("exact_quote"), passages_by_claim.get(str(claim).strip(), [])
+                )
                 claim_rows.append({
                     "claim": str(claim),
                     "ai_review": review_row,
@@ -60,12 +79,8 @@ def main():
                 })
             expected_claims = {str(x).strip() for x in claims if str(x).strip()}
             reviewed_claims = {str(x.get("claim", "")).strip() for x in checks if isinstance(x, dict)}
-            enough_evidence = bool(sources and (evidence or primary_evidence) and expected_claims
-                                   and expected_claims == reviewed_claims
-                                   and len(claim_rows) == len(expected_claims)
-                                   and all(row["ai_review"].get("status") == "supported"
-                                           and row["exact_quote_found_in_retrieved_passage"]
-                                           for row in claim_rows))
+            enough_evidence = bool(sources and (evidence or primary_evidence)
+                                   and all_claims_verified(claims, checks, passages_by_claim))
             package = {
                 "handoff_id": path.stem,
                 "created_at": datetime.now(timezone.utc).isoformat(),
