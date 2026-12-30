@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:00:55.064405+00:00",
+  "updated_at": "2026-12-30T13:14:44.312961+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -4243,6 +4243,124 @@
         "हैं"
       ],
       "trend_score_at_first_seen": 54.42
+    },
+    {
+      "title": "Your Smartphone Contains REAL GOLD! 😱 How Much Gold Is Inside Your Phone? #shorts",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/ppZszk_irnA",
+      "source_video_id": "ppZszk_irnA",
+      "topic_tokens": [
+        "contains",
+        "gold",
+        "how",
+        "inside",
+        "much",
+        "phone",
+        "real",
+        "smartphone"
+      ],
+      "trend_score_at_first_seen": 61.76
+    },
+    {
+      "title": "Agar Insaan Girgit Ki Tarah Rang Badalne Lage Toh? 😱 | Funny Science Facts #shorts",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/jQTo1FYdYxM",
+      "source_video_id": "jQTo1FYdYxM",
+      "topic_tokens": [
+        "agar",
+        "badalne",
+        "facts",
+        "funny",
+        "girgit",
+        "insaan",
+        "lage",
+        "rang",
+        "science",
+        "tarah",
+        "toh"
+      ],
+      "trend_score_at_first_seen": 61.25
+    },
+    {
+      "title": "Discipline Wins #Shorts",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/R1Yaiz8BpkI",
+      "source_video_id": "R1Yaiz8BpkI",
+      "topic_tokens": [
+        "discipline",
+        "wins"
+      ],
+      "trend_score_at_first_seen": 60.15
+    },
+    {
+      "title": "Submarine Paani Ke Neeche Kaise Chalti Hai? 😱 #shorts#Hindi short#amazing gyan Hindi",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/pESRhfJmVHw",
+      "source_video_id": "pESRhfJmVHw",
+      "topic_tokens": [
+        "amazing",
+        "chalti",
+        "gyan",
+        "kaise",
+        "neeche",
+        "paani",
+        "short",
+        "submarine"
+      ],
+      "trend_score_at_first_seen": 59.44
+    },
+    {
+      "title": "My Hero Academia got caught using AI art #mha #anime #shorts",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/gfENcOIRQd0",
+      "source_video_id": "gfENcOIRQd0",
+      "topic_tokens": [
+        "academia",
+        "ai",
+        "anime",
+        "art",
+        "caught",
+        "got",
+        "hero",
+        "mha",
+        "my"
+      ],
+      "trend_score_at_first_seen": 58.22
+    },
+    {
+      "title": "Hamara Universe Kitna Bada Hai? 😱 | Brahmand Ke 5 Rahasya | Universe Mystery #shorts",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/PnTEwq2mb7E",
+      "source_video_id": "PnTEwq2mb7E",
+      "topic_tokens": [
+        "bada",
+        "brahmand",
+        "hamara",
+        "kitna",
+        "mystery",
+        "rahasya",
+        "universe"
+      ],
+      "trend_score_at_first_seen": 55.71
+    },
+    {
+      "title": "मैगी की शुरुआत कैसे हुई | How Did Maggi Begin? 😱 #facts #shorts",
+      "first_seen": "2026-12-30T13:14:44.312961+00:00",
+      "source_url": "https://www.youtube.com/shorts/R8PwRI7vtiQ",
+      "source_video_id": "R8PwRI7vtiQ",
+      "topic_tokens": [
+        "begin",
+        "did",
+        "facts",
+        "how",
+        "maggi",
+        "की",
+        "कैसे",
+        "मैगी",
+        "शुरुआत",
+        "हुई"
+      ],
+      "trend_score_at_first_seen": 54.51
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T13:00:54.993396+00:00
+- Generated: 2026-12-30T13:14:44.246125+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1492
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,169 | 2,908.6 | 4.67% | 84.42 |
-| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 7,383 | 917.7 | 1.40% | 69.62 |
-| 3 | [Don&#39;t Touch the Tail! 💥 #facts](https://www.youtube.com/shorts/7YY3QZIGUss) — Ravi Factonic | 454 | 848.6 | 1.98% | 69.43 |
-| 4 | [#automobile #farming #lifeisbutadream #facts #shorts #technology #agrifuture](https://www.youtube.com/shorts/NGjeHSlkRr4) — Vishnu Chauhan  | 9,880 | 921.1 | 0.59% | 68.85 |
-| 5 | [Parle G Biscuits Disappear! 😳 #shorts #facts #didyouknow #3danimation](https://www.youtube.com/shorts/jI2nhzKMa0o) — STRANGE LOGIC | 468 | 929.2 | 0.00% | 68.35 |
-| 6 | [🐜 Amazing Facts About Ants 😱 \| चींटियों के ये राज़ जानकर हैरान रह जाओगे! #facts #shorts](https://www.youtube.com/shorts/dZK4ZWKJe0Q) — Amazing tathya 🧠 | 461 | 867.0 | 0.00% | 67.66 |
-| 7 | [How a Hernia Can Cut Off Blood Flow 😱🩺 #shorts](https://www.youtube.com/shorts/Oqo-6dsbsiw) — Don Games | 858 | 812.6 | 0.00% | 67.01 |
-| 8 | [Why Cold Bottle Get Wet on the Outside #shorts #ytshorts #science #condensation #waterbottle #facts](https://www.youtube.com/shorts/Ds8Jdk_BfiM) — IT'S NEXUS | 171 | 341.6 | 8.19% | 66.55 |
-| 9 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 753 | 718.3 | 0.13% | 65.92 |
-| 10 | [सूरज पीला नहीं है! 😱 Sun Ka Asli Color](https://www.youtube.com/shorts/IBkmMrxaxKA) — Gagan Holik  | 922 | 666.8 | 0.76% | 65.80 |
+| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,231 | 2,834.4 | 4.67% | 84.17 |
+| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 7,802 | 942.8 | 1.32% | 69.82 |
+| 3 | [Parle G Biscuits Disappear! 😳 #shorts #facts #didyouknow #3danimation](https://www.youtube.com/shorts/jI2nhzKMa0o) — STRANGE LOGIC | 727 | 990.4 | 0.00% | 68.99 |
+| 4 | [Don&#39;t Touch the Tail! 💥 #facts](https://www.youtube.com/shorts/7YY3QZIGUss) — Ravi Factonic | 628 | 820.5 | 1.43% | 68.54 |
+| 5 | [🐜 Amazing Facts About Ants 😱 \| चींटियों के ये राज़ जानकर हैरान रह जाओगे! #facts #shorts](https://www.youtube.com/shorts/dZK4ZWKJe0Q) — Amazing tathya 🧠 | 653 | 856.9 | 0.00% | 67.54 |
+| 6 | [Kutte Gaadi Ke Peeche Kyun Bhaagte Hain? 🐕🚗 \| Amazing Fact 😱  #shorts #viral #amazingfacts #facts](https://www.youtube.com/shorts/SCAh2ja1R_E) — Eager orbit | 514 | 850.9 | 0.00% | 67.48 |
+| 7 | [New Life Form #AI #RichardDawkins #Shorts](https://www.youtube.com/shorts/EKKzqatFRRQ) — Dylan Curious | 439 | 677.5 | 1.82% | 67.02 |
+| 8 | [ऑक्टोपस का खून नीला क्यों होता है? 😱 \|GK,Amazing Science Facts #shorts](https://www.youtube.com/shorts/ZW5VaqHjpo8) — Fire Brain | 592 | 746.9 | 0.68% | 66.85 |
+| 9 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 919 | 718.7 | 0.22% | 66.01 |
+| 10 | [Why Cold Bottle Get Wet on the Outside #shorts #ytshorts #science #condensation #waterbottle #facts](https://www.youtube.com/shorts/Ds8Jdk_BfiM) — IT'S NEXUS | 304 | 415.9 | 5.26% | 65.59 |
 
 ## Weekly content direction
 

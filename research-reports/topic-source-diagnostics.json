@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:02:32.384002+00:00",
+  "generated_at": "2026-12-30T13:16:02.727749+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -32,18 +32,8 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-7YY3QZIGUss.json",
-      "query": "atmospheric pressure ocean currents climate affect karte wind",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 5,
-      "saved_candidates": 2,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 2
-    },
-    {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "formatting baad computer kuch bhi naya save karein",
+      "draft": "trend-ppZszk_irnA.json",
+      "query": "smartphones andar real gold thin plating hoti use",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -52,8 +42,8 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift sath aapki speed bhi hoti free fall",
+      "draft": "trend-tAM2zdZXvPc.json",
+      "query": "formatting baad computer kuch bhi naya save karein",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -82,6 +72,6 @@
       "rejected_low_overlap": 0
     }
   ],
-  "candidates_saved_this_run": 2,
+  "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

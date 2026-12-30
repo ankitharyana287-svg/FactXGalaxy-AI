@@ -1,0 +1,79 @@
+{
+  "title": "Aapke phone ke andar aakhir chupa hai kitna sona?",
+  "hook": "Kya aapko pata hai ki aapke haath mein jo purana smartphone hai, uske andar asli gold yaani sona ho sakta hai?",
+  "voiceover": "Kya aapko pata hai ki aapke haath mein jo purana smartphone hai, uske andar asli gold yaani sona ho sakta hai? Reports ke mutabiq, phones ke circuit boards aur connectors par sone ki ek patli parat yaani plating hoti hai kyunki yeh electricity ko achhi tarah conduct karta hai aur rust nahi hone deta. Lekin sawaal yeh hai ki kya yeh itna zyada hota hai ki hum ise ghar par nikal sakein? Aam taur par ek phone mein sone ki matra itni kam hoti hai ki use nikalne ke liye industrial chemical processes ki zarurat padti hai. Isliye ghar par try karna mushkil aur dangerous ho sakta hai!",
+  "key_points": [
+    "Smartphones ke andar real gold ki thin plating hoti hai.",
+    "Gold ka use connectors aur circuit boards par corrosion rokne ke liye kiya jata hai.",
+    "Ek akele phone se gold nikalna aasan nahi hai aur iske liye complex recycling methods chahiye."
+  ],
+  "caveat": "Phones ke andar gold hone ki baat sahi hai, lekin iski matra aur value alag-alag models par depend karti hai. Ise bina proper safety ke extract karne ki koshish dangerous ho sakti hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kya aapke purane phone mein sona hai?",
+      "visual_type": "stock_footage",
+      "visual": "A close-up shot of an old smartphone being held in someone's hands with a question mark animation."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Circuit board par hoti hai gold plating",
+      "visual_type": "macro_shot",
+      "visual": "Macro shot of a dismantled smartphone circuit board showing shiny metallic connectors."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kyun hota hai gold ka use?",
+      "visual_type": "3d_animation",
+      "visual": "An animation showing electricity flowing smoothly across a golden connector pin without rusting."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Kya ghar par nikal sakte hain?",
+      "visual_type": "stock_footage",
+      "visual": "A person looking confused while holding tools and a broken smartphone at a desk."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Industrial recycling hai zaroori",
+      "visual_type": "stock_footage",
+      "visual": "A modern electronic waste recycling facility machine processing circuit boards safely."
+    }
+  ],
+  "description": "Kya aap jaante hain ki aapke smartphone ke andar real gold hota hai? Aaiye jaante hain ki yeh kahan aur kyun use hota hai! #Smartphones #TechFacts #GoldInPhones #DidYouKnow #Shorts",
+  "hashtags": [
+    "#Smartphones",
+    "#TechFacts",
+    "#GoldInPhones",
+    "#DidYouKnow",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Kya sach mein har smartphone ke andar gold ki plating hoti hai?",
+    "Ek aam smartphone se kitne milligrams ya grams tak gold recover kiya ja sakta hai?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/ppZszk_irnA"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/ppZszk_irnA"
+  ],
+  "trend_reference_title": "Your Smartphone Contains REAL GOLD! 😱 How Much Gold Is Inside Your Phone? #shorts",
+  "trend_reference_channel": "Viral Duniya 3D",
+  "trend_score_at_discovery": 61.76,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-ppZszk_irnA",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T13:16:02.827590+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T13:16:18.968921+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

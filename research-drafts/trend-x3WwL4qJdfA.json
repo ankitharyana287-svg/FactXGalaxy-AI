@@ -69,12 +69,12 @@
   "draft_id": "trend-x3WwL4qJdfA",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T13:02:32.832760+00:00",
+  "primary_source_scan_at": "2026-12-30T13:16:02.835257+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T13:03:05.433630+00:00",
+    "checked_at": "2026-12-30T13:16:18.879143+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -93,14 +93,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information about house geckos, chemical poison, or human food."
+        "explanation": "The retrieved passages do not mention House Geckos, chemical poison, or human food."
       },
       {
         "claim": "Khane me chhipkali girne se hone wali bimariyan zyadatar kis wajah se hoti hain - direct poison ya bacterial infection jaise Salmonella?",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding diseases caused by geckos falling into food or bacterial infections like Salmonella."
+        "explanation": "The retrieved passages do not contain any information regarding illnesses caused by geckos falling into food, bacterial infections, or Salmonella."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -129,7 +129,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages are completely unrelated to the claims and discuss baboons and food rewards instead of house geckos or food contamination.",
+    "limitations": "The provided passages are completely unrelated to the claims and discuss baboons giving up easy food rewards instead.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

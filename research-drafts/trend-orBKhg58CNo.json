@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T13:02:56.571552+00:00",
+    "checked_at": "2026-12-30T13:16:11.450898+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -150,7 +150,7 @@
         ]
       }
     ],
-    "limitations": "None of the claims are mentioned in the provided passages.",
+    "limitations": "None of the claims are mentioned in the retrieved passages.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

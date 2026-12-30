@@ -1,0 +1,91 @@
+{
+  "handoff_id": "trend-ppZszk_irnA",
+  "created_at": "2026-12-30T13:16:19.038567+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Aapke phone ke andar aakhir chupa hai kitna sona?",
+  "hook": "Kya aapko pata hai ki aapke haath mein jo purana smartphone hai, uske andar asli gold yaani sona ho sakta hai?",
+  "voiceover": "Kya aapko pata hai ki aapke haath mein jo purana smartphone hai, uske andar asli gold yaani sona ho sakta hai? Reports ke mutabiq, phones ke circuit boards aur connectors par sone ki ek patli parat yaani plating hoti hai kyunki yeh electricity ko achhi tarah conduct karta hai aur rust nahi hone deta. Lekin sawaal yeh hai ki kya yeh itna zyada hota hai ki hum ise ghar par nikal sakein? Aam taur par ek phone mein sone ki matra itni kam hoti hai ki use nikalne ke liye industrial chemical processes ki zarurat padti hai. Isliye ghar par try karna mushkil aur dangerous ho sakta hai!",
+  "key_points": [
+    "Smartphones ke andar real gold ki thin plating hoti hai.",
+    "Gold ka use connectors aur circuit boards par corrosion rokne ke liye kiya jata hai.",
+    "Ek akele phone se gold nikalna aasan nahi hai aur iske liye complex recycling methods chahiye."
+  ],
+  "caveat": "Phones ke andar gold hone ki baat sahi hai, lekin iski matra aur value alag-alag models par depend karti hai. Ise bina proper safety ke extract karne ki koshish dangerous ho sakti hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kya aapke purane phone mein sona hai?",
+      "visual_type": "stock_footage",
+      "visual": "A close-up shot of an old smartphone being held in someone's hands with a question mark animation."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Circuit board par hoti hai gold plating",
+      "visual_type": "macro_shot",
+      "visual": "Macro shot of a dismantled smartphone circuit board showing shiny metallic connectors."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kyun hota hai gold ka use?",
+      "visual_type": "3d_animation",
+      "visual": "An animation showing electricity flowing smoothly across a golden connector pin without rusting."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Kya ghar par nikal sakte hain?",
+      "visual_type": "stock_footage",
+      "visual": "A person looking confused while holding tools and a broken smartphone at a desk."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Industrial recycling hai zaroori",
+      "visual_type": "stock_footage",
+      "visual": "A modern electronic waste recycling facility machine processing circuit boards safely."
+    }
+  ],
+  "description": "Kya aap jaante hain ki aapke smartphone ke andar real gold hota hai? Aaiye jaante hain ki yeh kahan aur kyun use hota hai! #Smartphones #TechFacts #GoldInPhones #DidYouKnow #Shorts",
+  "hashtags": [
+    "#Smartphones",
+    "#TechFacts",
+    "#GoldInPhones",
+    "#DidYouKnow",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/ppZszk_irnA"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Kya sach mein har smartphone ke andar gold ki plating hoti hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Ek aam smartphone se kitne milligrams ya grams tak gold recover kiya ja sakta hai?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
