@@ -160,7 +160,7 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     anchors = anchors or set()
     topic_words = topic_words or set()
     ranked = []
-    for sentence in re.split(r"(?<=[.!?])\\s+", source_text):
+    for sentence in re.split(r"(?<=[.!?])\s+", source_text):
         candidate = sentence.strip()[:700]
         if not candidate or not claim_quote_is_semantically_specific(claim, candidate):
             continue
