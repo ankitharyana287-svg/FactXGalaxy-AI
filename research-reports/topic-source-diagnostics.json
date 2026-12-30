@@ -1,31 +1,24 @@
 {
-  "generated_at": "2026-12-30T04:57:08.508420+00:00",
+  "generated_at": "2026-12-30T05:08:08.537503+00:00",
   "drafts": [
     {
-      "draft": "trend-ccQ2EcsdPik.json",
-      "query": "cargo ships apne massive size weight bawajood samandar",
+      "draft": "trend-HdtJ-N5-P5w.json",
+      "query": "public transport phone baat karna shor machana anuchit",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
+      "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-QuZbWraqsR4.json",
-      "query": "jumping just before impact dangerous myth and won",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 1,
-      "saved_candidates": 0,
-      "rejected_low_overlap": 1
-    },
-    {
-      "draft": "trend-bKUO-agWbrM.json",
-      "query": "great red spot earth size bhi bada massive",
+      "draft": "trend-orBKhg58CNo.json",
+      "query": "internet trends claim name initials like and dictate",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
+      "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
     {
@@ -35,15 +28,27 @@
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
+      "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-LTdnRm4xevY.json",
-      "query": "achanak khatre body fight flight response activate karti",
+      "draft": "trend-bKUO-agWbrM.json",
+      "query": "great red spot earth size bhi bada massive",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
       "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-ZLYlhMjhqzg.json",
+      "query": "pika converts text prompts and images clips aims",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     }
   ],

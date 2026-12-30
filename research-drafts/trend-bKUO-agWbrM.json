@@ -63,12 +63,12 @@
   "draft_id": "trend-bKUO-agWbrM",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T04:57:08.710993+00:00",
+  "primary_source_scan_at": "2026-12-30T05:08:08.818886+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T04:57:34.556160+00:00",
+    "checked_at": "2026-12-30T05:08:41.929142+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -142,7 +142,7 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages provided for the claims contain no text or information related to the claims, resulting in a status of 'not_mentioned' for all claims and an overall status of 'INSUFFICIENT'.",
+    "limitations": "The retrieved passages provided for both claims are empty and do not contain any information related to the claims.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }
