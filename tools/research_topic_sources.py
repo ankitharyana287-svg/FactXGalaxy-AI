@@ -97,27 +97,34 @@ def save_candidate(item, related_draft, overlap, seen):
     return True
 
 def add_official_topic_sources(draft, path, seen):
-    """Add authoritative IMO pages when a draft is clearly about merchant ships."""
+    """Seed authoritative sources for clearly identified topic families; leads are not proof."""
     context = " ".join([
         str(draft.get("title", "")),
         " ".join(str(x) for x in (draft.get("key_points") or [])),
         " ".join(str(x) for x in (draft.get("claims_to_check") or []))
     ]).lower()
+    official = []
     maritime_terms = ("cargo ship", "cargo ships", "ballast", "ship stability", "ship navigation", "merchant ship")
-    if not any(term in context for term in maritime_terms):
-        return 0
-    official = [
-        ("IMO Ballast Water Management", "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx"),
-        ("IMO Ship Design and Stability", "https://www.imo.org/en/ourwork/safety/pages/shipdesignandstability-default.aspx"),
-        ("IMO Safety of Navigation", "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx"),
-        ("IMO SOLAS Convention", "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx")
-    ]
+    japan_terms = ("japan", "japanese", "public transport", "driverless", "autonomous", "working hours")
+    if any(term in context for term in maritime_terms):
+        official.extend([
+            ("IMO Ballast Water Management", "https://www.imo.org/en/ourwork/environment/pages/ballastwatermanagement.aspx", "imo.org", "International Maritime Organization"),
+            ("IMO Ship Design and Stability", "https://www.imo.org/en/ourwork/safety/pages/shipdesignandstability-default.aspx", "imo.org", "International Maritime Organization"),
+            ("IMO Safety of Navigation", "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx", "imo.org", "International Maritime Organization"),
+            ("IMO SOLAS Convention", "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx", "imo.org", "International Maritime Organization")
+        ])
+    if any(term in context for term in japan_terms):
+        official.extend([
+            ("Japan National Tourism Organization — Public Transport Etiquette", "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", "japan.travel", "Japan National Tourism Organization"),
+            ("Japan Ministry of Health, Labour and Welfare — Annual Working Hours Statistics", "https://www.mhlw.go.jp/toukei/youran/aramashi/syusyoku.pdf", "mhlw.go.jp", "Japan Ministry of Health, Labour and Welfare"),
+            ("Japan Ministry of Land, Infrastructure, Transport and Tourism — Autonomous Mobility Implementation", "https://www.mlit.go.jp/Road25/sogoryoku/index.html", "mlit.go.jp", "Japan Ministry of Land, Infrastructure, Transport and Tourism")
+        ])
     count = 0
-    for title, url in official:
+    for title, url, host, source_name in official:
         if save_candidate({
-            "title": title, "url": url, "publisher_domain": "imo.org",
-            "source_name": "International Maritime Organization",
-            "summary": "Official IMO reference page; fetch and evaluate relevant passages claim by claim."
+            "title": title, "url": url, "publisher_domain": host,
+            "source_name": source_name,
+            "summary": "Official source candidate. Fetch the full page and check exact passages against individual claims; discovery is not verification."
         }, path.name, 3, seen):
             count += 1
     return count
