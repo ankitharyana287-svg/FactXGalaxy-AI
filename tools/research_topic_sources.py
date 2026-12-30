@@ -195,7 +195,8 @@ def main():
                 "draft": path.name, "query": query,
                 "gdelt_results": gdelt_total, "gdelt_allowlisted": gdelt_allowed,
                 "google_news_allowlisted": rss_total,
-                "saved_candidates": saved_for_draft + official_seeded,\n                "official_sources_seeded": official_seeded,
+                "saved_candidates": saved_for_draft + official_seeded,
+                "official_sources_seeded": official_seeded,
                 "rejected_low_overlap": rejected_overlap
             })
             print("Topic source diagnostics:", json.dumps(diagnostics[-1], ensure_ascii=False))
