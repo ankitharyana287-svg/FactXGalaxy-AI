@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T16:02:19.053718+00:00
+- Generated: 2026-12-30T16:20:30.165158+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 15,714 | 1,419.7 | 0.80% | 73.38 |
-| 2 | [Why India&#39;s New Foldable Drones Are a Game Changer! #technology #shorts](https://www.youtube.com/shorts/Lit_WsGmvs0) — Decoding by Chirag | 1,327 | 525.0 | 4.90% | 67.55 |
-| 3 | [सूरज के अंदर क्या है? ☀️ Battery 1% बची! 😱 #shorts #spacefacts](https://www.youtube.com/shorts/Fd8dy95ETQc) — @WhatIfKisse69
-| 4 | [85 अक्षर का नाम 😱 पढ़ते-पढ़ते शाम हो जाएगी! #shorts](https://www.youtube.com/shorts/8pJUoiCsymk) — Manu k fact | 918 | 610.7 | 0.98% | 65.14 |
-| 5 | [Ek bicycle. Ek missing wheel. AI ko kaise pata chala? #shorts #trending #new #ai #post](https://www.youtube.com/shorts/ub9TnYmZeuQ) — MayBeAI | 279 | 558.0 | 1.43% | 64.70 |
-| 6 | [This Robot Learned Piano in 20 Minutes! 🎹](https://www.youtube.com/shorts/_aYDVJ2IA-A) — Histonic | 845 | 620.2 | 0.12% | 64.43 |
-| 7 | [Mangal par sunset NEELA hota hai! 🔵😱 #shorts #hindi #jarurijankari #space #universe #facts](https://www.youtube.com/shorts/ozCJrAVvUm8) — jarurijankari | 650 | 444.4 | 3.38% | 64.37 |
-| 8 | [Hamara Universe Kitna Bada Hai? 😱 \| Brahmand Ke 5 Rahasya \| Universe Mystery #shorts](https://www.youtube.com/shorts/PnTEwq2mb7E) — Sanatan Prerna | 917 | 273.1 | 7.96% | 64.10 |
-| 9 | [Yahan 1 Din, 1 Saal Se LAMBA Hai! Venus Facts in Hindi](https://www.youtube.com/shorts/JjYoFs4V_YY) — Learn with Ashish | 265 | 482.2 | 2.26% | 64.07 |
-| 10 | [Space Tak Kitne Burj Khalifa Chahiye? 😱 \| Hindi Facts #shortsviral](https://www.youtube.com/shorts/pOSTvivVFr0) — Aakhri Diya | 888 | 547.0 | 0.22% | 63.29 |
+| 1 | [No Fire, No Solder! How Are These Wires Connected #ultrasonicwelding #technologyfacts #shorts](https://www.youtube.com/shorts/Hh69uM5bgqk) — DIDYRA | 7,702 | 2,712.2 | 1.66% | 80.72 |
+| 2 | [മരുഭൂമിയിൽ വൈക്കോൽ കുഴിച്ചിടുന്നത് എന്തിനാണെന്ന് അറിയാമോ? 😳 \| China Desert Technology #facts #china](https://www.youtube.com/shorts/XerPMJNkTQg) — FACT WITH NM | 5,495 | 1,972.5 | 2.00% | 77.88 |
+| 3 | [Why India&#39;s New Foldable Drones Are a Game Changer! #technology #shorts](https://www.youtube.com/shorts/Lit_WsGmvs0) — Decoding by Chirag | 1,413 | 499.1 | 5.52% | 67.67 |
+| 4 | [China Ki Fake Window Ka Business 😱#ViralShorts #AmazingFacts #ChinaFacts #TechnologyFacts #shorts](https://www.youtube.com/shorts/9JaN2BUWcwE) — All FACT  | 1,209 | 425.9 | 4.14% | 64.70 |
+| 5 | [This Goat Walks Like It&#39;s Dancing! 😱🐐 #Shorts #YouTubeShorts](https://www.youtube.com/shorts/rKSggXZAbeI) — Ruhi Facts BD | 1,655 | 546.2 | 1.57% | 64.62 |
+| 6 | [Ek bicycle. Ek missing wheel. AI ko kaise pata chala? #shorts #trending #new #ai #post](https://www.youtube.com/shorts/ub9TnYmZeuQ) — MayBeAI | 290 | 484.9 | 1.38% | 63.24 |
+| 7 | [నీ ఫోన్ నీ మనసు చదువుతుందా? 😳📱 \| Shocking Technology Facts #Shorts#InstagramAlgorithm #TeluguShorts](https://www.youtube.com/shorts/Jp9Krg2evlk) — Ram tech explains  | 682 | 466.5 | 1.32% | 62.79 |
+| 8 | [This Elevator Never Stops! 😱 \| Paternoster Lift #viral #facts](https://www.youtube.com/shorts/oBtKJL_Kz5g) — AdilKfacts | 814 | 483.2 | 0.00% | 61.82 |
+| 9 | [1990s Ka Computer vs Aaj Ka AI — Waqt Badal Gaya Hai! #shorts](https://www.youtube.com/shorts/LnYOcRNmZlk) — HowItWork | 234 | 468.0 | 0.00% | 61.51 |
+| 10 | [Claude AI Spying on Users? Hidden Software Raises Alarm! @infoaddawithswati  #shorts #claude #ai](https://www.youtube.com/shorts/aOYkimrWzcw) — Infoaddawithswati  | 662 | 283.9 | 3.62% | 60.15 |
 
 ## Weekly content direction
 

@@ -1,36 +1,79 @@
 {
-  "generated_at": "2026-12-30T16:02:19.096773+00:00",
+  "generated_at": "2026-12-30T16:20:30.213882+00:00",
   "candidate_count": 50,
-  "new_topic_count": 16,
-  "duplicate_count": 34,
+  "new_topic_count": 17,
+  "duplicate_count": 33,
   "performance_metrics_available": false,
   "candidates": [
     {
-      "title": "Ant Can&#39;t See You🤯😰😱 #facts #amazing",
-      "video_url": "https://www.youtube.com/shorts/gVt2jJtUdrc",
-      "source_video_id": "gVt2jJtUdrc",
-      "trend_score": 73.38,
+      "title": "No Fire, No Solder! How Are These Wires Connected #ultrasonicwelding #technologyfacts #shorts",
+      "video_url": "https://www.youtube.com/shorts/Hh69uM5bgqk",
+      "source_video_id": "Hh69uM5bgqk",
+      "trend_score": 80.72,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3358,
+      "similar_existing_draft_score": 0.3032,
       "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
-          "video_id": "QRMFD1P89qE",
-          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
-          "views": 6,
-          "likes": 0,
-          "topic_title_similarity": 0.2449,
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2636,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
         },
         {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2519,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.2511,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "മരുഭൂമിയിൽ വൈക്കോൽ കുഴിച്ചിടുന്നത് എന്തിനാണെന്ന് അറിയാമോ? 😳 | China Desert Technology #facts #china",
+      "video_url": "https://www.youtube.com/shorts/XerPMJNkTQg",
+      "source_video_id": "XerPMJNkTQg",
+      "trend_score": 77.88,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 0.72,
+      "similar_existing_draft_score": 0.406,
+      "similar_previous_topic_score": 0.72,
+      "possible_channel_performance_matches": [
+        {
           "video_id": "bIc2uAezTok",
           "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
           "views": 30,
           "likes": 0,
-          "topic_title_similarity": 0.2394,
+          "topic_title_similarity": 0.2361,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "QRMFD1P89qE",
+          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
+          "views": 6,
+          "likes": 0,
+          "topic_title_similarity": 0.2,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -42,7 +85,7 @@
       "title": "Why India&#39;s New Foldable Drones Are a Game Changer! #technology #shorts",
       "video_url": "https://www.youtube.com/shorts/Lit_WsGmvs0",
       "source_video_id": "Lit_WsGmvs0",
-      "trend_score": 67.55,
+      "trend_score": 67.67,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.3623,
@@ -82,13 +125,13 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "सूरज के अंदर क्या है? ☀️ Battery 1% बची! 😱 #shorts #spacefacts",
-      "video_url": "https://www.youtube.com/shorts/Fd8dy95ETQc",
-      "source_video_id": "Fd8dy95ETQc",
-      "trend_score": 65.48,
+      "title": "China Ki Fake Window Ka Business 😱#ViralShorts #AmazingFacts #ChinaFacts #TechnologyFacts #shorts",
+      "video_url": "https://www.youtube.com/shorts/9JaN2BUWcwE",
+      "source_video_id": "9JaN2BUWcwE",
+      "trend_score": 64.7,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2713,
+      "similar_existing_draft_score": 0.2957,
       "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
@@ -96,7 +139,17 @@
           "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
           "views": 316,
           "likes": 3,
-          "topic_title_similarity": 0.3252,
+          "topic_title_similarity": 0.2539,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.2469,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -106,17 +159,7 @@
           "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
           "views": 153,
           "likes": 2,
-          "topic_title_similarity": 0.3187,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "ztg9boLdcvg",
-          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
-          "views": 16,
-          "likes": 0,
-          "topic_title_similarity": 0.2571,
+          "topic_title_similarity": 0.2252,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -125,41 +168,41 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "85 अक्षर का नाम 😱 पढ़ते-पढ़ते शाम हो जाएगी! #shorts",
-      "video_url": "https://www.youtube.com/shorts/8pJUoiCsymk",
-      "source_video_id": "8pJUoiCsymk",
-      "trend_score": 65.14,
+      "title": "This Goat Walks Like It&#39;s Dancing! 😱🐐 #Shorts #YouTubeShorts",
+      "video_url": "https://www.youtube.com/shorts/rKSggXZAbeI",
+      "source_video_id": "rKSggXZAbeI",
+      "trend_score": 64.62,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2217,
+      "similar_existing_draft_score": 0.3433,
       "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
-          "video_id": "ztg9boLdcvg",
-          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
-          "views": 16,
-          "likes": 0,
-          "topic_title_similarity": 0.3281,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2627,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2542,
+          "topic_title_similarity": 0.2949,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2942,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "QRMFD1P89qE",
+          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
+          "views": 6,
+          "likes": 0,
+          "topic_title_similarity": 0.2652,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -171,11 +214,11 @@
       "title": "Ek bicycle. Ek missing wheel. AI ko kaise pata chala? #shorts #trending #new #ai #post",
       "video_url": "https://www.youtube.com/shorts/ub9TnYmZeuQ",
       "source_video_id": "ub9TnYmZeuQ",
-      "trend_score": 64.7,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.425,
+      "trend_score": 63.24,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.3226,
-      "similar_previous_topic_score": 0.425,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
           "video_id": "uHAvxTNIU_o",
@@ -211,203 +254,21 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "This Robot Learned Piano in 20 Minutes! 🎹",
-      "video_url": "https://www.youtube.com/shorts/_aYDVJ2IA-A",
-      "source_video_id": "_aYDVJ2IA-A",
-      "trend_score": 64.43,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.36,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2429,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.2267,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2188,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Mangal par sunset NEELA hota hai! 🔵😱 #shorts #hindi #jarurijankari #space #universe #facts",
-      "video_url": "https://www.youtube.com/shorts/ozCJrAVvUm8",
-      "source_video_id": "ozCJrAVvUm8",
-      "trend_score": 64.37,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 0.6145,
-      "similar_existing_draft_score": 0.3283,
-      "similar_previous_topic_score": 0.6145,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.295,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "QRMFD1P89qE",
-          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
-          "views": 6,
-          "likes": 0,
-          "topic_title_similarity": 0.2488,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2276,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Hamara Universe Kitna Bada Hai? 😱 | Brahmand Ke 5 Rahasya | Universe Mystery #shorts",
-      "video_url": "https://www.youtube.com/shorts/PnTEwq2mb7E",
-      "source_video_id": "PnTEwq2mb7E",
-      "trend_score": 64.1,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2975,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2626,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.2558,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.247,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Yahan 1 Din, 1 Saal Se LAMBA Hai! Venus Facts in Hindi",
-      "video_url": "https://www.youtube.com/shorts/JjYoFs4V_YY",
-      "source_video_id": "JjYoFs4V_YY",
-      "trend_score": 64.07,
+      "title": "నీ ఫోన్ నీ మనసు చదువుతుందా? 😳📱 | Shocking Technology Facts #Shorts#InstagramAlgorithm #TeluguShorts",
+      "video_url": "https://www.youtube.com/shorts/Jp9Krg2evlk",
+      "source_video_id": "Jp9Krg2evlk",
+      "trend_score": 62.79,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 0.72,
-      "similar_existing_draft_score": 0.3528,
+      "similar_existing_draft_score": 0.34,
       "similar_previous_topic_score": 0.72,
       "possible_channel_performance_matches": [
         {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.3036,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
           "video_id": "bPzvtSb3mkM",
           "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
           "views": 710,
           "likes": 5,
-          "topic_title_similarity": 0.2576,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.2483,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Space Tak Kitne Burj Khalifa Chahiye? 😱 | Hindi Facts #shortsviral",
-      "video_url": "https://www.youtube.com/shorts/pOSTvivVFr0",
-      "source_video_id": "pOSTvivVFr0",
-      "trend_score": 63.29,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3224,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.3505,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.3178,
+          "topic_title_similarity": 0.3216,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -417,40 +278,7 @@
           "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
           "views": 153,
           "likes": 2,
-          "topic_title_similarity": 0.2975,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Your Mouse And Keyboard May Retire Soon 🎙️💻 #shorts #ai #technology",
-      "video_url": "https://www.youtube.com/shorts/ectX7eNMHwo",
-      "source_video_id": "ectX7eNMHwo",
-      "trend_score": 62.25,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4474,
-      "similar_existing_draft_score": 0.3369,
-      "similar_previous_topic_score": 0.4474,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2626,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2383,
+          "topic_title_similarity": 0.2194,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -460,7 +288,93 @@
           "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
           "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2356,
+          "topic_title_similarity": 0.2105,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "This Elevator Never Stops! 😱 | Paternoster Lift #viral #facts",
+      "video_url": "https://www.youtube.com/shorts/oBtKJL_Kz5g",
+      "source_video_id": "oBtKJL_Kz5g",
+      "trend_score": 61.82,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.3656,
+      "similar_previous_topic_score": 1.0,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "QRMFD1P89qE",
+          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
+          "views": 6,
+          "likes": 0,
+          "topic_title_similarity": 0.2957,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2906,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2833,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "1990s Ka Computer vs Aaj Ka AI — Waqt Badal Gaya Hai! #shorts",
+      "video_url": "https://www.youtube.com/shorts/LnYOcRNmZlk",
+      "source_video_id": "LnYOcRNmZlk",
+      "trend_score": 61.51,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 0.72,
+      "similar_existing_draft_score": 0.3606,
+      "similar_previous_topic_score": 0.72,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2949,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2692,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.247,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -472,7 +386,7 @@
       "title": "Claude AI Spying on Users? Hidden Software Raises Alarm! @infoaddawithswati  #shorts #claude #ai",
       "video_url": "https://www.youtube.com/shorts/aOYkimrWzcw",
       "source_video_id": "aOYkimrWzcw",
-      "trend_score": 61.46,
+      "trend_score": 60.15,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.3101,
@@ -512,53 +426,10 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Space Mein Aaj Ki Coffee, Kal Ka Peshaab! 😱☕",
-      "video_url": "https://www.youtube.com/shorts/tDfBdyP0Tac",
-      "source_video_id": "tDfBdyP0Tac",
-      "trend_score": 61.02,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3853,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.4026,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2965,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.255,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
       "title": "Bro, why the hell would open AI decide - watch till the end",
       "video_url": "https://www.youtube.com/shorts/9nTtY7LyEsU",
       "source_video_id": "9nTtY7LyEsU",
-      "trend_score": 60.91,
+      "trend_score": 59.95,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.346,
@@ -578,139 +449,10 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "3 ChatGPT Detail Commands! /anatomy /explodedview /cutaway #ChatGPT #AI #Tech #Tutorial #Shorts",
-      "video_url": "https://www.youtube.com/shorts/wZtq-HnIKRk",
-      "source_video_id": "wZtq-HnIKRk",
-      "trend_score": 60.68,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3243,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2396,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
-          "likes": 2,
-          "topic_title_similarity": 0.2329,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2142,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Ek daant ne khola 17,000 saal ka raaz! 🦣 (3D) #shorts #3danimation #ai #aivideo #viral #facts #hindi",
-      "video_url": "https://www.youtube.com/shorts/MIJlE38QGU0",
-      "source_video_id": "MIJlE38QGU0",
-      "trend_score": 60.57,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2891,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "QRMFD1P89qE",
-          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
-          "views": 6,
-          "likes": 0,
-          "topic_title_similarity": 0.2669,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2415,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.2312,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Bina Space Suit Ke Space Mein Kya Hoga? 😱 #shorts #spacefacts #hindifacts",
-      "video_url": "https://www.youtube.com/shorts/uZ1qdXDQo5o",
-      "source_video_id": "uZ1qdXDQo5o",
-      "trend_score": 60.53,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.5007,
-      "similar_existing_draft_score": 0.374,
-      "similar_previous_topic_score": 0.5007,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.3106,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2961,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2046,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
       "title": "100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts",
       "video_url": "https://www.youtube.com/shorts/eQoNwawQTqo",
       "source_video_id": "eQoNwawQTqo",
-      "trend_score": 60.09,
+      "trend_score": 59.55,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.3939,
@@ -750,14 +492,57 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
+      "title": "3 ChatGPT Detail Commands! /anatomy /explodedview /cutaway #ChatGPT #AI #Tech #Tutorial #Shorts",
+      "video_url": "https://www.youtube.com/shorts/wZtq-HnIKRk",
+      "source_video_id": "wZtq-HnIKRk",
+      "trend_score": 59.55,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.3243,
+      "similar_previous_topic_score": 1.0,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2396,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2329,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2142,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
       "title": "T-Shirt Se Seedha Suit 😱 Photo Ke Kapde Badlo FREE! #aitools #photoediting #hindi",
       "video_url": "https://www.youtube.com/shorts/pXHAyi_k2D4",
       "source_video_id": "pXHAyi_k2D4",
-      "trend_score": 60.01,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4036,
+      "trend_score": 58.62,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.3231,
-      "similar_previous_topic_score": 0.4036,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
           "video_id": "qdX_K6ICsqw",
@@ -783,31 +568,21 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "अगर Alien Black Hole में गिर जाए तो? 👽🕳️ #shorts",
-      "video_url": "https://www.youtube.com/shorts/uI1FHY3Eb4w",
-      "source_video_id": "uI1FHY3Eb4w",
-      "trend_score": 59.72,
+      "title": "How Do Divers Repair a Ship Propeller Underwater? 😱 #shorts #facts",
+      "video_url": "https://www.youtube.com/shorts/Cf49yHwB28I",
+      "source_video_id": "Cf49yHwB28I",
+      "trend_score": 57.43,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3753,
+      "similar_existing_draft_score": 0.3269,
       "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2667,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.259,
+          "topic_title_similarity": 0.2833,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -817,30 +592,7 @@
           "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
           "views": 710,
           "likes": 5,
-          "topic_title_similarity": 0.2292,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "इमरजेंसी में प्लेन हवा में ईंधन क्यों गिराता है? #facts #ShortsHindi",
-      "video_url": "https://www.youtube.com/shorts/ZwmTdCzsvhI",
-      "source_video_id": "ZwmTdCzsvhI",
-      "trend_score": 59.27,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2386,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
-          "likes": 2,
-          "topic_title_similarity": 0.2992,
+          "topic_title_similarity": 0.2676,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -850,17 +602,7 @@
           "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
           "views": 316,
           "likes": 3,
-          "topic_title_similarity": 0.2789,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "ztg9boLdcvg",
-          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
-          "views": 16,
-          "likes": 0,
-          "topic_title_similarity": 0.2705,
+          "topic_title_similarity": 0.2468,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -869,203 +611,31 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Submarine Paani Ke Neeche Kaise Chalti Hai? 😱 #shorts#Hindi short#amazing gyan Hindi",
-      "video_url": "https://www.youtube.com/shorts/pESRhfJmVHw",
-      "source_video_id": "pESRhfJmVHw",
-      "trend_score": 58.85,
+      "title": "Is Planet Par 1 Din Se Pehle Saal Khatam! 😱 Venus Facts | Space Mystery #Shorts",
+      "video_url": "https://www.youtube.com/shorts/M87_2FdM_MU",
+      "source_video_id": "M87_2FdM_MU",
+      "trend_score": 57.26,
       "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3586,
-      "similar_previous_topic_score": 1.0,
+      "duplicate_similarity_score": 0.576,
+      "similar_existing_draft_score": 0.3326,
+      "similar_previous_topic_score": 0.576,
       "possible_channel_performance_matches": [
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.3137,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
         {
           "video_id": "uHAvxTNIU_o",
           "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
           "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2669,
+          "topic_title_similarity": 0.2237,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
         },
         {
-          "video_id": "QRMFD1P89qE",
-          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
-          "views": 6,
-          "likes": 0,
-          "topic_title_similarity": 0.2488,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "corud of new year 2027😮#temple #mandir #viral #shorts #reels #trending #facts #news #newyear #2027",
-      "video_url": "https://www.youtube.com/shorts/Acwqmozf-jk",
-      "source_video_id": "Acwqmozf-jk",
-      "trend_score": 58.43,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3018,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "QRMFD1P89qE",
-          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
-          "views": 6,
-          "likes": 0,
-          "topic_title_similarity": 0.2767,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2415,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2372,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "SUDDEN BLACKOUT 🤯😳#shorts #facts",
-      "video_url": "https://www.youtube.com/shorts/WevAMXOfGhM",
-      "source_video_id": "WevAMXOfGhM",
-      "trend_score": 58.36,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3187,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2267,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2217,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
-          "likes": 2,
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
           "topic_title_similarity": 0.2125,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Create Minecraft Lyrics Video with AI FREE 🔥 | 1 Prompt Only! #Shorts",
-      "video_url": "https://www.youtube.com/shorts/NyXix8ibwjM",
-      "source_video_id": "NyXix8ibwjM",
-      "trend_score": 57.07,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3762,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.272,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2026,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "How AI Actually Thinks 🧐?? #shorts #ai #knowledge #viral",
-      "video_url": "https://www.youtube.com/shorts/wKUcodmqt7c",
-      "source_video_id": "wKUcodmqt7c",
-      "trend_score": 57.01,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.34,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.3579,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.3438,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "QRMFD1P89qE",
-          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
-          "views": 6,
-          "likes": 0,
-          "topic_title_similarity": 0.2576,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1077,7 +647,7 @@
       "title": "AI Voice Scamతో కొత్త మోసం! జాగ్రత్త!🚨 #shorts #ai",
       "video_url": "https://www.youtube.com/shorts/wrGngEogNa0",
       "source_video_id": "wrGngEogNa0",
-      "trend_score": 56.89,
+      "trend_score": 56.38,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.3358,
@@ -1117,21 +687,31 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "AI Will Change Your Future Forever! 🤖🔥 #AI #Technology #FutureOfAI #Shorts #ViralShorts",
-      "video_url": "https://www.youtube.com/shorts/sbBORShOhc8",
-      "source_video_id": "sbBORShOhc8",
-      "trend_score": 56.18,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4457,
-      "similar_existing_draft_score": 0.3354,
-      "similar_previous_topic_score": 0.4457,
+      "title": "How chatbots learn manners #shorts",
+      "video_url": "https://www.youtube.com/shorts/ldZkPuRkukA",
+      "source_video_id": "ldZkPuRkukA",
+      "trend_score": 56.37,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.3905,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.3175,
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.3187,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.301,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1141,7 +721,40 @@
           "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
           "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2571,
+          "topic_title_similarity": 0.2986,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "How AI Actually Thinks 🧐?? #shorts #ai #knowledge #viral",
+      "video_url": "https://www.youtube.com/shorts/wKUcodmqt7c",
+      "source_video_id": "wKUcodmqt7c",
+      "trend_score": 56.06,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.34,
+      "similar_previous_topic_score": 1.0,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.3579,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.3438,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1151,7 +764,7 @@
           "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
           "views": 6,
           "likes": 0,
-          "topic_title_similarity": 0.2519,
+          "topic_title_similarity": 0.2576,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1160,46 +773,13 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "सूरज पीला नहीं है! 😱 Sun Ka Asli Color",
-      "video_url": "https://www.youtube.com/shorts/IBkmMrxaxKA",
-      "source_video_id": "IBkmMrxaxKA",
-      "trend_score": 56.17,
+      "title": "Create Minecraft Lyrics Video with AI FREE 🔥 | 1 Prompt Only! #Shorts",
+      "video_url": "https://www.youtube.com/shorts/NyXix8ibwjM",
+      "source_video_id": "NyXix8ibwjM",
+      "trend_score": 56.02,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3045,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2602,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.2361,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Black Hole mein gire toh kya hoga? 😱 #shorts #spacefacts #black #blackhole #space #hindi",
-      "video_url": "https://www.youtube.com/shorts/yyT7gIrRIII",
-      "source_video_id": "yyT7gIrRIII",
-      "trend_score": 55.88,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.48,
+      "similar_existing_draft_score": 0.3762,
       "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
@@ -1207,17 +787,7 @@
           "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
           "views": 30,
           "likes": 0,
-          "topic_title_similarity": 0.2638,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2408,
+          "topic_title_similarity": 0.272,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1227,159 +797,7 @@
           "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
           "views": 13,
           "likes": 0,
-          "topic_title_similarity": 0.2036,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "My AI Ruined New Year&#39;s Eve 🎆",
-      "video_url": "https://www.youtube.com/shorts/5OPqqjLAq0I",
-      "source_video_id": "5OPqqjLAq0I",
-      "trend_score": 55.26,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.382,
-      "similar_existing_draft_score": 0.3806,
-      "similar_previous_topic_score": 0.382,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2017,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "जम्हाई देखकर जम्हाई क्यों आती है? 🥱 #shorts #facts",
-      "video_url": "https://www.youtube.com/shorts/cZAHuzub7L8",
-      "source_video_id": "cZAHuzub7L8",
-      "trend_score": 54.59,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2456,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2676,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "ztg9boLdcvg",
-          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
-          "views": 16,
-          "likes": 0,
-          "topic_title_similarity": 0.258,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
-          "likes": 2,
-          "topic_title_similarity": 0.2267,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories",
-      "video_url": "https://www.youtube.com/shorts/6kgsORHawks",
-      "source_video_id": "6kgsORHawks",
-      "trend_score": 53.79,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.318,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2945,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2732,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2669,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "इस ग्रह पर सूर्यास्त नीला होता है! 😲 Mars Facts in Hindi #shorts #hindifacts #space #spacefacts",
-      "video_url": "https://www.youtube.com/shorts/PSwxXHLPGt4",
-      "source_video_id": "PSwxXHLPGt4",
-      "trend_score": 53.07,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.36,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2767,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2644,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
-          "likes": 2,
-          "topic_title_similarity": 0.2527,
+          "topic_title_similarity": 0.2026,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1391,11 +809,11 @@
       "title": "7 FREE AI Tools Part 1 | Screenshot Le Lo #shorts",
       "video_url": "https://www.youtube.com/shorts/fR43LC9qay4",
       "source_video_id": "fR43LC9qay4",
-      "trend_score": 52.37,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4533,
+      "trend_score": 56.0,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.34,
-      "similar_previous_topic_score": 0.4533,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
           "video_id": "uHAvxTNIU_o",
@@ -1431,41 +849,21 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Ek Chammach Ka Wazan 1 Arab Ton?! 😱 #shorts #spacefacts #hindi",
-      "video_url": "https://www.youtube.com/shorts/Yt0ZZm02h0Q",
-      "source_video_id": "Yt0ZZm02h0Q",
-      "trend_score": 50.96,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4651,
-      "similar_existing_draft_score": 0.2884,
-      "similar_previous_topic_score": 0.4651,
+      "title": "My AI Ruined New Year&#39;s Eve 🎆",
+      "video_url": "https://www.youtube.com/shorts/5OPqqjLAq0I",
+      "source_video_id": "5OPqqjLAq0I",
+      "trend_score": 55.79,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.3806,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.301,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2667,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2449,
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.2017,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1474,21 +872,64 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Google Gemini  Hacked? 😳 Here&#39;s What Actually Happened! #Shorts",
-      "video_url": "https://www.youtube.com/shorts/P0M1WULEg4Y",
-      "source_video_id": "P0M1WULEg4Y",
-      "trend_score": 50.19,
+      "title": "AI Will Change Your Future Forever! 🤖🔥 #AI #Technology #FutureOfAI #Shorts #ViralShorts",
+      "video_url": "https://www.youtube.com/shorts/sbBORShOhc8",
+      "source_video_id": "sbBORShOhc8",
+      "trend_score": 55.18,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.3354,
+      "similar_previous_topic_score": 1.0,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.3175,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2571,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "QRMFD1P89qE",
+          "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
+          "views": 6,
+          "likes": 0,
+          "topic_title_similarity": 0.2519,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "5 Biggest Tech Fails of 2026 (#3 Took 9 Seconds) #shorts",
+      "video_url": "https://www.youtube.com/shorts/1ZLhMsx8vNQ",
+      "source_video_id": "1ZLhMsx8vNQ",
+      "trend_score": 54.65,
       "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.544,
-      "similar_existing_draft_score": 0.333,
-      "similar_previous_topic_score": 0.544,
+      "duplicate_similarity_score": 0.4333,
+      "similar_existing_draft_score": 0.3159,
+      "similar_previous_topic_score": 0.4333,
       "possible_channel_performance_matches": [
         {
           "video_id": "hjHlefAZEKE",
           "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
           "views": 316,
           "likes": 3,
-          "topic_title_similarity": 0.2488,
+          "topic_title_similarity": 0.2365,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1498,17 +939,60 @@
           "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
           "views": 153,
           "likes": 2,
-          "topic_title_similarity": 0.2408,
+          "topic_title_similarity": 0.2277,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
         },
         {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2232,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "इंसानी कान जो सुन न सकें, वो आवाज़ चीजों को हवा में कैसे रोकती है? 😱 | Ultrasonic Levitation #Shorts",
+      "video_url": "https://www.youtube.com/shorts/hYHl3094xYw",
+      "source_video_id": "hYHl3094xYw",
+      "trend_score": 52.27,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.2477,
+      "similar_previous_topic_score": 1.0,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.2975,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2942,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
           "likes": 2,
-          "topic_title_similarity": 0.2356,
+          "topic_title_similarity": 0.2556,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1520,11 +1004,11 @@
       "title": "Claude can create images,Use this secret trick. #Claude #Ai #shorts #tech #trending",
       "video_url": "https://www.youtube.com/shorts/vH_gtmrIyHs",
       "source_video_id": "vH_gtmrIyHs",
-      "trend_score": 50.14,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4146,
+      "trend_score": 50.67,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.329,
-      "similar_previous_topic_score": 0.4146,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
           "video_id": "bPzvtSb3mkM",
@@ -1560,21 +1044,21 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Top 3 Psychology Facts 😱 | Facts In Hindi | Human #shorts #psychology",
-      "video_url": "https://www.youtube.com/shorts/28E4f59ycZg",
-      "source_video_id": "28E4f59ycZg",
-      "trend_score": 48.74,
+      "title": "3 Amazing Technology Facts 🤯 | Hindi Tech Facts #shorts#ur",
+      "video_url": "https://www.youtube.com/shorts/aTtWdIumXkg",
+      "source_video_id": "aTtWdIumXkg",
+      "trend_score": 47.65,
       "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.308,
-      "similar_previous_topic_score": 1.0,
+      "duplicate_similarity_score": 0.72,
+      "similar_existing_draft_score": 0.343,
+      "similar_previous_topic_score": 0.72,
       "possible_channel_performance_matches": [
         {
           "video_id": "bPzvtSb3mkM",
           "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
           "views": 710,
           "likes": 5,
-          "topic_title_similarity": 0.362,
+          "topic_title_similarity": 0.357,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1584,169 +1068,7 @@
           "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
           "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.3167,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.3016,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "ठंड में मुँह से धुआँ क्यों निकलता है? 🥶 #shorts #facts #viral #science #ytshorts",
-      "video_url": "https://www.youtube.com/shorts/RUq4_CK_W8w",
-      "source_video_id": "RUq4_CK_W8w",
-      "trend_score": 48.73,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.2884,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2338,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2257,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2143,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Doodh Ubalte Hi Bahar Kyu Aata Hai? #shorts #facts #science #viral #ytshorts #documentary",
-      "video_url": "https://www.youtube.com/shorts/DelHAp3YldI",
-      "source_video_id": "DelHAp3YldI",
-      "trend_score": 48.57,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.3547,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.2714,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.27,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2636,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "Ek Chhari Se Poori Zameen Kaise Naapi? 🤯🌍 #shorts #facts",
-      "video_url": "https://www.youtube.com/shorts/iLCGTFdqHlc",
-      "source_video_id": "iLCGTFdqHlc",
-      "trend_score": 47.78,
-      "duplicate_or_near_duplicate": true,
-      "duplicate_similarity_score": 1.0,
-      "similar_existing_draft_score": 0.404,
-      "similar_previous_topic_score": 1.0,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2407,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2341,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "bPzvtSb3mkM",
-          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
-          "views": 710,
-          "likes": 5,
-          "topic_title_similarity": 0.2278,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "3 ऐसे फैक्ट्स जो आपका दिमाग़ हिला देंगे 🧠 #facts #shorts #amazingfacts #hindi",
-      "video_url": "https://www.youtube.com/shorts/uHfniYl8dG4",
-      "source_video_id": "uHfniYl8dG4",
-      "trend_score": 47.53,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4533,
-      "similar_existing_draft_score": 0.2412,
-      "similar_previous_topic_score": 0.4533,
-      "possible_channel_performance_matches": [
-        {
-          "video_id": "ztg9boLdcvg",
-          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
-          "views": 16,
-          "likes": 0,
-          "topic_title_similarity": 0.2957,
+          "topic_title_similarity": 0.3255,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1756,7 +1078,30 @@
           "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
           "views": 153,
           "likes": 2,
-          "topic_title_similarity": 0.2595,
+          "topic_title_similarity": 0.3159,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "Musk: AI Is Running Out of Power #shorts",
+      "video_url": "https://www.youtube.com/shorts/2U97jH2JRLE",
+      "source_video_id": "2U97jH2JRLE",
+      "trend_score": 47.2,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
+      "similar_existing_draft_score": 0.4011,
+      "similar_previous_topic_score": 1.0,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.32,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1766,7 +1111,50 @@
           "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
           "views": 316,
           "likes": 3,
-          "topic_title_similarity": 0.2284,
+          "topic_title_similarity": 0.2693,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2602,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "Car के अंदर Airbag पलक झपकते ही कैसे खुल जाता है? 😱 | Amazing Car Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/9bdjdSgoOXQ",
+      "source_video_id": "9bdjdSgoOXQ",
+      "trend_score": 46.95,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4992,
+      "similar_existing_draft_score": 0.2504,
+      "similar_previous_topic_score": 0.4992,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.3279,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.3068,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1778,7 +1166,7 @@
       "title": "10 GitHub Tools for Claude AI | Must-Try AI Skills in Hindi #shorts",
       "video_url": "https://www.youtube.com/shorts/ufKPq0trQo4",
       "source_video_id": "ufKPq0trQo4",
-      "trend_score": 46.61,
+      "trend_score": 46.45,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.36,
@@ -1818,31 +1206,31 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Space Ke 3 Mind-Blowing Facts! 🚀 | TON 618 &amp; Diamond Planet #shorts",
-      "video_url": "https://www.youtube.com/shorts/Spio4rmgtgI",
-      "source_video_id": "Spio4rmgtgI",
-      "trend_score": 45.83,
+      "title": "The First Computer Bug Was a Real Insect | Tech Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/ZKyxfHhWZzY",
+      "source_video_id": "ZKyxfHhWZzY",
+      "trend_score": 45.73,
       "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4722,
-      "similar_existing_draft_score": 0.34,
-      "similar_previous_topic_score": 0.4722,
+      "duplicate_similarity_score": 0.4817,
+      "similar_existing_draft_score": 0.3429,
+      "similar_previous_topic_score": 0.4817,
       "possible_channel_performance_matches": [
         {
-          "video_id": "bIc2uAezTok",
-          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
-          "views": 30,
-          "likes": 0,
-          "topic_title_similarity": 0.34,
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.3263,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
         },
         {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.3238,
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2914,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1852,7 +1240,7 @@
           "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
           "views": 153,
           "likes": 2,
-          "topic_title_similarity": 0.3179,
+          "topic_title_similarity": 0.2449,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1861,41 +1249,41 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Musk: AI Is Running Out of Power #shorts",
-      "video_url": "https://www.youtube.com/shorts/2U97jH2JRLE",
-      "source_video_id": "2U97jH2JRLE",
-      "trend_score": 44.76,
+      "title": "How Does Wi-Fi Travel Through Walls? 📶😱 | Tech Facts #Shorts",
+      "video_url": "https://www.youtube.com/shorts/9Q01tqDbFvM",
+      "source_video_id": "9Q01tqDbFvM",
+      "trend_score": 43.62,
       "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.51,
-      "similar_existing_draft_score": 0.4011,
-      "similar_previous_topic_score": 0.51,
+      "duplicate_similarity_score": 0.5207,
+      "similar_existing_draft_score": 0.34,
+      "similar_previous_topic_score": 0.4836,
       "possible_channel_performance_matches": [
         {
           "video_id": "bPzvtSb3mkM",
           "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
           "views": 710,
           "likes": 5,
-          "topic_title_similarity": 0.32,
+          "topic_title_similarity": 0.289,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
         },
         {
-          "video_id": "hjHlefAZEKE",
-          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
-          "views": 316,
-          "likes": 3,
-          "topic_title_similarity": 0.2693,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2602,
+          "topic_title_similarity": 0.2532,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.2411,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1907,7 +1295,7 @@
       "title": "30 MB HINDI AI — ₹0 #Shorts",
       "video_url": "https://www.youtube.com/shorts/ErtUrgS70SY",
       "source_video_id": "ErtUrgS70SY",
-      "trend_score": 38.59,
+      "trend_score": 39.56,
       "duplicate_or_near_duplicate": true,
       "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.36,
@@ -1947,31 +1335,21 @@
       "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
     },
     {
-      "title": "Mercury पर रुकना मत… सूरज पीछे है! 😨 #shorts #space #nasa #facts #hindishorts #hindi",
-      "video_url": "https://www.youtube.com/shorts/eDYmXdm8PHQ",
-      "source_video_id": "eDYmXdm8PHQ",
-      "trend_score": 34.23,
+      "title": "Anahtarın sırrı çözülür 🥰🎉☺️ #ai #shorts #new #technology #3danimation",
+      "video_url": "https://www.youtube.com/shorts/FSnbV-Olt1w",
+      "source_video_id": "FSnbV-Olt1w",
+      "trend_score": 35.65,
       "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.4107,
-      "similar_existing_draft_score": 0.2764,
-      "similar_previous_topic_score": 0.4107,
+      "duplicate_similarity_score": 0.4474,
+      "similar_existing_draft_score": 0.3091,
+      "similar_previous_topic_score": 0.4474,
       "possible_channel_performance_matches": [
         {
           "video_id": "bPzvtSb3mkM",
           "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
           "views": 710,
           "likes": 5,
-          "topic_title_similarity": 0.281,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "uHAvxTNIU_o",
-          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
-          "views": 32,
-          "likes": 2,
-          "topic_title_similarity": 0.2513,
+          "topic_title_similarity": 0.2942,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -1981,50 +1359,17 @@
           "title": "Desi Swag #NewSong #HindiSong #MusicLovers #NewMusic #TrendingSong #YouTubeMusic #ViralSong",
           "views": 6,
           "likes": 0,
-          "topic_title_similarity": 0.2367,
+          "topic_title_similarity": 0.2291,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
-        }
-      ],
-      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
-    },
-    {
-      "title": "आप ब्रह्मांड का अतीत देख रहे हैं! 🌌 | Universe Facts in Hindi #Shorts",
-      "video_url": "https://www.youtube.com/shorts/QEoDHqR9Vwg",
-      "source_video_id": "QEoDHqR9Vwg",
-      "trend_score": 33.88,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.54,
-      "similar_existing_draft_score": 0.2479,
-      "similar_previous_topic_score": 0.54,
-      "possible_channel_performance_matches": [
+        },
         {
           "video_id": "uHAvxTNIU_o",
           "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
           "views": 32,
           "likes": 2,
-          "topic_title_similarity": 0.2942,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "_Kx4fXQmasE",
-          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
-          "views": 153,
-          "likes": 2,
-          "topic_title_similarity": 0.2902,
-          "average_view_percentage": null,
-          "impressions_ctr": null,
-          "analytics_available": false
-        },
-        {
-          "video_id": "qdX_K6ICsqw",
-          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
-          "views": 13,
-          "likes": 0,
-          "topic_title_similarity": 0.2702,
+          "topic_title_similarity": 0.2255,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false
@@ -2036,11 +1381,11 @@
       "title": "Free Mein Hindi AI Voiceover Kaise Banaye? 🎙️ Steps Ke Saath #shorts",
       "video_url": "https://www.youtube.com/shorts/Ii4FhNJMFBc",
       "source_video_id": "Ii4FhNJMFBc",
-      "trend_score": 32.03,
-      "duplicate_or_near_duplicate": false,
-      "duplicate_similarity_score": 0.54,
+      "trend_score": 31.26,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 1.0,
       "similar_existing_draft_score": 0.34,
-      "similar_previous_topic_score": 0.54,
+      "similar_previous_topic_score": 1.0,
       "possible_channel_performance_matches": [
         {
           "video_id": "hjHlefAZEKE",
@@ -2068,6 +1413,621 @@
           "views": 32,
           "likes": 2,
           "topic_title_similarity": 0.2942,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "ऑक्टोपस के 3 दिल होते हैं! 😱 | Amazing Animal Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/c3yWFqkEPGc",
+      "source_video_id": "c3yWFqkEPGc",
+      "trend_score": 28.28,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 0.6061,
+      "similar_existing_draft_score": 0.2779,
+      "similar_previous_topic_score": 0.6061,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2931,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2858,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.255,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "Claude AI + Blender: 5 AI Tools for 3D Animation in Hindi #Shorts",
+      "video_url": "https://www.youtube.com/shorts/5kF3uMOuqhU",
+      "source_video_id": "5kF3uMOuqhU",
+      "trend_score": 25.62,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4896,
+      "similar_existing_draft_score": 0.36,
+      "similar_previous_topic_score": 0.4896,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2833,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2676,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2529,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "ChatGPT से पढ़ाई होगी आसान! हर Student को जरूर देखना चाहिए 🤯🔥 #Shorts",
+      "video_url": "https://www.youtube.com/shorts/f8GrVkwdcLw",
+      "source_video_id": "f8GrVkwdcLw",
+      "trend_score": 24.32,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.3317,
+      "similar_existing_draft_score": 0.289,
+      "similar_previous_topic_score": 0.3317,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2742,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.2595,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2543,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "Claude AI Se Instagram Growth! 13 FREE Agent Skills (GitHub) #shorts",
+      "video_url": "https://www.youtube.com/shorts/OoFMIhNYMiY",
+      "source_video_id": "OoFMIhNYMiY",
+      "trend_score": 22.96,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.425,
+      "similar_existing_draft_score": 0.3163,
+      "similar_previous_topic_score": 0.425,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2331,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.2206,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "2 AI Tools That Do Your Homework For You 🤯 #shorts",
+      "video_url": "https://www.youtube.com/shorts/vxM2IxoPOhc",
+      "source_video_id": "vxM2IxoPOhc",
+      "trend_score": 21.37,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 0.5838,
+      "similar_existing_draft_score": 0.2833,
+      "similar_previous_topic_score": 0.5838,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.3284,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.3091,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.286,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "AI ढूंढेगा सस्ता होलसेल सप्लायर! Free ChatGPT Deep Research Tutorial Hindi | Deep AI Academy",
+      "video_url": "https://www.youtube.com/shorts/4zmrFWLvgLQ",
+      "source_video_id": "4zmrFWLvgLQ",
+      "trend_score": 20.69,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.36,
+      "similar_existing_draft_score": 0.272,
+      "similar_previous_topic_score": 0.36,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.2305,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.225,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.2179,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "Claude AI course Hindi / Urdu: kya aap sikhate hain? #shorts",
+      "video_url": "https://www.youtube.com/shorts/VGSaqON3Qlk",
+      "source_video_id": "VGSaqON3Qlk",
+      "trend_score": 19.92,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4429,
+      "similar_existing_draft_score": 0.367,
+      "similar_previous_topic_score": 0.4291,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.3602,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.3252,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2833,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "AI Tech Chiefs Called to Congress | Hot News Desk #Shorts",
+      "video_url": "https://www.youtube.com/shorts/sUQ1anCNlf4",
+      "source_video_id": "sUQ1anCNlf4",
+      "trend_score": 18.96,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4208,
+      "similar_existing_draft_score": 0.346,
+      "similar_previous_topic_score": 0.4178,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2906,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2535,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2525,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "RTK se Claude Code Token Bachao 🔥 Output Chhota, Daava Nahi | Hindi",
+      "video_url": "https://www.youtube.com/shorts/_0MGLSvA21M",
+      "source_video_id": "_0MGLSvA21M",
+      "trend_score": 18.69,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.3599,
+      "similar_existing_draft_score": 0.3463,
+      "similar_previous_topic_score": 0.3599,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "bIc2uAezTok",
+          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
+          "views": 30,
+          "likes": 0,
+          "topic_title_similarity": 0.3091,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2339,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "😱 How Does the Internet Actually Work? 🌍 | Amazing Technology Facts#shorts",
+      "video_url": "https://www.youtube.com/shorts/ljCnouSmptQ",
+      "source_video_id": "ljCnouSmptQ",
+      "trend_score": 18.03,
+      "duplicate_or_near_duplicate": true,
+      "duplicate_similarity_score": 0.72,
+      "similar_existing_draft_score": 0.3104,
+      "similar_previous_topic_score": 0.72,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2982,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2223,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2008,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "PDF पढ़ने की जगह सुनो! AI से बनाओ हिंदी Podcast 🎧 #Shorts",
+      "video_url": "https://www.youtube.com/shorts/-axX3HbrROk",
+      "source_video_id": "-axX3HbrROk",
+      "trend_score": 13.48,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.3606,
+      "similar_existing_draft_score": 0.2452,
+      "similar_previous_topic_score": 0.3606,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.331,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.2692,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2638,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "AI se Gym Website kaise banayein #ai #hindi #lifeisbutadream",
+      "video_url": "https://www.youtube.com/shorts/VAHZ_vjHNRU",
+      "source_video_id": "VAHZ_vjHNRU",
+      "trend_score": 13.1,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4777,
+      "similar_existing_draft_score": 0.3629,
+      "similar_previous_topic_score": 0.4777,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.3269,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "qdX_K6ICsqw",
+          "title": "Desi Swag 🔥 | Haryanvi Hip Hop#musiclovers #newmusic #newsong #viralsong #hindisong #youtubemusic",
+          "views": 13,
+          "likes": 0,
+          "topic_title_similarity": 0.2814,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bIc2uAezTok",
+          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
+          "views": 30,
+          "likes": 0,
+          "topic_title_similarity": 0.2713,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "AI 2027 🤖 भविष्य की दुनिया बदलने वाला है! | Future Technology #shorts",
+      "video_url": "https://www.youtube.com/shorts/K8ynMJC0-y8",
+      "source_video_id": "K8ynMJC0-y8",
+      "trend_score": 12.43,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4206,
+      "similar_existing_draft_score": 0.2982,
+      "similar_previous_topic_score": 0.4206,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "ztg9boLdcvg",
+          "title": "उसके फोन से उसी का मैसेज आया! 😨 | 12 बजे दरवाज़े पर कौन था? PART 2 #shorts",
+          "views": 16,
+          "likes": 0,
+          "topic_title_similarity": 0.3008,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.2159,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "REFERENCE SE REEL BANAO! Comment VIDEO | Claude AI #Shorts",
+      "video_url": "https://www.youtube.com/shorts/m40uO7MKUPQ",
+      "source_video_id": "m40uO7MKUPQ",
+      "trend_score": 8.34,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.4513,
+      "similar_existing_draft_score": 0.34,
+      "similar_previous_topic_score": 0.4513,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "uHAvxTNIU_o",
+          "title": "THE OTHER AARAV 😱 | Part 5 | Hindi Horror Story",
+          "views": 32,
+          "likes": 2,
+          "topic_title_similarity": 0.2863,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bIc2uAezTok",
+          "title": "Space Mein Awaaz Kyun Nahi Sunai Deti? 🤯",
+          "views": 30,
+          "likes": 0,
+          "topic_title_similarity": 0.2615,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.2237,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        }
+      ],
+      "performance_learning_note": "Matches use title similarity; views/CTR/retention are descriptive signals only, not causal evidence."
+    },
+    {
+      "title": "Google&#39;s Gemini 4 code stolen by a hacker #Google #AI #Shorts",
+      "video_url": "https://www.youtube.com/shorts/G7R-sUKp4Xs",
+      "source_video_id": "G7R-sUKp4Xs",
+      "trend_score": 7.79,
+      "duplicate_or_near_duplicate": false,
+      "duplicate_similarity_score": 0.5218,
+      "similar_existing_draft_score": 0.3138,
+      "similar_previous_topic_score": 0.5218,
+      "possible_channel_performance_matches": [
+        {
+          "video_id": "hjHlefAZEKE",
+          "title": "12 बजे दरवाज़े पर कौन था? 😨 | Hindi Horror Story | Anime Horror #shorts",
+          "views": 316,
+          "likes": 3,
+          "topic_title_similarity": 0.3565,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "_Kx4fXQmasE",
+          "title": "उसके पीछे उसके पापा खड़े थे! 😨 | Hindi Horror Story Part 3 #shorts",
+          "views": 153,
+          "likes": 2,
+          "topic_title_similarity": 0.3231,
+          "average_view_percentage": null,
+          "impressions_ctr": null,
+          "analytics_available": false
+        },
+        {
+          "video_id": "bPzvtSb3mkM",
+          "title": "WHO WAS CALLING AARAV? 😨 | Hindi Horror Story Part 4",
+          "views": 710,
+          "likes": 5,
+          "topic_title_similarity": 0.2833,
           "average_view_percentage": null,
           "impressions_ctr": null,
           "analytics_available": false

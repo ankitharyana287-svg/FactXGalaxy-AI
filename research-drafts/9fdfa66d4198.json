@@ -1,0 +1,75 @@
+{
+  "title": "Discarded Strawberry Leaves Could Fight Parkinson’s?",
+  "hook": "Kya aapko pata hai ki jo strawberry ke patte hum fek dete hain, woh Parkinson’s se ladne mein madad kar sakte hain?",
+  "voiceover": "Kya aapko pata hai ki jo strawberry ke patte hum fek dete hain, woh Parkinson’s se ladne mein madad kar sakte hain? Osaka Metropolitan University ke scientists ne discover kiya hai ki strawberry ke patton mein fruit se bhi zyada antioxidant polyphenols hote hain. Lab experiments mein yeh dekha gaya ki yeh extract Nrf2 protein ko activate karta hai aur damaged mitochondria ko saaf karne wale process, mitophagy, ko encourage karta hai. Is extract ko jab Parkinson’s symptoms wale mice ko diya gaya, toh unki movement improve hui aur nerve cell damage bhi kam hua. Halanki, yeh abhi insano par test nahi hua hai, lekin yeh agricultural waste future mein ek bada medical resource ban sakta hai!",
+  "key_points": [
+    "Strawberry leaves contain more antioxidant polyphenols than the fruit itself.",
+    "Extract activated Nrf2 protein and boosted mitophagy in lab tests.",
+    "Mice with Parkinson's-like symptoms showed improved movement and less nerve damage.",
+    "Tested only on mice so far; human effectiveness is still unknown."
+  ],
+  "caveat": "This research was conducted on mice in a laboratory setting; it is currently unknown if strawberry leaf extract offers similar protection in humans.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Strawberry leaves thrown away?",
+      "visual_type": "science",
+      "visual": "A pile of discarded green strawberry leaves being thrown away on a farm."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "More antioxidants than fruit!",
+      "visual_type": "science",
+      "visual": "Microscopic view of antioxidant polyphenols glowing inside a green leaf cell."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Activating Nrf2 & Mitophagy",
+      "visual_type": "science",
+      "visual": "Animation showing cellular cleanup and protein activation inside a brain nerve cell."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Promising results in mice",
+      "visual_type": "science",
+      "visual": "Laboratory graphics indicating improved movement and reduced nerve cell damage."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Unverified in humans yet",
+      "visual_type": "science",
+      "visual": "A scientific research paper icon with a large question mark over it."
+    }
+  ],
+  "description": "Scientists at Osaka Metropolitan University discovered that discarded strawberry leaves contain antioxidant polyphenols that improved movement and reduced nerve cell damage in mice with Parkinson's-like symptoms. Currently, this has only been tested in mice and remains unverified for humans.",
+  "hashtags": "#Parkinsons #ScienceNews #StrawberryLeaves #HealthResearch #BrainHealth #UnverifiedShorts",
+  "claims_to_check": [
+    "Strawberry leaves contain more antioxidant polyphenols than the fruit.",
+    "Strawberry leaf extract improved movement and reduced nerve damage in mice.",
+    "The extract activates Nrf2 protein and encourages mitophagy."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+  "research_model": "Gemini",
+  "source_text_sha256": "ea1dc99908412bee1ca18ec69f534bcaf23d52ca0bd4399256329f5a6efa3401",
+  "source_fetched_at": "2026-12-30T16:20:43.768609+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-30T13:40:21+00:00",
+  "source_excerpt": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s | ScienceDaily Science News from research organizations Scientists discover how discarded strawberry leaves could help fight Parkinson’s Date: December 30, 2026 Source: Osaka Metropolitan University Summary: Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Discarded strawberry leaves could hold a surprising key to protecting the brain against Parkinson’s disease. Credit: Shutterstock Strawberry growers routinely throw away leaves that could hold unexpected benefits for brain health. A new study suggests that compounds in these discarded leaves could help protect nerve cells from damage associated with Parkinson's disease (PD). Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with symptoms resembling those of Parkinson's. The findings raise the possibili",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "9fdfa66d4198",
+  "draft_id": "27a0d0cc59dd",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T16:22:44.494097+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-30T16:23:10.008989+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

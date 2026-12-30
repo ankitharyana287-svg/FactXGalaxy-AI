@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-orBKhg58CNo",
-  "created_at": "2026-12-30T16:05:01.280433+00:00",
+  "created_at": "2026-12-30T16:23:17.324742+00:00",
   "destination": "Video Generator Agent",
   "topic": "Naam Ke Initials Aur Personality: Science Kya Kehti Hai?",
   "hook": "Kya Aapke Naam Ka Pehla Letter Aapki Personality Decide Karta Hai? Research Kuch Aur Batati Hai.",
@@ -68,7 +68,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
       "domain": "sciencedaily.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "d51f0738ecd1dedd922289c7c8c81d7b48f0bc5d41ad6608a4435f4c03f7c6f8",
+      "text_sha256": "09cb4f12d0843232ef42163cb3aa9d2dc852319e517a549f9cba5bf8b92faa0a",
       "excerpt": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds | ScienceDaily Science News from research organizations Just 5 minutes with AI changed nearly 1 in 3 people’s minds Date: December 24, 2026 Source: PNAS Nexus Summary: A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY AI can change minds in just five minutes, especially when people think they’re talking to a human expert. Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief. But the chatbot proved most persuasive when people thought they were talking to a human expert. The findings raise an intriguing possibility for combating political misinformation. False beliefs about political issues can interfere with people's ability to make informed decisions as citizens and deepen divisions across society. Could a brief conversation with artificial intelligence help people reconsider what they believe? Putting AI's Powers of Persuasion to the Test To find out, Natasha Goel and her colleagues recruited 1,730 American citizens for an online experiment. Each participant spent five minutes discussing a belief they held that the researchers had identified as false. The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy."
     },
     {
@@ -113,7 +113,9 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -126,7 +128,12 @@
           "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
         ],
         "exact_quote": "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
-        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL."
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "esa.int",
+          "sciencedaily.com"
+        ],
+        "corroborated_by_two_domains": true
       },
       "exact_quote_found_in_retrieved_passage": true
     }
@@ -139,9 +146,7 @@
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
           "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": [
-            "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark Print Email Share Breaking this hour Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Common Supplement May Help Fight Cancer Rare Bone Reveals Hidden Denisovan Traits An Overlooked Way To Lower Blood Pressure The Real Science Behind the Mummy’s Curse Anci"
-          ]
+          "exact_passages": []
         },
         {
           "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
@@ -174,6 +179,7 @@
     }
   ],
   "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
   "handoff_status": "needs_more_evidence_or_human_review",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,

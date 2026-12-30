@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:03:44.249548+00:00",
+  "generated_at": "2026-12-30T16:22:43.615824+00:00",
   "drafts": [
     {
       "draft": "trend-HdtJ-N5-P5w.json",
@@ -32,32 +32,22 @@
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-TUdeincqVCo.json",
-      "query": "sleep studies are real experiments conducted researchers participants",
+      "draft": "5be171d5db4c.json",
+      "query": "nearly percent people yearlong still sticking year resolutions",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 1,
-      "saved_candidates": 0,
+      "saved_candidates": 1,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
     {
-      "draft": "trend-bKUO-agWbrM.json",
-      "query": "great red spot earth size bhi bada massive",
+      "draft": "9fdfa66d4198.json",
+      "query": "strawberry leaves contain antioxidant polyphenols the fruit itself",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-ZLYlhMjhqzg.json",
-      "query": "pika converts text prompts and images clips aims",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "saved_candidates": 0,
+      "google_news_allowlisted": 1,
+      "saved_candidates": 1,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
     },
@@ -70,8 +60,18 @@
       "saved_candidates": 0,
       "official_sources_seeded": 0,
       "rejected_low_overlap": 0
+    },
+    {
+      "draft": "trend-oHoUtSgcBm4.json",
+      "query": "rockets use retro-propulsion slow down during atmospheric descent",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 4,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 3
     }
   ],
-  "candidates_saved_this_run": 0,
+  "candidates_saved_this_run": 2,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }\n

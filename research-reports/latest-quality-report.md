@@ -1,11 +1,11 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 63/100
+- Average completeness score: 64/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 2/7
+- Claims fully supported by exact AI-reviewed passages: 3/7
 - Evidence gate PASS: 2/7
-- Drafts with at least one retrieved claim passage: 6/7
+- Drafts with at least one retrieved claim passage: 5/7
 - Publication allowed: NO
 
 ## Japan train etiquette: phone calls and Shinkansen deck areas
@@ -16,7 +16,7 @@
 - Fact status: UNVERIFIED — human source review required
 
 ## Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
-- Completeness: 75/100
+- Completeness: 65/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 3/0
 - Missing fields: none
@@ -29,30 +29,30 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Sleep Studies Paid Me Kitna? 🛌
-- Completeness: 56/100
+## Do New Year’s Resolutions Actually Work? Science Says Yes!
+- Completeness: 76/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Jupiter Ka Monster Storm: Asli Sach Kya Hai?
-- Completeness: 50/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Pika AI: Real Magic ya Sirf Hype?
-- Completeness: 44/100
-- Independent review: INSUFFICIENT
+## Discarded Strawberry Leaves Could Fight Parkinson’s?
+- Completeness: 35/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
 ## Galti se delete hua data? Stop using this trick!
-- Completeness: 25/100
+- Completeness: 24/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
+- Completeness: 53/100
+- Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required

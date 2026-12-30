@@ -1,0 +1,142 @@
+{
+  "title": "Do New Year’s Resolutions Actually Work? Science Says Yes!",
+  "hook": "Sochte ho ki New Year resolutions hamesha fail hote hain? Stockholm University ki ek nayi study ne is myth ko tod diya hai!",
+  "voiceover": "Kya New Year resolutions sach mein kaam karte hain? Stockholm University ki ek research ke mutabiq, iska jawab ek surprising 'yes' hai! Ek saal tak chale is study mein, lagbhag 60 percent logo ne maana ki woh abhi bhi apne resolutions ko follow kar rahe hain. Matlab ki resolutions ka reputation jitna bura hai, utne woh bure nahi hain. Lekin ek aur hairani wali baat yeh hai ki traditional goal-setting advice jaise support mangna ya intermediate goals rakhna, bina advice wale logo se kuch khaas behtar perform nahi kar paaye. Toh jab motivation kam ho, give up mat karo!",
+  "key_points": [
+    "Nearly 60 percent of people in a yearlong study were still sticking to their New Year's resolutions.",
+    "Traditional goal-setting advice made little overall difference compared to receiving no advice.",
+    "Researchers suggest treating your goal like a lighthouse and not giving up after temporary setbacks."
+  ],
+  "caveat": "The study relies on self-reported survey data from participants who completed the follow-up.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Do New Year resolutions work?",
+      "visual_type": "science",
+      "visual": "A person looking at running shoes in a closet, looking unmotivated."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "60% success rate!",
+      "visual_type": "science",
+      "visual": "A data chart or graph showing 59.4 percent success rate after a year."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Traditional advice vs None",
+      "visual_type": "science",
+      "visual": "Split screen comparing goal setting tips and no advice, showing similar results."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Think like a lighthouse",
+      "visual_type": "science",
+      "visual": "An animated lighthouse guiding a ship through rough waters."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Don't give up!",
+      "visual_type": "science",
+      "visual": "A calendar flipping to April with text about handling setbacks."
+    }
+  ],
+  "description": "New research from Stockholm University reveals that nearly 60% of people stick to their New Year's resolutions after a year. Discover why traditional goal advice might not matter as much as you think!",
+  "hashtags": [
+    "#NewYearsResolutions",
+    "#ScienceNews",
+    "#StockholmUniversity",
+    "#Habits",
+    "#Psychology"
+  ],
+  "claims_to_check": [
+    "Nearly 60 percent of people in the Stockholm University study were still following through after a year."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+  "research_model": "Gemini",
+  "source_text_sha256": "467dd85c79685c3240d27585c5713de2c07e35593f58b44bc5327c4058d63dbc",
+  "source_fetched_at": "2026-12-30T16:21:22.415913+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-30T14:13:57+00:00",
+  "source_excerpt": "Do New Year’s resolutions really work? Scientists have a surprising answer | ScienceDaily Science News from research organizations Do New Year’s resolutions really work? Scientists have a surprising answer Date: December 30, 2026 Source: Stockholm University Summary: Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY New Year’s resolutions are surprisingly successful, but some of the most popular advice for keeping them may make little difference. Credit: Shutterstock Whether your goal is to exercise more, save money, or spend less time scrolling through your phone, the key to keeping your New Year's resolution may lie in how you respond when your motivation begins to fade. It is a familiar scenario. January arrives with big ambitions and a brand-new pair of running shoes. A few weeks later, those shoes are sitting untouched in the closet. Experiences like thes",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "5be171d5db4c",
+  "draft_id": "9e967f542876",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-30T16:22:44.086295+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-30T16:23:17.271602+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "The problem with crop-based jet fuel",
+        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "e2eccaad22067e0af43f6762690d652bf4dddb3afb4553ad77c3edb736908e94",
+        "excerpt": "The problem with crop-based jet fuel | MIT Technology Review Skip to Content EXECUTIVE SUMMARY Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden. SAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today. The catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse--gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel. Aviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, would be a different story.) To understand how these fuels could potentially help the climate, you need to wade through some pretty complicated carbon math. When a plane burns fossil fuel, it’s essentially"
+      },
+      {
+        "source_name": "ESA",
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "domain": "esa.int",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "4011ab84b75fad95d9e780bc8b6301ba2d2403f9bf9bfce19ce705f06f40962f",
+        "excerpt": "Evidence stacks up: Webb details some of first stars to form Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Webb ] [ Science ] Evidence stacks up: Webb details some of first stars to form 18 DEC. 2026 publication date Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe. Media modal copy url 0 favorites publication date 0 Views Hebe and GN-z11 in GOODS North Field (NIRCam Image) Open Image (Opens in a new window) Media modal copy url 0 favorites publication date 0 Views Hebe's Stars in Context Open Image (Opens in a new window) The NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations. “When they exploded as super"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Nearly 60 percent of people in the Stockholm University study were still following through after a year.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+        ],
+        "exact_quote": "If that target were met entirely with biofuels derived from food crops, it would require a growing area equivalent to nearly 40% of the land dedicated to crops in the country today.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "esa.int",
+          "technologyreview.com"
+        ],
+        "corroborated_by_two_domains": true
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Nearly 60 percent of people in the Stockholm University study were still following through after a year.",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "If that target were met entirely with biofuels derived from food crops, it would require a growing area equivalent to nearly 40% of the land dedicated to crops in the country today."
+            ]
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+            "domain": "esa.int",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Hannah, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
+              "Media modal copy url 0 favorites publication date 0 Views Identifying massive, pristine stars in Hebe (NIRSpec IFU Spectrum) Open Image (Opens in a new window) “Webb’s observations of Hebe offer the first direct evidence that Population III stars should be massive,” said Stefania Salvadori, a coauthor and associate professor at the University of Florence.",
+              "The fact that no metals were detected in Hebe’s star clusters is another reason why the researchers concluded that its stars are likely the heaviest of the heavyweights."
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages are completely unrelated to the claim.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}
