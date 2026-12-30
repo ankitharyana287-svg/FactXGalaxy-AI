@@ -1,9 +1,9 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-30T13:14:44.246125+00:00
+- Generated: 2026-12-30T15:47:12.459576+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
-- Total channel views: 1492
+- Total channel views: 1493
 - Latest uploads reviewed: 10
 - Analytics period: 2026-12-02 to 2026-12-30
 
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,231 | 2,834.4 | 4.67% | 84.17 |
-| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 7,802 | 942.8 | 1.32% | 69.82 |
-| 3 | [Parle G Biscuits Disappear! 😳 #shorts #facts #didyouknow #3danimation](https://www.youtube.com/shorts/jI2nhzKMa0o) — STRANGE LOGIC | 727 | 990.4 | 0.00% | 68.99 |
-| 4 | [Don&#39;t Touch the Tail! 💥 #facts](https://www.youtube.com/shorts/7YY3QZIGUss) — Ravi Factonic | 628 | 820.5 | 1.43% | 68.54 |
-| 5 | [🐜 Amazing Facts About Ants 😱 \| चींटियों के ये राज़ जानकर हैरान रह जाओगे! #facts #shorts](https://www.youtube.com/shorts/dZK4ZWKJe0Q) — Amazing tathya 🧠 | 653 | 856.9 | 0.00% | 67.54 |
-| 6 | [Kutte Gaadi Ke Peeche Kyun Bhaagte Hain? 🐕🚗 \| Amazing Fact 😱  #shorts #viral #amazingfacts #facts](https://www.youtube.com/shorts/SCAh2ja1R_E) — Eager orbit | 514 | 850.9 | 0.00% | 67.48 |
-| 7 | [New Life Form #AI #RichardDawkins #Shorts](https://www.youtube.com/shorts/EKKzqatFRRQ) — Dylan Curious | 439 | 677.5 | 1.82% | 67.02 |
-| 8 | [ऑक्टोपस का खून नीला क्यों होता है? 😱 \|GK,Amazing Science Facts #shorts](https://www.youtube.com/shorts/ZW5VaqHjpo8) — Fire Brain | 592 | 746.9 | 0.68% | 66.85 |
-| 9 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 919 | 718.7 | 0.22% | 66.01 |
-| 10 | [Why Cold Bottle Get Wet on the Outside #shorts #ytshorts #science #condensation #waterbottle #facts](https://www.youtube.com/shorts/Ds8Jdk_BfiM) — IT'S NEXUS | 304 | 415.9 | 5.26% | 65.59 |
+| 1 | [No Fire, No Solder! How Are These Wires Connected #ultrasonicwelding #technologyfacts #shorts](https://www.youtube.com/shorts/Hh69uM5bgqk) — DIDYRA | 5,968 | 2,612.4 | 1.71% | 80.39 |
+| 2 | [മരുഭൂമിയിൽ വൈക്കോൽ കുഴിച്ചിടുന്നത് എന്തിനാണെന്ന് അറിയാമോ? 😳 \| China Desert Technology #facts #china](https://www.youtube.com/shorts/XerPMJNkTQg) — FACT WITH NM | 3,601 | 1,614.3 | 2.42% | 76.29 |
+| 3 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 14,416 | 1,332.7 | 0.87% | 72.83 |
+| 4 | [Why India&#39;s New Foldable Drones Are a Game Changer! #technology #shorts](https://www.youtube.com/shorts/Lit_WsGmvs0) — Decoding by Chirag | 1,195 | 525.1 | 5.10% | 67.76 |
+| 5 | [85 अक्षर का नाम 😱 पढ़ते-पढ़ते शाम हो जाएगी! #shorts](https://www.youtube.com/shorts/8pJUoiCsymk) — Manu k fact | 916 | 732.1 | 1.09% | 67.06 |
+| 6 | [నీ ఫోన్ నీ మనసు చదువుతుందా? 😳📱 \| Shocking Technology Facts #Shorts#InstagramAlgorithm #TeluguShorts](https://www.youtube.com/shorts/Jp9Krg2evlk) — Ram tech explains  | 621 | 684.9 | 1.45% | 66.76 |
+| 7 | [This Elevator Never Stops! 😱 \| Paternoster Lift #viral #facts](https://www.youtube.com/shorts/oBtKJL_Kz5g) — AdilKfacts | 814 | 720.7 | 0.00% | 65.82 |
+| 8 | [हवाई जहाज की खिड़कियाँ गोल ही क्यों होती हैं? 😱✈️ \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/LK4AhsWrMRI) — Sari Kahaniyan | 523 | 605.9 | 1.34% | 65.42 |
+| 9 | [China Ki Fake Window Ka Business 😱#ViralShorts #AmazingFacts #ChinaFacts #TechnologyFacts #shorts](https://www.youtube.com/shorts/9JaN2BUWcwE) — All FACT  | 1,010 | 442.3 | 4.46% | 65.40 |
+| 10 | [This Robot Learned Piano in 20 Minutes! 🎹](https://www.youtube.com/shorts/_aYDVJ2IA-A) — Histonic | 731 | 658.2 | 0.14% | 65.05 |
 
 ## Weekly content direction
 

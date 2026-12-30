@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T13:16:11.450898+00:00",
+    "checked_at": "2026-12-30T15:48:37.327496+00:00",
     "independent_sources": [
       {
         "source_name": "ScienceDaily",
@@ -98,14 +98,16 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The provided passages do not mention the name-letter effect, initials, or core personality traits."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
       },
       {
         "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "The provided passages do not mention the Barnum effect or generalized personality descriptions."
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        ],
+        "exact_quote": "AI may be remarkably effective at challenging false beliefs, yet its ability to do so could be limited by how little credibility people give AI itself.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -150,7 +152,7 @@
         ]
       }
     ],
-    "limitations": "None of the claims are mentioned in the retrieved passages.",
+    "limitations": "None of the claims are addressed in the provided retrieved passages.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-bKUO-agWbrM",
-  "created_at": "2026-12-30T11:26:39.574680+00:00",
+  "created_at": "2026-12-30T15:49:29.573244+00:00",
   "destination": "Video Generator Agent",
   "topic": "Jupiter Ka Monster Storm: Asli Sach Kya Hai?",
   "hook": "Kya Jupiter ka yeh famous laal daag sach mein 350 saal se chal raha hai, ya kahani kuch aur hai?",
@@ -86,8 +86,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the retrieved passages mention the spot observed in the 17th century or the Great Red Spot.",
-        "limitations": "The provided passages contain information about Webb's observations and satellite/space plans, which are completely unrelated to the claim."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
       },
       "exact_quote_found_in_retrieved_passage": false
     },
@@ -98,8 +97,7 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "None of the retrieved passages mention Jupiter, storms, or early astronomers like Cassini.",
-        "limitations": "The provided passages contain information about galaxies (Hebe, GN-z11, Milky Way) and low Earth orbit satellite risks, which do not address the claim."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
       },
       "exact_quote_found_in_retrieved_passage": false
     }

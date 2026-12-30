@@ -63,12 +63,12 @@
   "draft_id": "trend-ZLYlhMjhqzg",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T11:25:36.045083+00:00",
+  "primary_source_scan_at": "2026-12-30T15:48:27.208533+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T11:26:21.939605+00:00",
+    "checked_at": "2026-12-30T15:49:11.525931+00:00",
     "independent_sources": [
       {
         "source_name": "MIT Technology Review",
@@ -87,14 +87,14 @@
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages discuss DNA samples and federal surveillance regarding migrants, containing no mention of Pika AI or video generation capabilities."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
       },
       {
         "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
         "status": "not_mentioned",
         "supporting_source_urls": [],
         "exact_quote": "",
-        "explanation": "The retrieved passages do not contain any information regarding Pika AI or its availability to users."
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
       }
     ],
     "retrieved_passages_by_claim": [
@@ -123,7 +123,7 @@
         ]
       }
     ],
-    "limitations": "The provided retrieved passages are entirely unrelated to the claims and focus on border surveillance and DNA samples, making it impossible to verify any information about Pika AI.",
+    "limitations": "The retrieved passages are entirely unrelated to the claims and discuss border surveillance and DNA samples, leaving no evidence to evaluate the claims about Pika AI.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   }
 }

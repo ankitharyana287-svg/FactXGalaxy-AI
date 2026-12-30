@@ -1,0 +1,126 @@
+{
+  "handoff_id": "trend-Hh69uM5bgqk",
+  "created_at": "2026-12-30T15:49:29.572917+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Bina Aag Ke Wire Judte Kaise Hain?",
+  "hook": "Soche ho kabhi, bina aag aur bina solder ke yeh motey wires aapas mein kaise jud jaate hain?",
+  "voiceover": "Jab hum electronics factory mein dekhte hain, toh kuch metal wires ko jodne ke liye heat ya solder ka use nahi hota. Balki, wahan high-frequency sound waves yaani ultrasonic vibrations ka istemal hota hai! Yeh waves metals ko melt kiye bina, microscopic level par unke atoms ko aapas mein itna tight jod deti hain ki ek strong bond ban jata hai. Par kya yeh technique har tarah ke metal alloys aur thick cables par equally kaam karti hai? Industry reports kehti hain ki iske liye pressure aur frequency ka balance perfect hona zaroori hai. Is process ko ultrasonic metal welding kaha jata hai.",
+  "key_points": [
+    "Ultrasonic metal welding uses high-frequency sound waves instead of heat or solder.",
+    "It creates a bond at the atomic level without melting the base metals.",
+    "Precise pressure and frequency tuning are required for different materials."
+  ],
+  "caveat": "The exact physical parameters and material limitations for all types of industrial cables mentioned are unverified and require primary engineering source checks.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Bina aag ya solder ke wires judte hain?",
+      "visual_type": "stock footage",
+      "visual": "Close-up shot of industrial wires being joined in a factory setting."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Secret hai High-Frequency Sound Waves!",
+      "visual_type": "animation",
+      "visual": "Animated sound wave ripples moving towards two overlapping metal sheets."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Metals melt nahi hote, bas atoms judte hain!",
+      "visual_type": "graphic",
+      "visual": "Microscopic level animation showing metal atoms locking together tightly."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Ultrasonic Metal Welding technology",
+      "visual_type": "stock footage",
+      "visual": "An industrial machine pressing down on metal wiring with a mechanical arm."
+    }
+  ],
+  "description": "Discover how ultrasonic metal welding joins wires without fire or solder using high-frequency sound waves. A quick look into modern manufacturing technology.",
+  "hashtags": [
+    "#TechFacts",
+    "#Engineering",
+    "#ScienceShorts",
+    "#Manufacturing",
+    "#Hinglish"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/Hh69uM5bgqk"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "3cbc013fdc544daba20dbb6ca6094b8856d0eac173d1023b4279aa2b39a526fe",
+      "excerpt": "Hardly anyone uses this surprisingly simple way to lower blood pressure | ScienceDaily Science News from research organizations Hardly anyone uses this surprisingly simple way to lower blood pressure Date: December 27, 2026 Source: American Heart Association Summary: A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple, inexpensive salt swap could help lower blood pressure, yet remarkably few Americans use it. Credit: Shutterstock An inexpensive alternative to ordinary table salt could help millions of Americans manage high blood pressure. Yet despite its potential health benefits, remarkably few people are using it, and its popularity has declined rather than increased. Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes remain largely overlooked, even among people struggling to control their blood pressure with medication. High blood pressure, also known as hypertension, develops when blood consistently pushes against the walls of blood vessels with too much force. Over time, this can increase the risk of serious health problems, including heart attack and stroke. Data collected between 2017 and 2020 indicate that 122.4 million (46.7%) adults in the United States had high blood pressure. The condition also "
+    }
+  ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Does ultrasonic metal welding completely avoid melting the base metals at the interface?",
+      "ai_review": {
+        "claim": "Does ultrasonic metal welding completely avoid melting the base metals at the interface?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Is high-frequency sound vibration universally applicable to all standard industrial wire gauges and alloys?",
+      "ai_review": {
+        "claim": "Is high-frequency sound vibration universally applicable to all standard industrial wire gauges and alloys?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Does ultrasonic metal welding completely avoid melting the base metals at the interface?",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Is high-frequency sound vibration universally applicable to all standard industrial wire gauges and alloys?",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "\"Health care professionals can raise awareness about the safe use of salt substitutes by having conversations with their patients who have persistent or hard-to-manage high blood pressure.\" How Salt Substitutes Can Help Lower Blood Pressure Unlike conventional table salt, many salt substitutes replace some or all of the sodium chloride with potassium chloride."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

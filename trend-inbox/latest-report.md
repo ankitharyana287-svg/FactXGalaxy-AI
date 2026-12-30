@@ -1,46 +1,48 @@
 # Fact.xGalaxy — Viral Shorts Finder
 
-- Scanned: 2026-12-30T13:14:40.536847+00:00
+- Scanned: 2026-12-30T15:47:09.279311+00:00
 - Region: India | Search focus: Hindi/Hinglish Facts, AI Tools, Science and Tech
 - Recent upload window: 72 hours
 - Maximum candidate duration: 180 seconds
-- Short-form candidates: 135
+- Short-form candidates: 119
 - Excluded safety-sensitive candidates: 0
 
 Ranked by estimated views/hour plus a capped engagement signal. This is a discovery shortlist, not a guaranteed viral ranking. YouTube's API does not expose a definitive Shorts flag, so some ordinary short videos may appear.
 
 | Rank | Short-form candidate | Views | Est. views/hour | Engagement | Score |
 |---:|---|---:|---:|---:|---:|
-| 1 | [3 Amazing Water Bottles You Need to See! 🤯 #shorts​ #gadgets​ #facts](https://www.youtube.com/shorts/WQakGIQ4vm8) — FACTO XAURA  | 23,231 | 2,834.4 | 4.67% | 84.17 |
-| 2 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 7,802 | 942.8 | 1.32% | 69.82 |
-| 3 | [Parle G Biscuits Disappear! 😳 #shorts #facts #didyouknow #3danimation](https://www.youtube.com/shorts/jI2nhzKMa0o) — STRANGE LOGIC | 727 | 990.4 | 0.00% | 68.99 |
-| 4 | [Don&#39;t Touch the Tail! 💥 #facts](https://www.youtube.com/shorts/7YY3QZIGUss) — Ravi Factonic | 628 | 820.5 | 1.43% | 68.54 |
-| 5 | [🐜 Amazing Facts About Ants 😱 \| चींटियों के ये राज़ जानकर हैरान रह जाओगे! #facts #shorts](https://www.youtube.com/shorts/dZK4ZWKJe0Q) — Amazing tathya 🧠 | 653 | 856.9 | 0.00% | 67.54 |
-| 6 | [Kutte Gaadi Ke Peeche Kyun Bhaagte Hain? 🐕🚗 \| Amazing Fact 😱  #shorts #viral #amazingfacts #facts](https://www.youtube.com/shorts/SCAh2ja1R_E) — Eager orbit | 514 | 850.9 | 0.00% | 67.48 |
-| 7 | [New Life Form #AI #RichardDawkins #Shorts](https://www.youtube.com/shorts/EKKzqatFRRQ) — Dylan Curious | 439 | 677.5 | 1.82% | 67.02 |
-| 8 | [ऑक्टोपस का खून नीला क्यों होता है? 😱 \|GK,Amazing Science Facts #shorts](https://www.youtube.com/shorts/ZW5VaqHjpo8) — Fire Brain | 592 | 746.9 | 0.68% | 66.85 |
-| 9 | [100% AI Se Viral Cartoon Video Kaise Banaye? 🔥🤖 #shorts](https://www.youtube.com/shorts/eQoNwawQTqo) — Cutout Kisse | 919 | 718.7 | 0.22% | 66.01 |
-| 10 | [Why Cold Bottle Get Wet on the Outside #shorts #ytshorts #science #condensation #waterbottle #facts](https://www.youtube.com/shorts/Ds8Jdk_BfiM) — IT'S NEXUS | 304 | 415.9 | 5.26% | 65.59 |
-| 11 | [अगर Alien Black Hole में गिर जाए तो? 👽🕳️ #shorts](https://www.youtube.com/shorts/uI1FHY3Eb4w) — CuriosityWorld | 316 | 632.0 | 0.63% | 65.14 |
-| 12 | [Kya Megalodon Aaj Bhi Zinda Hai? 🦈 #shorts #facts #whatif #hindi](https://www.youtube.com/shorts/2_oY1HQT5ag) — WonderDesi | 845 | 409.4 | 1.89% | 62.06 |
-| 13 | [जम्हाई देखकर जम्हाई क्यों आती है? 🥱 #shorts #facts](https://www.youtube.com/shorts/cZAHuzub7L8) — The Decode | 1,274 | 480.2 | 0.00% | 61.76 |
-| 14 | [Your Smartphone Contains REAL GOLD! 😱 How Much Gold Is Inside Your Phone? #shorts](https://www.youtube.com/shorts/ppZszk_irnA) — Viral Duniya 3D | 240 | 480.0 | 0.00% | 61.76 |
-| 15 | [इंसान की आँख कैमरे से भी ज्यादा एडवांस है! 😱👁️ \| Amazing Science Facts #shorts #viral #facts #trend](https://www.youtube.com/shorts/tyXA_yWjAFM) — Facts Mines | 758 | 413.7 | 1.32% | 61.59 |
-| 16 | [Agar Insaan Girgit Ki Tarah Rang Badalne Lage Toh? 😱 \| Funny Science Facts #shorts](https://www.youtube.com/shorts/jQTo1FYdYxM) — StickyAvailable | 228 | 456.0 | 0.00% | 61.25 |
-| 17 | [​$19,000 Sirf Bed Pe Letne Ke?! 😳 #shorts](https://www.youtube.com/shorts/TUdeincqVCo) — Raj king of AI | 1,300 | 446.5 | 0.00% | 61.04 |
-| 18 | [అన్నం ఉడికిందని Rice Cookerకి ఎలా తెలుస్తుంది? 😱 \| Amazing Science Facts Telugu #shorts](https://www.youtube.com/shorts/23e2YnZbjkg) — Pakka Facts Guru | 710 | 349.3 | 2.25% | 60.84 |
-| 19 | [AI Voice Scamతో కొత్త మోసం! జాగ్రత్త!🚨 #shorts #ai](https://www.youtube.com/shorts/wrGngEogNa0) — Boss Wallah Daily Telugu | 215 | 291.2 | 3.72% | 60.50 |
-| 20 | [Discipline Wins #Shorts](https://www.youtube.com/shorts/R1Yaiz8BpkI) — MIND SHADOW | 183 | 366.0 | 1.09% | 60.15 |
-| 21 | [🐙 ऑक्टोपस के 3 दिल होते हैं! तीसरा दिल क्यों रुक जाता है? 😱 \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/QoST5JlbzBY) — AI Scientist | 232 | 408.3 | 0.00% | 60.14 |
-| 22 | [Submarine Paani Ke Neeche Kaise Chalti Hai? 😱 #shorts#Hindi short#amazing gyan Hindi](https://www.youtube.com/shorts/pESRhfJmVHw) — Amazing ज्ञान हिंदी | 169 | 338.0 | 1.18% | 59.44 |
-| 23 | [Google Gemini 4 HACKED! AI Model Code Stolen 😳 #Shorts](https://www.youtube.com/shorts/hQ2dKIGS6cU) — Brave Coders | 807 | 306.4 | 2.11% | 59.39 |
-| 24 | [Black Hole mein gire toh kya hoga? 😱 #shorts #spacefacts #black #blackhole #space #hindi](https://www.youtube.com/shorts/yyT7gIrRIII) — Socho Toh | 535 | 305.6 | 2.06% | 59.31 |
-| 25 | [Purane TV Band Karne Par White Dot Kyun Dikhta Tha? 😳  #shorts #technology #facts #ytshorts](https://www.youtube.com/shorts/CecFN3V9G54) — BoneSays Facts | 272 | 368.2 | 0.00% | 59.11 |
-| 26 | [#shorts #automobile #farming #kisanaandoln #technology #facts #agrifuture #funny](https://www.youtube.com/shorts/0PiN0P0uiZI) — Vishnu Chauhan  | 2,233 | 337.4 | 0.58% | 58.83 |
-| 27 | [An Octopus Has 3 Hearts?! 🐙 \| 5 Crazy Octopus Facts #oceanfacts #sciencefacts #octopus #AnimalFacts](https://www.youtube.com/shorts/b1I30WZVYF8) — FACT & STORY | 802 | 341.9 | 0.25% | 58.62 |
-| 28 | [My Hero Academia got caught using AI art #mha #anime #shorts](https://www.youtube.com/shorts/gfENcOIRQd0) — Fool's Lore | 311 | 251.8 | 2.89% | 58.22 |
-| 29 | [কাঠ তোলার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/b2yqWz0XgOs) — Isa Ahamed's funn | 1,203 | 305.7 | 0.17% | 57.43 |
-| 30 | [Badri-Budh Sirf Mastikhor Nahi The...❤️😭  #cartoon #animation #facts #hindi #animatedstories](https://www.youtube.com/shorts/6kgsORHawks) — Insane Viraj | 1,467 | 268.4 | 1.36% | 57.33 |
+| 1 | [No Fire, No Solder! How Are These Wires Connected #ultrasonicwelding #technologyfacts #shorts](https://www.youtube.com/shorts/Hh69uM5bgqk) — DIDYRA | 5,968 | 2,612.4 | 1.71% | 80.39 |
+| 2 | [മരുഭൂമിയിൽ വൈക്കോൽ കുഴിച്ചിടുന്നത് എന്തിനാണെന്ന് അറിയാമോ? 😳 \| China Desert Technology #facts #china](https://www.youtube.com/shorts/XerPMJNkTQg) — FACT WITH NM | 3,601 | 1,614.3 | 2.42% | 76.29 |
+| 3 | [Ant Can&#39;t See You🤯😰😱 #facts #amazing](https://www.youtube.com/shorts/gVt2jJtUdrc) — Nayak_Show3 | 14,416 | 1,332.7 | 0.87% | 72.83 |
+| 4 | [Why India&#39;s New Foldable Drones Are a Game Changer! #technology #shorts](https://www.youtube.com/shorts/Lit_WsGmvs0) — Decoding by Chirag | 1,195 | 525.1 | 5.10% | 67.76 |
+| 5 | [85 अक्षर का नाम 😱 पढ़ते-पढ़ते शाम हो जाएगी! #shorts](https://www.youtube.com/shorts/8pJUoiCsymk) — Manu k fact | 916 | 732.1 | 1.09% | 67.06 |
+| 6 | [నీ ఫోన్ నీ మనసు చదువుతుందా? 😳📱 \| Shocking Technology Facts #Shorts#InstagramAlgorithm #TeluguShorts](https://www.youtube.com/shorts/Jp9Krg2evlk) — Ram tech explains  | 621 | 684.9 | 1.45% | 66.76 |
+| 7 | [This Elevator Never Stops! 😱 \| Paternoster Lift #viral #facts](https://www.youtube.com/shorts/oBtKJL_Kz5g) — AdilKfacts | 814 | 720.7 | 0.00% | 65.82 |
+| 8 | [हवाई जहाज की खिड़कियाँ गोल ही क्यों होती हैं? 😱✈️ \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/LK4AhsWrMRI) — Sari Kahaniyan | 523 | 605.9 | 1.34% | 65.42 |
+| 9 | [China Ki Fake Window Ka Business 😱#ViralShorts #AmazingFacts #ChinaFacts #TechnologyFacts #shorts](https://www.youtube.com/shorts/9JaN2BUWcwE) — All FACT  | 1,010 | 442.3 | 4.46% | 65.40 |
+| 10 | [This Robot Learned Piano in 20 Minutes! 🎹](https://www.youtube.com/shorts/_aYDVJ2IA-A) — Histonic | 731 | 658.2 | 0.14% | 65.05 |
+| 11 | [Space Tak Kitne Burj Khalifa Chahiye? 😱 \| Hindi Facts #shortsviral](https://www.youtube.com/shorts/pOSTvivVFr0) — Aakhri Diya | 888 | 647.5 | 0.22% | 64.97 |
+| 12 | [How Pressure Cooker Works \| 🤯 Pressure Cooker Science #shorts #science](https://www.youtube.com/shorts/TrWnUfT3DX8) — Mr MindNova | 693 | 658.4 | 0.00% | 64.91 |
+| 13 | [This Goat Walks Like It&#39;s Dancing! 😱🐐 #Shorts #YouTubeShorts](https://www.youtube.com/shorts/rKSggXZAbeI) — Ruhi Facts BD | 1,399 | 565.2 | 1.50% | 64.89 |
+| 14 | [Mangal par sunset NEELA hota hai! 🔵😱 #shorts #hindi #jarurijankari #space #universe #facts](https://www.youtube.com/shorts/ozCJrAVvUm8) — jarurijankari | 553 | 456.8 | 3.44% | 64.70 |
+| 15 | [Hamara Universe Kitna Bada Hai? 😱 \| Brahmand Ke 5 Rahasya \| Universe Mystery #shorts](https://www.youtube.com/shorts/PnTEwq2mb7E) — Sanatan Prerna | 884 | 284.6 | 8.03% | 64.58 |
+| 16 | [😱 The Amazing Ice &amp; Salt Trick! 🧊 \| Mind Blowing Science Facts #shorts](https://www.youtube.com/shorts/Bbwz8RrIm70) — Fact Galaxy  | 876 | 564.9 | 0.00% | 63.38 |
+| 17 | [Insan Me Kitna haddi Hota Hai \| Amazing Facts #shorts](https://www.youtube.com/shorts/6WQTB2eVCsI) — Facts Nova | 799 | 449.3 | 1.75% | 62.85 |
+| 18 | [Cool Drinks Bottle அடியில் 5 கால்கள் ஏன்? 😳 \| Science Facts #Shorts](https://www.youtube.com/shorts/TXFKoTLA8P8) — Minnanjal | 222 | 444.0 | 1.80% | 62.78 |
+| 19 | [How Do Electric Cars Charge While Braking? ⚡ #shorts #electriccar #facts](https://www.youtube.com/shorts/xr7f2QCvzQQ) — FactVerse Hub | 856 | 526.6 | 0.00% | 62.68 |
+| 20 | [Space Mein Aaj Ki Coffee, Kal Ka Peshaab! 😱☕](https://www.youtube.com/shorts/tDfBdyP0Tac) — Husan Factz | 940 | 411.6 | 1.92% | 62.14 |
+| 21 | [Claude AI Spying on Users? Hidden Software Raises Alarm! @infoaddawithswati  #shorts #claude #ai](https://www.youtube.com/shorts/aOYkimrWzcw) — Infoaddawithswati  | 586 | 329.9 | 4.10% | 62.11 |
+| 22 | [सबसे गहरी जगह में क्या छिपा है? 😱🌊 \| Amazing Science Facts](https://www.youtube.com/shorts/lOTW004ciwQ) — Science Path | 466 | 366.3 | 2.79% | 61.85 |
+| 23 | [3 ChatGPT Detail Commands! /anatomy /explodedview /cutaway #ChatGPT #AI #Tech #Tutorial #Shorts](https://www.youtube.com/shorts/wZtq-HnIKRk) — Techy World AI | 796 | 349.3 | 3.14% | 61.73 |
+| 24 | [Yahan 1 Din, 1 Saal Se LAMBA Hai! Venus Facts in Hindi](https://www.youtube.com/shorts/JjYoFs4V_YY) — Learn with Ashish | 180 | 360.0 | 2.78% | 61.67 |
+| 25 | [सूरज के अंदर क्या है? ☀️ Battery 1% बची! 😱 #shorts #spacefacts](https://www.youtube.com/shorts/Fd8dy95ETQc) — @WhatIfKisse69
+
+ | 212 | 424.0 | 0.47% | 60.99 |
+| 26 | [Bro, why the hell would open AI decide - watch till the end](https://www.youtube.com/shorts/9nTtY7LyEsU) — Mário Morishita | 662 | 240.9 | 5.74% | 60.62 |
+| 27 | [इमरजेंसी में प्लेन हवा में ईंधन क्यों गिराता है? #facts #ShortsHindi](https://www.youtube.com/shorts/ZwmTdCzsvhI) — JIGYASAWORKS | 977 | 409.7 | 0.00% | 60.18 |
+| 28 | [Submarine Paani Ke Neeche Kaise Chalti Hai? 😱 #shorts#Hindi short#amazing gyan Hindi](https://www.youtube.com/shorts/pESRhfJmVHw) — Amazing ज्ञान हिंदी | 882 | 321.5 | 1.81% | 59.57 |
+| 29 | [SUDDEN BLACKOUT 🤯😳#shorts #facts](https://www.youtube.com/shorts/WevAMXOfGhM) — Factio gyan | 839 | 378.4 | 0.00% | 59.39 |
+| 30 | [पेट्रोल भरते समय Nozzle को कैसे पता चलता है कि टंकी Full हो गई? 😱⛽](https://www.youtube.com/shorts/qKtPvzi7oLs) — FactRaaz Shorts | 832 | 352.8 | 0.00% | 58.69 |
 
 ## How the factory uses these results
 
