@@ -96,7 +96,7 @@ def main():
                 data = get_json("https://api.gdeltproject.org/api/v2/doc/doc?" + params)
                 for item in data.get("articles", []):
                     url = item.get("url", "")
-                    title = re.sub(r"\\s+", " ", item.get("title", "")).strip()
+                    title = re.sub(r"\s+", " ", item.get("title", "")).strip()
                     if title and allowed(url):
                         items.append({
                             "title": title, "url": url,
