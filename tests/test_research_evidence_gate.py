@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from research_handoff import quote_is_grounded, all_claims_verified
+from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
@@ -23,18 +23,37 @@ class ResearchEvidenceGateTests(unittest.TestCase):
             {"claim": "Claim A", "status": "supported", "exact_quote": "evidence A"},
             {"claim": "Claim B", "status": "supported", "exact_quote": "evidence B"},
         ]
-        passages = {"Claim A": ["evidence A here"], "Claim B": ["evidence B here"]}
+        passages = {
+            "Claim A": [{"url": "https://official.example/a", "exact_passages": ["evidence A here"]}],
+            "Claim B": [{"url": "https://official.example/b", "exact_passages": ["evidence B here"]}],
+        }
+        checks[0]["supporting_source_urls"] = ["https://official.example/a"]
+        checks[1]["supporting_source_urls"] = ["https://official.example/b"]
         self.assertTrue(all_claims_verified(claims, checks, passages))
 
     def test_missing_or_unsupported_claim_blocks_handoff(self):
         claims = ["Claim A", "Claim B"]
         checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "evidence A"}]
-        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": ["evidence A"]}))
+        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://official.example/a", "exact_passages": ["evidence A"]}]}))
 
     def test_quote_not_in_source_passage_blocks_handoff(self):
         claims = ["Claim A"]
         checks = [{"claim": "Claim A", "status": "supported", "exact_quote": "invented quote"}]
-        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": ["real source text"]}))
+        checks[0]["supporting_source_urls"] = ["https://official.example/a"]
+        self.assertFalse(all_claims_verified(claims, checks, {"Claim A": [{"url": "https://official.example/a", "exact_passages": ["real source text"]}]}))
+
+
+    def test_quote_from_different_source_cannot_verify_claim(self):
+        check = {
+            "claim": "Claim A", "status": "supported",
+            "exact_quote": "evidence from B",
+            "supporting_source_urls": ["https://official.example/a"],
+        }
+        sources = [
+            {"url": "https://official.example/a", "exact_passages": ["unrelated A passage"]},
+            {"url": "https://official.example/b", "exact_passages": ["evidence from B"]},
+        ]
+        self.assertFalse(claim_quote_is_source_grounded(check, sources))
 
 
 if __name__ == "__main__":
