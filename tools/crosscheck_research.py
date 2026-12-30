@@ -199,6 +199,30 @@ def repair_semantically_weak_quotes(review, passage_candidates):
                 break
     return review
 
+def prior_review_is_grounded(expected_claims, checks, passages_by_claim):
+    """Only skip a prior review when every exact quote is semantic- and URL-grounded."""
+    expected = {str(x).strip() for x in expected_claims if str(x).strip()}
+    indexed = {str(x.get("claim", "")).strip(): x for x in checks if isinstance(x, dict)}
+    if not expected or set(indexed) != expected:
+        return False
+    for claim in expected:
+        item = indexed[claim]
+        quote = " ".join(str(item.get("exact_quote", "")).split()).casefold()
+        urls = set(item.get("supporting_source_urls") or [])
+        if item.get("status") != "supported" or not quote or not urls:
+            return False
+        if not claim_quote_is_semantically_specific(claim, quote):
+            return False
+        if not any(
+            str(source.get("url", "")) in urls
+            and any(quote in " ".join(str(p).split()).casefold()
+                    for p in source.get("exact_passages", []) if p)
+            for source in passages_by_claim.get(claim, [])
+            if isinstance(source, dict)
+        ):
+            return False
+    return True
+
 def main():
     checked = 0
     recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
@@ -219,18 +243,11 @@ def main():
             prior_checks = {str(x.get("claim", "")).strip(): x for x in prior.get("claim_checks", []) if isinstance(x, dict)}
             prior_passages = {
                 str(row.get("claim", "")).strip(): [
-                    " ".join(str(p).split()).casefold()
-                    for source in row.get("sources", []) if isinstance(source, dict)
-                    for p in source.get("exact_passages", []) if p
+                    source for source in row.get("sources", []) if isinstance(source, dict)
                 ]
                 for row in prior.get("retrieved_passages_by_claim", []) if isinstance(row, dict)
             }
-            prior_grounded = bool(expected_prior) and set(prior_checks) == expected_prior and all(
-                prior_checks[claim].get("status") == "supported"
-                and (quote := " ".join(str(prior_checks[claim].get("exact_quote", "")).split()).casefold())
-                and any(quote in passage for passage in prior_passages.get(claim, []))
-                for claim in expected_prior
-            )
+            prior_grounded = prior_review_is_grounded(expected_prior, list(prior_checks.values()), prior_passages)
             if prior.get("status") == "CORROBORATED" and prior_grounded:
                 print("Skipping fully grounded prior review:", path.name)
                 continue
