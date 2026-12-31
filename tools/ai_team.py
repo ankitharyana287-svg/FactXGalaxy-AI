@@ -169,7 +169,12 @@ def main():
             else:
                 out += ["Skipped: API credentials are not configured.", ""]
         except Exception as exc:
+            skipped_providers.append(title)
             out += [f"Provider call failed: {type(exc).__name__}: {exc}", ""]
+    coverage = "COMPLETE" if used == len(jobs) else "PARTIAL — missing provider reviews are not counted as passes"
+    out += ["## Review coverage", "", f"**Status: {coverage}**", f"**Providers completed: {used}/{len(jobs)}**", ""]
+    out += ["### Completed", *([f"- {name}" for name in completed_providers] or ["- None"]), ""]
+    out += ["### Missing or failed", *([f"- {name}" for name in skipped_providers] or ["- None"]), ""]
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_text("\n".join(out), encoding="utf-8")
     print(f"AI team review saved: {args.output}; providers used: {used}/4")
