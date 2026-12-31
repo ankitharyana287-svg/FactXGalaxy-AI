@@ -307,5 +307,28 @@ class ResearchEvidenceGateTests(unittest.TestCase):
                  "between the molecules and produces a rapid rise in temperature.")
         self.assertTrue(claim_quote_is_semantically_specific(claim, quote))
 
+    def test_shape_size_fat_sugar_can_match_adjacent_exact_sentences(self):
+        claim = "Do food shape, size, fat content and sugar content affect microwave heating rate?"
+        quote = ("When microwave cooking, the amount, size, and shape, starting temperature, "
+                 "composition, and density of the food affect cooking results. Foods high in "
+                 "fat and sugar will reach a higher temperature and will heat faster than other foods.")
+        self.assertTrue(claim_quote_is_semantically_specific(claim, quote))
+        self.assertTrue(any(quote == p for p in retrieve_passages(claim, quote)))
+
+    def test_inside_out_myth_can_be_supported_by_explicit_no_answer(self):
+        claim = "Do microwave ovens cook food from the inside out?"
+        self.assertTrue(claim_quote_is_semantically_specific(
+            claim, "Do microwaves cook food from the inside out? No. Microwaves penetrate the food to a depth of 1 to 1.5 inches."
+        ))
+
+    def test_penetration_and_conduction_claim_needs_both_mechanisms(self):
+        claim = "Do microwaves penetrate food to a limited depth, with the remaining heat spreading by conduction?"
+        self.assertTrue(claim_quote_is_semantically_specific(
+            claim, "Microwaves penetrate the food to a depth of 1 to 1.5 inches. In thicker pieces of food, the microwaves don't reach the center. That area would cook by conduction of heat from the outer areas of the food into the middle."
+        ))
+        self.assertFalse(claim_quote_is_semantically_specific(
+            claim, "Microwaves penetrate food to a limited depth."
+        ))
+
 if __name__ == "__main__":
     unittest.main()
