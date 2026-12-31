@@ -1,0 +1,86 @@
+{
+  "handoff_id": "trend-7XW6CstuLWs",
+  "created_at": "2026-12-31T14:47:47.623303+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Jab AI ne Rubik's Cube ko Chu Liya! 🤖🧊",
+  "hook": "Socho agar ek AI robot ko pehli baar Rubik's cube de diya jaye, toh woh ise kitni der mein solve karega?",
+  "voiceover": "Tech world mein ek naya experiment viral ho raha hai, jahan algorithms ko physical puzzles solve karne ke liye train kiya ja raha hai. Log keh rahe hain ki AI ne human speed ka record tod diya hai. Par kya ye sach mein robotic intelligence ka breakthrough hai, ya phir pehle se programmed mechanical precision? Jab machine learning models ko cameras ke zariye cube ke colors pehchanne aur motor arms se use turn karne ke liye code kiya jata hai, toh speed lightning-fast ho jati hai. Par kya ise true problem-solving maana jaye? Comments mein batao ki agla challenge kya hona chahiye!",
+  "key_points": [
+    "AI aur robotics ka use karke physical puzzles solve karne ke experiments viral ho rahe hain.",
+    "Machine learning models visual data ko process karke mechanical arms ko control karte hain.",
+    "Is tarah ke setups ki speed human world records se compare ki ja rahi hai."
+  ],
+  "caveat": "Yeh daava ki AI ne 'khud se' seekh kar puzzle solve kiya hai ya yeh sirf ek pre-programmed mechanical task hai, verification mangta hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Rubik's cube aur AI ka naya craze",
+      "visual_type": "B-roll",
+      "visual": "Close-up of a scrambled Rubik's cube next to a robotic camera setup."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Machine learning kaise kaam karti hai?",
+      "visual_type": "Animation",
+      "visual": "Digital overlay showing color scanning lines on a cube grid."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Lightning fast mechanical movement",
+      "visual_type": "Fast-paced footage",
+      "visual": "A mechanical arm rapidly twisting cube layers in a blur of motion."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Real intelligence vs Programming",
+      "visual_type": "Talking head / Text on screen",
+      "visual": "Host looking thoughtfully at the camera with text asking 'Intelligence or Algorithm?'"
+    }
+  ],
+  "description": "Kya AI robots sach mein Rubik's cube solve karna khud seekh rahe hain ya yeh sirf ek code ka kamaal hai? Dekhiye yeh short aur jaaniye iska naya angle.",
+  "hashtags": [
+    "#TechShorts",
+    "#RubiksCube",
+    "#ArtificialIntelligence",
+    "#FutureTech",
+    "#InHindi"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/7XW6CstuLWs"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Kya naye AI cube-solving robots human speed records ko official competitions mein beat kar chuke hain?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Kya yeh models reinforcement learning ka use karte hain bina kisi pre-set algorithm ke?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NOT_REVIEWED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

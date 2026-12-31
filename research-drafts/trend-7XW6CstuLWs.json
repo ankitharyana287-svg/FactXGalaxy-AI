@@ -1,0 +1,64 @@
+{
+  "title": "Jab AI ne Rubik's Cube ko Chu Liya! 🤖🧊",
+  "hook": "Socho agar ek AI robot ko pehli baar Rubik's cube de diya jaye, toh woh ise kitni der mein solve karega?",
+  "voiceover": "Tech world mein ek naya experiment viral ho raha hai, jahan algorithms ko physical puzzles solve karne ke liye train kiya ja raha hai. Log keh rahe hain ki AI ne human speed ka record tod diya hai. Par kya ye sach mein robotic intelligence ka breakthrough hai, ya phir pehle se programmed mechanical precision? Jab machine learning models ko cameras ke zariye cube ke colors pehchanne aur motor arms se use turn karne ke liye code kiya jata hai, toh speed lightning-fast ho jati hai. Par kya ise true problem-solving maana jaye? Comments mein batao ki agla challenge kya hona chahiye!",
+  "key_points": [
+    "AI aur robotics ka use karke physical puzzles solve karne ke experiments viral ho rahe hain.",
+    "Machine learning models visual data ko process karke mechanical arms ko control karte hain.",
+    "Is tarah ke setups ki speed human world records se compare ki ja rahi hai."
+  ],
+  "caveat": "Yeh daava ki AI ne 'khud se' seekh kar puzzle solve kiya hai ya yeh sirf ek pre-programmed mechanical task hai, verification mangta hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Rubik's cube aur AI ka naya craze",
+      "visual_type": "B-roll",
+      "visual": "Close-up of a scrambled Rubik's cube next to a robotic camera setup."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Machine learning kaise kaam karti hai?",
+      "visual_type": "Animation",
+      "visual": "Digital overlay showing color scanning lines on a cube grid."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Lightning fast mechanical movement",
+      "visual_type": "Fast-paced footage",
+      "visual": "A mechanical arm rapidly twisting cube layers in a blur of motion."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Real intelligence vs Programming",
+      "visual_type": "Talking head / Text on screen",
+      "visual": "Host looking thoughtfully at the camera with text asking 'Intelligence or Algorithm?'"
+    }
+  ],
+  "description": "Kya AI robots sach mein Rubik's cube solve karna khud seekh rahe hain ya yeh sirf ek code ka kamaal hai? Dekhiye yeh short aur jaaniye iska naya angle.",
+  "hashtags": [
+    "#TechShorts",
+    "#RubiksCube",
+    "#ArtificialIntelligence",
+    "#FutureTech",
+    "#InHindi"
+  ],
+  "claims_to_check": [
+    "Kya naye AI cube-solving robots human speed records ko official competitions mein beat kar chuke hain?",
+    "Kya yeh models reinforcement learning ka use karte hain bina kisi pre-set algorithm ke?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/7XW6CstuLWs"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/7XW6CstuLWs"
+  ],
+  "trend_reference_title": "New Cube Solving By AI 😵😱 #viralvideo #rubikscube #solving #viral #shorts 🔥",
+  "trend_reference_channel": "NextGen Cubing 🔥",
+  "trend_score_at_discovery": 70.93,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-7XW6CstuLWs",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+}

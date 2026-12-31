@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-31T14:16:52.130485+00:00
+- Generated: 2026-12-31T14:45:30.325323+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 62,764 | 6,543.4 | 0.01% | 87.87 |
-| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 2,169 | 1,282.2 | 3.78% | 75.35 |
-| 3 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 6,773 | 913.1 | 2.61% | 70.79 |
-| 4 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 2,259 | 921.6 | 1.46% | 69.73 |
-| 5 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,811 | 372.6 | 10.05% | 69.23 |
-| 6 | [क्या धरती के दो चाँद हैं? 🌙 \| Mini Moon Facts in Hindi #shorts](https://www.youtube.com/shorts/raCOfdKVqTQ) — Soch Upgrade | 959 | 759.8 | 1.77% | 68.12 |
-| 7 | [What If Earth Suddenly Stopped Spinning? 🌍😱 (Hindi) #shorts](https://www.youtube.com/shorts/jvlw-ja8Bk0) — ZoomToon
-| 8 | [Agar Insaan Kangaroo Ki Tarah Jump Kar Sake Toh? 😱 \| Amazing Science Facts #shorts #amazing](https://www.youtube.com/shorts/80U_9kNQPkU) — StickyAvailable | 966 | 776.8 | 0.10% | 66.67 |
-| 9 | [Никто не верил, что это возможно: мой JARVIS #ai #tech #shorts](https://www.youtube.com/shorts/58Yaz5GP_z8) — Jarvis Assistant | Nechaev | 847 | 592.3 | 2.36% | 66.22 |
-| 10 | [मकड़ी अपने ही जाले में क्यों नहीं चिपकती? 🕷️ \| Amazing Spider Facts #shorts](https://www.youtube.com/shorts/I--6CUfk-0o) — Science Unlocked | 340 | 680.0 | 0.88% | 66.12 |
+| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 63,449 | 6,301.4 | 0.01% | 87.49 |
+| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 2,812 | 1,296.6 | 4.48% | 76.16 |
+| 3 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 3,227 | 1,102.0 | 1.43% | 71.48 |
+| 4 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 6,773 | 857.9 | 3.51% | 71.07 |
+| 5 | [New Cube Solving By AI 😵😱 #viralvideo #rubikscube #solving #viral #shorts 🔥](https://www.youtube.com/shorts/7XW6CstuLWs) — NextGen Cubing 🔥 | 742 | 1,202.4 | 0.00% | 70.93 |
+| 6 | [Factory me sharpener ka sach?😱 #trending #facts #viral](https://www.youtube.com/shorts/2x1iEUceb4o) — FACTO_hack | 339 | 669.6 | 4.42% | 69.51 |
+| 7 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,969 | 368.9 | 10.72% | 69.13 |
+| 8 | [New Year 2027 Ai Photo Prompt🔥🥰\| Chatgpt Se Photo KaiseBanaye #viral #shorts](https://www.youtube.com/shorts/GwaEk_QiBqA) — YUVRAJ EDITZ.. | 602 | 665.7 | 0.83% | 65.85 |
+| 9 | [Tyre Puncture! 😱 Par Use Hamara Naam Kaise Pata Tha? \| Hindi Suspense Story #shorts #viral #facts](https://www.youtube.com/shorts/FyUDdDpEObM) — SUNO ZARA  | 550 | 711.8 | 0.00% | 65.69 |
+| 10 | [क्या धरती के दो चाँद हैं? 🌙 \| Mini Moon Facts in Hindi #shorts](https://www.youtube.com/shorts/raCOfdKVqTQ) — Soch Upgrade | 969 | 557.1 | 1.96% | 65.21 |
 
 ## Weekly content direction
 

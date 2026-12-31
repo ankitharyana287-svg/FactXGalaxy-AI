@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:16:52.183444+00:00",
+  "updated_at": "2026-12-31T14:45:30.389546+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -8036,6 +8036,137 @@
         "tools"
       ],
       "trend_score_at_first_seen": 53.34
+    },
+    {
+      "title": "New Cube Solving By AI 😵😱 #viralvideo #rubikscube #solving #viral #shorts 🔥",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/7XW6CstuLWs",
+      "source_video_id": "7XW6CstuLWs",
+      "topic_tokens": [
+        "ai",
+        "by",
+        "cube",
+        "new",
+        "rubikscube",
+        "solving",
+        "viralvideo"
+      ],
+      "trend_score_at_first_seen": 70.93
+    },
+    {
+      "title": "Factory me sharpener ka sach?😱 #trending #facts #viral",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/2x1iEUceb4o",
+      "source_video_id": "2x1iEUceb4o",
+      "topic_tokens": [
+        "factory",
+        "facts",
+        "sach",
+        "sharpener",
+        "trending"
+      ],
+      "trend_score_at_first_seen": 69.51
+    },
+    {
+      "title": "New Year 2027 Ai Photo Prompt🔥🥰| Chatgpt Se Photo KaiseBanaye #viral #shorts",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/GwaEk_QiBqA",
+      "source_video_id": "GwaEk_QiBqA",
+      "topic_tokens": [
+        "ai",
+        "chatgpt",
+        "kaisebanaye",
+        "new",
+        "photo",
+        "prompt",
+        "year"
+      ],
+      "trend_score_at_first_seen": 65.85
+    },
+    {
+      "title": "2026 to 2027 Trending AI Couple Video 🔥 | New Year Transition #Shorts",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/LwWA2kj8CPQ",
+      "source_video_id": "LwWA2kj8CPQ",
+      "topic_tokens": [
+        "ai",
+        "couple",
+        "new",
+        "to",
+        "transition",
+        "trending",
+        "year"
+      ],
+      "trend_score_at_first_seen": 63.79
+    },
+    {
+      "title": "Microsoft báo động kịch bản AI vượt quyền con người #shorts",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/n2mz91BhSk4",
+      "source_video_id": "n2mz91BhSk4",
+      "topic_tokens": [
+        "ai",
+        "ch",
+        "con",
+        "microsoft",
+        "ng",
+        "quy"
+      ],
+      "trend_score_at_first_seen": 60.3
+    },
+    {
+      "title": "Chaand Par Pairon Ke Nishaan Kabhi Nahi Mitenge?!😧 #shorts #spacefacts",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/ehOoATtj4sA",
+      "source_video_id": "ehOoATtj4sA",
+      "topic_tokens": [
+        "chaand",
+        "kabhi",
+        "mitenge",
+        "nahi",
+        "nishaan",
+        "pairon",
+        "spacefacts"
+      ],
+      "trend_score_at_first_seen": 58.1
+    },
+    {
+      "title": "QR Codeలో ఆ 3 పెద్ద Boxes ఎందుకు ఉంటాయి? 🤔 | Telugu Facts #shorts",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/zuOEsk8liCI",
+      "source_video_id": "zuOEsk8liCI",
+      "topic_tokens": [
+        "boxes",
+        "code",
+        "facts",
+        "qr",
+        "telugu"
+      ],
+      "trend_score_at_first_seen": 53.88
+    },
+    {
+      "title": "पटरी पर फंसी कार को ट्रक ने धक्का देकर बचाया? वायरल video का सच क्या है?",
+      "first_seen": "2026-12-31T14:45:30.389546+00:00",
+      "source_url": "https://www.youtube.com/shorts/CPisVEZIppo",
+      "source_video_id": "CPisVEZIppo",
+      "topic_tokens": [
+        "का",
+        "कार",
+        "को",
+        "क्या",
+        "ट्रक",
+        "देकर",
+        "धक्का",
+        "ने",
+        "पटरी",
+        "पर",
+        "फंसी",
+        "बचाया",
+        "वायरल",
+        "सच",
+        "है"
+      ],
+      "trend_score_at_first_seen": 52.15
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."
