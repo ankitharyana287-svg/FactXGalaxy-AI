@@ -53,7 +53,7 @@ class Links(HTMLParser):
 
 def main():
     found = 0
-    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
+    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:1]
     # Always include drafts explicitly queued for a focused evidence audit.
     priority = []
     for candidate in DRAFTS.glob("*.json"):
@@ -62,7 +62,8 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
-    recent_drafts = list(dict.fromkeys(priority + recent_drafts))
+    priority.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    recent_drafts = list(dict.fromkeys(priority + recent_drafts))[:1]
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
@@ -262,10 +263,10 @@ def main():
                 }
                 try:
                     last_error = None
-                    for attempt in range(3):
+                    for attempt in range(2):
                         try:
                             req = urllib.request.Request(source_url, headers=headers)
-                            with urllib.request.urlopen(req, timeout=30) as response:
+                            with urllib.request.urlopen(req, timeout=12) as response:
                                 final_url = response.geturl()
                                 if not host_ok(urlparse(final_url).hostname, ALLOWED_ARTICLE):
                                     raise ValueError("Redirect left the approved publisher allowlist: " + final_url[:180])
@@ -274,8 +275,8 @@ def main():
                             break
                         except Exception as fetch_error:
                             last_error = fetch_error
-                            if attempt < 2:
-                                time.sleep(2 ** attempt)
+                            if attempt < 1:
+                                time.sleep(1)
                     if last_error:
                         raise last_error
                     parser = Links()
