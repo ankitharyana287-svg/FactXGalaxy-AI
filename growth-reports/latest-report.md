@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-31T11:23:16.928707+00:00
+- Generated: 2026-12-31T12:54:39.818600+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [Engineers ने बनाया नकली Tsunami 😱#shorts #viral #facts #tsunami #trending #explore #inspiration](https://www.youtube.com/shorts/-PyVMWNCZVU) — Facts On | 745 | 936.1 | 0.40% | 68.83 |
-| 2 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 923 | 469.3 | 7.04% | 68.58 |
-| 3 | [Christmas Dinner Was Fine Until the Potato Helped 😂🥔 #shorts #games #trending #ytshorts #gaming](https://www.youtube.com/shorts/wThVkdoAF4w) — Game Adda | 8,537 | 822.0 | 1.32% | 68.45 |
-| 4 | [पेट्रोल पंप का नोजल टंकी भरते ही अपने आप कैसे रुक जाता है? 😱 \| #ScienceFacts#PetrolPump#Shorts](https://www.youtube.com/shorts/CmP-XmVnZD0) — Meanwhile Info | 731 | 826.2 | 0.41% | 67.59 |
-| 5 | [How to Make Roblox Story Animations for FREE Using AI 😱 \| 1.3K Views on First Short](https://www.youtube.com/shorts/6hfK3PT0OZY) — OFF TUBEZ | 618 | 662.5 | 0.48% | 65.46 |
-| 6 | [गोली रुकेगी या नहीं? 😱 #Shorts #BulletproofJacket #Science #3DAnimation #HowItWorks #Facts #Hindi](https://www.youtube.com/shorts/sd1wNvUBCIw) — Naved_Vlogs | 875 | 634.9 | 0.23% | 64.78 |
-| 7 | [पानी में उंगलियाँ झुर्रीदार क्यों हो जाती हैं असली वजह चौंका देगी! 🖐️💧](https://www.youtube.com/shorts/Siq8GQG4Hdc) — Appeased Appetizers | 176 | 352.0 | 4.54% | 63.21 |
-| 8 | [Waiters in India Wear 5 Cameras to Train Robots #Shorts](https://www.youtube.com/shorts/7OA2SV9jKk4) — Agents Hacks | 661 | 446.9 | 1.21% | 62.26 |
-| 9 | [😱 इंसान का शरीर खुद की मरम्मत कैसे करता है? \| Amazing Human Body Facts 🧬 #shorts](https://www.youtube.com/shorts/fK19efOgt5k) — NAMMUYX4 factu | 276 | 467.8 | 0.00% | 61.50 |
-| 10 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,827 | 435.0 | 0.43% | 61.21 |
+| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 54,096 | 6,579.7 | 0.01% | 87.92 |
+| 2 | [Christmas Dinner Was Fine Until the Potato Helped 😂🥔 #shorts #games #trending #ytshorts #gaming](https://www.youtube.com/shorts/wThVkdoAF4w) — Game Adda | 16,190 | 1,359.6 | 0.91% | 73.07 |
+| 3 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 1,011 | 935.4 | 1.48% | 69.90 |
+| 4 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,384 | 396.6 | 9.46% | 69.32 |
+| 5 | [THE DOOR TO HELL Mysterious cretor 😱 #shorts #facts #mystery](https://www.youtube.com/shorts/92IEjyR-Q_Q) — KFK_UNKNOWN | 801 | 881.4 | 0.00% | 67.83 |
+| 6 | [Did You Know? 9 Amazing Science Facts 🤯 #Shorts](https://www.youtube.com/shorts/87f8J3aNF-M) — MUKESH SHARMA  | 716 | 791.2 | 0.70% | 67.45 |
+| 7 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 3,704 | 612.5 | 2.62% | 66.81 |
+| 8 | [Aakhir China Mein In MURTIYON Ka Kya Raaz Hai? 😳#facts #shorts](https://www.youtube.com/shorts/Jj9-vk7DDYs) — Tech Ankit  | 912 | 659.3 | 0.00% | 64.93 |
+| 9 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 301 | 602.0 | 0.66% | 64.68 |
+| 10 | [Why You Only See One Side of the Moon 🌕 (Yes, It Still Spins!) #shorts #space](https://www.youtube.com/shorts/cT4Gp3mCAF0) — MotionVerse | 846 | 511.5 | 2.25% | 64.64 |
 
 ## Weekly content direction
 

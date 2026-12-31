@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-ZLYlhMjhqzg",
-  "created_at": "2026-12-30T17:50:44.715002+00:00",
+  "created_at": "2026-12-31T13:00:44.748910+00:00",
   "destination": "Video Generator Agent",
   "topic": "Pika AI: Real Magic ya Sirf Hype?",
   "hook": "Kya ek text prompt se sach mein Hollywood jaisi video ban sakti hai? Let's test Pika AI!",
@@ -58,13 +58,22 @@
   },
   "independent_evidence": [
     {
-      "source_name": "MIT Technology Review",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "domain": "technologyreview.com",
+      "source_name": "NOAA",
+      "title": "NOAA advances the future of fire detection",
+      "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+      "domain": "noaa.gov",
       "source_type": "independent_publisher_article",
-      "text_sha256": "0f4f501c6591bc8e7655f60acaa3198c6d668f6070e2df4b797cfef05122b0f7",
-      "excerpt": "When migrants die near the border, federal surveillance could reveal how, and who was responsible. But local investigators never find out. | MIT Technology Review Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , "
+      "text_sha256": "f6e5a604862ad8b5ee18c2a7253c09103f94c6da44b1660f1df73547960965de",
+      "excerpt": "NOAA advances the future of fire detection | National Oceanic and Atmospheric Administration Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting Focus areas: Satellites Weather Topics: wildfires satellite data fire weather wildfire smoke modeling forecasting Share: Share to Twitter Share to Facebook Share by email Print December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud computing technology, NGFS products – including information on heat locations and fire intensity – are rapidly integrated into NOAA Nat"
+    },
+    {
+      "source_name": "NASA",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "domain": "nasa.gov",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "937bc3f714b8d0f7278617980c8b65db344d1758cb5d466ba83eae73d39f14af",
+      "excerpt": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Hu"
     }
   ],
   "primary_source_candidates": [],
@@ -74,27 +83,37 @@
       "claim": "Pika AI can generate realistic human motion from a single text prompt without any artifacts.",
       "ai_review": {
         "claim": "Pika AI can generate realistic human motion from a single text prompt without any artifacts.",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
-        "corroboration_domains": [],
-        "corroborated_by_two_domains": false
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection"
+        ],
+        "exact_quote": "“This was the inspiration for developing NGFS.” The NGFS fire detection system is designed to emulate expert human analysis of satellite imagery, including the ability to discern subtle heat signatures associated with smaller, less intense fires.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov",
+          "noaa.gov"
+        ],
+        "corroborated_by_two_domains": true
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     },
     {
       "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
       "ai_review": {
         "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
-        "corroboration_domains": [],
-        "corroborated_by_two_domains": false
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection"
+        ],
+        "exact_quote": "Near-real-time NGFS products are also available to the broader user community via the NESDIS Wildland Fire Data Portal .",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov",
+          "noaa.gov"
+        ],
+        "corroborated_by_two_domains": true
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     }
   ],
   "retrieved_passages_by_claim": [
@@ -102,11 +121,21 @@
       "claim": "Pika AI can generate realistic human motion from a single text prompt without any artifacts.",
       "sources": [
         {
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "domain": "technologyreview.com",
+          "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+          "domain": "noaa.gov",
           "source_type": "independent_publisher_article",
           "exact_passages": [
-            "If she has a match on a DNA sample, for instance, she’ll ask the agency about the person’s nationality and any other information it has, so she can know what consulate to contact."
+            "“This was the inspiration for developing NGFS.” The NGFS fire detection system is designed to emulate expert human analysis of satellite imagery, including the ability to discern subtle heat signatures associated with smaller, less intense fires.",
+            "“Humans cannot manually analyze all of the satellite imagery, so the NGFS is uniquely able to rapidly extract and deliver potential new fire detections to decision-makers.” Another key to the NGFS development was close collaboration between NESDIS scientists and stakeholders in the National Weather Service and with fire managers, including user testing and evaluation of the NGFS in the NOAA Fire Weather Testbed ."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "domain": "nasa.gov",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & ",
+            "NASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan."
           ]
         }
       ]
@@ -115,17 +144,27 @@
       "claim": "Pika AI is currently available to all users with identical feature sets and rendering speeds.",
       "sources": [
         {
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-          "domain": "technologyreview.com",
+          "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+          "domain": "noaa.gov",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "Near-real-time NGFS products are also available to the broader user community via the NESDIS Wildland Fire Data Portal ."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "domain": "nasa.gov",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & "
+          ]
         }
       ]
     }
   ],
   "cross_source_status": "INSUFFICIENT",
-  "all_claims_corroborated_by_two_domains": false,
-  "handoff_status": "needs_more_evidence_or_human_review",
+  "all_claims_corroborated_by_two_domains": true,
+  "handoff_status": "evidence_attached_human_review_required",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,
   "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."

@@ -1,7 +1,7 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 62/100
+- Average completeness score: 63/100
 - Scores measure metadata/completeness only, not factual accuracy.
 - Claims fully supported by exact AI-reviewed passages: 4/7
 - Evidence gate PASS: 1/7
@@ -25,12 +25,26 @@
 ## Microwave Food Ko Kaise Garam Karta Hai? Science Explained
 - Completeness: 76/100
 - Independent review: MIXED
-- Primary-source candidates/reviewed: 7/2
+- Primary-source candidates/reviewed: 8/4
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Aloo Sticky Glue Kyun Ban Jata Hai? Mashed Potato Science!
-- Completeness: 53/100
+## Sabse Zyada Nutrition Kisme Hai? 🤔🌿
+- Completeness: 41/100
+- Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Jupiter Ka Monster Storm: Asli Sach Kya Hai?
+- Completeness: 59/100
+- Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Pika AI: Real Magic ya Sirf Hype?
+- Completeness: 65/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
@@ -39,20 +53,6 @@
 ## Galti se delete hua data? Stop using this trick!
 - Completeness: 24/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
-- Completeness: 47/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Lift Free Fall Myth: Jump Karke Bach Jaoge?
-- Completeness: 59/100
-- Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
