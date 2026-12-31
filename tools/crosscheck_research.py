@@ -5,6 +5,7 @@ This is an AI-assisted cross-check, not a factual certification. Drafts stay
 UNVERIFIED and outside the production queue until a human checks every source.
 """
 import hashlib
+import io
 import json
 import re
 import sys
@@ -70,6 +71,7 @@ def fetch(url):
             with urllib.request.urlopen(req, timeout=30) as response:
                 final_url = response.geturl()
                 final_host = domain(final_url)
+                content_type = response.headers.get("Content-Type", "").lower()
                 if final_host == "google-news-wrapper":
                     raise ValueError("Google News link stayed on redirect wrapper; use direct publisher URL")
                 raw = response.read(2_000_000)
@@ -80,11 +82,20 @@ def fetch(url):
                 time.sleep(2 ** attempt)
     else:
         raise last
-    parser = Extractor()
-    parser.feed(raw.decode("utf-8", errors="replace"))
-    body = re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
+    if "application/pdf" in content_type or raw.startswith(b"%PDF"):
+        try:
+            from pypdf import PdfReader
+            pdf = PdfReader(io.BytesIO(raw))
+            body = " ".join(page.extract_text() or "" for page in pdf.pages)
+        except Exception as exc:
+            raise ValueError("PDF text extraction failed: {}".format(str(exc)[:160]))
+    else:
+        parser = Extractor()
+        parser.feed(raw.decode("utf-8", errors="replace"))
+        body = " ".join(parser.parts)
+    body = re.sub(r"\s+", " ", body).strip()
     if len(body) < 500:
-        raise ValueError("Insufficient source text after HTML extraction ({} chars)".format(len(body)))
+        raise ValueError("Insufficient source text after extraction ({} chars)".format(len(body)))
     return final_host, body[:150000]
 
 def terms(value):
