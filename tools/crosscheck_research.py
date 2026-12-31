@@ -159,12 +159,10 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     words = topic_terms(claim)
     topic_words = topic_words or set()
     claim_text = str(claim or "").casefold()
-    # Keep the established single-sentence behavior for ordinary claims. A few
-    # scientific mechanisms are commonly explained across adjacent sentences.
     allow_windows = ("water molecules" in claim_text or
                      ("penetrate" in claim_text and "conduction" in claim_text))
-    sentences = [re.sub(r"\\s+", " ", part).strip()
-                 for part in re.split(r"(?<=[.!?])\\s+", source_text)]
+    sentences = [re.sub(r"\s+", " ", part).strip()
+                 for part in re.split(r"(?<=[.!?])\s+", source_text)]
     sentences = [part for part in sentences if part]
     ranked = []
     seen = set()
