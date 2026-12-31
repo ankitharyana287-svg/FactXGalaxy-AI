@@ -49,15 +49,26 @@ def main():
         ffprobe = shutil.which("ffprobe")
         if video.is_file() and ffprobe:
             probe = subprocess.run(
-                [ffprobe, "-v", "error", "-show_entries", "stream=codec_type,width,height",
+                [ffprobe, "-v", "error", "-show_entries",
+                 "stream=codec_type,width,height,duration:format=duration",
                  "-of", "json", str(video)], capture_output=True, text=True, check=True
             )
-            streams = json.loads(probe.stdout).get("streams", [])
+            media = json.loads(probe.stdout)
+            streams = media.get("streams", [])
             v = next((s for s in streams if s.get("codec_type") == "video"), {})
+            a = next((s for s in streams if s.get("codec_type") == "audio"), {})
             check("Vertical format", v.get("width") == 1080 and v.get("height") == 1920,
                   f"Detected {v.get('width')}x{v.get('height')}; target 1080x1920.")
-            check("Audio track", any(s.get("codec_type") == "audio" for s in streams),
-                  "A narration/audio stream is required.")
+            check("Audio track", bool(a), "A narration/audio stream is required.")
+            try:
+                video_seconds = float(media.get("format", {}).get("duration", 0))
+                audio_seconds = float(a.get("duration", 0))
+                check("Audio/video duration match",
+                      bool(audio_seconds) and abs(video_seconds-audio_seconds) <= 1.25,
+                      f"Video {video_seconds:.2f}s; audio {audio_seconds:.2f}s; maximum difference 1.25s.")
+            except (TypeError, ValueError):
+                check("Audio/video duration match", False,
+                      "Could not read video and audio stream durations.")
         elif args.video:
             check("ffprobe", False, "ffprobe not installed; media streams could not be checked.")
 
