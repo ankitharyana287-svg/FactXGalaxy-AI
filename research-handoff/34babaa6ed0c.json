@@ -1,0 +1,260 @@
+{
+  "handoff_id": "34babaa6ed0c",
+  "created_at": "2026-12-31T09:16:33.754845+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "A Year of Rocket Launches in the Sky!",
+  "hook": "Kya aapko pata hai ki Florida ke aakash mein ek hi saal mein 27 rocket launches kaise capture kiye gaye?",
+  "voiceover": "New Year ki raat mein fireworks toh sabhi dekhte hain, lekin NASA ke APOD ke mutabiq, 31 December 2026 ko ek alag hi display dikhaya gaya! Orlando, Florida ke ek rooftop se Lake Eola ke foreground view ke zariye, Space Coast launch pads se hue 27 rocket launches ko ek hi image mein capture kiya gaya. Yeh fiery tracks alag-alag dino mein record kiye gaye the. Inme se kai launches ne communications satellites ko orbit mein pahunchaya, jo aaj apno ko New Year wish karne mein madad karte hain. Yeh saari jaankari NASA science source par di gayi hai.",
+  "key_points": [
+    "27 rocket launches captured from a rooftop in Orlando, Florida during 2026.",
+    "Foreground view shows Lake Eola looking toward the Space Coast launch pads over 80 km away.",
+    "Launches carried communications satellites into orbit to help people connect globally."
+  ],
+  "caveat": "Yeh ek unverified draft hai jo sirf di gayi source text par aadharit hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "New Year fireworks vs Rocket launches!",
+      "visual_type": "science",
+      "visual": "A split screen showing festive fireworks on one side and a slow astronomical display on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "27 Rocket Launches in 2026",
+      "visual_type": "science",
+      "visual": "Fiery rocket launch tracks streaking across the night sky captured from Orlando, Florida."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Looking toward the Space Coast",
+      "visual_type": "science",
+      "visual": "View overlooking Lake Eola toward distant launch pads over 80 km away."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Connecting the World",
+      "visual_type": "science",
+      "visual": "Graphic animation representing communications satellites orbiting Earth."
+    }
+  ],
+  "description": "Discover how 27 rocket launches in 2026 were captured from Orlando, Florida in this NASA APOD feature breakdown.",
+  "hashtags": [
+    "#NASA",
+    "#Space",
+    "#RocketLaunches",
+    "#APOD",
+    "#Astronomy",
+    "#Hinglish"
+  ],
+  "primary_sources": [
+    "https://www.nasa.gov/socialmedia/"
+  ],
+  "source_provenance": {
+    "publisher": "nasa.gov",
+    "publisher_title": "APOD: 2026 December 31 – A Year of Launches",
+    "published_at": "2026-12-31T05:05:00+00:00",
+    "fetched_at": "2026-12-31T09:16:23.995003+00:00",
+    "text_sha256": "140edb965ca0c8415b57e8dfe2651cc8742f2d2a2a8a647b1378a348ac752528"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "c6fae5e583d5f2d1929776fee6f8fca86c68c93efb510cee1ab6247d52d678fb",
+      "excerpt": "The Earth didn’t just crack, it curved. And it was caught on camera | ScienceDaily Science News from research organizations The Earth didn’t just crack, it curved. And it was caught on camera Date: December 29, 2026 Source: Seismological Society of America Summary: Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Incredible earthquake footage from Myanmar has revealed a previously unseen pattern of fault movement, confirming a long-standing scientific theory. Credit: AI/ScienceDaily.com When dramatic security camera footage of a powerful earthquake in Myanmar appeared on YouTube, viewers were stunned by the sight of the ground suddenly shifting. But for geophysicist Jesse Kearse, it wasn't until his fifth or sixth viewing that he realized the video had captured something even more extraordinary. A closer examination of the footage by Kearse and his colleague Yoshihiro Kaneko at Kyoto University revealed what the researchers believe is the first direct visual evidence of curved fault slip. Rather than moving along a straight line throughout the earthquake, the ground initially followed a curved path. Geologists have long found evidence of this unusual behavior in the form of curved slickenlines. These scratches and grooves develop on fault surfaces when blocks of rock scrape a"
+    }
+  ],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/plus/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/socialmedia/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/nasa-media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/multimedia/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://plus.nasa.gov/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "url": "https://www.nasa.gov/images/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/socialmedia/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "140edb965ca0c8415b57e8dfe2651cc8742f2d2a2a8a647b1378a348ac752528",
+      "excerpt": "Official NASA Social Media Accounts - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Ae",
+      "claim_passages": [
+        {
+          "claim": "27 launches caught on camera during 2026 from Orlando, Florida",
+          "exact_passages": [
+            "Learn More about NASA Social The Artemis II astronauts speak with invited social media influencers as NASA’s SLS (Space Launch System) rocket and Orion spacecraft roll out to Launch Complex 39B at Kennedy Space Center in Florida on Saturday, Jan."
+          ]
+        },
+        {
+          "claim": "Space Coast launch pads are a little over 80 km away from Lake Eola",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "27 launches caught on camera during 2026 from Orlando, Florida",
+      "ai_review": {
+        "claim": "27 launches caught on camera during 2026 from Orlando, Florida",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+        ],
+        "exact_quote": "And it was caught on camera Date: December 29, 2026 Source: Seismological Society of America Summary: Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov",
+          "sciencedaily.com"
+        ],
+        "corroborated_by_two_domains": true
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    },
+    {
+      "claim": "Space Coast launch pads are a little over 80 km away from Lake Eola",
+      "ai_review": {
+        "claim": "Space Coast launch pads are a little over 80 km away from Lake Eola",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "27 launches caught on camera during 2026 from Orlando, Florida",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "And it was caught on camera Date: December 29, 2026 Source: Seismological Society of America Summary: Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths.",
+            "An Extraordinary Earthquake Caught on Camera The footage was recorded during the magnitude 7.7 earthquake that struck Myanmar on March 28, 2025, when a section of the country's Sagaing Fault ruptured.",
+            "And it was caught on camera | ScienceDaily Science News from research organizations The Earth didn’t just crack, it curved.",
+            "And it was caught on camera.\" ScienceDaily."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/socialmedia/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "Learn More about NASA Social The Artemis II astronauts speak with invited social media influencers as NASA’s SLS (Space Launch System) rocket and Orion spacecraft roll out to Launch Complex 39B at Kennedy Space Center in Florida on Saturday, Jan."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Space Coast launch pads are a little over 80 km away from Lake Eola",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/socialmedia/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

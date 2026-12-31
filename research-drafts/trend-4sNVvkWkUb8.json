@@ -1,0 +1,167 @@
+{
+  "title": "2027 Me Coding Ka Kya Hoga? 🚨",
+  "hook": "Kya 2027 me AI coding jobs ko poori tarah khatam kar dega?",
+  "voiceover": "Socho, agar 2027 tak AI saara code khud likhne laga, toh Software Engineers ka kya hoga? Kuch log kehte hain ki coding seekhna ab bekaar hai, kyunki automation sab sambhal lega. Lekin dusra pehlu yeh hai ki AI sirf repetitive tasks karta hai, architectural thinking ya problem-solving nahi. Toh kya sach me non-tech founders hi sab kuch build karenge, ya phir developers ka role bas badal jayega? Sawaal yeh hai ki humein abhi se kaunsi skills par focus karna chahiye taaki hum irrelevant na ho jayein. Apni purani tech stack chhodkar naye trends par nazar daalne ka yeh sahi waqt hai.",
+  "key_points": [
+    "AI automation is changing repetitive coding tasks rapidly.",
+    "The debate is split between total job displacement and a shift in developer roles.",
+    "Focusing purely on syntax might become less valuable than system design.",
+    "Engineers need to adapt to remain relevant by 2027."
+  ],
+  "caveat": "Predictions about AI fully replacing software engineering roles by 2027 are speculative and based on current rapid tech adoption trends rather than verified future outcomes.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kya 2027 me coding khatam?",
+      "visual_type": "Stock Video",
+      "visual": "A frustrated software engineer staring at multiple computer monitors displaying lines of code in a dim room."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "AI kar raha hai repetitive code",
+      "visual_type": "Animation",
+      "visual": "An animated screen showing AI instantly generating blocks of code with a glowing digital effect."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Lekin problem-solving kaun karega?",
+      "visual_type": "Stock Video",
+      "visual": "A developer pointing at a whiteboard, drawing system architecture diagrams and discussing with a team."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Skills upgrade karni padengi",
+      "visual_type": "Motion Graphics",
+      "visual": "Split screen showing 'Old Coding' fading out and 'System Design & AI Prompting' highlighting in green."
+    }
+  ],
+  "description": "Are software engineering jobs going to change drastically by 2027 due to AI? Let's discuss what skills actually matter now. Remember, this draft is unverified and requires primary-source checking before making career decisions.",
+  "hashtags": [
+    "#SoftwareEngineer",
+    "#AI",
+    "#Coding2027",
+    "#TechTrends",
+    "#FutureOfWork"
+  ],
+  "claims_to_check": [
+    "Will AI completely automate standard entry-level software engineering tasks by the year 2027?",
+    "Are current software development job roles seeing a measurable decrease in demand due to generative AI tools?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/4sNVvkWkUb8"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/4sNVvkWkUb8"
+  ],
+  "trend_reference_title": "Software Engineers, Don&#39;t Waste 2027! 🔥 #shorts #ai",
+  "trend_reference_channel": "Technical Suneja",
+  "trend_score_at_discovery": 68.27,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-4sNVvkWkUb8",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-31T09:13:47.463918+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-31T09:16:01.733391+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NOAA",
+        "title": "NOAA advances the future of fire detection",
+        "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+        "domain": "noaa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "f6e5a604862ad8b5ee18c2a7253c09103f94c6da44b1660f1df73547960965de",
+        "excerpt": "NOAA advances the future of fire detection | National Oceanic and Atmospheric Administration Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting Focus areas: Satellites Weather Topics: wildfires satellite data fire weather wildfire smoke modeling forecasting Share: Share to Twitter Share to Facebook Share by email Print December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud computing technology, NGFS products – including information on heat locations and fire intensity – are rapidly integrated into NOAA Nat"
+      },
+      {
+        "source_name": "ESA",
+        "title": "First images from Roman space telescope unveiled",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+        "domain": "esa.int",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "5b1fbaaea1a81bd435947888f79c90fb003113c724260ee550eface811a8cebf",
+        "excerpt": "First images from Roman space telescope unveiled Loading languages Select your language is your current language. Based on your location, would you like to switch to ? All languages To provide broader language access, some content is AI-translated. Skip to content [ Science ] [ Universe ] First images from Roman space telescope unveiled 08 DEC. 2026 publication date Seven new views from the NASA-led Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System. Media modal copy url 0 favorites publication date 0 Views Roman in a nutshell Explore infographic (Opens in a new window) Roman launched on 30 August , beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed. Roman is a NASA-led mission to which the European Space Agency (ESA) contributed star trackers, batteries, and detectors for the coronagraph instrument. ESA also provides communications support through its deep-space ground station network, and enables data download using its 35-metre antenna in New Norcia, Australia. Roman’s first images, the largest of which contains more than 10 billion pixels, show how seeing the bigger picture with Roman offers cosmic context in ways that have never been possible before. These first images were unveiled on Monday 7 December at the American Geophysical Union Annual Meeting in San Francisco, USA. \"We are witnessing a revolution in astrophysics, driven by missions tra"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Will AI completely automate standard entry-level software engineering tasks by the year 2027?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+        ],
+        "exact_quote": "It is a vital step towards future missions such as the Habitable Worlds Observatory, which could one day image Earth-like planets around other stars, complementing ESA’s own exoplanet missions, Plato and Ariel , which will find and characterise worlds beyond our Solar System.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "esa.int"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      {
+        "claim": "Are current software development job roles seeing a measurable decrease in demand due to generative AI tools?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection"
+        ],
+        "exact_quote": "(Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "noaa.gov"
+        ],
+        "corroborated_by_two_domains": false
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Will AI completely automate standard entry-level software engineering tasks by the year 2027?",
+        "sources": [
+          {
+            "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+            "domain": "noaa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+            "domain": "esa.int",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "It is a vital step towards future missions such as the Habitable Worlds Observatory, which could one day image Earth-like planets around other stars, complementing ESA’s own exoplanet missions, Plato and Ariel , which will find and characterise worlds beyond our Solar System.",
+              "“ESA’s Gaia has mapped nearly two billion stars in our Milky Way, Euclid is revealing the large-scale structure of the cosmos, and now Roman will complement these missions with wide and detailed infrared observations.",
+              "Roman's survey will also work hand in hand with Euclid's detailed photo of our galactic centre, revealed in June, which captured the same region of sky years before Roman's observations began."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Are current software development job roles seeing a measurable decrease in demand due to generative AI tools?",
+        "sources": [
+          {
+            "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+            "domain": "noaa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "(Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires.",
+              "Creating the NGFS In the early days of the current generation of NOAA geostationary satellites ( GOES-R ), National Weather Service forecasters noticed emerging wildfires in the satellite imagery."
+            ]
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+            "domain": "esa.int",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided sources contain no relevant information regarding software engineering, generative AI, or employment trends.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  }
+}

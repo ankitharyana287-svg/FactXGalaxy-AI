@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-31T05:22:25.960305+00:00
+- Generated: 2026-12-31T09:06:23.350549+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,777 | 499.9 | 0.43% | 62.60 |
-| 2 | [Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India](https://www.youtube.com/shorts/xsASmJtN0mU) — NexoraTech AI | 1,321 | 28.5 | 2.20% | 36.04 |
-| 3 | [AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts](https://www.youtube.com/shorts/oYW7QTIK1pU) — Toone chuaah  | 503 | 12.5 | 0.60% | 26.62 |
-| 4 | [AI Cyber Attacks in India Explained in 3 Steps 🔐](https://www.youtube.com/shorts/fsGahCOpC1Y) — Simwise  | 296 | 7.2 | 2.03% | 23.05 |
-| 5 | [Claude AI Video Hack in 60s #Shorts](https://www.youtube.com/shorts/dFi2fIgt7uQ) — Tech Jugad India | 156 | 4.2 | 1.92% | 18.35 |
-| 6 | [The Ultimate Hinglish AI Test #Shorts](https://www.youtube.com/shorts/yRObjPRJZHU) — Tech Jugad India | 60 | 3.5 | 1.67% | 16.79 |
-| 7 | [क्या iPhone सच में Android से Safe है? 🔐😂 #shorts](https://www.youtube.com/shorts/cS76FQRfbUU) — Tech Ka Tola | 19 | 0.6 | 15.79% | 14.87 |
-| 8 | [Was India&#39;s Biggest Bank Hacked Last Night? #shorts](https://www.youtube.com/shorts/qZoimn5yJwM) — Root Cause | 115 | 2.5 | 1.74% | 14.21 |
-| 9 | [Who&#39;s Helping The Hackers? 🤖 #cybersecurity #technews](https://www.youtube.com/shorts/e8hMo80dUUE) — Tech Decoction | 68 | 1.9 | 1.47% | 12.09 |
-| 10 | [Google Maps ke 3 Tricks jo Safar Me Kaam Aayenge! #Shorts](https://www.youtube.com/shorts/6coOKiu3I9g) — Tech Vault | 39 | 1.6 | 2.56% | 12.00 |
+| 1 | [Movies की मजेदार Mistakes #shorts #facts #trending](https://www.youtube.com/shorts/DgxmKZxRGuI) — FactoFastz  | 56,427 | 3,212.1 | 0.00% | 80.75 |
+| 2 | [Software Engineers, Don&#39;t Waste 2027! 🔥 #shorts #ai](https://www.youtube.com/shorts/4sNVvkWkUb8) — Technical Suneja | 1,423 | 379.5 | 8.86% | 68.27 |
+| 3 | [Aakhri Bus Mein Sabne Kaha &quot;Peeche Mat Dekhna&quot; 😨 \| Horror Story #shorts #story #viral #facts #hindi](https://www.youtube.com/shorts/BXcr73o19Bk) — MYSTIVERSE. | 406 | 812.0 | 0.74% | 67.75 |
+| 4 | [রং করার দারুণ মেশিন #technology #facts #shorts](https://www.youtube.com/shorts/6o03OnnjzTw) — Isa Ahamed's funn | 788 | 640.8 | 0.89% | 65.53 |
+| 5 | [Tour the Solar System in One Shot! 🚀 \| Space Facts in Hindi #shorts](https://www.youtube.com/shorts/NnC0kuwzQV8) — MYSTERIOUS STORIES  | 560 | 562.6 | 2.14% | 65.49 |
+| 6 | [400 ரோபோ, ஒரே வேலை: பாத்திரம் கழுவு! 😂 #shorts #AI #Tamil #Robot](https://www.youtube.com/shorts/3jWYJSmJweY) — அடேங்கப்பா AI | 869 | 611.4 | 1.27% | 65.44 |
+| 7 | [Sirf Code Se Realistic City! 10 Upgrades \| AI + Three.js #shorts](https://www.youtube.com/shorts/awUkwZs835g) —  AST AI TECH  | 722 | 484.6 | 1.52% | 63.38 |
+| 8 | [समुंदर का पानी खारा क्यों होता है? 🌊🧂 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/DIYvWmzecNM) — KidVerse | 195 | 390.0 | 3.08% | 62.76 |
+| 9 | [Never Run in a Train Tunnel! 😱🚆 \| Dangerous Facts in Hindi #shorts](https://www.youtube.com/shorts/BbDd01TJdb4) — Fact Holics | 822 | 518.0 | 0.00% | 62.52 |
+| 10 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 832 | 371.0 | 3.25% | 62.43 |
 
 ## Weekly content direction
 

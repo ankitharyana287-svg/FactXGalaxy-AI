@@ -1,199 +1,476 @@
 {
-  "generated_at": "2026-12-31T05:28:53.351669+00:00",
+  "generated_at": "2026-12-31T09:16:33.894899+00:00",
   "trend_candidates": [
     {
-      "title": "#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw | #Shorts",
-      "video_url": "https://www.youtube.com/shorts/ZEw6srkhqEc",
-      "trend_score": 62.6,
+      "title": "Movies की मजेदार Mistakes #shorts #facts #trending",
+      "video_url": "https://www.youtube.com/shorts/DgxmKZxRGuI",
+      "trend_score": 80.75,
+      "previous_score": 79.27,
+      "score_change_since_previous_run": 1.48,
+      "movement": "rising_signal",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Software Engineers, Don&#39;t Waste 2027! 🔥 #shorts #ai",
+      "video_url": "https://www.youtube.com/shorts/4sNVvkWkUb8",
+      "trend_score": 68.27,
       "previous_score": null,
       "score_change_since_previous_run": null,
       "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India",
-      "video_url": "https://www.youtube.com/shorts/xsASmJtN0mU",
-      "trend_score": 36.04,
-      "previous_score": 38.29,
-      "score_change_since_previous_run": -2.25,
-      "movement": "cooling_signal",
+      "title": "Aakhri Bus Mein Sabne Kaha &quot;Peeche Mat Dekhna&quot; 😨 | Horror Story #shorts #story #viral #facts #hindi",
+      "video_url": "https://www.youtube.com/shorts/BXcr73o19Bk",
+      "trend_score": 67.75,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts",
-      "video_url": "https://www.youtube.com/shorts/oYW7QTIK1pU",
-      "trend_score": 26.62,
-      "previous_score": 29.42,
-      "score_change_since_previous_run": -2.8,
-      "movement": "cooling_signal",
+      "title": "রং করার দারুণ মেশিন #technology #facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/6o03OnnjzTw",
+      "trend_score": 65.53,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "AI Cyber Attacks in India Explained in 3 Steps 🔐",
-      "video_url": "https://www.youtube.com/shorts/fsGahCOpC1Y",
-      "trend_score": 23.05,
-      "previous_score": 25.24,
-      "score_change_since_previous_run": -2.19,
-      "movement": "cooling_signal",
+      "title": "Tour the Solar System in One Shot! 🚀 | Space Facts in Hindi #shorts",
+      "video_url": "https://www.youtube.com/shorts/NnC0kuwzQV8",
+      "trend_score": 65.49,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "Claude AI Video Hack in 60s #Shorts",
-      "video_url": "https://www.youtube.com/shorts/dFi2fIgt7uQ",
-      "trend_score": 18.35,
-      "previous_score": 21.06,
-      "score_change_since_previous_run": -2.71,
-      "movement": "cooling_signal",
+      "title": "400 ரோபோ, ஒரே வேலை: பாத்திரம் கழுவு! 😂 #shorts #AI #Tamil #Robot",
+      "video_url": "https://www.youtube.com/shorts/3jWYJSmJweY",
+      "trend_score": 65.44,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "The Ultimate Hinglish AI Test #Shorts",
-      "video_url": "https://www.youtube.com/shorts/yRObjPRJZHU",
-      "trend_score": 16.79,
-      "previous_score": 23.17,
-      "score_change_since_previous_run": -6.38,
-      "movement": "cooling_signal",
+      "title": "Sirf Code Se Realistic City! 10 Upgrades | AI + Three.js #shorts",
+      "video_url": "https://www.youtube.com/shorts/awUkwZs835g",
+      "trend_score": 63.38,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "क्या iPhone सच में Android से Safe है? 🔐😂 #shorts",
-      "video_url": "https://www.youtube.com/shorts/cS76FQRfbUU",
-      "trend_score": 14.87,
-      "previous_score": 16.45,
-      "score_change_since_previous_run": -1.58,
-      "movement": "cooling_signal",
+      "title": "समुंदर का पानी खारा क्यों होता है? 🌊🧂 | Amazing Science Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/DIYvWmzecNM",
+      "trend_score": 62.76,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "Hindi_or_Devanagari"
     },
     {
-      "title": "Was India&#39;s Biggest Bank Hacked Last Night? #shorts",
-      "video_url": "https://www.youtube.com/shorts/qZoimn5yJwM",
-      "trend_score": 14.21,
-      "previous_score": 15.62,
-      "score_change_since_previous_run": -1.41,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
-    },
-    {
-      "title": "Who&#39;s Helping The Hackers? 🤖 #cybersecurity #technews",
-      "video_url": "https://www.youtube.com/shorts/e8hMo80dUUE",
-      "trend_score": 12.09,
-      "previous_score": 14.37,
-      "score_change_since_previous_run": -2.28,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
-    },
-    {
-      "title": "Google Maps ke 3 Tricks jo Safar Me Kaam Aayenge! #Shorts",
-      "video_url": "https://www.youtube.com/shorts/6coOKiu3I9g",
-      "trend_score": 12.0,
+      "title": "Never Run in a Train Tunnel! 😱🚆 | Dangerous Facts in Hindi #shorts",
+      "video_url": "https://www.youtube.com/shorts/BbDd01TJdb4",
+      "trend_score": 62.52,
       "previous_score": null,
       "score_change_since_previous_run": null,
       "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "Hackers Copied Google&#39;s Gemini Code! 3 Big Tech Stories #Shorts",
-      "video_url": "https://www.youtube.com/shorts/ryv13furVic",
-      "trend_score": 12.0,
-      "previous_score": 14.21,
-      "score_change_since_previous_run": -2.21,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
+      "title": "Amazing Food Facts in Hindi 🤯 | खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts",
+      "video_url": "https://www.youtube.com/shorts/lENdKbQDyQ0",
+      "trend_score": 62.43,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
     },
     {
-      "title": "Phone FAST Charge करने का SECRET! ✈️ #shorts #lifehack #phone",
-      "video_url": "https://www.youtube.com/shorts/ffZEUE17Wag",
-      "trend_score": 11.59,
-      "previous_score": 11.91,
-      "score_change_since_previous_run": -0.32,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
-    },
-    {
-      "title": "#MrIndianHacker #IndianHacker #Hacker #Shorts #YouTubeShorts #ViralShorts #Trending #Tech #Technolog",
-      "video_url": "https://www.youtube.com/shorts/vwVx1ZVMWKs",
-      "trend_score": 11.43,
-      "previous_score": 11.9,
-      "score_change_since_previous_run": -0.47,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
-    },
-    {
-      "title": "Claude AI Video Tricks Part 2 #Shorts",
-      "video_url": "https://www.youtube.com/shorts/lc-VCCLSTPw",
-      "trend_score": 11.02,
-      "previous_score": 11.38,
-      "score_change_since_previous_run": -0.36,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
-    },
-    {
-      "title": "Is Galti Se Website Hack Hoti Hai | Website Maintenance India #Shorts",
-      "video_url": "https://www.youtube.com/shorts/5R5i2fo-RLA",
-      "trend_score": 10.51,
-      "previous_score": 10.62,
-      "score_change_since_previous_run": -0.11,
-      "movement": "cooling_signal",
-      "language_hint": "English_or_Latin"
-    },
-    {
-      "title": "Hacking System in India #shorts #ytshorts",
-      "video_url": "https://www.youtube.com/shorts/qssCRK4s3To",
-      "trend_score": 10.21,
+      "title": "Hanuman ❤️❤️#hanuman #ram #rammandir #viral #animation #shorts #bhaktisong #video #facts #hindi",
+      "video_url": "https://www.youtube.com/shorts/m6MwrswKEV0",
+      "trend_score": 62.13,
       "previous_score": null,
       "score_change_since_previous_run": null,
       "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "Smart TV Remote Not Working? ₹1500 बचाओ! 😱 #shorts",
-      "video_url": "https://www.youtube.com/shorts/uvkh-DelYog",
-      "trend_score": 8.13,
-      "previous_score": 8.78,
-      "score_change_since_previous_run": -0.65,
+      "title": "meta dice que la ia es mejor que tu #shorts",
+      "video_url": "https://www.youtube.com/shorts/X15Pt5d91qg",
+      "trend_score": 61.91,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw | #Shorts",
+      "video_url": "https://www.youtube.com/shorts/ZEw6srkhqEc",
+      "trend_score": 61.71,
+      "previous_score": 62.6,
+      "score_change_since_previous_run": -0.89,
       "movement": "cooling_signal",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "India Orders Banks: HACK YOURSELF 😳 #shorts",
-      "video_url": "https://www.youtube.com/shorts/v6gi6asnWfc",
-      "trend_score": 0.47,
-      "previous_score": 0.92,
-      "score_change_since_previous_run": -0.45,
-      "movement": "cooling_signal",
+      "title": "What Happens If an Elevator Cable Breaks? 😱 | Amazing Facts #shorts # #animation #didyouknow",
+      "video_url": "https://www.youtube.com/shorts/ra2Ln4cXt5E",
+      "trend_score": 61.02,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     },
     {
-      "title": "Mr Indian Hacker Aura 9999+🔥 #shorts #viral #viralvideo #fyp",
-      "video_url": "https://www.youtube.com/shorts/yMn6XPac7e8",
-      "trend_score": 0.0,
-      "previous_score": 0.0,
-      "score_change_since_previous_run": 0.0,
+      "title": "क्या AI आपकी नौकरी ले लेगा? सच जानिए 😱 #Shorts #shortsfeed #viralshorts #viral",
+      "video_url": "https://www.youtube.com/shorts/Yp95llfRJ4s",
+      "trend_score": 61.0,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "Current Lekunda Fridge Ela Vadevaru? 😱 | 2000 Years Old Technology | Telugu Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/hLvV4osQ8NI",
+      "trend_score": 59.56,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Agar Sote Waqt Bistar Hi Bhaag Jaye Toh? 🦦 #facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/BBAltXnbDtM",
+      "trend_score": 58.73,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "The Amazing Science That Protects Astronauts! 🚀.. #shorts #shortsfeed #facts",
+      "video_url": "https://www.youtube.com/shorts/dTAr6eh4wD0",
+      "trend_score": 58.32,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Instagram Profile New Year 2027 Video Kaise Banaye? | AI Tutorial #Shorts",
+      "video_url": "https://www.youtube.com/shorts/YBUe_OLv2Mw",
+      "trend_score": 56.85,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Sooraj se bhi badi cheez? Tumhara wahem! ☀️💔#Sooraj #SunFacts #SpaceFacts #HindiFacts #Wahem #Crush",
+      "video_url": "https://www.youtube.com/shorts/fT4J04MmqUQ",
+      "trend_score": 56.73,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "The Science Behind the LALCHI GLASS! 🤯 | Amazing Science Experiment #shorts",
+      "video_url": "https://www.youtube.com/shorts/ATQ6tXKJf44",
+      "trend_score": 55.64,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "✈️ విమానం కిటికీలు గుండ్రంగా ఎందుకు ఉంటాయో తెలుసా? 😱 | Amazing Science Facts #shorts #new",
+      "video_url": "https://www.youtube.com/shorts/hDfJJmjSUaw",
+      "trend_score": 55.22,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Yahan 1 Din, 1 Saal se bhi Lamba hai! 😱 #hindi #shorts",
+      "video_url": "https://www.youtube.com/shorts/8AvJsrkn7-o",
+      "trend_score": 55.1,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "टूटी हुई हड्डी खुद कैसे जुड़ती है? 😳 शरीर का कमाल! #Shorts",
+      "video_url": "https://www.youtube.com/shorts/JV9WccbK9i4",
+      "trend_score": 55.0,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "Chinese drama Hindi love story 💖😘 #love #funny #kdrama #school #trending #facts #cute #shorts #viral",
+      "video_url": "https://www.youtube.com/shorts/mPetCWLeUYw",
+      "trend_score": 54.76,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "ब्रह्मांड का सबसे खाली हिस्सा: बूटीज़ वॉयड 🌌 #shorts",
+      "video_url": "https://www.youtube.com/shorts/nkVYX4TAo_M",
+      "trend_score": 54.45,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "BLOOD vs RUST: Is AI Changing Programming?",
+      "video_url": "https://www.youtube.com/shorts/oUwrVGkRbRk",
+      "trend_score": 54.35,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Astronauts Footprints On Moon Will Last For MILLIONS Of Years! 😱 | Amazing Science Facts",
+      "video_url": "https://www.youtube.com/shorts/AXHysj_f1Po",
+      "trend_score": 54.23,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "घर का चौथा बेटा है मुर्गा!🐓|facts|hindifacts|facts shorts #shorts",
+      "video_url": "https://www.youtube.com/shorts/mjwcsin2mXo",
+      "trend_score": 52.78,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "AI Ko Har Jawab Kaise Pata Hota Hai? 🤖🧠 #shorts #3danimation #science #howitworks #ai",
+      "video_url": "https://www.youtube.com/shorts/KGIPYjd0_S4",
+      "trend_score": 52.71,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "चाँद हमसे दूर क्यों जा रहा है? 😱🌙 | Moon Facts in Hindi #Shorts",
+      "video_url": "https://www.youtube.com/shorts/z8YyuXJkIMs",
+      "trend_score": 52.27,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "Paying $15 to Flirt With AI Is the New Dating Low #shorts",
+      "video_url": "https://www.youtube.com/shorts/OjdwycnERrs",
+      "trend_score": 52.0,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "AI সিদ্ধান্ত নিলে দায়িত্ব কার? #Shorts",
+      "video_url": "https://www.youtube.com/shorts/VbvRXqSt248",
+      "trend_score": 51.49,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Claude AI Ko Apna Employee Banao! 🔥 Daily Task Automation Hindi",
+      "video_url": "https://www.youtube.com/shorts/cpjFuObFD8E",
+      "trend_score": 51.42,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "AI Ne Aapki Azaadi Chheen Li? 😱 #shorts #ai",
+      "video_url": "https://www.youtube.com/shorts/FWFVvHxnWso",
+      "trend_score": 50.52,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Never Get Stuck at Point Nemo...🤯🔥| @Adihacks01 | #shorts #facts #viral #trending",
+      "video_url": "https://www.youtube.com/shorts/vAOk-vYBwbw",
+      "trend_score": 50.0,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "प्रेशर कुकर में खाना इतनी जल्दी कैसे पकता है? 😱 | Amazing Science Facts #Shorts",
+      "video_url": "https://www.youtube.com/shorts/4SnJ5vkMitA",
+      "trend_score": 49.61,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "AirStrings | Magale BGM Reimagined #shorts#tamilbgm#ai#tech#music#innovation#virtual#new",
+      "video_url": "https://www.youtube.com/shorts/zEHPfJKR-aY",
+      "trend_score": 49.47,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "आखिर धरती के अंदर इतना गर्म लावा कैसे बनता है? 😱🌋 | Volcano Mystery",
+      "video_url": "https://www.youtube.com/shorts/EG62Xk_HCJQ",
+      "trend_score": 49.07,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "agar insaan 😱 Gayab ho jayein ?!  #shorts #viral #hindi #facts",
+      "video_url": "https://www.youtube.com/shorts/7ZJUAFt-uqU",
+      "trend_score": 48.85,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "छींकते समय आँखें बंद क्यों हो जाती हैं? 🤧😳 | Science Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/HqAAaVtNWdc",
+      "trend_score": 48.84,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "Moze Pehen Ke Sona? | #shorts #healthmyths #facts #viral #ytshorts",
+      "video_url": "https://www.youtube.com/shorts/pXZuC2X1ZkU",
+      "trend_score": 48.49,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "How to Make 2D Animation Shorts with AI 🔥 | Claude AI 2D Animation Full Course | Hindi Tutorial",
+      "video_url": "https://www.youtube.com/shorts/KTAVI4nkngs",
+      "trend_score": 47.76,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "20 Famous Scientists and Their Countries 🌍 | Amazing Science Facts You Must Know!",
+      "video_url": "https://www.youtube.com/shorts/K1UR_U_M2DQ",
+      "trend_score": 47.35,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Radio, TV, Cars and Now AI: Same Old Fear? #shorts",
+      "video_url": "https://www.youtube.com/shorts/l_1l6gci_0g",
+      "trend_score": 46.84,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "तुम 26 साल सिर्फ़ सोने में बिताओगे 😳 #: #Shorts #Zindagi #Facts #Motivation #LifeFacts #Hindi #Viral",
+      "video_url": "https://www.youtube.com/shorts/MRzFMJ2tiWw",
+      "trend_score": 46.62,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "২০২৭ সালে AI কি মানুষের নিয়ন্ত্রণের বাইরে চলে যাবে? 😨 #shorts",
+      "video_url": "https://www.youtube.com/shorts/o05m5QXaSR0",
+      "trend_score": 46.26,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "31 December को तुम्हारा फ़ोन हैक होने वाला है। #shorts #technology #facts #hacker",
+      "video_url": "https://www.youtube.com/shorts/XLyn-cJO_FY",
+      "trend_score": 45.64,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "Hindi_or_Devanagari"
+    },
+    {
+      "title": "Space Mein Awaaz Kyun Nahi Aati? 😱 | Amazing Science Facts #shorts",
+      "video_url": "https://www.youtube.com/shorts/fuhFwiT6t2M",
+      "trend_score": 45.45,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
+      "movement": "first_seen_or_unchanged",
+      "language_hint": "English_or_Latin"
+    },
+    {
+      "title": "Agar Earth TRIANGLE Shape Ki Ho Jaye? 😱🔺 #shorts #funny # space",
+      "video_url": "https://www.youtube.com/shorts/Xqg3X8Yomss",
+      "trend_score": 44.94,
+      "previous_score": null,
+      "score_change_since_previous_run": null,
       "movement": "first_seen_or_unchanged",
       "language_hint": "English_or_Latin"
     }
   ],
-  "rising_signal_count": 0,
-  "cooling_signal_count": 15,
+  "rising_signal_count": 1,
+  "cooling_signal_count": 1,
   "draft_reviews": [
     {
-      "file": "ef13f578d656.json",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "file": "34babaa6ed0c.json",
+      "title": "A Year of Rocket Launches in the Sky!",
       "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 67,
-      "claims_expected": 3,
-      "claims_reviewed": 3,
-      "claims_supported_by_ai_review": 2,
-      "risk_flags": [
-        "claim_contradicted"
-      ],
-      "disposition": "REJECT_FOR_SCRIPTING_PENDING_RESOLUTION",
-      "hindi_explanation": "Sources mein takraav mila hai; is topic ko abhi script mein use na karein.",
+      "evidence_coverage_percent": 50,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 1,
+      "risk_flags": [],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
       "publication_allowed": false
     },
     {
-      "file": "7f54bf699954.json",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Explained",
+      "file": "14d1b111c80c.json",
+      "title": "Counting Down to 2027: One",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 100,
       "claims_expected": 2,
@@ -205,42 +482,31 @@
       "publication_allowed": false
     },
     {
-      "file": "trend-ZEw6srkhqEc.json",
-      "title": "Aapka iPhone Kitna Safe Hai? 📱",
+      "file": "trend-4sNVvkWkUb8.json",
+      "title": "2027 Me Coding Ka Kya Hoga? 🚨",
       "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 50,
+      "evidence_coverage_percent": 100,
       "claims_expected": 2,
       "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 1,
+      "claims_supported_by_ai_review": 2,
       "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
-      "publication_allowed": false
-    },
-    {
-      "file": "trend-nLgTe6R49ZU.json",
-      "title": "Ajeeb Hello! Duniya Ke Alag Greetings 🌍",
-      "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 50,
-      "claims_expected": 2,
-      "claims_reviewed": 2,
-      "claims_supported_by_ai_review": 1,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "disposition": "HUMAN_REVIEW_REQUIRED",
+      "hindi_explanation": "Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.",
       "publication_allowed": false
     },
     {
       "file": "trend-Ajku4z3aCp4.json",
       "title": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
       "language_hint": "English_or_Latin",
-      "evidence_coverage_percent": 83,
+      "evidence_coverage_percent": 67,
       "claims_expected": 6,
       "claims_reviewed": 6,
-      "claims_supported_by_ai_review": 5,
-      "risk_flags": [],
-      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
-      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
+      "claims_supported_by_ai_review": 4,
+      "risk_flags": [
+        "claim_contradicted"
+      ],
+      "disposition": "REJECT_FOR_SCRIPTING_PENDING_RESOLUTION",
+      "hindi_explanation": "Sources mein takraav mila hai; is topic ko abhi script mein use na karein.",
       "publication_allowed": false
     },
     {
@@ -254,6 +520,19 @@
       "risk_flags": [],
       "disposition": "HUMAN_REVIEW_REQUIRED",
       "hindi_explanation": "Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.",
+      "publication_allowed": false
+    },
+    {
+      "file": "trend-nLgTe6R49ZU.json",
+      "title": "Ajeeb Hello! Duniya Ke Alag Greetings 🌍",
+      "language_hint": "English_or_Latin",
+      "evidence_coverage_percent": 50,
+      "claims_expected": 2,
+      "claims_reviewed": 2,
+      "claims_supported_by_ai_review": 1,
+      "risk_flags": [],
+      "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
+      "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
       "publication_allowed": false
     },
     {
@@ -299,14 +578,17 @@
       "publication_allowed": false
     },
     {
-      "file": "trend-ccQ2EcsdPik.json",
-      "title": "Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?",
+      "file": "trend-tAM2zdZXvPc.json",
+      "title": "Galti se delete hua data? Stop using this trick!",
       "language_hint": "English_or_Latin",
       "evidence_coverage_percent": 0,
       "claims_expected": 2,
-      "claims_reviewed": 2,
+      "claims_reviewed": 0,
       "claims_supported_by_ai_review": 0,
-      "risk_flags": [],
+      "risk_flags": [
+        "claims_missing_review",
+        "no_fetched_independent_or_primary_evidence"
+      ],
       "disposition": "HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW",
       "hindi_explanation": "Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.",
       "publication_allowed": false

@@ -1,30 +1,41 @@
 # Research Intelligence
 
-- Candidates analysed: 19
-- New/non-duplicate candidates: 3
-- Repeat/near-duplicate candidates: 16
+- Candidates analysed: 50
+- New/non-duplicate candidates: 31
+- Repeat/near-duplicate candidates: 19
 - YouTube CTR/retention metrics available: no
 - Similarity is a screening signal; human review still needed.
 
-- NEW (0.42): **#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw | #Shorts** — trend score 62.6; possible channel matches: 3
-- REPEAT (1.00): **Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India** — trend score 36.04; possible channel matches: 0
-- REPEAT (1.00): **AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts** — trend score 26.62; possible channel matches: 3
-- REPEAT (1.00): **AI Cyber Attacks in India Explained in 3 Steps 🔐** — trend score 23.05; possible channel matches: 3
-- REPEAT (1.00): **Claude AI Video Hack in 60s #Shorts** — trend score 18.35; possible channel matches: 3
-- REPEAT (1.00): **The Ultimate Hinglish AI Test #Shorts** — trend score 16.79; possible channel matches: 3
-- REPEAT (1.00): **क्या iPhone सच में Android से Safe है? 🔐😂 #shorts** — trend score 14.87; possible channel matches: 3
-- REPEAT (1.00): **Was India&#39;s Biggest Bank Hacked Last Night? #shorts** — trend score 14.21; possible channel matches: 3
-- REPEAT (1.00): **Who&#39;s Helping The Hackers? 🤖 #cybersecurity #technews** — trend score 12.09; possible channel matches: 3
-- NEW (0.46): **Google Maps ke 3 Tricks jo Safar Me Kaam Aayenge! #Shorts** — trend score 12.0; possible channel matches: 3
-- REPEAT (1.00): **Hackers Copied Google&#39;s Gemini Code! 3 Big Tech Stories #Shorts** — trend score 12.0; possible channel matches: 3
-- REPEAT (1.00): **Phone FAST Charge करने का SECRET! ✈️ #shorts #lifehack #phone** — trend score 11.59; possible channel matches: 3
-- REPEAT (1.00): **#MrIndianHacker #IndianHacker #Hacker #Shorts #YouTubeShorts #ViralShorts #Trending #Tech #Technolog** — trend score 11.43; possible channel matches: 1
-- REPEAT (0.63): **Claude AI Video Tricks Part 2 #Shorts** — trend score 11.02; possible channel matches: 3
-- REPEAT (1.00): **Is Galti Se Website Hack Hoti Hai | Website Maintenance India #Shorts** — trend score 10.51; possible channel matches: 3
-- NEW (0.48): **Hacking System in India #shorts #ytshorts** — trend score 10.21; possible channel matches: 3
-- REPEAT (1.00): **Smart TV Remote Not Working? ₹1500 बचाओ! 😱 #shorts** — trend score 8.13; possible channel matches: 3
-- REPEAT (1.00): **India Orders Banks: HACK YOURSELF 😳 #shorts** — trend score 0.47; possible channel matches: 3
-- REPEAT (1.00): **Mr Indian Hacker Aura 9999+🔥 #shorts #viral #viralvideo #fyp** — trend score 0.0; possible channel matches: 3
+- REPEAT (1.00): **Movies की मजेदार Mistakes #shorts #facts #trending** — trend score 80.75; possible channel matches: 3
+- NEW (0.41): **Software Engineers, Don&#39;t Waste 2027! 🔥 #shorts #ai** — trend score 68.27; possible channel matches: 3
+- NEW (0.49): **Aakhri Bus Mein Sabne Kaha &quot;Peeche Mat Dekhna&quot; 😨 | Horror Story #shorts #story #viral #facts #hindi** — trend score 67.75; possible channel matches: 3
+- REPEAT (1.00): **রং করার দারুণ মেশিন #technology #facts #shorts** — trend score 65.53; possible channel matches: 3
+- REPEAT (0.57): **Tour the Solar System in One Shot! 🚀 | Space Facts in Hindi #shorts** — trend score 65.49; possible channel matches: 3
+- NEW (0.48): **400 ரோபோ, ஒரே வேலை: பாத்திரம் கழுவு! 😂 #shorts #AI #Tamil #Robot** — trend score 65.44; possible channel matches: 2
+- NEW (0.42): **Sirf Code Se Realistic City! 10 Upgrades | AI + Three.js #shorts** — trend score 63.38; possible channel matches: 3
+- REPEAT (0.60): **समुंदर का पानी खारा क्यों होता है? 🌊🧂 | Amazing Science Facts #shorts** — trend score 62.76; possible channel matches: 3
+- NEW (0.50): **Never Run in a Train Tunnel! 😱🚆 | Dangerous Facts in Hindi #shorts** — trend score 62.52; possible channel matches: 3
+- NEW (0.39): **Amazing Food Facts in Hindi 🤯 | खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts** — trend score 62.43; possible channel matches: 3
+- NEW (0.50): **Hanuman ❤️❤️#hanuman #ram #rammandir #viral #animation #shorts #bhaktisong #video #facts #hindi** — trend score 62.13; possible channel matches: 3
+- NEW (0.42): **meta dice que la ia es mejor que tu #shorts** — trend score 61.91; possible channel matches: 3
+- REPEAT (1.00): **#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw | #Shorts** — trend score 61.71; possible channel matches: 3
+- REPEAT (0.56): **What Happens If an Elevator Cable Breaks? 😱 | Amazing Facts #shorts # #animation #didyouknow** — trend score 61.02; possible channel matches: 3
+- NEW (0.40): **क्या AI आपकी नौकरी ले लेगा? सच जानिए 😱 #Shorts #shortsfeed #viralshorts #viral** — trend score 61.0; possible channel matches: 3
+- REPEAT (0.72): **Current Lekunda Fridge Ela Vadevaru? 😱 | 2000 Years Old Technology | Telugu Facts #shorts** — trend score 59.56; possible channel matches: 1
+- NEW (0.49): **Agar Sote Waqt Bistar Hi Bhaag Jaye Toh? 🦦 #facts #shorts** — trend score 58.73; possible channel matches: 3
+- NEW (0.48): **The Amazing Science That Protects Astronauts! 🚀.. #shorts #shortsfeed #facts** — trend score 58.32; possible channel matches: 3
+- NEW (0.54): **Instagram Profile New Year 2027 Video Kaise Banaye? | AI Tutorial #Shorts** — trend score 56.85; possible channel matches: 3
+- NEW (0.40): **Sooraj se bhi badi cheez? Tumhara wahem! ☀️💔#Sooraj #SunFacts #SpaceFacts #HindiFacts #Wahem #Crush** — trend score 56.73; possible channel matches: 3
+- NEW (0.49): **The Science Behind the LALCHI GLASS! 🤯 | Amazing Science Experiment #shorts** — trend score 55.64; possible channel matches: 3
+- REPEAT (0.78): **✈️ విమానం కిటికీలు గుండ్రంగా ఎందుకు ఉంటాయో తెలుసా? 😱 | Amazing Science Facts #shorts #new** — trend score 55.22; possible channel matches: 3
+- NEW (0.48): **Yahan 1 Din, 1 Saal se bhi Lamba hai! 😱 #hindi #shorts** — trend score 55.1; possible channel matches: 3
+- NEW (0.36): **टूटी हुई हड्डी खुद कैसे जुड़ती है? 😳 शरीर का कमाल! #Shorts** — trend score 55.0; possible channel matches: 3
+- NEW (0.48): **Chinese drama Hindi love story 💖😘 #love #funny #kdrama #school #trending #facts #cute #shorts #viral** — trend score 54.76; possible channel matches: 3
+- NEW (0.38): **ब्रह्मांड का सबसे खाली हिस्सा: बूटीज़ वॉयड 🌌 #shorts** — trend score 54.45; possible channel matches: 3
+- NEW (0.39): **BLOOD vs RUST: Is AI Changing Programming?** — trend score 54.35; possible channel matches: 3
+- NEW (0.54): **Astronauts Footprints On Moon Will Last For MILLIONS Of Years! 😱 | Amazing Science Facts** — trend score 54.23; possible channel matches: 3
+- NEW (0.43): **घर का चौथा बेटा है मुर्गा!🐓|facts|hindifacts|facts shorts #shorts** — trend score 52.78; possible channel matches: 3
+- NEW (0.50): **AI Ko Har Jawab Kaise Pata Hota Hai? 🤖🧠 #shorts #3danimation #science #howitworks #ai** — trend score 52.71; possible channel matches: 3
 
 ## Limits
 - Duplicate detection combines exact YouTube source IDs, normalized Hindi/English tokens, token containment and fuzzy title similarity; it can still miss paraphrases.
