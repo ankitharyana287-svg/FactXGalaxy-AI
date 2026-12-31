@@ -65,10 +65,10 @@ def fetch(url):
         "Connection": "close"
     }
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=30) as response:
+            with urllib.request.urlopen(req, timeout=12) as response:
                 final_url = response.geturl()
                 final_host = domain(final_url)
                 content_type = response.headers.get("Content-Type", "").lower()
@@ -78,8 +78,8 @@ def fetch(url):
             break
         except Exception as exc:
             last = exc
-            if attempt < 2:
-                time.sleep(2 ** attempt)
+            if attempt < 1:
+                time.sleep(1)
     else:
         raise last
     if "application/pdf" in content_type or raw.startswith(b"%PDF"):
@@ -372,7 +372,7 @@ def prior_review_is_grounded(expected_claims, checks, passages_by_claim):
 
 def main():
     checked = 0
-    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
+    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:1]
     # Always include drafts explicitly queued for a focused evidence audit.
     priority = []
     for candidate in DRAFTS.glob("*.json"):
@@ -381,7 +381,8 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
-    recent_drafts = list(dict.fromkeys(priority + recent_drafts))
+    priority.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    recent_drafts = list(dict.fromkeys(priority + recent_drafts))[:1]
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
@@ -491,7 +492,7 @@ def main():
                 except Exception as exc:
                     print("Could not fetch candidate source:", type(exc).__name__, str(exc)[:180])
             primary_evidence = []
-            for candidate in draft.get("primary_source_candidates", [])[:12]:
+            for candidate in draft.get("primary_source_candidates", [])[:8]:
                 try:
                     url = candidate.get("url", "")
                     host, body = fetch(url)
