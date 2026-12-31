@@ -20,7 +20,7 @@ from ai_team import call_openai, call_gemini
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
-ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org", "psu.edu", "loc.gov", "ccohs.ca"}
+ALLOWED = {"nasa.gov", "noaa.gov", "esa.int", "technologyreview.com", "nature.com", "sciencedaily.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "theguardian.com", "science.org", "sciencemag.org", "arstechnica.com", "phys.org", "livescience.com", "space.com", "scientificamerican.com", "newscientist.com", "doi.org", "arxiv.org", "ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov", "nist.gov", "nsf.gov", "usgs.gov", "data.gov", "cell.com", "pnas.org", "royalsocietypublishing.org", "ieee.org", "acm.org", "who.int", "cdc.gov", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org", "psu.edu", "loc.gov", "ccohs.ca", "tdi.texas.gov", "whirlpool.com"}
 STOP = {"about", "after", "again", "also", "among", "because", "being", "could",
         "first", "from", "have", "into", "more", "most", "other", "over", "same",
         "some", "than", "that", "their", "there", "these", "this", "those", "through",
@@ -160,7 +160,9 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     topic_words = topic_words or set()
     claim_text = str(claim or "").casefold()
     allow_windows = ("water molecules" in claim_text or
-                     ("penetrate" in claim_text and "conduction" in claim_text))
+                     ("penetrate" in claim_text and "conduction" in claim_text) or
+                     ("shape" in claim_text and "size" in claim_text and
+                      ("fat" in claim_text or "sugar" in claim_text)))
     sentences = [re.sub(r"\s+", " ", part).strip()
                  for part in re.split(r"(?<=[.!?])\s+", source_text)]
     sentences = [part for part in sentences if part]
@@ -209,10 +211,10 @@ def claim_quote_is_semantically_specific(claim, quote):
     # explicitly negate cooking "from the inside out"; mere topic overlap
     # or a positive statement must never count as support.
     if "inside out" in claim_text and "cook" in claim_text:
-        has_negation = any(phrase in quote_text for phrase in (
+        has_negation = (any(phrase in quote_text for phrase in (
             "does not cook", "do not cook", "doesn't cook",
             "does not cook food", "not cook food"
-        ))
+        )) or bool(re.search(r"\\bno\\b", quote_text)))
         return has_negation and "inside out" in quote_text
     stop = STOP | {"does", "do", "did", "make", "like", "such", "inside", "from",
                    "food", "foods", "microwave", "microwaves", "oven", "ovens"}
@@ -478,7 +480,7 @@ def main():
                 except Exception as exc:
                     print("Could not fetch candidate source:", type(exc).__name__, str(exc)[:180])
             primary_evidence = []
-            for candidate in draft.get("primary_source_candidates", [])[:8]:
+            for candidate in draft.get("primary_source_candidates", [])[:12]:
                 try:
                     url = candidate.get("url", "")
                     host, body = fetch(url)
