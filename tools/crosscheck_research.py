@@ -155,21 +155,30 @@ def source_matches_topic(title, body, topic, anchors):
             (anchor_match and body_overlap >= 1 and bool(distinctive & body_words)))
 
 def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
-    """Return only passages that pass the same claim-specific evidence test used by the gate."""
+    """Return exact claim-specific passages, including adjacent sentences when a mechanism spans them."""
     words = topic_terms(claim)
-    anchors = anchors or set()
     topic_words = topic_words or set()
+    sentences = [re.sub(r"\\s+", " ", part).strip()
+                 for part in re.split(r"(?<=[.!?])\\s+", source_text)]
+    sentences = [part for part in sentences if part]
     ranked = []
-    for sentence in re.split(r"(?<=[.!?])\s+", source_text):
-        candidate = sentence.strip()[:700]
-        if not candidate or not claim_quote_is_semantically_specific(claim, candidate):
-            continue
-        sentence_words = topic_terms(candidate)
-        score = len(words & sentence_words)
-        topic_score = len(topic_words & sentence_words)
-        ranked.append((score + topic_score, candidate))
-    ranked.sort(key=lambda item: item[0], reverse=True)
-    return [sentence for _, sentence in ranked[:limit]]
+    seen = set()
+    # Some authoritative explainers state a mechanism across two sentences.
+    # Keep contiguous source wording intact; never join non-adjacent text.
+    for width in (1, 2, 3):
+        for start_index in range(len(sentences) - width + 1):
+            candidate = " ".join(sentences[start_index:start_index + width]).strip()[:1200]
+            folded = candidate.casefold()
+            if not candidate or folded in seen:
+                continue
+            if not claim_quote_is_semantically_specific(claim, candidate):
+                continue
+            seen.add(folded)
+            candidate_words = topic_terms(candidate)
+            score = len(words & candidate_words) + len(topic_words & candidate_words)
+            ranked.append((score - (width - 1) * 0.25, -width, candidate))
+    ranked.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    return [passage for _, _, passage in ranked[:limit]]
 
 def claim_quote_is_semantically_specific(claim, quote):
     """Require claim-specific language; water-molecule claims need explicit water evidence."""
