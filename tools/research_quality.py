@@ -13,6 +13,18 @@ DRAFTS = Path("research-drafts")
 REPORTS = Path("research-reports")
 REQUIRED = ("title", "hook", "voiceover", "key_points", "caveat", "scenes", "description", "hashtags", "claims_to_check")
 
+
+def water_molecule_quote_supports_claim(claim, quote):
+    """Accept exact thermal wording such as temperature rise as well as the word heat."""
+    if "water molecules" not in str(claim).casefold():
+        return True
+    quote = str(quote).casefold()
+    return (
+        "water" in quote and "molecul" in quote
+        and any(term in quote for term in ("vibrat", "rotat", "excit"))
+        and any(term in quote for term in ("heat", "temperature", "thermal"))
+    )
+
 def main():
     REPORTS.mkdir(exist_ok=True)
     rows, seen = [], {}
@@ -62,14 +74,7 @@ def main():
                 supporting_urls = set(item.get("supporting_source_urls") or [])
                 # Reject generic "molecules vibrate" wording when the claim
                 # specifically says water molecules; the quote itself must name water.
-                water_claim_supported = (
-                    "water molecules" not in claim
-                    or (
-                        "water" in quote and "molecul" in quote
-                        and any(term in quote for term in ("vibrat", "rotat", "excit"))
-                        and "heat" in quote
-                    )
-                )
+                water_claim_supported = water_molecule_quote_supports_claim(claim, quote)
                 inside_out_claim_supported = (
                     "inside out" not in claim or "cook" not in claim
                     or (
