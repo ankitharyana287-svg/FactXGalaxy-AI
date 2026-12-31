@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from crosscheck_research import claim_quote_is_semantically_specific, domain as approved_domain
+from research_priority import prioritize
 
 DRAFTS = Path("research-drafts")
 REPORTS = Path("research-reports")
@@ -24,6 +25,7 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
+    priority = prioritize(priority)
     recent = list(dict.fromkeys(priority + recent))
     for path in recent:
         try:
