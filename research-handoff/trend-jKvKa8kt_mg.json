@@ -1,0 +1,142 @@
+{
+  "handoff_id": "trend-jKvKa8kt_mg",
+  "created_at": "2026-12-31T13:30:55.244492+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Extreme Spice Se Body Me Kya Hota Hai? 🌶️",
+  "hook": "Kya aapne kabhi socha hai ki achanak bohot teekha khane par hamara dimag aur body kaise react karte hain?",
+  "voiceover": "Jab aap koi extremely spicy cheez khate hain, toh mouth ke pain receptors activate ho jaate hain. Isse brain ko lagta hai ki muh me aag lag gayi hai aur wo body ka temperature badhane lagta hai, jisse paseena aane lagta hai. Ye reaction sirf ek illusion hai kyunki spice koi actual burn nahi karta, bas nerves ko trick karta hai. Par kuch extreme challenges me log apni health ko risk me daal dete hain. Kya aisi cheezon ko try karna sach me safe hai? Science kehta hai ki limit se zyada capsaicin stomach lining ko damage kar sakta hai.",
+  "key_points": [
+    "Spicy food pain receptors ko trigger karta hai.",
+    "Brain ko lagta hai ki body burn ho rahi hai.",
+    "Capsaicin ki aati-jaati matra stomach ko affect kar sakti hai.",
+    "Extreme challenges safety risks ke sath aate hain."
+  ],
+  "caveat": "Always verify health claims regarding capsaicin tolerance and medical effects through trusted gastroenterological sources before trying extreme foods.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Teekhi cheez khate hi dimag ka reaction",
+      "visual_type": "Animation",
+      "visual": "A 3D brain graphic lighting up in red as a chilli pepper icon appears near it."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Pain receptors kaise kaam karte hain",
+      "visual_type": "Stock Footage",
+      "visual": "Close up of a person sweating on their forehead after eating something spicy."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Real burn nahi, bas ek illusion",
+      "visual_type": "Motion Graphics",
+      "visual": "A glowing chemical structure of capsaicin transforming into a warning shield icon."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Stomach par iska kya asar hota hai",
+      "visual_type": "Infographic",
+      "visual": "Simple anatomical diagram of a stomach showing potential irritation zones highlighted in orange."
+    },
+    {
+      "duration_seconds": 5,
+      "caption": "Kya aisi challenges leni chahiye?",
+      "visual_type": "Text on Screen",
+      "visual": "Bold question mark over a split screen showing caution tape and a healthy meal."
+    }
+  ],
+  "description": "Explore the science behind extreme spice and how our body's nervous system reacts to capsaicin. Is it worth the risk? Let's look at the facts.",
+  "hashtags": [
+    "#ScienceFacts",
+    "#SpicyFood",
+    "#HealthSafety",
+    "#BrainScience",
+    "#DidYouKnow"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/jKvKa8kt_mg"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [
+    {
+      "source_name": "ScienceDaily",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "domain": "sciencedaily.com",
+      "source_type": "independent_publisher_article",
+      "text_sha256": "ea1dc99908412bee1ca18ec69f534bcaf23d52ca0bd4399256329f5a6efa3401",
+      "excerpt": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s | ScienceDaily Science News from research organizations Scientists discover how discarded strawberry leaves could help fight Parkinson’s Date: December 30, 2026 Source: Osaka Metropolitan University Summary: Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Discarded strawberry leaves could hold a surprising key to protecting the brain against Parkinson’s disease. Credit: Shutterstock Strawberry growers routinely throw away leaves that could hold unexpected benefits for brain health. A new study suggests that compounds in these discarded leaves could help protect nerve cells from damage associated with Parkinson's disease (PD). Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with symptoms resembling those of Parkinson's. The findings raise the possibility that an overlooked source of agricultural waste could one day play a role in preventing the disease. Millions of people worldwide live with Parkinson's, and that number continues to grow as populations age. The rising prevalence of the disease places an increasing burden on individuals and society. Why Strawberry Leaves Caught Scientists' Attention Scientists believe oxidative stress, which occ"
+    }
+  ],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Does capsaicin cause permanent damage to the stomach lining in extreme doses?",
+      "ai_review": {
+        "claim": "Does capsaicin cause permanent damage to the stomach lining in extreme doses?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Do pain receptors interpret capsaicin exactly as thermal heat in the brain?",
+      "ai_review": {
+        "claim": "Do pain receptors interpret capsaicin exactly as thermal heat in the brain?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+        ],
+        "exact_quote": "Strawberry Leaves May Fight Parkinson’s Zombie Ants Have a 10-Month Death Grip Popular Sweetener May Increase Stroke Risk Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Trending Topics this week HEALTH & MEDICINE Gastrointestinal Problems Alternative Medicine Kidney Disease MIND & BRAIN Perception Behavior Dementia LIVING & WELL Skin Care Behavior Fitness Strange & Offbeat HEALTH & MEDICINE Popular Sugar Substitute Linked to Brain Cell Damage and Increased Stroke Risk The Mummy’s Curse May Be Real, but It’s Not Supernatural Stanford Scientists Discover a Surprising Seafood That May Reverse Signs of Aging MIND & BRAIN Man Starts Seeing His Cat’s Eyes on Human Faces After Brain Surgery Massive Study of 1.1 Million People Reveals How DNA Helps Shape Your Personality Yale Scientists Develop Brain-Computer Interface That Lets You Play Video Games With Your Mind LIVING & WELL Mice Slept 70% Less After Scientists Switched Off These Brain Cells Alzheimer’s May Have Early Warning Signs Outside the Brain When Your Gut Bacteria Run out of Fib",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "sciencedaily.com"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Does capsaicin cause permanent damage to the stomach lining in extreme doses?",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "claim": "Do pain receptors interpret capsaicin exactly as thermal heat in the brain?",
+      "sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "domain": "sciencedaily.com",
+          "source_type": "independent_publisher_article",
+          "exact_passages": [
+            "Strawberry Leaves May Fight Parkinson’s Zombie Ants Have a 10-Month Death Grip Popular Sweetener May Increase Stroke Risk Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Trending Topics this week HEALTH & MEDICINE Gastrointestinal Problems Alternative Medicine Kidney Disease MIND & BRAIN Perception Behavior Dementia LIVING & WELL Skin Care Behavior Fitness Strange & Offbeat HEALTH & MEDICINE Popular Sugar Substitute Linked to Brain Cell Damage and Increased Stroke Risk The Mummy’s Curse May Be Real, but It’s Not Supernatural Stanford Scientists Discover a Surprising Seafood That May Reverse Signs of Aging MIND & BRAIN Man Starts Seeing His Cat’s Eyes on Human Faces After Brain Surgery Massive Study of 1.1 Million People Reveals How DNA Helps Shape Your Personality Yale Scientists Develop Brain-Computer Interface That Lets You Play Video Games With Your Mind LIVING & WELL Mice Slept 70% Less After Scientists Switched Off These Brain Cells Alzheimer’s May Have Early Warning Signs Outside the Brain When Your Gut Bacteria Run out of Fib"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

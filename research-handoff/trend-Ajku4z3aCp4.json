@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-Ajku4z3aCp4",
-  "created_at": "2026-12-31T13:00:44.745572+00:00",
+  "created_at": "2026-12-31T13:30:55.243011+00:00",
   "destination": "Video Generator Agent",
   "topic": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
   "hook": "Microwave khana andar se hi garam karta hai? Science ka jawab kuch aur hai.",
@@ -50,13 +50,14 @@
     "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
     "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
     "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
+    "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
     "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food"
   ],
   "source_provenance": {
     "publisher": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
     "publisher_title": "",
     "published_at": "",
-    "fetched_at": "2026-12-31T12:59:55.014244+00:00",
+    "fetched_at": "2026-12-31T13:30:04.707715+00:00",
     "text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426"
   },
   "independent_evidence": [],
@@ -104,6 +105,20 @@
       "discovered_from": "topic-specific independent public health source seed"
     },
     {
+      "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+      "domain": "tdi.texas.gov",
+      "source_type": "official_state_government_safety_source",
+      "link_text": "Texas Department of Insurance — Microwave Oven Safety",
+      "discovered_from": "topic-specific official source seed"
+    },
+    {
+      "url": "https://producthelp.whirlpool.com/Cooking/Microwaves/Countertop_Microwave/Cooking_Performance/Microwave_Cooking_Tips_-_Countertop_Microwave",
+      "domain": "whirlpool.com",
+      "source_type": "manufacturer_technical_guidance",
+      "link_text": "Whirlpool — Microwave Cooking Tips",
+      "discovered_from": "topic-specific technical source seed"
+    },
+    {
       "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
       "domain": "www.psu.edu",
       "source_type": "university_research_explainer",
@@ -111,7 +126,7 @@
       "discovered_from": "topic-specific university source seed"
     },
     {
-      "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/http%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+      "url": "https://webarchive-beta.loc.gov/playback-services/general/20230827193110mp_/https%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
       "domain": "webarchive-beta.loc.gov",
       "source_type": "official_usda_guidance_archived",
       "link_text": "USDA FSIS — Cooking with Microwave Ovens (Library of Congress web archive)",
@@ -185,7 +200,10 @@
         {
           "claim": "Do food shape, size, fat content and sugar content affect microwave heating rate?",
           "exact_passages": [
-            "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
+            "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
+            "The heating rate of food depends on its composition. For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
+            "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices. Contrary to popular belief, microwave technology does not cook food from the inside out.",
+            "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
           ]
         },
         {
@@ -225,6 +243,49 @@
         {
           "claim": "Does higher water content make foods like fresh vegetables cook faster in a microwave?",
           "exact_passages": []
+        },
+        {
+          "claim": "Do food shape, size, fat content and sugar content affect microwave heating rate?",
+          "exact_passages": []
+        },
+        {
+          "claim": "Do microwave ovens cook food from the inside out?",
+          "exact_passages": []
+        },
+        {
+          "claim": "Do microwaves penetrate food to a limited depth, with the remaining heat spreading by conduction?",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "source_name": "Texas Department of Insurance — Microwave Oven Safety",
+      "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+      "domain": "tdi.texas.gov",
+      "source_type": "official_state_government_safety_source",
+      "text_sha256": "74d72fb25b150416db0ec37245792f2411b34a3760e1a2bc43973e3a6bf2a559",
+      "excerpt": "Microwave Oven Safety A 5-Minute Safety Training Aid HS04-024C (09-21) Microwave ovens are used daily in restaurants, cafeterias, breakrooms, kitchens, snack bars, and homes. Some microwave oven users may have safety concerns about exposure to radiation or other hazards when using these ovens. The following information can answer these questions about microwave energy and help users keep microwave ovens in safe working condition. How do microwave ovens work? Microwave ovens contain an electron tube called a magnetron. The magnetron produces radiofrequency (RF) electromagnetic radiation waves, which are shorter than standard radio waves. These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat. (This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity. Once inside the oven’s cavity, a metallic element known as a mode stirrer helps spread the microwave energy, so food cooks evenly. Are microwave ovens safe? The use of microwave ovens began in the mid-1950s.1 Since that time, no credible evidence shows that microwave ovens are in any way harmful to human health when in normal use. In addition, there is no information to suggest that microwaves Texas Department of Insurance, Division of Workers’Compensation www.txsafetyatwork.com Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com",
+      "claim_passages": [
+        {
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        },
+        {
+          "claim": "Do microwaves cause water molecules in food to vibrate and produce heat?",
+          "exact_passages": [
+            "These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat. (This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Can a cup of water boil in a microwave? Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings. Therefore, when the cup of water is disturbed or moved, the heat may release by erupting violently."
+          ]
+        },
+        {
+          "claim": "Does higher water content make foods like fresh vegetables cook faster in a microwave?",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
         },
         {
           "claim": "Do food shape, size, fat content and sugar content affect microwave heating rate?",
@@ -290,9 +351,10 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-        "explanation": "The retrieved passage explicitly states that microwave ovens produce microwaves using a magnetron.",
+        "explanation": "The source explicitly states that microwave ovens produce microwaves using a magnetron.",
         "corroboration_domains": [
           "ccohs.ca",
+          "tdi.texas.gov",
           "vt.edu"
         ],
         "corroborated_by_two_domains": true
@@ -305,14 +367,15 @@
         "claim": "Do microwaves cause water molecules in food to vibrate and produce heat?",
         "status": "supported",
         "supporting_source_urls": [
-          "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html"
+          "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf"
         ],
-        "exact_quote": "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature.",
-        "explanation": "Retrieved passages explicitly describe microwave energy causing water molecules in food to rotate/move and produce heat/temperature increases.",
+        "exact_quote": "These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat.",
+        "explanation": "The source explicitly states that microwaves vibrate water molecules, causing friction that produces heat.",
         "corroboration_domains": [
           "ccohs.ca",
           "cfs.gov.hk",
-          "psu.edu"
+          "psu.edu",
+          "tdi.texas.gov"
         ],
         "corroborated_by_two_domains": true
       },
@@ -327,11 +390,12 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The passage explicitly confirms that foods with high water content like fresh vegetables cook faster.",
+        "explanation": "The source confirms that foods with high water content, like fresh vegetables, cook faster.",
         "corroboration_domains": [
+          "tdi.texas.gov",
           "vt.edu"
         ],
-        "corroborated_by_two_domains": false
+        "corroborated_by_two_domains": true
       },
       "exact_quote_found_in_retrieved_passage": true
     },
@@ -344,7 +408,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The passage explicitly states that shape, size, fat content, and sugar content influence heating speed.",
+        "explanation": "The source explicitly lists shape, size, fat content, and sugar content as factors influencing how quickly food heats.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -361,7 +425,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The text explicitly refutes the idea that microwave ovens cook food from the inside out.",
+        "explanation": "The source explicitly states that microwave technology does not cook food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -410,6 +474,14 @@
           ]
         },
         {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        },
+        {
           "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
           "domain": "psu.edu",
           "source_type": "university_research_explainer",
@@ -445,6 +517,17 @@
             "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature. Microwave energy generated by the magnetron is transferred to the oven cavity through a waveguide section (2450 MHz (megahertz) for most conventional ovens).",
             "Microwaves are a form of radiofrequency (RF) electromagnetic energy. When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature.",
             "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature."
+          ]
+        },
+        {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": [
+            "These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat. (This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Can a cup of water boil in a microwave? Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings. Therefore, when the cup of water is disturbed or moved, the heat may release by erupting violently."
           ]
         },
         {
@@ -484,6 +567,14 @@
           "exact_passages": []
         },
         {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        },
+        {
           "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
           "domain": "psu.edu",
           "source_type": "university_research_explainer",
@@ -505,13 +596,22 @@
           "domain": "vt.edu",
           "source_type": "official_university_extension",
           "exact_passages": [
-            "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
+            "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
+            "The heating rate of food depends on its composition. For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
+            "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices. Contrary to popular belief, microwave technology does not cook food from the inside out.",
+            "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009)."
           ]
         },
         {
           "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
           "domain": "ccohs.ca",
           "source_type": "official_occupational_health_authority",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
           "exact_passages": []
         },
         {
@@ -546,6 +646,12 @@
           "exact_passages": []
         },
         {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": []
+        },
+        {
           "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
           "domain": "psu.edu",
           "source_type": "university_research_explainer",
@@ -572,6 +678,12 @@
           "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
           "domain": "ccohs.ca",
           "source_type": "official_occupational_health_authority",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
           "exact_passages": []
         },
         {

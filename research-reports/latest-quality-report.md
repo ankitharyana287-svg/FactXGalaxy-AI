@@ -1,11 +1,11 @@
 # Research Quality Report
 
-- Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 63/100
+- Recent drafts checked: 8 (latest batch, max 5)
+- Average completeness score: 54/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 4/7
-- Evidence gate PASS: 1/7
-- Drafts with at least one retrieved claim passage: 6/7
+- Claims fully supported by exact AI-reviewed passages: 3/8
+- Evidence gate PASS: 1/8
+- Drafts with at least one retrieved claim passage: 6/8
 - Publication allowed: NO
 
 ## Japan train etiquette: phone calls and Shinkansen deck areas
@@ -25,32 +25,39 @@
 ## Microwave Food Ko Kaise Garam Karta Hai? Science Explained
 - Completeness: 76/100
 - Independent review: MIXED
-- Primary-source candidates/reviewed: 8/4
+- Primary-source candidates/reviewed: 10/5
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Sabse Zyada Nutrition Kisme Hai? 🤔🌿
+## Extreme Spice Se Body Me Kya Hota Hai? 🌶️
 - Completeness: 41/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Jupiter Ka Monster Storm: Asli Sach Kya Hai?
-- Completeness: 59/100
+## Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
+- Completeness: 24/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Kya AI aapki Local Boli samajhta hai?
+- Completeness: 41/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Pika AI: Real Magic ya Sirf Hype?
-- Completeness: 65/100
+## Aloo Sticky Glue Kyun Ban Jata Hai? Mashed Potato Science!
+- Completeness: 53/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Galti se delete hua data? Stop using this trick!
+## 20 मंजिला तैरता शहर: इतने बड़े जहाज़ की नींव ज़मीन पर नहीं, बल्कि पानी में या ड्राई डॉक में कैसे रखी जाती है?
 - Completeness: 24/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
