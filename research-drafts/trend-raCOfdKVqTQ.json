@@ -1,0 +1,64 @@
+{
+  "title": "Kya Humara Ek Aur Moon Hai? 🌙",
+  "hook": "Kya aapko pata hai ki humari dharti ke paas sirf ek nahi, balki do-do chand ho sakte hain?",
+  "voiceover": "Bachpan se hum padhte aaye hain ki Earth ka ek hi natural satellite hai—Moon. Lekin space science mein kuch aisi objects discover hui hain jinko 'mini-moons' kaha jata hai. Ye aisi choti space rocks ya asteroids hoti hain jo Earth ki gravity ke kaaran kuch samay ke liye humari orbit mein fas jaati hain. Sawal ye uthta hai ki kya ye sach mein permanent moons hain ya bas temporary visitors? Astronomers ke mutabiq, inmein se zyadatar objects kuch mahino ya saalon ke baad Earth ki gravity se nikal kar deep space mein wapas chale jaate hain. Toh kya hum inhe sachcha chand maan sakte hain? Is par abhi bhi research chal rahi hai.",
+  "key_points": [
+    "Earth ke gravitational pull ki wajah se temporary asteroids orbit mein aa sakte hain.",
+    "Inhe 'mini-moons' kaha jata hai lekin ye permanent nahi hote.",
+    "Aise objects kuch time baad solar system mein wapas chale jaate hain."
+  ],
+  "caveat": "Ye daava abhi bhi astronomical research aur debate ka vishay hai ki kis object ko officially 'mini-moon' mana jaye.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Earth aur Moon ka animation",
+      "visual_type": "3D Animation",
+      "visual": "A spinning 3D globe with a single moon orbiting around it against a starry background."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Asteroid approaching Earth's orbit",
+      "visual_type": "Space Graphic",
+      "visual": "A small rocky asteroid drifting close to the Earth and getting caught in a faint gravitational ring."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Questioning the definition of a Moon",
+      "visual_type": "Text Graphic",
+      "visual": "A split screen showing a large moon versus a tiny dot labeled as a temporary visitor with a question mark."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Object leaving the orbit",
+      "visual_type": "Simulation",
+      "visual": "An animation showing the small rock slingshotting away from Earth's orbit back into deep space."
+    }
+  ],
+  "description": "Kya Earth ke paas sirf ek moon hai ya temporary mini-moons bhi hote hain? Let's explore space science facts in this short. (Draft concept, needs primary source verification).",
+  "hashtags": [
+    "#SpaceFacts",
+    "#MiniMoon",
+    "#Earth",
+    "#Astronomy",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Do small asteroids frequently enter Earth's orbit and get trapped temporarily as mini-moons?",
+    "What are the scientific criteria used by astronomers to classify a temporary captured asteroid as a 'mini-moon'?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/raCOfdKVqTQ"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/raCOfdKVqTQ"
+  ],
+  "trend_reference_title": "क्या धरती के दो चाँद हैं? 🌙 | Mini Moon Facts in Hindi #shorts",
+  "trend_reference_channel": "Soch Upgrade",
+  "trend_score_at_discovery": 68.12,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-raCOfdKVqTQ",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+}

@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-31T14:06:53.207200+00:00
+- Generated: 2026-12-31T14:16:52.130485+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 61,986 | 6,576.4 | 0.01% | 87.92 |
-| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 2,034 | 1,333.6 | 3.25% | 75.21 |
-| 3 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 6,434 | 887.3 | 2.44% | 70.33 |
-| 4 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,760 | 375.0 | 10.11% | 69.30 |
-| 5 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 1,971 | 862.7 | 1.52% | 69.13 |
-| 6 | [Никто не верил, что это возможно: мой JARVIS #ai #tech #shorts](https://www.youtube.com/shorts/58Yaz5GP_z8) — Jarvis Assistant | Nechaev | 840 | 664.8 | 2.38% | 67.39 |
-| 7 | [Agar Insaan Kangaroo Ki Tarah Jump Kar Sake Toh? 😱 \| Amazing Science Facts #shorts #amazing](https://www.youtube.com/shorts/80U_9kNQPkU) — StickyAvailable | 841 | 780.7 | 0.00% | 66.62 |
-| 8 | [What If Earth Suddenly Stopped Spinning? 🌍😱 (Hindi) #shorts](https://www.youtube.com/shorts/jvlw-ja8Bk0) — ZoomToon
-| 9 | [What Happens If You Jump Into Jupiter? 😱 No Way Back! \| #shorts](https://www.youtube.com/shorts/RH01riHdYC4) — CuriosityWorld | 921 | 731.8 | 0.33% | 66.29 |
-| 10 | [Meeku Teliyani Mamidi Pandu Venuka Unna Science! 🥭🤔 #telugu #sciencefacts #shorts #ai #animation](https://www.youtube.com/shorts/mdHs3qN80dY) — Around World | 879 | 646.3 | 0.68% | 65.41 |
+| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 62,764 | 6,543.4 | 0.01% | 87.87 |
+| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 2,169 | 1,282.2 | 3.78% | 75.35 |
+| 3 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 6,773 | 913.1 | 2.61% | 70.79 |
+| 4 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 2,259 | 921.6 | 1.46% | 69.73 |
+| 5 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,811 | 372.6 | 10.05% | 69.23 |
+| 6 | [क्या धरती के दो चाँद हैं? 🌙 \| Mini Moon Facts in Hindi #shorts](https://www.youtube.com/shorts/raCOfdKVqTQ) — Soch Upgrade | 959 | 759.8 | 1.77% | 68.12 |
+| 7 | [What If Earth Suddenly Stopped Spinning? 🌍😱 (Hindi) #shorts](https://www.youtube.com/shorts/jvlw-ja8Bk0) — ZoomToon
+| 8 | [Agar Insaan Kangaroo Ki Tarah Jump Kar Sake Toh? 😱 \| Amazing Science Facts #shorts #amazing](https://www.youtube.com/shorts/80U_9kNQPkU) — StickyAvailable | 966 | 776.8 | 0.10% | 66.67 |
+| 9 | [Никто не верил, что это возможно: мой JARVIS #ai #tech #shorts](https://www.youtube.com/shorts/58Yaz5GP_z8) — Jarvis Assistant | Nechaev | 847 | 592.3 | 2.36% | 66.22 |
+| 10 | [मकड़ी अपने ही जाले में क्यों नहीं चिपकती? 🕷️ \| Amazing Spider Facts #shorts](https://www.youtube.com/shorts/I--6CUfk-0o) — Science Unlocked | 340 | 680.0 | 0.88% | 66.12 |
 
 ## Weekly content direction
 

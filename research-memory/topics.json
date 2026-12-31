@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:06:53.258464+00:00",
+  "updated_at": "2026-12-31T14:16:52.183444+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -7949,6 +7949,93 @@
         "है"
       ],
       "trend_score_at_first_seen": 52.3
+    },
+    {
+      "title": "क्या धरती के दो चाँद हैं? 🌙 | Mini Moon Facts in Hindi #shorts",
+      "first_seen": "2026-12-31T14:16:52.183444+00:00",
+      "source_url": "https://www.youtube.com/shorts/raCOfdKVqTQ",
+      "source_video_id": "raCOfdKVqTQ",
+      "topic_tokens": [
+        "facts",
+        "in",
+        "mini",
+        "moon",
+        "के",
+        "क्या",
+        "चाँद",
+        "दो",
+        "धरती",
+        "हैं"
+      ],
+      "trend_score_at_first_seen": 68.12
+    },
+    {
+      "title": "Tyre Puncture! 😱 Par Use Hamara Naam Kaise Pata Tha? | Hindi Suspense Story #shorts #viral #facts",
+      "first_seen": "2026-12-31T14:16:52.183444+00:00",
+      "source_url": "https://www.youtube.com/shorts/FyUDdDpEObM",
+      "source_video_id": "FyUDdDpEObM",
+      "topic_tokens": [
+        "facts",
+        "hamara",
+        "kaise",
+        "naam",
+        "pata",
+        "puncture",
+        "story",
+        "suspense",
+        "tyre",
+        "use"
+      ],
+      "trend_score_at_first_seen": 59.53
+    },
+    {
+      "title": "ये पक्षी उड़ते-उड़ते सो भी सकते हैं! 😱 | Amazing Science Facts",
+      "first_seen": "2026-12-31T14:16:52.183444+00:00",
+      "source_url": "https://www.youtube.com/shorts/QsrD1IfXDPs",
+      "source_video_id": "QsrD1IfXDPs",
+      "topic_tokens": [
+        "amazing",
+        "facts",
+        "science",
+        "उड़ते",
+        "पक्षी",
+        "भी",
+        "ये",
+        "सकते",
+        "सो",
+        "हैं"
+      ],
+      "trend_score_at_first_seen": 58.86
+    },
+    {
+      "title": "What If You “Survived” Inside the Sun? #Sun #Space ☀️😱",
+      "first_seen": "2026-12-31T14:16:52.183444+00:00",
+      "source_url": "https://www.youtube.com/shorts/EMAvEs9C_Pk",
+      "source_video_id": "EMAvEs9C_Pk",
+      "topic_tokens": [
+        "if",
+        "inside",
+        "space",
+        "sun",
+        "survived",
+        "you"
+      ],
+      "trend_score_at_first_seen": 54.21
+    },
+    {
+      "title": "Don&#39;t Scroll. Screenshot These AI Tools | AI News Hindi",
+      "first_seen": "2026-12-31T14:16:52.183444+00:00",
+      "source_url": "https://www.youtube.com/shorts/vXuZSy8krHk",
+      "source_video_id": "vXuZSy8krHk",
+      "topic_tokens": [
+        "ai",
+        "don",
+        "news",
+        "screenshot",
+        "scroll",
+        "tools"
+      ],
+      "trend_score_at_first_seen": 53.34
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

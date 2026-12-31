@@ -1,0 +1,86 @@
+{
+  "handoff_id": "trend-raCOfdKVqTQ",
+  "created_at": "2026-12-31T14:19:25.918974+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Kya Humara Ek Aur Moon Hai? 🌙",
+  "hook": "Kya aapko pata hai ki humari dharti ke paas sirf ek nahi, balki do-do chand ho sakte hain?",
+  "voiceover": "Bachpan se hum padhte aaye hain ki Earth ka ek hi natural satellite hai—Moon. Lekin space science mein kuch aisi objects discover hui hain jinko 'mini-moons' kaha jata hai. Ye aisi choti space rocks ya asteroids hoti hain jo Earth ki gravity ke kaaran kuch samay ke liye humari orbit mein fas jaati hain. Sawal ye uthta hai ki kya ye sach mein permanent moons hain ya bas temporary visitors? Astronomers ke mutabiq, inmein se zyadatar objects kuch mahino ya saalon ke baad Earth ki gravity se nikal kar deep space mein wapas chale jaate hain. Toh kya hum inhe sachcha chand maan sakte hain? Is par abhi bhi research chal rahi hai.",
+  "key_points": [
+    "Earth ke gravitational pull ki wajah se temporary asteroids orbit mein aa sakte hain.",
+    "Inhe 'mini-moons' kaha jata hai lekin ye permanent nahi hote.",
+    "Aise objects kuch time baad solar system mein wapas chale jaate hain."
+  ],
+  "caveat": "Ye daava abhi bhi astronomical research aur debate ka vishay hai ki kis object ko officially 'mini-moon' mana jaye.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Earth aur Moon ka animation",
+      "visual_type": "3D Animation",
+      "visual": "A spinning 3D globe with a single moon orbiting around it against a starry background."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Asteroid approaching Earth's orbit",
+      "visual_type": "Space Graphic",
+      "visual": "A small rocky asteroid drifting close to the Earth and getting caught in a faint gravitational ring."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Questioning the definition of a Moon",
+      "visual_type": "Text Graphic",
+      "visual": "A split screen showing a large moon versus a tiny dot labeled as a temporary visitor with a question mark."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Object leaving the orbit",
+      "visual_type": "Simulation",
+      "visual": "An animation showing the small rock slingshotting away from Earth's orbit back into deep space."
+    }
+  ],
+  "description": "Kya Earth ke paas sirf ek moon hai ya temporary mini-moons bhi hote hain? Let's explore space science facts in this short. (Draft concept, needs primary source verification).",
+  "hashtags": [
+    "#SpaceFacts",
+    "#MiniMoon",
+    "#Earth",
+    "#Astronomy",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/raCOfdKVqTQ"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Do small asteroids frequently enter Earth's orbit and get trapped temporarily as mini-moons?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "What are the scientific criteria used by astronomers to classify a temporary captured asteroid as a 'mini-moon'?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NOT_REVIEWED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
