@@ -3,6 +3,8 @@
 import json, subprocess, sys, time
 from pathlib import Path
 
+from research_priority import prioritize
+
 def main():
     attempts = 2
     no_match = 0
@@ -10,7 +12,7 @@ def main():
         print(f"Research cross-check attempt {attempt}/{attempts}", flush=True)
         result = subprocess.run([sys.executable, "tools/crosscheck_research.py"], check=False)
         unresolved = 0
-        recent_drafts = sorted(Path("research-drafts").glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
+        recent_drafts = prioritize(Path("research-drafts").glob("*.json"))[:1]
         for path in recent_drafts:
             try:
                 draft = json.loads(path.read_text(encoding="utf-8"))
