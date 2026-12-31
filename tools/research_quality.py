@@ -14,6 +14,13 @@ REPORTS = Path("research-reports")
 REQUIRED = ("title", "hook", "voiceover", "key_points", "caveat", "scenes", "description", "hashtags", "claims_to_check")
 
 
+def fact_status_for_checks(checks):
+    """Separate a completed evidence gate from the still-required human release review."""
+    if checks.get("evidence_gate_pass"):
+        return "RESEARCH EVIDENCE PASS — human review required before publication"
+    return "UNVERIFIED — evidence requirements not met"
+
+
 def water_molecule_quote_supports_claim(claim, quote):
     """Accept exact thermal wording such as temperature rise as well as the word heat."""
     if "water molecules" not in str(claim).casefold():
@@ -170,7 +177,7 @@ def main():
                    "claims_with_passages": len(expected_claims & passage_claims),
                    "primary_source_candidates": len(primary_candidates),
                    "primary_sources_reviewed": len(primary_reviewed),
-                   "fact_status": "UNVERIFIED — human source review required"}
+                   "fact_status": fact_status_for_checks(checks)}
             rows.append(row)
         except Exception as exc:
             rows.append({"file": str(path), "error": str(exc), "quality_score": 0})
