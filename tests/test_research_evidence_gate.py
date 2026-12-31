@@ -6,10 +6,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
 from crosscheck_research import prior_review_is_grounded, annotate_claim_corroboration, claim_quote_is_semantically_specific, retrieve_passages
 from research_priority import prioritize
-from research_quality import water_molecule_quote_supports_claim
+from research_quality import water_molecule_quote_supports_claim, fact_status_for_checks
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
+    def test_evidence_pass_is_not_mislabeled_as_human_approval(self):
+        self.assertEqual(
+            fact_status_for_checks({"evidence_gate_pass": True}),
+            "RESEARCH EVIDENCE PASS — human review required before publication",
+        )
+
+    def test_failed_evidence_gate_remains_unverified(self):
+        self.assertEqual(
+            fact_status_for_checks({"evidence_gate_pass": False}),
+            "UNVERIFIED — evidence requirements not met",
+        )
+
     def test_exact_quote_must_appear_in_retrieved_passage(self):
         self.assertTrue(quote_is_grounded("A telescope found a planet", [
             "Researchers said: A telescope found a planet around a distant star."
