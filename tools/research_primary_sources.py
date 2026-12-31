@@ -158,6 +158,13 @@ def main():
                         "discovered_from": "topic-specific university source seed"
                     },
                     {
+                        "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
+                        "domain": "www.ccohs.ca",
+                        "source_type": "official_occupational_health_authority",
+                        "link_text": "Canadian Centre for Occupational Health and Safety — Microwave Ovens and their Hazards",
+                        "discovered_from": "topic-specific independent public health source seed"
+                    },
+                    {
                         "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
                         "domain": "www.psu.edu",
                         "source_type": "university_research_explainer",
