@@ -10,6 +10,8 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from datetime import datetime, timezone
 
+from research_priority import prioritize
+
 DRAFTS = Path("research-drafts")
 INBOX = Path("research-inbox")
 ALLOWED_ARTICLE = {
@@ -62,7 +64,7 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
-    priority.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    priority = prioritize(priority)
     recent_drafts = list(dict.fromkeys(priority + recent_drafts))[:1]
     for path in recent_drafts:
         try:
