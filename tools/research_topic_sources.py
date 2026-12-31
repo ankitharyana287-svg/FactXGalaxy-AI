@@ -48,15 +48,15 @@ def get_text(url, limit=1_500_000):
         "Accept-Language": "en-US,en;q=0.9"
     }
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=18) as response:
+            with urllib.request.urlopen(req, timeout=12) as response:
                 return response.read(limit)
         except Exception as exc:
             last = exc
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+            if attempt < 1:
+                time.sleep(1)
     raise last
 
 def get_gdelt(query):
@@ -195,7 +195,7 @@ def main():
             pass
     saved = 0
     diagnostics = []
-    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:5]
+    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:1]
     # Always include drafts explicitly queued for a focused evidence audit.
     priority = []
     for candidate in DRAFTS.glob("*.json"):
@@ -204,7 +204,8 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
-    recent = list(dict.fromkeys(priority + recent))
+    priority.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    recent = list(dict.fromkeys(priority + recent))[:1]
     for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
@@ -275,7 +276,7 @@ def main():
             # Search each atomic claim independently; broad topic queries are
             # useful for discovery but often return pages that cannot prove a claim.
             claim_searches = []
-            for claim in claims[:8]:
+            for claim in claims[:3]:
                 claim_terms = list(dict.fromkeys(terms(claim)))
                 if len(claim_terms) < 2:
                     continue
