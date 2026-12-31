@@ -225,7 +225,7 @@ def claim_quote_is_semantically_specific(claim, quote):
         has_negation = (any(phrase in quote_text for phrase in (
             "does not cook", "do not cook", "doesn't cook",
             "does not cook food", "not cook food"
-        )) or bool(re.search(r"\\bno\\b", quote_text)))
+        )) or bool(re.search(r"\bno\b", quote_text)))
         return has_negation and "inside out" in quote_text
     stop = STOP | {"does", "do", "did", "make", "like", "such", "inside", "from",
                    "food", "foods", "microwave", "microwaves", "oven", "ovens"}
