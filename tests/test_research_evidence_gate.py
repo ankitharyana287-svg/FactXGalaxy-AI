@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
 from crosscheck_research import prior_review_is_grounded, annotate_claim_corroboration, claim_quote_is_semantically_specific, retrieve_passages
+from research_priority import prioritize
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
@@ -329,6 +330,21 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         self.assertFalse(claim_quote_is_semantically_specific(
             claim, "Microwaves penetrate food to a limited depth."
         ))
+
+
+    def test_explicit_research_priority_beats_newer_unrelated_draft(self):
+        import json
+        import os
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as folder:
+            low = Path(folder) / "recent-unrelated.json"
+            high = Path(folder) / "focused-evidence.json"
+            low.write_text(json.dumps({"force_research_review": True, "research_priority": 0}), encoding="utf-8")
+            high.write_text(json.dumps({"force_research_review": True, "research_priority": 100}), encoding="utf-8")
+            os.utime(low, (200, 200))
+            os.utime(high, (100, 100))
+            self.assertEqual(prioritize([low, high])[0], high)
 
 if __name__ == "__main__":
     unittest.main()
