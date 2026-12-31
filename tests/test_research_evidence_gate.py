@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from research_handoff import quote_is_grounded, all_claims_verified, claim_quote_is_source_grounded
 from crosscheck_research import prior_review_is_grounded, annotate_claim_corroboration, claim_quote_is_semantically_specific, retrieve_passages
 from research_priority import prioritize
+from research_quality import water_molecule_quote_supports_claim
 
 
 class ResearchEvidenceGateTests(unittest.TestCase):
@@ -345,6 +346,19 @@ class ResearchEvidenceGateTests(unittest.TestCase):
             os.utime(low, (200, 200))
             os.utime(high, (100, 100))
             self.assertEqual(prioritize([low, high])[0], high)
+
+
+    def test_quality_gate_accepts_temperature_rise_as_heat_evidence(self):
+        claim = "Do microwaves cause water molecules in food to rotate and generate heat?"
+        quote = ("The absorbed energy causes the water molecules in food to rotate. "
+                 "This movement causes friction and produces a rapid rise in temperature.")
+        self.assertTrue(water_molecule_quote_supports_claim(claim, quote))
+
+    def test_quality_gate_rejects_water_motion_without_thermal_effect(self):
+        claim = "Do microwaves cause water molecules in food to rotate and generate heat?"
+        self.assertFalse(water_molecule_quote_supports_claim(
+            claim, "Water molecules rotate in an alternating electromagnetic field."
+        ))
 
 if __name__ == "__main__":
     unittest.main()
