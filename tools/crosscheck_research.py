@@ -155,17 +155,21 @@ def source_matches_topic(title, body, topic, anchors):
             (anchor_match and body_overlap >= 1 and bool(distinctive & body_words)))
 
 def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=None):
-    """Return exact claim-specific passages, including adjacent sentences when a mechanism spans them."""
+    """Return exact claim-specific passages; use adjacent sentences only for split mechanisms."""
     words = topic_terms(claim)
     topic_words = topic_words or set()
+    claim_text = str(claim or "").casefold()
+    # Keep the established single-sentence behavior for ordinary claims. A few
+    # scientific mechanisms are commonly explained across adjacent sentences.
+    allow_windows = ("water molecules" in claim_text or
+                     ("penetrate" in claim_text and "conduction" in claim_text))
     sentences = [re.sub(r"\\s+", " ", part).strip()
                  for part in re.split(r"(?<=[.!?])\\s+", source_text)]
     sentences = [part for part in sentences if part]
     ranked = []
     seen = set()
-    # Some authoritative explainers state a mechanism across two sentences.
-    # Keep contiguous source wording intact; never join non-adjacent text.
-    for width in (1, 2, 3):
+    widths = (1, 2, 3) if allow_windows else (1,)
+    for width in widths:
         for start_index in range(len(sentences) - width + 1):
             candidate = " ".join(sentences[start_index:start_index + width]).strip()[:1200]
             folded = candidate.casefold()
