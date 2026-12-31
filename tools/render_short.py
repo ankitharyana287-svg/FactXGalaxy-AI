@@ -232,6 +232,32 @@ def main():
     if not scenes: raise SystemExit("Brief needs a non-empty scenes list.")
     durations=[max(3,int(s.get("duration_seconds",5))) for s in scenes]
     total=sum(durations)
+    if args.audio:
+      audio=Path(args.audio)
+      if not audio.is_file(): raise SystemExit(f"Audio file not found: {audio}")
+      ffprobe=shutil.which("ffprobe")
+      if not ffprobe: raise SystemExit("ffprobe not found; cannot safely fit video length to narration.")
+      probe=subprocess.run([ffprobe,"-v","error","-show_entries","format=duration",
+        "-of","default=noprint_wrappers=1:nokey=1",str(audio)],
+        capture_output=True,text=True,check=True)
+      audio_seconds=float(probe.stdout.strip())
+      target_total=max(total,math.ceil(audio_seconds))
+      if target_total > 90:
+        raise SystemExit(f"Narration is {audio_seconds:.1f}s; Shorts target is at most 90s. Shorten the voiceover.")
+      if target_total > len(scenes)*15:
+        raise SystemExit(
+          f"Narration needs {target_total}s but {len(scenes)} scenes can cover at most "
+          f"{len(scenes)*15}s. Add scenes or shorten the voiceover; audio will not be cut."
+        )
+      if target_total > total:
+        ideal=[d*target_total/total for d in durations]
+        durations=[max(3,min(15,int(math.floor(x)))) for x in ideal]
+        while sum(durations) < target_total:
+          eligible=[i for i,d in enumerate(durations) if d < 15]
+          if not eligible: raise SystemExit("Unable to fit narration within scene duration limits.")
+          i=max(eligible,key=lambda j:(ideal[j]-durations[j],ideal[j]))
+          durations[i]+=1
+        total=sum(durations)
     safe="".join(c.lower() if c.isalnum() else "-" for c in brief.get("title","short")).strip("-")
     out=Path(args.output or f"output/{safe}/final-video.mp4"); out.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="fxg-") as td:
@@ -245,7 +271,6 @@ def main():
         "-preset","medium","-crf","21","-an",str(silent)],check=True)
       if args.audio:
         audio=Path(args.audio)
-        if not audio.is_file(): raise SystemExit(f"Audio file not found: {audio}")
         # Trim long dead air, add a very quiet generated ambient bed, and normalize for Shorts.
         filt="[1:a]silenceremove=start_periods=1:start_duration=0.15:start_threshold=-48dB:stop_periods=-1:stop_duration=0.45:stop_threshold=-48dB,asetpts=PTS-STARTPTS,volume=1.0[voice];sine=frequency=92:sample_rate=44100,volume=0.018,lowpass=f=180[bed];[voice][bed]amix=inputs=2:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11,apad[a]"
         subprocess.run([ffmpeg,"-y","-i",str(silent),"-i",str(audio),"-filter_complex",filt,
