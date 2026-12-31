@@ -17,7 +17,7 @@ ALLOWED_ARTICLE = {
     "technologyreview.com", "nature.com", "science.org", "sciencemag.org",
     "arstechnica.com", "phys.org", "livescience.com", "space.com",
     "scientificamerican.com", "newscientist.com", "sciencedaily.com",
-    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org", "psu.edu", "loc.gov"
+    "nasa.gov", "noaa.gov", "esa.int", "fda.gov", "usda.gov", "fsis.usda.gov", "vt.edu", "cfs.gov.hk", "epa.gov", "japan.travel", "jreast.co.jp", "jr-central.co.jp", "mhlw.go.jp", "mlit.go.jp", "oecd.org", "imo.org", "psu.edu", "loc.gov", "tdi.texas.gov", "whirlpool.com"
 }
 PRIMARY_DOMAINS = {
     "doi.org": "doi_record", "arxiv.org": "preprint",
@@ -164,6 +164,21 @@ def main():
                         "link_text": "Canadian Centre for Occupational Health and Safety — Microwave Ovens and their Hazards",
                         "discovered_from": "topic-specific independent public health source seed"
                     },
+
+                    {
+                        "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+                        "domain": "tdi.texas.gov",
+                        "source_type": "official_state_government_safety_source",
+                        "link_text": "Texas Department of Insurance — Microwave Oven Safety",
+                        "discovered_from": "topic-specific official source seed"
+                    },
+                    {
+                        "url": "https://producthelp.whirlpool.com/Cooking/Microwaves/Countertop_Microwave/Cooking_Performance/Microwave_Cooking_Tips_-_Countertop_Microwave",
+                        "domain": "whirlpool.com",
+                        "source_type": "manufacturer_technical_guidance",
+                        "link_text": "Whirlpool — Microwave Cooking Tips",
+                        "discovered_from": "topic-specific technical source seed"
+                    },
                     {
                         "url": "https://www.psu.edu/news/research/story/probing-question-how-do-microwaves-cook-food",
                         "domain": "www.psu.edu",
@@ -172,7 +187,7 @@ def main():
                         "discovered_from": "topic-specific university source seed"
                     },
                     {
-                        "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/http%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+                        "url": "https://webarchive-beta.loc.gov/playback-services/general/20230827193110mp_/https%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
                         "domain": "webarchive-beta.loc.gov",
                         "source_type": "official_usda_guidance_archived",
                         "link_text": "USDA FSIS — Cooking with Microwave Ovens (Library of Congress web archive)",
