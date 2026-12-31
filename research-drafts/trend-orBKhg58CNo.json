@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-31T13:29:43.865825+00:00",
+    "checked_at": "2026-12-31T13:59:08.848099+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -166,7 +166,7 @@
         ]
       }
     ],
-    "limitations": "The retrieved passages are completely unrelated to the claims provided and discuss unrelated topics such as website cookies, the Webb telescope observing the galaxy Hebe, and AI chatbots.",
+    "limitations": "The retrieved passages are completely unrelated to the claims being evaluated, focusing instead on cookie notices, a primordial galaxy named Hebe, astronomical papers, and AI chatbots.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

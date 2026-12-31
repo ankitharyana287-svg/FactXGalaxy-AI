@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:24:41.146863+00:00",
+  "updated_at": "2026-12-31T13:57:29.335826+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -7728,6 +7728,154 @@
         "warning"
       ],
       "trend_score_at_first_seen": 51.59
+    },
+    {
+      "title": "Никто не верил, что это возможно: мой JARVIS #ai #tech #shorts",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/58Yaz5GP_z8",
+      "source_video_id": "58Yaz5GP_z8",
+      "topic_tokens": [
+        "ai",
+        "jarvis",
+        "tech"
+      ],
+      "trend_score_at_first_seen": 67.0
+    },
+    {
+      "title": "Hidden Microscope World, Unvisible Facts, THE NEXT FACT #shorts #amazing...",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/W_AOluPWue4",
+      "source_video_id": "W_AOluPWue4",
+      "topic_tokens": [
+        "amazing",
+        "fact",
+        "facts",
+        "hidden",
+        "microscope",
+        "next",
+        "unvisible",
+        "world"
+      ],
+      "trend_score_at_first_seen": 62.21
+    },
+    {
+      "title": "Venus pe ek chakkar, saal se bhi lamba! 🤯#Venus #SpaceFacts #shorts  #SolarSystem #AmazingFacts #gk",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/FQpBxGXTsu0",
+      "source_video_id": "FQpBxGXTsu0",
+      "topic_tokens": [
+        "amazingfacts",
+        "bhi",
+        "chakkar",
+        "gk",
+        "lamba",
+        "pe",
+        "saal",
+        "solarsystem",
+        "spacefacts",
+        "venus"
+      ],
+      "trend_score_at_first_seen": 61.35
+    },
+    {
+      "title": "🤖 The AI Soldier That Runs Out Of Battery #militarylife #army#shorts",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/nS6YJ0pwCB0",
+      "source_video_id": "nS6YJ0pwCB0",
+      "topic_tokens": [
+        "ai",
+        "army",
+        "battery",
+        "militarylife",
+        "of",
+        "out",
+        "runs",
+        "soldier"
+      ],
+      "trend_score_at_first_seen": 58.94
+    },
+    {
+      "title": "भारत से 8.5 घंटे पहले New Year 🤯 | 2027 Facts Hindi",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/-SzGDh9bmbk",
+      "source_video_id": "-SzGDh9bmbk",
+      "topic_tokens": [
+        "facts",
+        "new",
+        "year",
+        "घंटे",
+        "पहले",
+        "भारत",
+        "से"
+      ],
+      "trend_score_at_first_seen": 58.8
+    },
+    {
+      "title": "Superhero Papa 😅 | Indian family| Mummy ko lga current | #factsinhindi #trending #facts #shorts",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/CSKXjUYjU7Q",
+      "source_video_id": "CSKXjUYjU7Q",
+      "topic_tokens": [
+        "current",
+        "facts",
+        "factsinhindi",
+        "family",
+        "indian",
+        "lga",
+        "mummy",
+        "papa",
+        "superhero",
+        "trending"
+      ],
+      "trend_score_at_first_seen": 57.31
+    },
+    {
+      "title": "Phone Ka Cover Peela Kyun Ho Jata Hai? 😱 #Shorts",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/JqdpAQMuAcw",
+      "source_video_id": "JqdpAQMuAcw",
+      "topic_tokens": [
+        "cover",
+        "ho",
+        "jata",
+        "kyun",
+        "peela",
+        "phone"
+      ],
+      "trend_score_at_first_seen": 57.24
+    },
+    {
+      "title": "क्या आप जानते हैं? 🤯 सबसे Viral General Knowledge सवाल #shorts",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/Z80buzkbeOo",
+      "source_video_id": "Z80buzkbeOo",
+      "topic_tokens": [
+        "general",
+        "knowledge",
+        "आप",
+        "क्या",
+        "जानते",
+        "सबसे",
+        "सवाल",
+        "हैं"
+      ],
+      "trend_score_at_first_seen": 56.58
+    },
+    {
+      "title": "96GB of VRAM on ONE Graphics Card?! #shorts",
+      "first_seen": "2026-12-31T13:57:29.335826+00:00",
+      "source_url": "https://www.youtube.com/shorts/4P4-ka6gQw8",
+      "source_video_id": "4P4-ka6gQw8",
+      "topic_tokens": [
+        "96gb",
+        "card",
+        "graphics",
+        "of",
+        "on",
+        "one",
+        "vram"
+      ],
+      "trend_score_at_first_seen": 54.21
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

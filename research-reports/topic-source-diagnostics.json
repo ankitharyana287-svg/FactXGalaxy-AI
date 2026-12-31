@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-30T18:47:34.132884+00:00",
+  "generated_at": "2026-12-31T13:58:49.280446+00:00",
   "drafts": [
-    {
-      "draft": "trend-HdtJ-N5-P5w.json",
-      "query": "national tourism organization train and bus guide advises",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 2,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
     {
       "draft": "trend-orBKhg58CNo.json",
       "query": "name-letter effect examines favorable evaluations one own name",
@@ -21,75 +10,24 @@
       "bing_news_direct_publisher_urls": 0,
       "saved_candidates": 0,
       "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-Ajku4z3aCp4.json",
-      "query": "magnetron generates microwaves inside the oven absorbed food",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-tAM2zdZXvPc.json",
-      "query": "formatting baad computer kuch bhi naya save karein",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-phg0VPD62w4.json",
-      "query": "lift sath aapki speed bhi hoti free fall",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-x3WwL4qJdfA.json",
-      "query": "khane chhipkali girne ithihaasik social darr paas aisa",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-ppZszk_irnA.json",
-      "query": "smartphones andar real gold thin plating hoti use",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
-    },
-    {
-      "draft": "trend-wyt4zj2csOs.json",
-      "query": "story cruise ship built",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0
+      "rejected_low_overlap": 0,
+      "claim_specific_searches": [
+        {
+          "claim": "Do studies of the name-letter effect measure preference for one's own initials and implicit self-esteem, rather than proving that initials determine core personality traits?",
+          "query": "studies the name-letter effect measure preference for one",
+          "publisher_results": 0,
+          "new_candidates": 0
+        },
+        {
+          "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
+          "query": "the barnum effect describe people acceptance vague generalized",
+          "publisher_results": 0,
+          "new_candidates": 0
+        }
+      ],
+      "claim_specific_candidates": 0
     }
   ],
   "candidates_saved_this_run": 0,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
-}\n
+}

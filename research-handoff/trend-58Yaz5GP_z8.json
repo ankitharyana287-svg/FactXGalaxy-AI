@@ -1,0 +1,87 @@
+{
+  "handoff_id": "trend-58Yaz5GP_z8",
+  "created_at": "2026-12-31T13:59:08.926651+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Apna Khud ka JARVIS Banana Mumkin hai?",
+  "hook": "Kya aapne kabhi socha hai ki aapka apna personal AI assistant, bilkul Iron Man ke JARVIS jaisa, sach mein ghar par ban sakta hai?",
+  "voiceover": "Iron Man movie dekh kar har tech fan ka sapna hota hai ki uska bhi apna JARVIS ho. Aaj kal AI technology itni advance ho chuki hai ki log apne khud ke local voice assistants code karne lage hain jo smart home devices ko control kar sakte hain. Lekin kya yeh sirf ek cool project hai, ya yeh daily life mein actually useful ho sakta hai? Kuch developers open-source models aur Python use karke custom AI triggers bana rahe hain. Isme privacy ka fayda toh hai, kyunki data aapke apne system par rehta hai, par isko setup karna aur maintain karna ek aam user ke liye kafi complex ho sakta hai.",
+  "key_points": [
+    "Custom AI assistants ko open-source tools aur coding ki madad se local machine par setup kiya ja sakta hai.",
+    "Iska sabse bada advantage data privacy hai kyunki information cloud par nahi hoti.",
+    "Isme complex technical knowledge aur continuous troubleshooting ki zaroorat padti hai.",
+    "Yeh commercial assistants jaise Alexa ya Google Home ke mukable limited tasks perform kar pate hain."
+  ],
+  "caveat": "Local AI setup aur voice automation ke dawe har user ke liye practical nahi hote aur isme hardware ki high performance requirement hoti hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Apna khud ka JARVIS?",
+      "visual_type": "Stock Video",
+      "visual": "A person sitting in front of multiple monitors with glowing code and abstract AI visual graphics."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Coding aur Open-Source AI",
+      "visual_type": "Screen Recording",
+      "visual": "Close-up of a Python code editor scrolling through API integration scripts."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Privacy ka Fayda",
+      "visual_type": "Animation",
+      "visual": "A secure lock icon transforming into a glowing neural network node representing local data storage."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Kya yeh aam user ke liye hai?",
+      "visual_type": "Stock Video",
+      "visual": "A frustrated person looking at a terminal error screen on a laptop."
+    }
+  ],
+  "description": "Kya aapne kabhi apna khud ka custom AI assistant banane ki koshish ki hai? Aaj hum baat kar rahe hain ki local AI setups kitne practical hain aur inke kya pros aur cons hain. Video pasand aaye tohlike aur subscribe karein!",
+  "hashtags": [
+    "#AI",
+    "#Tech",
+    "#Jarvis",
+    "#Python",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/58Yaz5GP_z8"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Are fully functional local JARVIS-style assistants capable of replacing commercial smart home hubs for average users?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Does running open-source voice assistants locally completely eliminate third-party data tracking risks?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NOT_REVIEWED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
