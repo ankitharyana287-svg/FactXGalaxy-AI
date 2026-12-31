@@ -18,6 +18,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ai_team import call_openai, call_gemini
+from research_priority import prioritize
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
@@ -381,7 +382,7 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
-    priority.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    priority = prioritize(priority)
     recent_drafts = list(dict.fromkeys(priority + recent_drafts))[:1]
     for path in recent_drafts:
         try:
