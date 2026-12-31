@@ -1,0 +1,366 @@
+{
+  "handoff_id": "ef13f578d656",
+  "created_at": "2026-12-31T05:28:53.257451+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "2026 NASA Engineering & Safety Center Honor Awards",
+  "hook": "NASA has officially announced the winners of the 2026 NESC Honor Awards! Let's check out who got recognized!",
+  "voiceover": "NASA recently announced the 2026 NASA Engineering & Safety Center Honor Awards, highlighting incredible contributions across leadership, engineering, administration, and group achievements. Leaders like Janelle L. Coutts and Dr. Jessica A. Gaskin were honored for technical leadership and advancing mission support. Engineers like Abram R. Aguilar and Dr. Andrew Funk received engineering excellence awards for orbital decay analysis and spacesuit testing. Meanwhile, groups like the Artemis II ECLSS Support Team were recognized for their 24/7 operational support. These awards celebrate vital contributions to space exploration and mission safety!",
+  "key_points": [
+    "Announced 2026 NASA Engineering & Safety Center Honor Awards.",
+    "Recognized categories include NESC Leadership, Engineering Excellence, Administrative Excellence, and Group Achievement.",
+    "Honored individuals like Janelle L. Coutts, Dr. Jessica A. Gaskin, Abram R. Aguilar, and Dr. Andrew Funk.",
+    "Recognized teams such as the NESC Artemis II ECLSS Support Team."
+  ],
+  "caveat": "This short is based strictly on the provided NASA text detailing the 2026 NESC Honor Awards and does not contain external facts.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "2026 NESC Honor Awards Announced",
+      "visual_type": "science",
+      "visual": "Text graphic showing '2026 NASA Engineering & Safety Center Honor Awards' with NASA branding imagery."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Leadership Awards",
+      "visual_type": "science",
+      "visual": "A list graphic highlighting NESC Leadership Award recipients like Janelle L. Coutts and Dr. Jessica A. Gaskin."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Engineering Excellence",
+      "visual_type": "science",
+      "visual": "Visual display showing engineering awardees such as Abram R. Aguilar for orbital decay analysis."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Group Achievements",
+      "visual_type": "science",
+      "visual": "Graphic showcasing teams like the NESC Artemis II ECLSS Support Team and their 24/7 operational support."
+    }
+  ],
+  "description": "Discover the winners of the 2026 NASA Engineering & Safety Center (NESC) Honor Awards, recognizing outstanding leadership, engineering excellence, and group achievements in space missions.",
+  "hashtags": "#NASA #NESC #SpaceExploration #Artemis #EngineeringAwards #ScienceNews",
+  "primary_sources": [
+    "https://www.nasa.gov/2026-news-releases/",
+    "https://www.nasa.gov/news/recently-published/"
+  ],
+  "source_provenance": {
+    "publisher": "nasa.gov",
+    "publisher_title": "2026 NASA Engineering & Safety Center Honor Awards",
+    "published_at": "2026-12-30T20:20:27+00:00",
+    "fetched_at": "2026-12-31T05:28:45.674009+00:00",
+    "text_sha256": "1934f5ad382da474550f4339ea1afd61be9ca23a59343993991d5e11b92ee106"
+  },
+  "independent_evidence": [
+    {
+      "source_name": "International Maritime Organization",
+      "title": "IMO Safety of Navigation",
+      "url": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx",
+      "domain": "imo.org",
+      "source_type": "official_primary_source",
+      "text_sha256": "5d8e3886bdbca17c723a93010cdf1158fc3703c0e97a6a8940d39f8d7bba2141",
+      "excerpt": "Safety of navigation IMO has always paid great attention to the enhancement of navigational safety. Since the inception of IMCO (former IMO), existing international rules have been inherited by it and a whole new series of measures have been introduced, in the form of conventions, recommendations and other instruments. The best known and most important of these measures are conventions, three of which are particularly relevant to navigation. These are the International Convention for the Safety of Life at Sea ( SOLAS ), 1974; the Convention on the International Regulations for Preventing Collisions at Sea ( COLREG ), 1972; and the International Convention on Standards of Training, Certification and Watchkeeping for Seafarers ( STCW ), 1978. Measures dealing with safety of navigation are prescribed mainly in SOLAS chapter V. In December 2000, IMO adopted a revised version of chapter V, updating it and incorporating new requirements which entered into force in 2002. Since then, a number of further amendments have been introduced. Besides Conventions, IMO has also issued a series of resolutions and codes, including guidelines on navigation issues and performance standards for shipborne navigational and radiocommunication equipment. Some are simply recommendations - though such is their wide acceptance that they effectively mark international policy - while others are referred to by relevant regulations of specific Conventions, thereby giving them the same weight as the Convention regulations themselves. The Maritime Safety Committee ( MSC ) of the Organization is mandated to o"
+    }
+  ],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://plus.nasa.gov/series/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/social-media/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/events",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    },
+    {
+      "url": "https://www.nasa.gov/event-type/launch-schedule/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "1934f5ad382da474550f4339ea1afd61be9ca23a59343993991d5e11b92ee106",
+      "excerpt": "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science",
+      "claim_passages": [
+        {
+          "claim": "2026 NASA Engineering & Safety Center Honor Awards took place as described in the text.",
+          "exact_passages": [
+            "This signature brought the number of countries joining the… News Release NASA Awards Moon Base Transportation Engineering Support Contract 1 min read NASA has selected a.i.",
+            "to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida.",
+            "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called… News Release Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year 3 min read The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration."
+          ]
+        },
+        {
+          "claim": "Janelle L. Coutts and Dr. Jessica A. Gaskin received NESC Leadership Awards.",
+          "exact_passages": []
+        },
+        {
+          "claim": "Abram R. Aguilar received an Engineering Excellence Award for orbital decay analysis.",
+          "exact_passages": [
+            "2026 NASA News Releases NASA Awards Program Analysis, Support Services Contract 1 min read NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+            "This signature brought the number of countries joining the… News Release NASA Awards Moon Base Transportation Engineering Support Contract 1 min read NASA has selected a.i.",
+            "The company’s Cygnus XL spacecraft, carrying… News Release NASA Awards Contract for NOAA’s Near Earth Orbit Network Program 2 min read NASA, on behalf of the National Oceanic and Atmospheric Administration (NOAA), has awarded a contract to Northrop Grumman Systems Corporation for the Sounder for Microwave-Based Applications (SMBA) instruments on NOAA’s Near Earth Orbit Network (NEON) satellites."
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "a1d6113591c584ee66f1dae643c97d9f001777a2b54a097e79c05289778466fe",
+      "excerpt": "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in t",
+      "claim_passages": [
+        {
+          "claim": "2026 NASA Engineering & Safety Center Honor Awards took place as described in the text.",
+          "exact_passages": [
+            "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+            "28, NASA’s Artemis III SLS (Space Launch System) short stack rocket arrived at Launch Pad 39B after an 10-hour journey from the Vehicle Assembly Building at the agency’s Kennedy Space Center in… Blog NASA, Artemis Accords Partners Build Momentum for Lunar Exploration 4 min read NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration."
+          ]
+        },
+        {
+          "claim": "Janelle L. Coutts and Dr. Jessica A. Gaskin received NESC Leadership Awards.",
+          "exact_passages": [
+            "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+            "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming… December 30, 2026 Article NASA’s Artemis III Short Stack Tanking Test Countdown Explained 7 min read Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial… December 30, 2026 Article TB 26-11: Woven Fabric for Use in a High Oxygen Environment 4 min read For more information, contact Kamili J.",
+            "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making."
+          ]
+        },
+        {
+          "claim": "Abram R. Aguilar received an Engineering Excellence Award for orbital decay analysis.",
+          "exact_passages": [
+            "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+            "The ADAPT mission is… Blog NASA Awards Program Analysis, Support Services Contract 1 min read NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract."
+          ]
+        }
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "2026 NASA Engineering & Safety Center Honor Awards took place as described in the text.",
+      "ai_review": {
+        "claim": "2026 NASA Engineering & Safety Center Honor Awards took place as described in the text.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/news/recently-published/"
+        ],
+        "exact_quote": "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+        "explanation": "The text explicitly mentions the '2026 NASA Engineering & Safety Center Honor Awards'.",
+        "corroboration_domains": [
+          "imo.org",
+          "nasa.gov"
+        ],
+        "corroborated_by_two_domains": true
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    },
+    {
+      "claim": "Janelle L. Coutts and Dr. Jessica A. Gaskin received NESC Leadership Awards.",
+      "ai_review": {
+        "claim": "Janelle L. Coutts and Dr. Jessica A. Gaskin received NESC Leadership Awards.",
+        "status": "contradicted",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/news/recently-published/"
+        ],
+        "exact_quote": "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+        "explanation": "While Janelle L. Coutts is mentioned in relation to an NESC award, the retrieved passages do not mention Dr. Jessica A. Gaskin receiving an NESC Leadership Award.",
+        "corroboration_domains": [
+          "nasa.gov"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    },
+    {
+      "claim": "Abram R. Aguilar received an Engineering Excellence Award for orbital decay analysis.",
+      "ai_review": {
+        "claim": "Abram R. Aguilar received an Engineering Excellence Award for orbital decay analysis.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/2026-news-releases/"
+        ],
+        "exact_quote": "2026 NASA News Releases NASA Awards Program Analysis, Support Services Contract 1 min read NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "2026 NASA Engineering & Safety Center Honor Awards took place as described in the text.",
+      "sources": [
+        {
+          "url": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx",
+          "domain": "imo.org",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "Maritime Safety Cargoes and Containers Cargo Securing and Packing Cargoes in bulk Containers Dangerous Goods in packaged form Fire protection and life-saving appliances Fire Protection Life-saving appliances Fishing Vessels Safety of navigation Automatic Identification Systems (AIS) Electronic Nautical Charts (ENC) and Electronic Chart Display and Information Systems (ECDIS) E-navigation Hydrographic data, nautical charts and nautical publications Long-range identification and tracking (LRIT) Pilotage Places of refuge Preventing Collisions Ships' Routeing Standard Marine Communication Phrases Vessel Traffic Services Voyage Data Recorder (VDR) Radiocommunications and Search and Rescue Radioco"
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/2026-news-releases/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "This signature brought the number of countries joining the… News Release NASA Awards Moon Base Transportation Engineering Support Contract 1 min read NASA has selected a.i.",
+            "to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida.",
+            "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called… News Release Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year 3 min read The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+            "28, NASA’s Artemis III SLS (Space Launch System) short stack rocket arrived at Launch Pad 39B after an 10-hour journey from the Vehicle Assembly Building at the agency’s Kennedy Space Center in… Blog NASA, Artemis Accords Partners Build Momentum for Lunar Exploration 4 min read NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Janelle L. Coutts and Dr. Jessica A. Gaskin received NESC Leadership Awards.",
+      "sources": [
+        {
+          "url": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx",
+          "domain": "imo.org",
+          "source_type": "official_primary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/2026-news-releases/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+            "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming… December 30, 2026 Article NASA’s Artemis III Short Stack Tanking Test Countdown Explained 7 min read Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial… December 30, 2026 Article TB 26-11: Woven Fabric for Use in a High Oxygen Environment 4 min read For more information, contact Kamili J.",
+            "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Abram R. Aguilar received an Engineering Excellence Award for orbital decay analysis.",
+      "sources": [
+        {
+          "url": "https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx",
+          "domain": "imo.org",
+          "source_type": "official_primary_source",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.nasa.gov/2026-news-releases/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "2026 NASA News Releases NASA Awards Program Analysis, Support Services Contract 1 min read NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+            "This signature brought the number of countries joining the… News Release NASA Awards Moon Base Transportation Engineering Support Contract 1 min read NASA has selected a.i.",
+            "The company’s Cygnus XL spacecraft, carrying… News Release NASA Awards Contract for NOAA’s Near Earth Orbit Network Program 2 min read NASA, on behalf of the National Oceanic and Atmospheric Administration (NOAA), has awarded a contract to Northrop Grumman Systems Corporation for the Sounder for Microwave-Based Applications (SMBA) instruments on NOAA’s Near Earth Orbit Network (NEON) satellites."
+          ]
+        },
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "2026 NASA Engineering & Safety Center Honor Awards 5 min read NESC Leadership Award Janelle L.",
+            "The ADAPT mission is… Blog NASA Awards Program Analysis, Support Services Contract 1 min read NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "MIXED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

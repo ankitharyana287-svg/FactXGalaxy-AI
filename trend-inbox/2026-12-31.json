@@ -1,0 +1,375 @@
+{
+  "generated_at": "2026-12-31T05:22:24.422845+00:00",
+  "window_hours": 72,
+  "region": "IN",
+  "language_hint": "Hindi/India search relevance",
+  "query_count": 7,
+  "candidate_count": 19,
+  "excluded_safety_count": 1,
+  "max_duration_seconds": 180,
+  "ranking_method": "Estimated views/hour plus capped likes-and-comments per view; not a guarantee of virality.",
+  "shorts_detection_note": "YouTube Data API has no definitive Shorts flag. These are Shorts-oriented search results up to the configured duration and may include ordinary short videos.",
+  "videos": [
+    {
+      "video_id": "ZEw6srkhqEc",
+      "title": "#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw | #Shorts",
+      "channel_title": "Mint",
+      "published_at": "2026-12-29T13:48:30Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ZEw6srkhqEc",
+      "views": 19777,
+      "likes": 86,
+      "comments": 0,
+      "duration_seconds": 120,
+      "age_hours": 39.57,
+      "views_per_hour_estimate": 499.9,
+      "engagement_rate_estimate": 0.00435,
+      "trend_score": 62.6,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "xsASmJtN0mU",
+      "title": "Internet Speed 2x Karne Ka Asli Tarika! 🔥 #WiFiSpeed #TechHacks #India",
+      "channel_title": "NexoraTech AI",
+      "published_at": "2026-12-29T07:01:13Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/xsASmJtN0mU",
+      "views": 1321,
+      "likes": 22,
+      "comments": 7,
+      "duration_seconds": 39,
+      "age_hours": 46.35,
+      "views_per_hour_estimate": 28.5,
+      "engagement_rate_estimate": 0.02195,
+      "trend_score": 36.04,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "oYW7QTIK1pU",
+      "title": "AI Hacking Calls Jump +3,000% in December! India &amp; Asia Alert #shorts",
+      "channel_title": "Toone chuaah ",
+      "published_at": "2026-12-29T13:07:07Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/oYW7QTIK1pU",
+      "views": 503,
+      "likes": 2,
+      "comments": 1,
+      "duration_seconds": 26,
+      "age_hours": 40.25,
+      "views_per_hour_estimate": 12.5,
+      "engagement_rate_estimate": 0.00596,
+      "trend_score": 26.62,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "fsGahCOpC1Y",
+      "title": "AI Cyber Attacks in India Explained in 3 Steps 🔐",
+      "channel_title": "Simwise ",
+      "published_at": "2026-12-29T12:10:32Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/fsGahCOpC1Y",
+      "views": 296,
+      "likes": 6,
+      "comments": 0,
+      "duration_seconds": 101,
+      "age_hours": 41.2,
+      "views_per_hour_estimate": 7.2,
+      "engagement_rate_estimate": 0.02027,
+      "trend_score": 23.05,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "dFi2fIgt7uQ",
+      "title": "Claude AI Video Hack in 60s #Shorts",
+      "channel_title": "Tech Jugad India",
+      "published_at": "2026-12-29T15:57:18Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/dFi2fIgt7uQ",
+      "views": 156,
+      "likes": 3,
+      "comments": 0,
+      "duration_seconds": 47,
+      "age_hours": 37.42,
+      "views_per_hour_estimate": 4.2,
+      "engagement_rate_estimate": 0.01923,
+      "trend_score": 18.35,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "yRObjPRJZHU",
+      "title": "The Ultimate Hinglish AI Test #Shorts",
+      "channel_title": "Tech Jugad India",
+      "published_at": "2026-12-30T12:25:12Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/yRObjPRJZHU",
+      "views": 60,
+      "likes": 0,
+      "comments": 1,
+      "duration_seconds": 42,
+      "age_hours": 16.95,
+      "views_per_hour_estimate": 3.5,
+      "engagement_rate_estimate": 0.01667,
+      "trend_score": 16.79,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "cS76FQRfbUU",
+      "title": "क्या iPhone सच में Android से Safe है? 🔐😂 #shorts",
+      "channel_title": "Tech Ka Tola",
+      "published_at": "2026-12-29T23:05:26Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/cS76FQRfbUU",
+      "views": 19,
+      "likes": 3,
+      "comments": 0,
+      "duration_seconds": 62,
+      "age_hours": 30.28,
+      "views_per_hour_estimate": 0.6,
+      "engagement_rate_estimate": 0.15789,
+      "trend_score": 14.87,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "qZoimn5yJwM",
+      "title": "Was India&#39;s Biggest Bank Hacked Last Night? #shorts",
+      "channel_title": "Root Cause",
+      "published_at": "2026-12-29T06:58:29Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/qZoimn5yJwM",
+      "views": 115,
+      "likes": 2,
+      "comments": 0,
+      "duration_seconds": 58,
+      "age_hours": 46.4,
+      "views_per_hour_estimate": 2.5,
+      "engagement_rate_estimate": 0.01739,
+      "trend_score": 14.21,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "e8hMo80dUUE",
+      "title": "Who&#39;s Helping The Hackers? 🤖 #cybersecurity #technews",
+      "channel_title": "Tech Decoction",
+      "published_at": "2026-12-29T17:25:05Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/e8hMo80dUUE",
+      "views": 68,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 61,
+      "age_hours": 35.96,
+      "views_per_hour_estimate": 1.9,
+      "engagement_rate_estimate": 0.01471,
+      "trend_score": 12.09,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "6coOKiu3I9g",
+      "title": "Google Maps ke 3 Tricks jo Safar Me Kaam Aayenge! #Shorts",
+      "channel_title": "Tech Vault",
+      "published_at": "2026-12-30T04:31:24Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/6coOKiu3I9g",
+      "views": 39,
+      "likes": 0,
+      "comments": 1,
+      "duration_seconds": 28,
+      "age_hours": 24.85,
+      "views_per_hour_estimate": 1.6,
+      "engagement_rate_estimate": 0.02564,
+      "trend_score": 12.0,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "ryv13furVic",
+      "title": "Hackers Copied Google&#39;s Gemini Code! 3 Big Tech Stories #Shorts",
+      "channel_title": "REC",
+      "published_at": "2026-12-30T11:18:29Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ryv13furVic",
+      "views": 4,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 61,
+      "age_hours": 18.07,
+      "views_per_hour_estimate": 0.2,
+      "engagement_rate_estimate": 0.25,
+      "trend_score": 12.0,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "ffZEUE17Wag",
+      "title": "Phone FAST Charge करने का SECRET! ✈️ #shorts #lifehack #phone",
+      "channel_title": "Vexora",
+      "published_at": "2026-12-28T19:20:22Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/ffZEUE17Wag",
+      "views": 10,
+      "likes": 0,
+      "comments": 1,
+      "duration_seconds": 21,
+      "age_hours": 58.03,
+      "views_per_hour_estimate": 0.2,
+      "engagement_rate_estimate": 0.1,
+      "trend_score": 11.59,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "vwVx1ZVMWKs",
+      "title": "#MrIndianHacker #IndianHacker #Hacker #Shorts #YouTubeShorts #ViralShorts #Trending #Tech #Technolog",
+      "channel_title": "HACKER SHORTS 18",
+      "published_at": "2026-12-29T14:18:27Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/vwVx1ZVMWKs",
+      "views": 6,
+      "likes": 0,
+      "comments": 2,
+      "duration_seconds": 22,
+      "age_hours": 39.07,
+      "views_per_hour_estimate": 0.2,
+      "engagement_rate_estimate": 0.33333,
+      "trend_score": 11.43,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "lc-VCCLSTPw",
+      "title": "Claude AI Video Tricks Part 2 #Shorts",
+      "channel_title": "Tech Jugad India",
+      "published_at": "2026-12-29T15:58:22Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/lc-VCCLSTPw",
+      "views": 4,
+      "likes": 1,
+      "comments": 2,
+      "duration_seconds": 46,
+      "age_hours": 37.4,
+      "views_per_hour_estimate": 0.1,
+      "engagement_rate_estimate": 0.75,
+      "trend_score": 11.02,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "5R5i2fo-RLA",
+      "title": "Is Galti Se Website Hack Hoti Hai | Website Maintenance India #Shorts",
+      "channel_title": "Rama Tech Ultimate",
+      "published_at": "2026-12-28T20:11:08Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/5R5i2fo-RLA",
+      "views": 3,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 26,
+      "age_hours": 57.19,
+      "views_per_hour_estimate": 0.1,
+      "engagement_rate_estimate": 0.33333,
+      "trend_score": 10.51,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "qssCRK4s3To",
+      "title": "Hacking System in India #shorts #ytshorts",
+      "channel_title": "Moni Patel",
+      "published_at": "2026-12-29T06:18:39Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/qssCRK4s3To",
+      "views": 1,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 63,
+      "age_hours": 47.06,
+      "views_per_hour_estimate": 0.0,
+      "engagement_rate_estimate": 1.0,
+      "trend_score": 10.21,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "uvkh-DelYog",
+      "title": "Smart TV Remote Not Working? ₹1500 बचाओ! 😱 #shorts",
+      "channel_title": "Hello Tech Papa",
+      "published_at": "2026-12-29T00:30:17Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/uvkh-DelYog",
+      "views": 40,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 19,
+      "age_hours": 52.87,
+      "views_per_hour_estimate": 0.8,
+      "engagement_rate_estimate": 0.025,
+      "trend_score": 8.13,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "v6gi6asnWfc",
+      "title": "India Orders Banks: HACK YOURSELF 😳 #shorts",
+      "channel_title": "Mature Techie Suubscribe ",
+      "published_at": "2026-12-30T08:32:47Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/v6gi6asnWfc",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 59,
+      "age_hours": 20.83,
+      "views_per_hour_estimate": 0.0,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 0.47,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    },
+    {
+      "video_id": "yMn6XPac7e8",
+      "title": "Mr Indian Hacker Aura 9999+🔥 #shorts #viral #viralvideo #fyp",
+      "channel_title": "pkshort ",
+      "published_at": "2026-12-29T01:34:53Z",
+      "matched_queries": [
+        "tech hacks shorts India"
+      ],
+      "video_url": "https://www.youtube.com/shorts/yMn6XPac7e8",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 38,
+      "age_hours": 51.79,
+      "views_per_hour_estimate": 0.0,
+      "engagement_rate_estimate": 0.0,
+      "trend_score": 0.0,
+      "signal_note": "Momentum estimate from public lifetime views and video age; not a verified viral ranking."
+    }
+  ]
+}

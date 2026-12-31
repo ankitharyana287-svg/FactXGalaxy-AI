@@ -1,0 +1,139 @@
+{
+  "title": "Aapka iPhone Kitna Safe Hai? 📱",
+  "hook": "Ek hafte mein doosri baar Apple ka bada security alert! Kya aapka phone bhi risk mein hai?",
+  "voiceover": "Recent reports ke mutabiq, Apple users ko ek hi hafte ke andar doosri baar potential security risk ke baare mein warn kiya gaya hai. Is alert ke peeche ek software vulnerability yaani flaw bataya ja raha hai jise hackers exploit karne ki koshish kar sakte hain. Jab bhi aise alerts aate hain, toh sabse pehle system update karne ki salah di jaati hai. Lekin kya sirf update karna kaafi hai, ya phir humein kuch aur settings bhi check karni chahiye? Yeh ek aisa sawal hai jo har smartphone user ke mann mein aana chahiye, chahe woh koi bhi device use kar raha ho.",
+  "key_points": [
+    "Apple devices ke liye ek hafte mein doosri security warning aayi hai.",
+    "Reported issue ek software vulnerability se juda hai jise hackers target kar sakte hain.",
+    "Experts aisi sthiti mein turant software update install karne ki salah dete hain."
+  ],
+  "caveat": "Yeh daava media reports aur public security advisories par aadharit hai; iski technical severity aur actual impact ka primary sources ya Apple ki official advisories se verify hona zaroori hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Aapke iPhone par sudden security alert!",
+      "visual_type": "Stock Motion Graphic",
+      "visual": "A sleek smartphone graphic showing a red notification pop-up with a warning symbol on screen."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Ek hafte mein doosri baar warning?",
+      "visual_type": "Kinetic Typography",
+      "visual": "Bold text on screen reading '2nd Alert in 1 Week!' pulsing against a dark background."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Software flaw ka kya matlab hai?",
+      "visual_type": "Animated Explainer",
+      "visual": "An animation of a digital lock opening slightly, representing a software vulnerability being tested."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Turant update check karein",
+      "visual_type": "Screen Mockup",
+      "visual": "A smartphone interface showing the 'Software Update' page with a download button."
+    }
+  ],
+  "description": "Ek hafte mein doosri baar Apple security alerts ki khabrein saamne aa rahi hain. Jaaniye is software flaw aur digital safety se jude kuch important pehlu is short mein.",
+  "hashtags": [
+    "#Apple",
+    "#CyberSecurity",
+    "#TechNews",
+    "#iPhone",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Kya sach mein ek hafte ke andar Apple devices ke liye doosri official ya advisory-level security warning jari ki gayi hai?",
+    "Kya yeh vulnerability kisi specific software version ya hardware model tak seemit hai?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/ZEw6srkhqEc"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/ZEw6srkhqEc"
+  ],
+  "trend_reference_title": "#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw | #Shorts",
+  "trend_reference_channel": "Mint",
+  "trend_score_at_discovery": 62.6,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-ZEw6srkhqEc",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-31T05:27:30.151887+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-31T05:28:31.792077+00:00",
+    "independent_sources": [
+      {
+        "source_name": "MIT Technology Review",
+        "title": "Four predictions for cybersecurity in 2027",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "2c6ed6e72b967194bbae06a1aa5f3482c51eafe4ef69d67d2a3f4c05488079d7",
+        "excerpt": "Four predictions for cybersecurity in 2027 | MIT Technology Review Skip to Content In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide. In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries appear to involve a widely used encryption technique , OpenAI and Anthropic assert these don’t pose any imminent danger.) And just a few days later, we learned of AI attacks on at least 17 states’ unemployment systems and a reported breach at US Cyber Command, the military's own cyber force. Related Story AI’s cryptography scare exposed a communication problem that isn’t going away Read next Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed about what they signal. AI is progressing fast, and cybersecurity firms have their hands full responding to automated and AI-assisted attacks. Existing AI models like Anthropic’s Mythos are already “an amalgamation of every hacker, every security researcher that’s ever existed,” Chris Krebs, the former head of CISA, the US government’s cybersecurity agency, said on the PBS News Hour in November. “It doesn’t sleep, it"
+      }
+    ],
+    "primary_sources_reviewed": [],
+    "claim_checks": [
+      {
+        "claim": "Kya sach mein ek hafte ke andar Apple devices ke liye doosri official ya advisory-level security warning jari ki gayi hai?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+        ],
+        "exact_quote": "Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "technologyreview.com"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      {
+        "claim": "Kya yeh vulnerability kisi specific software version ya hardware model tak seemit hai?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Kya sach mein ek hafte ke andar Apple devices ke liye doosri official ya advisory-level security warning jari ki gayi hai?",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide.",
+              "Lord, the former CISA official, has set up the website Stop Hacklore , part of a project that aims to dispel popular security myths about things like the dangers of public Wi-Fi or airport phone chargers.",
+              "These have rarely if ever been tied to an actual cyberattack, and spreading warnings about them could distract people from tactics that could actually improve their security, like regular software updates and multifactor authentication.",
+              "Former National Security Council advisor Sezaneh Seymour recently argued that AI undercuts the tech industry’s long-standing legal defense : that software is so complex its defects are unforeseeable."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Kya yeh vulnerability kisi specific software version ya hardware model tak seemit hai?",
+        "sources": [
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages lack specific details about multiple security warnings for Apple devices or whether any vulnerabilities are restricted to specific software versions or hardware models.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  }
+}

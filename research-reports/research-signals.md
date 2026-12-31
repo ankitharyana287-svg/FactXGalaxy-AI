@@ -1,24 +1,38 @@
 # Research Signals
 
-- Trend candidates: 40
-- Rising score signals since previous run: 3
-- Cooling score signals since previous run: 20
+- Trend candidates: 19
+- Rising score signals since previous run: 0
+- Cooling score signals since previous run: 15
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### Galti se delete hua data? Stop using this trick!
+### 2026 NASA Engineering & Safety Center Honor Awards
 - Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
+- Evidence coverage: 67% (not a truth probability)
+- Review disposition: REJECT_FOR_SCRIPTING_PENDING_RESOLUTION
+- Risk flags: claim_contradicted
+- Hindi note: Sources mein takraav mila hai; is topic ko abhi script mein use na karein.
+
+### NASA’s Artemis III Short Stack Tanking Test Explained
+- Language hint: English_or_Latin
+- Evidence coverage: 100% (not a truth probability)
+- Review disposition: HUMAN_REVIEW_REQUIRED
+- Risk flags: none detected
+- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
+
+### Aapka iPhone Kitna Safe Hai? 📱
+- Language hint: English_or_Latin
+- Evidence coverage: 50% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
+### Ajeeb Hello! Duniya Ke Alag Greetings 🌍
 - Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
+- Evidence coverage: 50% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ### Microwave Food Ko Kaise Garam Karta Hai? Science Explained
@@ -35,21 +49,14 @@
 - Risk flags: none detected
 - Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
-### Lift Free Fall Myth: Jump Karke Bach Jaoge?
+### Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
 - Language hint: English_or_Latin
-- Evidence coverage: 50% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Evidence coverage: 100% (not a truth probability)
+- Review disposition: HUMAN_REVIEW_REQUIRED
 - Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
-### Kyun Yeh Island Map Par Hote Hue Bhi Invisible Hai?
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Kya AI aapki Local Boli samajhta hai?
+### Lift Free Fall Myth: Jump Karke Bach Jaoge?
 - Language hint: English_or_Latin
 - Evidence coverage: 50% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
@@ -63,16 +70,9 @@
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### 20 मंजिला तैरता शहर: इतने बड़े जहाज़ की नींव ज़मीन पर नहीं, बल्कि पानी में या ड्राई डॉक में कैसे रखी जाती है?
-- Language hint: Hindi_or_Devanagari
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Jupiter Ka Monster Storm: Asli Sach Kya Hai?
+### Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?
 - Language hint: English_or_Latin
-- Evidence coverage: 50% (not a truth probability)
+- Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.

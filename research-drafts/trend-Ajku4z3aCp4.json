@@ -113,19 +113,19 @@
       "discovered_from": "topic-specific university source seed"
     },
     {
-      "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224035358mp_/https%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+      "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/http%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
       "domain": "webarchive-beta.loc.gov",
       "source_type": "official_usda_guidance_archived",
       "link_text": "USDA FSIS — Cooking with Microwave Ovens (Library of Congress web archive)",
       "discovered_from": "topic-specific archived official source seed"
     }
   ],
-  "primary_source_scan_at": "2026-12-30T19:23:13.394956+00:00",
+  "primary_source_scan_at": "2026-12-31T05:27:29.560398+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "MIXED",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T19:23:49.764143+00:00",
+    "checked_at": "2026-12-31T05:28:10.972033+00:00",
     "independent_sources": [],
     "primary_sources_reviewed": [
       {
@@ -215,7 +215,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-        "explanation": "The retrieved passage explicitly states that microwave ovens produce microwaves using a magnetron.",
+        "explanation": "The retrieved passage explicitly states that microwave ovens produce short radio waves (microwaves) using a magnetron.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -241,7 +241,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The text explicitly states that foods with a high water content, like fresh vegetables, cook faster than other foods.",
+        "explanation": "The retrieved passage explicitly states that foods with high water content, like fresh vegetables, cook faster than other foods.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -254,7 +254,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The text explicitly states that food shape, size, fat content, and sugar content influence how quickly a food is heated.",
+        "explanation": "The retrieved passage explicitly confirms that shape, size, fat content, and sugar content influence how quickly a food is heated.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -267,7 +267,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The text explicitly refutes the claim that microwave technology cooks food from the inside out.",
+        "explanation": "The retrieved passage explicitly states that microwave technology does not cook food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -397,14 +397,12 @@
         ]
       }
     ],
-    "limitations": [
-      "Some claims could not be fully supported due to strict matching criteria or missing passages in the retrieved sources."
-    ],
+    "limitations": "Some claims could not be fully supported due to missing passages or strict phrasing constraints regarding exact quotes.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "research_priority": 100,
   "force_research_review": true,
-  "source_fetched_at": "2026-12-30T19:23:41.260762+00:00",
+  "source_fetched_at": "2026-12-31T05:28:02.090342+00:00",
   "source_text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426",
   "source_name": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
   "source_title": ""

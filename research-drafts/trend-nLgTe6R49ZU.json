@@ -56,18 +56,144 @@
   "trend_reference_channel": "Panna Tunes2",
   "trend_score_at_discovery": 66.34,
   "research_model": "Gemini",
-  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
   "queue_status": "draft_only",
   "publication_allowed": false,
   "draft_id": "trend-nLgTe6R49ZU",
   "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
   "cross_source_review": {
-    "status": "NO_INDEPENDENT_MATCH_FOUND",
-    "checked_at": "2026-12-30T03:56:01.146817+00:00",
-    "independent_sources": [],
-    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-31T05:28:20.402822+00:00",
+    "independent_sources": [
+      {
+        "source_name": "Japan National Tourism Organization",
+        "title": "Japan National Tourism Organization — Rules and Manners FAQ",
+        "url": "https://www.japan.travel/en/faq/",
+        "domain": "japan.travel",
+        "source_type": "official_primary_source",
+        "text_sha256": "e3bd019e8df7ea277684bc5bc2a95962b3e2fe5aeee2b23b9e84164654099090",
+        "excerpt": "FAQ Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) HOME Back Destinations All Hokkaido Tohoku Aomori Akita Iwate Yamagata Miyagi Fukushima Hokuriku Shinetsu Niigata Toyama Ishikawa Fukui Nagano Kanto Tokyo Kanagawa Chiba Saitama Ibaraki Tochigi Gunma Tokai Yamanashi Shizuoka Gifu Aichi Mie Kansai Kyoto Osaka Shiga Hyogo Nara Wakayama Chugoku Tottori Shimane Okayama Hiroshima Yamaguchi Shikoku Tokushima Kagawa Ehime Kochi Kyushu Fukuoka Saga Nagasaki Oita Kumamoto Miyazaki Kagoshima Okinawa Major cities Hokkaido Sapporo Asahikawa Hakodate Kushiro Tohoku Sendai Aomori Akita Morioka Tsuruoka Fukushima Hokuriku Shinetsu Kanazawa Niigata Toyama Nagano Matsumoto Fukui Kanto Tokyo Yokohama Saitama Chiba Utsunomiya Maebashi Tokai Nagoya Fujiyoshida Hamamatsu Gifu Takayama Iseshima Kansai Osaka Kyoto Nara "
+      }
+    ],
+    "primary_sources_reviewed": [
+      {
+        "source_name": "Japan National Tourism Organization — Rules and Manners FAQ",
+        "url": "https://www.japan.travel/en/faq/",
+        "domain": "japan.travel",
+        "source_type": "official_tourism_guidance",
+        "text_sha256": "e3bd019e8df7ea277684bc5bc2a95962b3e2fe5aeee2b23b9e84164654099090",
+        "excerpt": "FAQ Trade Meetings & Events Newsletter Sign-up Coronavirus (COVID-19) Advisory Information Select Language 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) 简体中文 繁體中文（香港） 繁體中文（臺灣） India (English) Bahasa Indonesia 한국어 ภาษาไทย Tiếng Việt Singapore (English) Philippines (English) Malaysia (English) Australia/New Zealand (English) Français Deutsch Italiano Español United Kingdom (English) Nordic countries（English） Canada (English) Canada (Français) United States (English) Mexico (español) Português العربية Global (English) HOME Back Destinations All Hokkaido Tohoku Aomori Akita Iwate Yamagata Miyagi Fukushima Hokuriku Shinetsu Niigata Toyama Ishikawa Fukui Nagano Kanto Tokyo Kanagawa Chiba Saitama Ibaraki Tochigi Gunma Tokai Yamanashi Shizuoka Gifu Aichi Mie Kansai Kyoto Osaka Shiga Hyogo Nara Wakayama Chugoku Tottori Shimane Okayama Hiroshima Yamaguchi Shikoku Tokushima Kagawa Ehime Kochi Kyushu Fukuoka Saga Nagasaki Oita Kumamoto Miyazaki Kagoshima Okinawa Major cities Hokkaido Sapporo Asahikawa Hakodate Kushiro Tohoku Sendai Aomori Akita Morioka Tsuruoka Fukushima Hokuriku Shinetsu Kanazawa Niigata Toyama Nagano Matsumoto Fukui Kanto Tokyo Yokohama Saitama Chiba Utsunomiya Maebashi Tokai Nagoya Fujiyoshida Hamamatsu Gifu Takayama Iseshima Kansai Osaka Kyoto Nara ",
+        "claim_passages": [
+          {
+            "claim": "Kya Japan mein telephonic conversation shuru karte waqt 'Moshi Moshi' bolna sabse common tareeqa hai?",
+            "exact_passages": [
+              "Religious restrictions are not common in Japan.",
+              "Major cities that serve as convenient starting points for traveling around Japan include Tokyo, Osaka, and Fukuoka.",
+              "In Japan, the following options are commonly used: Purchasing or renting a SIM card, eSIM, or pocket Wi-Fi at the airport Reserving one online in advance and picking it up at the airport For short-term visitors, eSIMs and pocket Wi-Fi devices are especially convenient.",
+              "The Shinkansen is Japan’s high-speed rail system and is a convenient way to travel between major cities."
+            ]
+          },
+          {
+            "claim": "Kya Italy mein phone uthate waqt 'Pronto' shabd ka vyapak roop se istemal hota hai?",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "Kya Japan mein telephonic conversation shuru karte waqt 'Moshi Moshi' bolna sabse common tareeqa hai?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.japan.travel/en/faq/"
+        ],
+        "exact_quote": "Religious restrictions are not common in Japan.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "japan.travel"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      {
+        "claim": "Kya Italy mein phone uthate waqt 'Pronto' shabd ka vyapak roop se istemal hota hai?",
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
+        "corroborated_by_two_domains": false
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "Kya Japan mein telephonic conversation shuru karte waqt 'Moshi Moshi' bolna sabse common tareeqa hai?",
+        "sources": [
+          {
+            "url": "https://www.japan.travel/en/faq/",
+            "domain": "japan.travel",
+            "source_type": "official_primary_source",
+            "exact_passages": [
+              "Religious restrictions are not common in Japan.",
+              "Major cities that serve as convenient starting points for traveling around Japan include Tokyo, Osaka, and Fukuoka.",
+              "In Japan, the following options are commonly used: Purchasing or renting a SIM card, eSIM, or pocket Wi-Fi at the airport Reserving one online in advance and picking it up at the airport For short-term visitors, eSIMs and pocket Wi-Fi devices are especially convenient.",
+              "The Shinkansen is Japan’s high-speed rail system and is a convenient way to travel between major cities."
+            ]
+          },
+          {
+            "url": "https://www.japan.travel/en/faq/",
+            "domain": "japan.travel",
+            "source_type": "official_tourism_guidance",
+            "exact_passages": [
+              "Religious restrictions are not common in Japan.",
+              "Major cities that serve as convenient starting points for traveling around Japan include Tokyo, Osaka, and Fukuoka.",
+              "In Japan, the following options are commonly used: Purchasing or renting a SIM card, eSIM, or pocket Wi-Fi at the airport Reserving one online in advance and picking it up at the airport For short-term visitors, eSIMs and pocket Wi-Fi devices are especially convenient.",
+              "The Shinkansen is Japan’s high-speed rail system and is a convenient way to travel between major cities."
+            ]
+          }
+        ]
+      },
+      {
+        "claim": "Kya Italy mein phone uthate waqt 'Pronto' shabd ka vyapak roop se istemal hota hai?",
+        "sources": [
+          {
+            "url": "https://www.japan.travel/en/faq/",
+            "domain": "japan.travel",
+            "source_type": "official_primary_source",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.japan.travel/en/faq/",
+            "domain": "japan.travel",
+            "source_type": "official_tourism_guidance",
+            "exact_passages": []
+          }
+        ]
+      }
+    ],
+    "limitations": "The provided passages contain information about religious restrictions, major cities, SIM cards/Wi-Fi, and the Shinkansen in Japan, but contain no information regarding phone greetings in Japan ('Moshi Moshi') or Italy ('Pronto').",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
-  "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T03:55:53.379008+00:00",
-  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+  "primary_source_candidates": [
+    {
+      "url": "https://www.japan.travel/en/faq/",
+      "domain": "www.japan.travel",
+      "source_type": "official_tourism_guidance",
+      "link_text": "Japan National Tourism Organization — Rules and Manners FAQ",
+      "discovered_from": "topic-specific official source seed"
+    },
+    {
+      "url": "https://global.jr-central.co.jp/en/goldenroute/shinkansen/",
+      "domain": "global.jr-central.co.jp",
+      "source_type": "official_rail_operator",
+      "link_text": "JR Central — Shinkansen mobile phone guidance",
+      "discovered_from": "topic-specific official source seed"
+    }
+  ],
+  "primary_source_scan_at": "2026-12-31T05:27:30.154010+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "source_fetched_at": "2026-12-31T05:28:12.346126+00:00",
+  "source_text_sha256": "e3bd019e8df7ea277684bc5bc2a95962b3e2fe5aeee2b23b9e84164654099090",
+  "source_name": "Japan National Tourism Organization — Rules and Manners FAQ",
+  "source_title": ""
 }

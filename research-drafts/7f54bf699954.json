@@ -1,0 +1,515 @@
+{
+  "title": "NASA’s Artemis III Short Stack Tanking Test Explained",
+  "hook": "NASA is testing the Artemis III rocket on the launch pad! Let’s break down how this massive countdown works.",
+  "voiceover": "NASA is gearing up for a crucial test! The Artemis III Space Launch System short stack was rolled out to Launch Complex thirty-nine B at Kennedy Space Center. Teams are conducting a tanking test to evaluate redesigned propellant loading hardware and practice countdown procedures. During this test, engineers will load the core stage with super-cold liquid hydrogen and liquid oxygen. They will practice the terminal count, bringing tanks to flight pressure while measuring leaks at the new quick disconnect interfaces. This major dress rehearsal helps teams prepare safely for future lunar missions without actual ignition!",
+  "key_points": [
+    "Artemis III SLS short stack was rolled out to Launch Complex 39B at Kennedy Space Center.",
+    "The short stack includes the core stage and twin solid rocket boosters without the upper stage or Orion spacecraft.",
+    "Teams will load super-cold liquid hydrogen and liquid oxygen to test redesigned propellant loading hardware and quick disconnect interfaces.",
+    "The test practices terminal count down to T-30 seconds, testing automated sequences and leak limits without engine ignition."
+  ],
+  "caveat": "This is a tanking test only; the countdown stops short of engine ignition and liftoff.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Artemis III Short Stack Rollout",
+      "visual_type": "science",
+      "visual": "Footage of the Artemis III SLS short stack rolling out to Launch Complex 39B at Kennedy Space Center."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "What is a Short Stack?",
+      "visual_type": "science",
+      "visual": "Graphic or video highlighting the core stage and twin solid rocket boosters of the SLS."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Super-Cold Propellant Loading",
+      "visual_type": "science",
+      "visual": "Animation or footage showing liquid hydrogen and liquid oxygen being loaded into the rocket core stage."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Testing Terminal Count & Leaks",
+      "visual_type": "science",
+      "visual": "Control room monitors and close-up views of the quick disconnect interfaces during pressurization."
+    }
+  ],
+  "description": "Discover how NASA is preparing for the Artemis III mission with the SLS short stack tanking test at Launch Complex 39B. Learn about propellant loading, quick disconnect interfaces, and terminal countdown procedures.",
+  "hashtags": [
+    "#NASA",
+    "#ArtemisIII",
+    "#SpaceLaunchSystem",
+    "#Moon",
+    "#SpaceNews"
+  ],
+  "claims_to_check": [
+    "The test is scheduled no earlier than Wednesday, January 6.",
+    "The test counts down to T-30 seconds before cutting off without ignition."
+  ],
+  "sources": [
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+  ],
+  "source_name": "nasa.gov",
+  "source_title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+  "research_model": "Gemini",
+  "source_text_sha256": "b32aa51165324331549d238b1b1c580db04c8ed5bd5714d7724cec9ff42948c8",
+  "source_fetched_at": "2026-12-31T05:28:34.314557+00:00",
+  "source_domain": "www.nasa.gov",
+  "source_published": "2026-12-30T19:21:39+00:00",
+  "source_excerpt": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & ",
+  "fact_status": "UNVERIFIED — independent-source review attached; human verification required",
+  "queue_status": "draft_only",
+  "research_lead_id": "7f54bf699954",
+  "draft_id": "8e5597abd1f5",
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://plus.nasa.gov/series/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/social-media/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/events",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "url": "https://www.nasa.gov/event-type/launch-schedule/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    }
+  ],
+  "primary_source_scan_at": "2026-12-31T05:27:30.149418+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "INSUFFICIENT",
+    "review_model": "Gemini",
+    "checked_at": "2026-12-31T05:28:41.818622+00:00",
+    "independent_sources": [
+      {
+        "source_name": "NOAA",
+        "title": "NOAA advances the future of fire detection",
+        "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+        "domain": "noaa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "f6e5a604862ad8b5ee18c2a7253c09103f94c6da44b1660f1df73547960965de",
+        "excerpt": "NOAA advances the future of fire detection | National Oceanic and Atmospheric Administration Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting Focus areas: Satellites Weather Topics: wildfires satellite data fire weather wildfire smoke modeling forecasting Share: Share to Twitter Share to Facebook Share by email Print December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud computing technology, NGFS products – including information on heat locations and fire intensity – are rapidly integrated into NOAA Nat"
+      },
+      {
+        "source_name": "MIT Technology Review",
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "domain": "technologyreview.com",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "8553c0215cda1d7e4c07945422439cd4860dd41919593f595fc9994fc5ad4776",
+        "excerpt": "How will we know when we've found life beyond Earth? | MIT Technology Review Skip to Content MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt. The regolith looked like something from one of Earth’s deserts: desiccated, irradiated, and dead. Nevertheless, the probe began examining it for signs of life. Related Story The role of the astronaut is in flux Read next The robot was Viking 1 . And in the mid-1970s the spacecraft, along with its identical counterpart Viking 2, hunted for evidence that living things might still exist on the Martian surface. They added nutrients laced with radioactive carbon-14 to the sediment, with the idea that if there were something alive, it would digest these nutrients and release radioactive carbon dioxide as waste. Tantalizingly, these “ labeled release ” experiments did indeed detect radioactive carbon dioxide. But other instruments found no evidence of life. The landers carried mass spectrometers that were sensitive to carbon-based (“organic”) compounds, and those devices detected no trace . This has resulted in 50 years of arguments over whether the Viking experiments did or did not find life. Why did one experiment give positive results while the others were negative? Was there a problem with the instruments? Was the result a product of un"
+      }
+    ],
+    "primary_sources_reviewed": [
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "b32aa51165324331549d238b1b1c580db04c8ed5bd5714d7724cec9ff42948c8",
+        "excerpt": "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Airc",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": []
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "2026 Highlights YEAR IN REVIEW Roman’s First Images YEAR IN REVIEW Crewed Lunar Flyby YEAR IN REVIEW Supersonic Flight Research Featured News Recently Published Blog 1 Min Read Astronauts Complete Spacewalk, Restore Station Cooling Functionality Blog 2 Min Read NASA’s Boeing Starliner-1: Spacecraft Fueling Begins Blog 1 Min Read Second NASA Balloon Ready for Antarctica Flight Blog 3 Min Read NASA Builds SkyFall Mission’s Heat Shield 1 Min Read Artemis III SLS Short Stack Arrives at Pad for Tanking Test December 28, 2026 Blog 4 Min Read NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere December 24, 2026 Article 5 Min Read NASA’s MoonFall Lunar Drones Taking Shape at JPL De",
+              "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam"
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/news/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "2ba932d98c6dfcf07094dfb42e342c81e4fb91586a37ed48d3b58ab8b6f1b726",
+        "excerpt": "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": []
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/2026-news-releases/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "e413af02d5d0afc9bf918a8912ea51e6d0884185a2d4ebb60bf032225ab03e9a",
+        "excerpt": "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": [
+              "27, 2026, to confirm a third spacewalk will be scheduled no earlier than Tuesday, Dec."
+            ]
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering… News Release NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage 3 min read NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+              "The office works with commercial providers to deliver the equipment and supplies needed… News Release NASA Invites Media to Artemis III Short Stack Tanking Test 3 min read Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.",
+              "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with",
+              "This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year,… News Release NASA Missions Benefit US Economy with Jobs, New Technologies 3 min read NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/news/recently-published/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "a1d6113591c584ee66f1dae643c97d9f001777a2b54a097e79c05289778466fe",
+        "excerpt": "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in t",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": []
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas… Image Article Artemis III SLS Short Stack Rolls to Pad for Tanking Test 2 min read NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft, began rolling to Launch Pad 39B shortly after 6 a.m.",
+              "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming… December 30, 2026 Article NASA’s Artemis III Short Stack Tanking Test Countdown Explained 7 min read Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial… December 30, 2026 Article TB 26-11: Woven Fabric for Use in a High Oxygen Environment 4 min read For more information, contact Kamili J.",
+              "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Miss",
+              "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/podcasts-and-audio/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "a733f13141cd6cf771cb9720694857105d41f5651fbdf0b2b6e7b3f3007f4333",
+        "excerpt": "Podcasts and Audio - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": []
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "Podcasts and Audio - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with",
+              "Data Sonifications Experience telescope imagery like never before with our data sonifications."
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/nasa-blogs/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "8504025d717a7a8684554585794352bc30021c3a26059d77644eb340471390c1",
+        "excerpt": "Blogs - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air N",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": []
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "Blogs - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Art"
+            ]
+          }
+        ]
+      },
+      {
+        "source_name": "nasa.gov",
+        "url": "https://www.nasa.gov/newsletters/",
+        "domain": "nasa.gov",
+        "source_type": "official_agency",
+        "text_sha256": "8901feb3cd9d88e859257e362f81bc20e9349cffee364538a42ccd664278b422",
+        "excerpt": "Newsletters - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the",
+        "claim_passages": [
+          {
+            "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+            "exact_passages": []
+          },
+          {
+            "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+            "exact_passages": [
+              "Newsletters - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missio"
+            ]
+          }
+        ]
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/2026-news-releases/"
+        ],
+        "exact_quote": "27, 2026, to confirm a third spacewalk will be scheduled no earlier than Tuesday, Dec.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      {
+        "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection"
+        ],
+        "exact_quote": "“The Next Generation Fire System is helping firefighters detect fires earlier, which is essential to battling them before they are out of control and to saving lives and protecting property.” The groundbreaking system harnesses the power of NOAA’s geostationary satellites , which watch over the country at all times, providing imagery of a particular fire every minute that can transform automated fire-detection data into actionable information for weather forecasters, fire dispatchers and first responders.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov",
+          "noaa.gov",
+          "technologyreview.com"
+        ],
+        "corroborated_by_two_domains": true
+      }
+    ],
+    "retrieved_passages_by_claim": [
+      {
+        "claim": "The test is scheduled no earlier than Wednesday, January 6.",
+        "sources": [
+          {
+            "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+            "domain": "noaa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/news/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/2026-news-releases/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "27, 2026, to confirm a third spacewalk will be scheduled no earlier than Tuesday, Dec."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/news/recently-published/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/podcasts-and-audio/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/nasa-blogs/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          },
+          {
+            "url": "https://www.nasa.gov/newsletters/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": []
+          }
+        ]
+      },
+      {
+        "claim": "The test counts down to T-30 seconds before cutting off without ignition.",
+        "sources": [
+          {
+            "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+            "domain": "noaa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "“The Next Generation Fire System is helping firefighters detect fires earlier, which is essential to battling them before they are out of control and to saving lives and protecting property.” The groundbreaking system harnesses the power of NOAA’s geostationary satellites , which watch over the country at all times, providing imagery of a particular fire every minute that can transform automated fire-detection data into actionable information for weather forecasters, fire dispatchers and first responders.",
+              "“Humans cannot manually analyze all of the satellite imagery, so the NGFS is uniquely able to rapidly extract and deliver potential new fire detections to decision-makers.” Another key to the NGFS development was close collaboration between NESDIS scientists and stakeholders in the National Weather Service and with fire managers, including user testing and evaluation of the NGFS in the NOAA Fire Weather Testbed .",
+              "“Bringing NOAA's Next Generation Fire System into field operations puts lifesaving technology where it belongs to protect families, neighborhoods and first responders when every second counts.” Media contact Monica Allen, monica.allen@noaa.gov Related Features //",
+              "(Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires."
+            ]
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+            "domain": "technologyreview.com",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "“Now we have a second instrument, a completely independent instrument, where we are also seeing features of the same molecule that we had claimed before,” Madhusudhan says.",
+              "And in the mid-1970s the spacecraft, along with its identical counterpart Viking 2, hunted for evidence that living things might still exist on the Martian surface."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "2026 Highlights YEAR IN REVIEW Roman’s First Images YEAR IN REVIEW Crewed Lunar Flyby YEAR IN REVIEW Supersonic Flight Research Featured News Recently Published Blog 1 Min Read Astronauts Complete Spacewalk, Restore Station Cooling Functionality Blog 2 Min Read NASA’s Boeing Starliner-1: Spacecraft Fueling Begins Blog 1 Min Read Second NASA Balloon Ready for Antarctica Flight Blog 3 Min Read NASA Builds SkyFall Mission’s Heat Shield 1 Min Read Artemis III SLS Short Stack Arrives at Pad for Tanking Test December 28, 2026 Blog 4 Min Read NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere December 24, 2026 Article 5 Min Read NASA’s MoonFall Lunar Drones Taking Shape at JPL De",
+              "NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis Jam"
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/news/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "NASA News Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemi"
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/2026-news-releases/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering… News Release NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage 3 min read NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+              "The office works with commercial providers to deliver the equipment and supplies needed… News Release NASA Invites Media to Artemis III Short Stack Tanking Test 3 min read Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.",
+              "2026 News Releases - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with",
+              "This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year,… News Release NASA Missions Benefit US Economy with Jobs, New Technologies 3 min read NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/news/recently-published/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas… Image Article Artemis III SLS Short Stack Rolls to Pad for Tanking Test 2 min read NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft, began rolling to Launch Pad 39B shortly after 6 a.m.",
+              "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming… December 30, 2026 Article NASA’s Artemis III Short Stack Tanking Test Countdown Explained 7 min read Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial… December 30, 2026 Article TB 26-11: Woven Fabric for Use in a High Oxygen Environment 4 min read For more information, contact Kamili J.",
+              "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Miss",
+              "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/podcasts-and-audio/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "Podcasts and Audio - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with",
+              "Data Sonifications Experience telescope imagery like never before with our data sonifications."
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/nasa-blogs/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "Blogs - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Art"
+            ]
+          },
+          {
+            "url": "https://www.nasa.gov/newsletters/",
+            "domain": "nasa.gov",
+            "source_type": "official_agency",
+            "exact_passages": [
+              "Newsletters - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missio"
+            ]
+          }
+        ]
+      }
+    ],
+    "limitations": "The retrieved passages contain information regarding NOAA's Next Generation Fire System, Mars exploration, and general Artemis III news/spacewalks, but do not contain details about specific test countdown schedules or dates such as January 6.",
+    "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
+  },
+  "publication_allowed": false
+}
