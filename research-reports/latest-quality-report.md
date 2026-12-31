@@ -1,17 +1,17 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 53/100
+- Average completeness score: 66/100
 - Scores measure metadata/completeness only, not factual accuracy.
 - Claims fully supported by exact AI-reviewed passages: 3/7
 - Evidence gate PASS: 1/7
-- Drafts with at least one retrieved claim passage: 4/7
+- Drafts with at least one retrieved claim passage: 6/7
 - Publication allowed: NO
 
-## Japan train etiquette: phone calls and Shinkansen deck areas
-- Completeness: 100/100
+## Microwave Food Ko Kaise Garam Karta Hai? Magnetron & Water Molecules
+- Completeness: 88/100
 - Independent review: CORROBORATED
-- Primary-source candidates/reviewed: 2/2
+- Primary-source candidates/reviewed: 10/5
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -22,36 +22,36 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Microwave Food Ko Kaise Garam Karta Hai? Magnetron & Water Molecules
-- Completeness: 41/100
-- Independent review: NOT_REVIEWED
-- Primary-source candidates/reviewed: 10/0
+## Japan train etiquette: phone calls and Shinkansen deck areas
+- Completeness: 100/100
+- Independent review: CORROBORATED
+- Primary-source candidates/reviewed: 2/2
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Apna Khud ka JARVIS Banana Mumkin hai?
+## AI Se 3D Horror Stories Banana Kitna Mumkin Hai?
 - Completeness: 24/100
 - Independent review: NOT_REVIEWED
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Galti se delete hua data? Stop using this trick!
-- Completeness: 24/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
+## Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?
+- Completeness: 76/100
+- Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 12/5
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
-- Completeness: 47/100
+## Jupiter Ka Monster Storm: Asli Sach Kya Hai?
+- Completeness: 59/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Lift Free Fall Myth: Jump Karke Bach Jaoge?
-- Completeness: 59/100
+## Kya AI aapki Local Boli samajhta hai?
+- Completeness: 41/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none

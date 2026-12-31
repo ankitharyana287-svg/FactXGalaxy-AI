@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:57:29.335826+00:00",
+  "updated_at": "2026-12-31T14:06:53.258464+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -7876,6 +7876,79 @@
         "vram"
       ],
       "trend_score_at_first_seen": 54.21
+    },
+    {
+      "title": "How To Make 3D Horror story Videos Using AI 2027 🤯",
+      "first_seen": "2026-12-31T14:06:53.258464+00:00",
+      "source_url": "https://www.youtube.com/shorts/rxIfVJwZipo",
+      "source_video_id": "rxIfVJwZipo",
+      "topic_tokens": [
+        "3d",
+        "ai",
+        "horror",
+        "how",
+        "make",
+        "story",
+        "to"
+      ],
+      "trend_score_at_first_seen": 61.55
+    },
+    {
+      "title": "मकड़ी अपने ही जाले में क्यों नहीं चिपकती? 🕷️ | Amazing Spider Facts #shorts",
+      "first_seen": "2026-12-31T14:06:53.258464+00:00",
+      "source_url": "https://www.youtube.com/shorts/I--6CUfk-0o",
+      "source_video_id": "I--6CUfk-0o",
+      "topic_tokens": [
+        "amazing",
+        "facts",
+        "spider",
+        "अपने",
+        "क्यों",
+        "चिपकती",
+        "जाले",
+        "नहीं",
+        "मकड़ी",
+        "में",
+        "ही"
+      ],
+      "trend_score_at_first_seen": 60.09
+    },
+    {
+      "title": "Bos AI Meta Minta Maaf: Rekaman Privat 45 Menit Bocor ke New York Times!",
+      "first_seen": "2026-12-31T14:06:53.258464+00:00",
+      "source_url": "https://www.youtube.com/shorts/8GsZqogtxsc",
+      "source_video_id": "8GsZqogtxsc",
+      "topic_tokens": [
+        "ai",
+        "bocor",
+        "bos",
+        "maaf",
+        "menit",
+        "meta",
+        "minta",
+        "new",
+        "privat",
+        "rekaman",
+        "times",
+        "york"
+      ],
+      "trend_score_at_first_seen": 53.18
+    },
+    {
+      "title": "😱 AI आपकी आवाज़ चुरा सकता है! #ai #artificialintelligence #Shorts",
+      "first_seen": "2026-12-31T14:06:53.258464+00:00",
+      "source_url": "https://www.youtube.com/shorts/Dg68Xhyiyg0",
+      "source_video_id": "Dg68Xhyiyg0",
+      "topic_tokens": [
+        "ai",
+        "artificialintelligence",
+        "आपकी",
+        "आवाज़",
+        "चुरा",
+        "सकता",
+        "है"
+      ],
+      "trend_score_at_first_seen": 52.3
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

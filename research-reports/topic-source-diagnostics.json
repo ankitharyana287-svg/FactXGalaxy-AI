@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T13:58:49.280446+00:00",
+  "generated_at": "2026-12-31T14:09:05.893920+00:00",
   "drafts": [
     {
-      "draft": "trend-orBKhg58CNo.json",
-      "query": "name-letter effect examines favorable evaluations one own name",
+      "draft": "trend-Ajku4z3aCp4.json",
+      "query": "magnetron generates microwaves inside microwave oven make water",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -13,14 +13,20 @@
       "rejected_low_overlap": 0,
       "claim_specific_searches": [
         {
-          "claim": "Do studies of the name-letter effect measure preference for one's own initials and implicit self-esteem, rather than proving that initials determine core personality traits?",
-          "query": "studies the name-letter effect measure preference for one",
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "query": "magnetron inside microwave oven produce microwaves",
           "publisher_results": 0,
           "new_candidates": 0
         },
         {
-          "claim": "How does the Barnum effect describe people's acceptance of vague, generalized personality descriptions as personally accurate?",
-          "query": "the barnum effect describe people acceptance vague generalized",
+          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+          "query": "microwaves cause water molecules food rotate and generate",
+          "publisher_results": 0,
+          "new_candidates": 0
+        },
+        {
+          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+          "query": "foods higher water content such vegetables cook faster",
           "publisher_results": 0,
           "new_candidates": 0
         }

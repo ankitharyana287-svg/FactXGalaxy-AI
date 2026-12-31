@@ -1,0 +1,87 @@
+{
+  "handoff_id": "trend-rxIfVJwZipo",
+  "created_at": "2026-12-31T14:09:22.772618+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "AI Se 3D Horror Stories Banana Kitna Mumkin Hai?",
+  "hook": "Kya bina kisi 3D animation degree ke aap khud ki AI horror film bana sakte hain?",
+  "voiceover": "Aajkal internet par AI se 3D horror videos banane ke tarike kaafi share kiye ja rahe hain. Creators alag-alag AI tools ka use karke eerie characters aur dark environments generate karne ka दावा karte hain. Lekin kya yeh tools sach mein ek complete 3D movie bana sakte hain, ya phir yeh sirf short clips tak hi limited hain? Video generation models abhi bhi complex motion, physics, aur continuous storytelling mein struggle karte hain. Agar aapko ek proper horror story banani hai, toh aapko AI ke sath video editing aur scriptwriting ki bhi samajh honi chahiye. Is technology ka future kya hoga, yeh toh aane wala waqt hi batayega.",
+  "key_points": [
+    "AI tools ka use karke 3D style visuals aur horror characters generate kiye ja rahe hain.",
+    "Current AI video generation mein complex motion aur consistency ki limitations hoti hain.",
+    "Ek complete story ke liye AI ke sath manual editing aur direction ki zaroorat padti hai.",
+    "Future mein yeh tools aur advanced ho sakte hain, par abhi inke use-cases limited hain."
+  ],
+  "caveat": "AI video generation technology bohot tezi se badal rahi hai, isliye tools ki capabilities aur output quality source ke hisab se alag ho sakti hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "AI Horror Story Trend",
+      "visual_type": "Stock Footage",
+      "visual": "A person looking at a computer screen showing dark, glowing 3D character renders."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "AI Generation Limits",
+      "visual_type": "Motion Graphics",
+      "visual": "A split screen showing a glitching AI-generated monster morphing into different shapes."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Editing Required",
+      "visual_type": "Stock Footage",
+      "visual": "Timeline of a video editing software with multiple audio and video tracks."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Future Possibilities",
+      "visual_type": "Cinematic B-roll",
+      "visual": "A futuristic holographic interface displaying wireframe 3D models in a dark room."
+    }
+  ],
+  "description": "Kya AI ki madad se bina kisi technical knowledge ke 3D horror stories banana sach mein possible hai? Aaiye dekhte hain is technology ke current limitations aur future potential ko is short mein.",
+  "hashtags": [
+    "#AIAnimation",
+    "#HorrorStories",
+    "#TechTrends",
+    "#AITools",
+    "#ContentCreation"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/rxIfVJwZipo"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Current AI video tools can maintain consistent character models across a 3D horror narrative.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "AI-generated video clips can completely replace traditional 3D animation pipelines for independent creators.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NOT_REVIEWED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

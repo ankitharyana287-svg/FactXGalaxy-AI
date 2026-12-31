@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-Ajku4z3aCp4",
-  "created_at": "2026-12-31T13:59:08.926281+00:00",
+  "created_at": "2026-12-31T14:09:22.766045+00:00",
   "destination": "Video Generator Agent",
   "topic": "Microwave Food Ko Kaise Garam Karta Hai? Magnetron & Water Molecules",
   "hook": "Microwave food ko garam kaise karta hai? Iske peeche magnetron aur water molecules ka role hai.",
@@ -46,19 +46,30 @@
     "#HinglishScience"
   ],
   "primary_sources": [
+    "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
     "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
     "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
     "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
     "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf"
   ],
   "source_provenance": {
-    "publisher": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
+    "publisher": "U.S. FDA — Microwave Ovens: Cooking with Microwaves",
     "publisher_title": "",
     "published_at": "",
-    "fetched_at": "2026-12-31T13:30:04.707715+00:00",
-    "text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426"
+    "fetched_at": "2026-12-31T14:09:15.087904+00:00",
+    "text_sha256": "00061eec733c2305ff4db0e01afe7f23b2d1f62ba93016b9713e54c0c3de55bf"
   },
-  "independent_evidence": [],
+  "independent_evidence": [
+    {
+      "source_name": "U.S. Food and Drug Administration",
+      "title": "FDA — Microwave Ovens: Cooking with Microwaves",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "domain": "fda.gov",
+      "source_type": "official_primary_source",
+      "text_sha256": "00061eec733c2305ff4db0e01afe7f23b2d1f62ba93016b9713e54c0c3de55bf",
+      "excerpt": "Microwave Ovens | FDA Skip to main content Skip to FDA Search Skip to in this section menu Skip to footer links Home Radiation-Emitting Products Resources for You (Radiation-Emitting Products) Microwave Ovens Resources for You (Radiation-Emitting Products) In this section Image On this page: Benefits What is Microwave Radiation? Cooking with Microwaves Avoiding Injuries from Super-Heated Water in Microwave Ovens Microwave Oven Safety Standard Microwave Ovens and Health Have Radiation Injuries Resulted from Microwave Ovens? Microwave Ovens and Pacemakers Checking Ovens for Leakage and Other Radiation Safety Problems How to Report Microwave Oven Radiation Safety Problems Tips on Safe Microwave Oven Operation Resource for Consumers Information for Industry The Food and Drug Administration (FDA) has regulated the manufacture of microwave ovens since 1971. Microwave oven manufacturers are required to certify their products and meet safety performance standards created and enforced by the FDA to protect the public health. Based on current knowledge about microwave radiation, the Agency believes that ovens that meet the FDA standard and are used according to the manufacturer's instructions are safe for use. Microwave ovens are a convenient means to heat food and are generally safe when used correctly. Microwave ovens heat food using microwaves, a form of electromagnetic radiation similar to radio waves. Microwaves have three characteristics that allow them to be used in cooking: they are reflected by metal; they pass through glass, paper, plastic, and similar materials; and they a"
+    }
+  ],
   "primary_source_candidates": [
     {
       "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
@@ -131,37 +142,385 @@
       "discovered_from": "topic-specific archived official source seed"
     }
   ],
-  "primary_sources_reviewed": [],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "U.S. FDA — Microwave Ovens: Cooking with Microwaves",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "domain": "fda.gov",
+      "source_type": "official_primary_source",
+      "text_sha256": "00061eec733c2305ff4db0e01afe7f23b2d1f62ba93016b9713e54c0c3de55bf",
+      "excerpt": "Microwave Ovens | FDA Skip to main content Skip to FDA Search Skip to in this section menu Skip to footer links Home Radiation-Emitting Products Resources for You (Radiation-Emitting Products) Microwave Ovens Resources for You (Radiation-Emitting Products) In this section Image On this page: Benefits What is Microwave Radiation? Cooking with Microwaves Avoiding Injuries from Super-Heated Water in Microwave Ovens Microwave Oven Safety Standard Microwave Ovens and Health Have Radiation Injuries Resulted from Microwave Ovens? Microwave Ovens and Pacemakers Checking Ovens for Leakage and Other Radiation Safety Problems How to Report Microwave Oven Radiation Safety Problems Tips on Safe Microwave Oven Operation Resource for Consumers Information for Industry The Food and Drug Administration (FDA) has regulated the manufacture of microwave ovens since 1971. Microwave oven manufacturers are required to certify their products and meet safety performance standards created and enforced by the FDA to protect the public health. Based on current knowledge about microwave radiation, the Agency believes that ovens that meet the FDA standard and are used according to the manufacturer's instructions are safe for use. Microwave ovens are a convenient means to heat food and are generally safe when used correctly. Microwave ovens heat food using microwaves, a form of electromagnetic radiation similar to radio waves. Microwaves have three characteristics that allow them to be used in cooking: they are reflected by metal; they pass through glass, paper, plastic, and similar materials; and they a",
+      "claim_passages": [
+        {
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "exact_passages": [
+            "A device called a magnetron inside the oven produces microwaves.",
+            "Cooking with Microwaves Microwaves are produced inside the oven by an electron tube called a magnetron."
+          ]
+        },
+        {
+          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+          "exact_passages": [
+            "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods. The microwave energy is changed to heat as it is absorbed by food, and does not make food “radioactive” or \"contaminated.\" Although heat is produced directly in the food, microwave ovens do not cook food from the \"inside out.\" When thick foods are cooked, the outer layers are heated and cooked primarily by microwaves while the inside is cooked mainly by the conduction of heat from the hot outer layers.",
+            "The microwaves are reflected within the metal interior of the oven where they are absorbed by food. Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+            "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+            "A device called a magnetron inside the oven produces microwaves. The microwaves reflect off the metal interior of the oven and cause the water molecules in food to vibrate. This vibration results in friction between molecules, which produces heat that cooks the food."
+          ]
+        },
+        {
+          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+          "exact_passages": [
+            "That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods."
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
+      "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
+      "domain": "cfs.gov.hk",
+      "source_type": "official_food_safety_authority",
+      "text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426",
+      "excerpt": "Microwave Cooking and Food Safety Risk in Brief Introduction and Microwave Cooking Principles 1. Microwave is a form of electromagnetic energy that has many uses such as applications in detecting speeding cars and radio and television communication. However, application of microwaves for cooking through microwave ovens is most commonly used by consumers. 2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food. 3. In general, the microwaves inside the microwave oven are not absorbed by glass, plastic and ceramic, and are reflected by metals. Issues Related with Microwave Cooking There are concerns that microwave cooking may be associated with some food hazards. Some of the important issues are discussed below: Chemical 1. High temperatures are known to induce potential carcinogens in foods which include heterocyclic amines (HCAs) and polycyclic aromatic hydrocarbons (PAHs). Nitrosamines, probable human carcinogens, are formed in certain foods after curing. However, scientific studies showed no evidence that microwave cooking would increase the amount of such substances as compared with conventional cooking. Conversely, results of studies showed that the levels of HCAs, PAHs and nitrosamines formed during microwave cooking is less than those form by frying, roasting and grilling. This is probably due to the lower cooking temperature and shorter cooking time in microwave cooking process. Microbiological 2. Results of many studies ",
+      "claim_passages": [
+        {
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "exact_passages": []
+        },
+        {
+          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+          "exact_passages": [
+            "However, application of microwaves for cooking through microwave ovens is most commonly used by consumers. 2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+            "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+            "2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+            "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food. 3."
+          ]
+        },
+        {
+          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "source_name": "Virginia Tech — How Microwave Technology Processes Foods",
+      "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+      "domain": "vt.edu",
+      "source_type": "official_university_extension",
+      "text_sha256": "f345b604817035d4f9873e582dae699f4ca70ffc49194a9ac4cfa5a32b2a93f4",
+      "excerpt": "How is Microwave Technology Used to Process Foods? | VCE Publications | Virginia Tech How is Microwave Technology Used to Process Foods? ID FST-324P Authors as Published Authored by Nicole Arnold, Doctoral Student, Virginia Tech, Food Science and Technology; Lily Yang, Postdoctoral Researcher, Virginia Tech, Food Science and Technology; Renee Boyer, Professor, Virginia Tech, Food Science and Technology; and Tommy Saunders, Associate Extension Specialist, Virginia Tech, Food Science and Technology. Reviewed by H. Lester Schonberger, Associate Extension Specialist, Department of Food Science and Technology, Virginia Tech. First published April 2019, last reviewed October 2025. EXPERT REVIEWED Background Microwave ovens are a staple in American homes. The same technology used in consumer household microwave ovens is also commonly used in food processing at the commercial level. Microwave technology is used to cook, thaw, melt, dry, render, and blanch foods (Fellows 2009). How It Works Microwave technology works by generating electromagnetic waves that vibrate specific molecules within food products. These quick vibrations generate heat that warms or cooks the product. The heating rate of food depends on its composition. For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013). Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009). Technology Microwave ovens convert electric energy from a power source t",
+      "claim_passages": [
+        {
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "exact_passages": [
+            "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices."
+          ]
+        },
+        {
+          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+          "exact_passages": []
+        },
+        {
+          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+          "exact_passages": [
+            "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013)."
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Canadian Centre for Occupational Health and Safety — Microwave Ovens and their Hazards",
+      "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
+      "domain": "ccohs.ca",
+      "source_type": "official_occupational_health_authority",
+      "text_sha256": "df8d59bf92ad6e53ba5ccb9fb8a9e75ec4e63f37c27bfe5cf665138ff7cbc468",
+      "excerpt": "CCOHS: Microwave Ovens and their Hazards Skip to main content Skip to site information Physical Agents Download PDF Microwave Ovens and their Hazards On this page Why do people worry about microwave radiation? How do microwave ovens work? Can microwaves leak radiation? How is the radiation measured outside the microwave? What happens to people with pacemakers when they are near microwave ovens? What are some general safety precautions for microwave ovens? Are there any standards that apply to microwave ovens? Microwave ovens are used daily in restaurants, cafeterias, lounges, kitchens, snack bars, and homes. Some microwave oven users may be concerned about potential health hazards from the exposure to microwave radiation leakage. You can help to keep your exposure to microwave energy at a minimum by keeping your microwave oven in good working order. In a microwave oven, food is cooked by exposing it to microwave radiation. Microwaves are a form of radiofrequency (RF) electromagnetic energy. When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature. Microwave energy generated by the magnetron is transferred to the oven cavity through a waveguide section (2450 MHz (megahertz) for most conventional ovens). A mode stirrer spreads the microwave energy more or less evenly throughout the oven. As Health Canada states, \"Microwaves should not be confused with X-rays or other intense forms of energy. The microwaves generated by a microw",
+      "claim_passages": [
+        {
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "exact_passages": [
+            "Microwave energy generated by the magnetron is transferred to the oven cavity through a waveguide section (2450 MHz (megahertz) for most conventional ovens)."
+          ]
+        },
+        {
+          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+          "exact_passages": [
+            "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature. Microwave energy generated by the magnetron is transferred to the oven cavity through a waveguide section (2450 MHz (megahertz) for most conventional ovens).",
+            "Microwaves are a form of radiofrequency (RF) electromagnetic energy. When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature.",
+            "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature."
+          ]
+        },
+        {
+          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+          "exact_passages": []
+        }
+      ]
+    },
+    {
+      "source_name": "Texas Department of Insurance — Microwave Oven Safety",
+      "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+      "domain": "tdi.texas.gov",
+      "source_type": "official_state_government_safety_source",
+      "text_sha256": "74d72fb25b150416db0ec37245792f2411b34a3760e1a2bc43973e3a6bf2a559",
+      "excerpt": "Microwave Oven Safety A 5-Minute Safety Training Aid HS04-024C (09-21) Microwave ovens are used daily in restaurants, cafeterias, breakrooms, kitchens, snack bars, and homes. Some microwave oven users may have safety concerns about exposure to radiation or other hazards when using these ovens. The following information can answer these questions about microwave energy and help users keep microwave ovens in safe working condition. How do microwave ovens work? Microwave ovens contain an electron tube called a magnetron. The magnetron produces radiofrequency (RF) electromagnetic radiation waves, which are shorter than standard radio waves. These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat. (This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity. Once inside the oven’s cavity, a metallic element known as a mode stirrer helps spread the microwave energy, so food cooks evenly. Are microwave ovens safe? The use of microwave ovens began in the mid-1950s.1 Since that time, no credible evidence shows that microwave ovens are in any way harmful to human health when in normal use. In addition, there is no information to suggest that microwaves Texas Department of Insurance, Division of Workers’Compensation www.txsafetyatwork.com Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com",
+      "claim_passages": [
+        {
+          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        },
+        {
+          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+          "exact_passages": [
+            "These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat. (This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Can a cup of water boil in a microwave? Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings. Therefore, when the cup of water is disturbed or moved, the heat may release by erupting violently."
+          ]
+        },
+        {
+          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        }
+      ]
+    }
+  ],
   "claim_checks": [
     {
       "claim": "Does a magnetron inside a microwave oven produce microwaves?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
+        "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+        ],
+        "exact_quote": "A device called a magnetron inside the oven produces microwaves.",
+        "explanation": "Official FDA records explicitly state that a magnetron inside the oven produces microwaves.",
+        "corroboration_domains": [
+          "ccohs.ca",
+          "fda.gov",
+          "tdi.texas.gov",
+          "vt.edu"
+        ],
+        "corroborated_by_two_domains": true
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     },
     {
       "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
+        "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html"
+        ],
+        "exact_quote": "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature.",
+        "explanation": "Official occupational health authority records explicitly state that absorbed microwave energy causes water molecules in food to rotate and produce a rapid rise in temperature.",
+        "corroboration_domains": [
+          "ccohs.ca",
+          "cfs.gov.hk",
+          "fda.gov",
+          "tdi.texas.gov"
+        ],
+        "corroborated_by_two_domains": true
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     },
     {
       "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
       "ai_review": {
-        "status": "NOT_CHECKED",
-        "explanation": "No exact claim-level review was returned."
+        "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+        ],
+        "exact_quote": "That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+        "explanation": "Official FDA records explicitly state that foods high in water content, like fresh vegetables, can be cooked more quickly.",
+        "corroboration_domains": [
+          "fda.gov",
+          "tdi.texas.gov",
+          "vt.edu"
+        ],
+        "corroborated_by_two_domains": true
       },
-      "exact_quote_found_in_retrieved_passage": false
+      "exact_quote_found_in_retrieved_passage": true
     }
   ],
-  "retrieved_passages_by_claim": [],
-  "cross_source_status": "NOT_REVIEWED",
-  "all_claims_corroborated_by_two_domains": false,
-  "handoff_status": "needs_more_evidence_or_human_review",
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Does a magnetron inside a microwave oven produce microwaves?",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+          "domain": "fda.gov",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "A device called a magnetron inside the oven produces microwaves.",
+            "Cooking with Microwaves Microwaves are produced inside the oven by an electron tube called a magnetron."
+          ]
+        },
+        {
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+          "domain": "fda.gov",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "A device called a magnetron inside the oven produces microwaves.",
+            "Cooking with Microwaves Microwaves are produced inside the oven by an electron tube called a magnetron."
+          ]
+        },
+        {
+          "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
+          "domain": "cfs.gov.hk",
+          "source_type": "official_food_safety_authority",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+          "domain": "vt.edu",
+          "source_type": "official_university_extension",
+          "exact_passages": [
+            "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices."
+          ]
+        },
+        {
+          "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
+          "domain": "ccohs.ca",
+          "source_type": "official_occupational_health_authority",
+          "exact_passages": [
+            "Microwave energy generated by the magnetron is transferred to the oven cavity through a waveguide section (2450 MHz (megahertz) for most conventional ovens)."
+          ]
+        },
+        {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+          "domain": "fda.gov",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods. The microwave energy is changed to heat as it is absorbed by food, and does not make food “radioactive” or \"contaminated.\" Although heat is produced directly in the food, microwave ovens do not cook food from the \"inside out.\" When thick foods are cooked, the outer layers are heated and cooked primarily by microwaves while the inside is cooked mainly by the conduction of heat from the hot outer layers.",
+            "The microwaves are reflected within the metal interior of the oven where they are absorbed by food. Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+            "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+            "A device called a magnetron inside the oven produces microwaves. The microwaves reflect off the metal interior of the oven and cause the water molecules in food to vibrate. This vibration results in friction between molecules, which produces heat that cooks the food."
+          ]
+        },
+        {
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+          "domain": "fda.gov",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods. The microwave energy is changed to heat as it is absorbed by food, and does not make food “radioactive” or \"contaminated.\" Although heat is produced directly in the food, microwave ovens do not cook food from the \"inside out.\" When thick foods are cooked, the outer layers are heated and cooked primarily by microwaves while the inside is cooked mainly by the conduction of heat from the hot outer layers.",
+            "The microwaves are reflected within the metal interior of the oven where they are absorbed by food. Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+            "Microwaves cause water molecules in food to vibrate, producing heat that cooks the food. That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.",
+            "A device called a magnetron inside the oven produces microwaves. The microwaves reflect off the metal interior of the oven and cause the water molecules in food to vibrate. This vibration results in friction between molecules, which produces heat that cooks the food."
+          ]
+        },
+        {
+          "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
+          "domain": "cfs.gov.hk",
+          "source_type": "official_food_safety_authority",
+          "exact_passages": [
+            "However, application of microwaves for cooking through microwave ovens is most commonly used by consumers. 2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+            "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+            "2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+            "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food. 3."
+          ]
+        },
+        {
+          "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+          "domain": "vt.edu",
+          "source_type": "official_university_extension",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
+          "domain": "ccohs.ca",
+          "source_type": "official_occupational_health_authority",
+          "exact_passages": [
+            "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature. Microwave energy generated by the magnetron is transferred to the oven cavity through a waveguide section (2450 MHz (megahertz) for most conventional ovens).",
+            "Microwaves are a form of radiofrequency (RF) electromagnetic energy. When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature.",
+            "When this energy comes in contact with food, the absorbed energy causes the water molecules in the food to rotate. This movement causes friction between the molecules and produces a rapid rise in temperature."
+          ]
+        },
+        {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": [
+            "These short, “micro” waves cook food by vibrating water molecules in the food. The vibration causes friction, which, in turn, produces heat. (This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Can a cup of water boil in a microwave? Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings.",
+            "Boiling a cup of water in a microwave oven can cause it to explode. Because microwaves vibrate water molecules, a cup of water can over-heat past the boiling point even during standard Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS01-014E (08-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS20-002A (05-20) Texas Department of Insurance, Division of Workers’ Compensation www.txsafetyatwork.com HS04-024C (09-21) 2 microwave time settings. Therefore, when the cup of water is disturbed or moved, the heat may release by erupting violently."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+          "domain": "fda.gov",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods."
+          ]
+        },
+        {
+          "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+          "domain": "fda.gov",
+          "source_type": "official_primary_source",
+          "exact_passages": [
+            "That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods."
+          ]
+        },
+        {
+          "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html",
+          "domain": "cfs.gov.hk",
+          "source_type": "official_food_safety_authority",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html",
+          "domain": "vt.edu",
+          "source_type": "official_university_extension",
+          "exact_passages": [
+            "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013)."
+          ]
+        },
+        {
+          "url": "https://www.ccohs.ca/oshanswers/phys_agents/microwave_ovens.html",
+          "domain": "ccohs.ca",
+          "source_type": "official_occupational_health_authority",
+          "exact_passages": []
+        },
+        {
+          "url": "https://www.tdi.texas.gov/pubs/videoresource/t5microwaveoven.pdf",
+          "domain": "tdi.texas.gov",
+          "source_type": "official_state_government_safety_source",
+          "exact_passages": [
+            "(This explains why ingredients with higher water content, such as vegetables, cook faster in microwave ovens.) As illustrated below, when the magnetron tube produces radiation, a wave guide transfers the microwave energy to the oven’s cavity."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "CORROBORATED",
+  "all_claims_corroborated_by_two_domains": true,
+  "handoff_status": "evidence_attached_human_review_required",
   "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
   "publication_allowed": false,
   "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
