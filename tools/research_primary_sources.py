@@ -165,7 +165,7 @@ def main():
                         "discovered_from": "topic-specific university source seed"
                     },
                     {
-                        "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224035358mp_/https%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
+                        "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/http%3A/www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens",
                         "domain": "webarchive-beta.loc.gov",
                         "source_type": "official_usda_guidance_archived",
                         "link_text": "USDA FSIS — Cooking with Microwave Ovens (Library of Congress web archive)",
