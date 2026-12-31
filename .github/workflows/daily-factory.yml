@@ -131,6 +131,7 @@ jobs:
         run: python tools/research_primary_sources.py
 
       - name: Cross-check claims against independent and primary source passages
+        timeout-minutes: 12
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
