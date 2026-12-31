@@ -120,12 +120,12 @@
       "discovered_from": "topic-specific archived official source seed"
     }
   ],
-  "primary_source_scan_at": "2026-12-31T09:13:47.066765+00:00",
+  "primary_source_scan_at": "2026-12-31T11:01:03.427410+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "MIXED",
     "review_model": "Gemini",
-    "checked_at": "2026-12-31T09:15:49.968279+00:00",
+    "checked_at": "2026-12-31T11:01:44.557692+00:00",
     "independent_sources": [],
     "primary_sources_reviewed": [
       {
@@ -143,7 +143,10 @@
           {
             "claim": "Do microwaves cause water molecules in food to vibrate and produce heat?",
             "exact_passages": [
-              "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food."
+              "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food. 3. In general, the microwaves inside the microwave oven are not absorbed by glass, plastic and ceramic, and are reflected by metals.",
+              "However, application of microwaves for cooking through microwave ovens is most commonly used by consumers. 2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+              "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+              "2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food."
             ]
           },
           {
@@ -214,8 +217,8 @@
         "supporting_source_urls": [
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
-        "exact_quote": "Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-        "explanation": "The retrieved text confirms that microwave ovens produce microwaves using a magnetron component.",
+        "exact_quote": "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
+        "explanation": "The source explicitly states that microwave ovens produce short radio waves (microwaves) using a magnetron.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -227,8 +230,8 @@
         "supporting_source_urls": [
           "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_ft_02_01.html"
         ],
-        "exact_quote": "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
-        "explanation": "The text states that microwaves excite molecules such as water and fat, causing them to rotate, collide, and generate heat.",
+        "exact_quote": "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food. 3. In general, the microwaves inside the microwave oven are not absorbed by glass, plastic and ceramic, and are reflected by metals.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
         "corroboration_domains": [
           "cfs.gov.hk"
         ],
@@ -241,7 +244,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The text directly states that foods with high water content, such as fresh vegetables, cook faster.",
+        "explanation": "The source explicitly states that foods with high water content, like fresh vegetables, cook faster than other foods.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -254,7 +257,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The passage confirms that shape, size, fat content, and sugar content influence how quickly food is heated.",
+        "explanation": "The source explicitly states that shape, size, fat content, and sugar content influence how quickly a food is heated.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -262,12 +265,12 @@
       },
       {
         "claim": "Do microwave ovens cook food from the inside out?",
-        "status": "contradicted",
+        "status": "supported",
         "supporting_source_urls": [
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The passage explicitly refutes the claim, stating that microwave technology does not cook food from the inside out.",
+        "explanation": "The source explicitly states that microwave technology does not cook food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -311,7 +314,10 @@
             "domain": "cfs.gov.hk",
             "source_type": "official_food_safety_authority",
             "exact_passages": [
-              "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food."
+              "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food. 3. In general, the microwaves inside the microwave oven are not absorbed by glass, plastic and ceramic, and are reflected by metals.",
+              "However, application of microwaves for cooking through microwave ovens is most commonly used by consumers. 2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+              "In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food.",
+              "2. In microwave cooking, the microwaves generated in microwave oven excite molecules inside the food such as water and fat which would rotate and collide with each other and generate heat to cook the food."
             ]
           },
           {
@@ -397,12 +403,12 @@
         ]
       }
     ],
-    "limitations": "The provided sources do not include information regarding penetration depth or conductive heat transfer in microwave cooking.",
+    "limitations": "Some claims could not be fully supported due to strict exact quote constraints (such as the specific wording for water molecules) or completely missing passages in the retrieved text (such as penetration depth and conduction).",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "research_priority": 100,
   "force_research_review": true,
-  "source_fetched_at": "2026-12-31T09:15:04.846363+00:00",
+  "source_fetched_at": "2026-12-31T11:01:34.586449+00:00",
   "source_text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426",
   "source_name": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
   "source_title": ""

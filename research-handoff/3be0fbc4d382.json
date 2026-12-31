@@ -1,0 +1,89 @@
+{
+  "handoff_id": "3be0fbc4d382",
+  "created_at": "2026-12-31T11:02:13.090681+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Copenhagen's Clean Shipping Revolution",
+  "hook": "Can Copenhagen clean up one of the dirtiest industries on the planet?",
+  "voiceover": "Copenhagen is a leader in climate action, but international shipping accounts for fifty-seven percent of the Scandinavian nation's emissions. To hit net-zero goals by twenty-fifty, ports must evolve. They need to store low-emissions fuels like ammonia or methanol for a new generation of ships. Plus, starting in twenty-thirty, EU ports will require docked ships to plug into the local electric grid instead of burning fossil fuels, a change Copenhagen is already rolling out. Experts say the biggest potential lies in being more energy efficient, from air lubrication systems to cutting friction in the water.",
+  "key_points": [
+    "Shipping accounts for 57% of Denmark's emissions.",
+    "IMO set a target for global shipping to reach net-zero by around 2050.",
+    "EU ports will require ships to plug into the local electric grid starting in 2030.",
+    "Energy efficiency and technologies like air lubrication can improve fuel economy."
+  ],
+  "caveat": "Unverified draft based solely on the provided text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Copenhagen's shipping challenge",
+      "visual_type": "science",
+      "visual": "A banana-yellow electric ferry zips over Copenhagen's inner harbor with waves spraying the sides."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Net-zero emissions target by 2050",
+      "visual_type": "science",
+      "visual": "Text overlay highlighting the 2050 net-zero target set by the International Maritime Organization."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "New fuels and electric grid rules",
+      "visual_type": "science",
+      "visual": "A port scene showing infrastructure where low-emissions fuels like ammonia or methanol can be stored."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Energy efficiency and air lubrication",
+      "visual_type": "science",
+      "visual": "Animation or footage of a ship hull with air lubrication systems pumping bubbles to reduce friction."
+    }
+  ],
+  "description": "Discover how Copenhagen is charting a path forward for clean shipping, adopting new port tech, and targeting net-zero emissions.",
+  "hashtags": "#CleanShipping #Copenhagen #ClimateAction #GreenEnergy #Sustainability",
+  "primary_sources": [
+    "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+  ],
+  "source_provenance": {
+    "publisher": "MIT Technology Review",
+    "publisher_title": "How Copenhagen charts a path forward for clean shipping",
+    "published_at": "2026-12-31T10:00:00+00:00",
+    "fetched_at": "2026-12-31T10:56:01.068451+00:00",
+    "text_sha256": "1c1d04ffe9e5fbc76334cf875b45121469dd75b63908210572f18c4b000eab62"
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "International shipping accounts for 57% of Denmark's emissions.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "IMO set a target for global shipping to reach net-zero emissions around 2050.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Starting in 2030, ships docked at EU ports must plug into the local electric grid.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

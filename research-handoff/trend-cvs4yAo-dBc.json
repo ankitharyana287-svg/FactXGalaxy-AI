@@ -1,0 +1,86 @@
+{
+  "handoff_id": "trend-cvs4yAo-dBc",
+  "created_at": "2026-12-31T11:02:13.090950+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "ChatGPT ka hidden feature jo sab miss karte hain!",
+  "hook": "Kya aap bhi ChatGPT se sirf normal sawal poochte hain? Rukhiye, ye ek trick aapka aadha kaam bacha sakti hai!",
+  "voiceover": "Aam taur par hum ChatGPT par seedhe text type karte hain aur jawab ka intezaar karte hain. Lekin kya aapko pata hai ki aap isse custom instructions set karne ko keh sakte hain? Isse aapko har baar apna role ya prefered format nahi samjhana padta. Dusri baat, aap isse keh sakte hain ki wo aapke hi likhe hue tone ya style ko copy kare. Ye choti si aadat aapke daily workflow ko poori tarah badal sakti hai. Lekin dhyan rahe, AI ke diye gaye outputs kitne accurate hain, iski primary sources se jaanch karna behad zaroori hai.",
+  "key_points": [
+    "Custom instructions ka istemal karke baar-baar prompt likhne se bachein.",
+    "AI ko apna specific writing tone ya format sikhayein.",
+    "Har AI generated output ko hamesha cross-verify karein."
+  ],
+  "caveat": "AI tools ke features platform updates ke sath badalte rehte hain aur inke outputs 100% reliable nahi hote.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Normal chat vs smart setup",
+      "visual_type": "Screen Recording / Motion Graphics",
+      "visual": "Ek split screen animation jisme left side par ek lamba prompt type ho raha hai aur right side par ek single click setup dikh raha hai."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Custom Instructions setting",
+      "visual_type": "UI Walkthrough",
+      "visual": "ChatGPT settings menu ka close-up shot jahan 'Custom Instructions' option ko highlight kiya gaya hai."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Matching your personal tone",
+      "visual_type": "Text Animation",
+      "visual": "Screen par text pop-up hota hai: 'Write in my style' aur background mein ek clean document generate ho raha hai."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Always verify facts",
+      "visual_type": "Warning Graphic",
+      "visual": "Ek glowing caution icon ke sath screen par 'Verify Sources' likha hua aata hai."
+    }
+  ],
+  "description": "Janiye ChatGPT ke kuch aise tareeqe jo aapke daily routine ko asan bana sakte hain. Ye video sirf educational aur exploratory maqsad ke liye hai. Hamesha primary sources se jankari verify karein.",
+  "hashtags": [
+    "#ChatGPT",
+    "#ProductivityHacks",
+    "#AITools",
+    "#TechTips",
+    "#Hinglish"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/cvs4yAo-dBc"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Kya ChatGPT ke Custom Instructions feature sabhi free aur paid users ke liye ek jaise available hain?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Kya AI-generated writing style customization consistently same tone maintain karti hai bina drift ke?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NO_INDEPENDENT_MATCH_FOUND",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

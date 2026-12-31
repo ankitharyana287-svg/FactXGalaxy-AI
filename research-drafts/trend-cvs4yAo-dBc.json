@@ -1,0 +1,73 @@
+{
+  "title": "ChatGPT ka hidden feature jo sab miss karte hain!",
+  "hook": "Kya aap bhi ChatGPT se sirf normal sawal poochte hain? Rukhiye, ye ek trick aapka aadha kaam bacha sakti hai!",
+  "voiceover": "Aam taur par hum ChatGPT par seedhe text type karte hain aur jawab ka intezaar karte hain. Lekin kya aapko pata hai ki aap isse custom instructions set karne ko keh sakte hain? Isse aapko har baar apna role ya prefered format nahi samjhana padta. Dusri baat, aap isse keh sakte hain ki wo aapke hi likhe hue tone ya style ko copy kare. Ye choti si aadat aapke daily workflow ko poori tarah badal sakti hai. Lekin dhyan rahe, AI ke diye gaye outputs kitne accurate hain, iski primary sources se jaanch karna behad zaroori hai.",
+  "key_points": [
+    "Custom instructions ka istemal karke baar-baar prompt likhne se bachein.",
+    "AI ko apna specific writing tone ya format sikhayein.",
+    "Har AI generated output ko hamesha cross-verify karein."
+  ],
+  "caveat": "AI tools ke features platform updates ke sath badalte rehte hain aur inke outputs 100% reliable nahi hote.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Normal chat vs smart setup",
+      "visual_type": "Screen Recording / Motion Graphics",
+      "visual": "Ek split screen animation jisme left side par ek lamba prompt type ho raha hai aur right side par ek single click setup dikh raha hai."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Custom Instructions setting",
+      "visual_type": "UI Walkthrough",
+      "visual": "ChatGPT settings menu ka close-up shot jahan 'Custom Instructions' option ko highlight kiya gaya hai."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Matching your personal tone",
+      "visual_type": "Text Animation",
+      "visual": "Screen par text pop-up hota hai: 'Write in my style' aur background mein ek clean document generate ho raha hai."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Always verify facts",
+      "visual_type": "Warning Graphic",
+      "visual": "Ek glowing caution icon ke sath screen par 'Verify Sources' likha hua aata hai."
+    }
+  ],
+  "description": "Janiye ChatGPT ke kuch aise tareeqe jo aapke daily routine ko asan bana sakte hain. Ye video sirf educational aur exploratory maqsad ke liye hai. Hamesha primary sources se jankari verify karein.",
+  "hashtags": [
+    "#ChatGPT",
+    "#ProductivityHacks",
+    "#AITools",
+    "#TechTips",
+    "#Hinglish"
+  ],
+  "claims_to_check": [
+    "Kya ChatGPT ke Custom Instructions feature sabhi free aur paid users ke liye ek jaise available hain?",
+    "Kya AI-generated writing style customization consistently same tone maintain karti hai bina drift ke?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/cvs4yAo-dBc"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/cvs4yAo-dBc"
+  ],
+  "trend_reference_title": "ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity",
+  "trend_reference_channel": "Kulvant Sagar",
+  "trend_score_at_discovery": 68.56,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-cvs4yAo-dBc",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-31T11:01:03.861780+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-31T11:01:44.573923+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

@@ -1,24 +1,24 @@
 # Research Quality Report
 
-- Recent drafts checked: 6 (latest batch, max 5)
-- Average completeness score: 79/100
+- Recent drafts checked: 7 (latest batch, max 5)
+- Average completeness score: 59/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 4/6
-- Evidence gate PASS: 1/6
-- Drafts with at least one retrieved claim passage: 6/6
+- Claims fully supported by exact AI-reviewed passages: 3/7
+- Evidence gate PASS: 1/7
+- Drafts with at least one retrieved claim passage: 4/7
 - Publication allowed: NO
-
-## Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
-- Completeness: 76/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 3/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
 
 ## Japan train etiquette: phone calls and Shinkansen deck areas
 - Completeness: 100/100
 - Independent review: CORROBORATED
 - Primary-source candidates/reviewed: 2/2
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
+- Completeness: 76/100
+- Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 3/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
@@ -29,23 +29,30 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## A Year of Rocket Launches in the Sky!
+## TB 26-11: Woven Fabric for High Oxygen Environments
 - Completeness: 76/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 12/1
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## Counting Down to 2027: One
-- Completeness: 88/100
-- Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 12/1
+## Copenhagen's Clean Shipping Revolution
+- Completeness: 35/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## 2027 Me Coding Ka Kya Hoga? 🚨
-- Completeness: 59/100
-- Independent review: INSUFFICIENT
+## ChatGPT ka hidden feature jo sab miss karte hain!
+- Completeness: 24/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Galti se delete hua data? Stop using this trick!
+- Completeness: 24/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required

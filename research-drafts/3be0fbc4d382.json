@@ -1,0 +1,69 @@
+{
+  "title": "Copenhagen's Clean Shipping Revolution",
+  "hook": "Can Copenhagen clean up one of the dirtiest industries on the planet?",
+  "voiceover": "Copenhagen is a leader in climate action, but international shipping accounts for fifty-seven percent of the Scandinavian nation's emissions. To hit net-zero goals by twenty-fifty, ports must evolve. They need to store low-emissions fuels like ammonia or methanol for a new generation of ships. Plus, starting in twenty-thirty, EU ports will require docked ships to plug into the local electric grid instead of burning fossil fuels, a change Copenhagen is already rolling out. Experts say the biggest potential lies in being more energy efficient, from air lubrication systems to cutting friction in the water.",
+  "key_points": [
+    "Shipping accounts for 57% of Denmark's emissions.",
+    "IMO set a target for global shipping to reach net-zero by around 2050.",
+    "EU ports will require ships to plug into the local electric grid starting in 2030.",
+    "Energy efficiency and technologies like air lubrication can improve fuel economy."
+  ],
+  "caveat": "Unverified draft based solely on the provided text.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Copenhagen's shipping challenge",
+      "visual_type": "science",
+      "visual": "A banana-yellow electric ferry zips over Copenhagen's inner harbor with waves spraying the sides."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Net-zero emissions target by 2050",
+      "visual_type": "science",
+      "visual": "Text overlay highlighting the 2050 net-zero target set by the International Maritime Organization."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "New fuels and electric grid rules",
+      "visual_type": "science",
+      "visual": "A port scene showing infrastructure where low-emissions fuels like ammonia or methanol can be stored."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Energy efficiency and air lubrication",
+      "visual_type": "science",
+      "visual": "Animation or footage of a ship hull with air lubrication systems pumping bubbles to reduce friction."
+    }
+  ],
+  "description": "Discover how Copenhagen is charting a path forward for clean shipping, adopting new port tech, and targeting net-zero emissions.",
+  "hashtags": "#CleanShipping #Copenhagen #ClimateAction #GreenEnergy #Sustainability",
+  "claims_to_check": [
+    "International shipping accounts for 57% of Denmark's emissions.",
+    "IMO set a target for global shipping to reach net-zero emissions around 2050.",
+    "Starting in 2030, ships docked at EU ports must plug into the local electric grid."
+  ],
+  "sources": [
+    "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+  ],
+  "source_name": "MIT Technology Review",
+  "source_title": "How Copenhagen charts a path forward for clean shipping",
+  "research_model": "Gemini",
+  "source_text_sha256": "1c1d04ffe9e5fbc76334cf875b45121469dd75b63908210572f18c4b000eab62",
+  "source_fetched_at": "2026-12-31T10:56:01.068451+00:00",
+  "source_domain": "www.technologyreview.com",
+  "source_published": "2026-12-31T10:00:00+00:00",
+  "source_excerpt": "How Copenhagen charts a path forward for clean shipping | MIT Technology Review Skip to Content _____________ Copenhagen, Denmark Denmark ranks among the top five countries in the Climate Change Performance Index , which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as it zips over Copenhagen’s inner harbor. Utkarsh Dubey sits across from me, watching a smattering of small vessels pass as he lays out a vision for how ports like this one must evolve in the age of climate change. In 2025, the International Maritime Organization (IMO) set a target for global shipping to reach net-zero emissions around 2050. Dubey heads up the fleet transition program at the Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping, an independent research organization focused on helping the industry hit that ambitious goal. Related Story WeLion New Energy and its semi-solid-state batteries Read next Doing so will require major changes. Take ports, for example. M",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "3be0fbc4d382",
+  "draft_id": "f076baa1d9b9",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2026-12-31T11:01:03.857731+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
+  "cross_source_review": {
+    "status": "NO_INDEPENDENT_MATCH_FOUND",
+    "checked_at": "2026-12-31T11:02:00.988120+00:00",
+    "independent_sources": [],
+    "note": "No matching independent source was found in the current research inbox. This is not evidence that the claim is false."
+  }
+}

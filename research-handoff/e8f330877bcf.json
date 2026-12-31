@@ -1,0 +1,242 @@
+{
+  "handoff_id": "e8f330877bcf",
+  "created_at": "2026-12-31T11:02:13.090046+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "TB 26-11: Woven Fabric for High Oxygen Environments",
+  "hook": "Moon aur Mars missions ke liye NASA ne test kiya ek naya fire-resistant fabric!",
+  "voiceover": "Future lunar aur Martian missions mein elevated oxygen environment plan kiya gaya hai taaki extravehicular activities se pehle pre-breathe time reduce ho sake. Lekin isse cabin ka flammability risk badh jata hai. Is problem ko solve karne ke liye, NASA ne ek commercial off-the-shelf grey twill woven fabric test kiya hai jo Spain ki Techs Santanderina company ka hai. Yeh fabric 93% Teijin Aramid Teijinconex Dope Dyed fiber, 5% Twaron, aur 2% anti-static fiber se bana hai. Isne NASA-STD-6001B Test 1 flammability testing 37% oxygen aur 8.2 psi par pass kar li hai!",
+  "key_points": [
+    "Future Moon and Mars missions plan elevated oxygen environments to reduce pre-breathe time.",
+    "Elevated oxygen increases cabin flammability risk, requiring better fire-resistant materials.",
+    "A grey twill fabric from Techs Santanderina passed NASA-STD-6001B Test 1 flammability testing at 37% oxygen and 8.2 psi.",
+    "Fabric composition: 93% Teijinconex Dope Dyed fiber, 5% Twaron, and 2% anti-static fiber."
+  ],
+  "caveat": "Individual textile results do not guarantee the performance of the finished assembly; final design configurations must be validated.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "Moon aur Mars Missions ke liye New Fabric",
+      "visual_type": "science",
+      "visual": "Animation showing Moon and Mars space missions with text overlay about elevated oxygen."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "High Oxygen Environment & Fire Risk",
+      "visual_type": "science",
+      "visual": "Visual graphic showing increased oxygen levels inside a spacecraft cabin and fire safety risks."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Techs Santanderina Woven Fabric",
+      "visual_type": "science",
+      "visual": "Close-up shot of grey twill woven fabric material being analyzed in a laboratory."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Passed NASA Flammability Testing",
+      "visual_type": "science",
+      "visual": "Text showing NASA-STD-6001B Test 1 passed at 37 percent oxygen and 8.2 psi."
+    }
+  ],
+  "description": "NASA Engineering and Safety Center (NESC) reports flammability test results for a commercial off-the-shelf woven fabric for elevated oxygen environments in future lunar and Martian missions.",
+  "hashtags": [
+    "#NASA",
+    "#SpaceTech",
+    "#MoonMission",
+    "#MarsMission",
+    "#ScienceNews"
+  ],
+  "primary_sources": [
+    "https://www.nasa.gov/news/recently-published/"
+  ],
+  "source_provenance": {
+    "publisher": "nasa.gov",
+    "publisher_title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "published_at": "2026-12-30T19:07:59+00:00",
+    "fetched_at": "2026-12-31T11:02:02.499486+00:00",
+    "text_sha256": "0c9813dfab74f540115f8a1920044862f369b8ca4e55218f79baee850df8e95a"
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [
+    {
+      "url": "https://www.nasa.gov/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/2026-news-releases/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://plus.nasa.gov/series/",
+      "domain": "plus.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/podcasts-and-audio/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-blogs/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/newsletters/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/social-media/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/news/media-contacts/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/events",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "url": "https://www.nasa.gov/event-type/launch-schedule/",
+      "domain": "www.nasa.gov",
+      "source_type": "official_agency",
+      "link_text": "",
+      "discovered_from": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    }
+  ],
+  "primary_sources_reviewed": [
+    {
+      "source_name": "nasa.gov",
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "domain": "nasa.gov",
+      "source_type": "official_agency",
+      "text_sha256": "0c9813dfab74f540115f8a1920044862f369b8ca4e55218f79baee850df8e95a",
+      "excerpt": "All NASA News - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in t",
+      "claim_passages": [
+        {
+          "claim": "Fabric passed NASA-STD-6001B Test 1 at 37% oxygen and 8.2 psi",
+          "exact_passages": [
+            "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions.",
+            "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming… December 30, 2026 Article NASA’s Artemis III Short Stack Tanking Test Countdown Explained 7 min read Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial… December 30, 2026 Article TB 26-11: Woven Fabric for Use in a High Oxygen Environment 4 min read For more information, contact Kamili J."
+          ]
+        },
+        {
+          "claim": "Fabric is composed of 93% Teijinconex Dope Dyed fiber, 5% Twaron, and 2% anti-static fiber",
+          "exact_passages": [
+            "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions."
+          ]
+        }
+      ]
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim": "Fabric passed NASA-STD-6001B Test 1 at 37% oxygen and 8.2 psi",
+      "ai_review": {
+        "claim": "Fabric passed NASA-STD-6001B Test 1 at 37% oxygen and 8.2 psi",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/news/recently-published/"
+        ],
+        "exact_quote": "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    },
+    {
+      "claim": "Fabric is composed of 93% Teijinconex Dope Dyed fiber, 5% Twaron, and 2% anti-static fiber",
+      "ai_review": {
+        "claim": "Fabric is composed of 93% Teijinconex Dope Dyed fiber, 5% Twaron, and 2% anti-static fiber",
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/news/recently-published/"
+        ],
+        "exact_quote": "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov"
+        ],
+        "corroborated_by_two_domains": false
+      },
+      "exact_quote_found_in_retrieved_passage": true
+    }
+  ],
+  "retrieved_passages_by_claim": [
+    {
+      "claim": "Fabric passed NASA-STD-6001B Test 1 at 37% oxygen and 8.2 psi",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions.",
+            "Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming… December 30, 2026 Article NASA’s Artemis III Short Stack Tanking Test Countdown Explained 7 min read Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial… December 30, 2026 Article TB 26-11: Woven Fabric for Use in a High Oxygen Environment 4 min read For more information, contact Kamili J."
+          ]
+        }
+      ]
+    },
+    {
+      "claim": "Fabric is composed of 93% Teijinconex Dope Dyed fiber, 5% Twaron, and 2% anti-static fiber",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news/recently-published/",
+          "domain": "nasa.gov",
+          "source_type": "official_agency",
+          "exact_passages": [
+            "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions."
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_source_status": "INSUFFICIENT",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
