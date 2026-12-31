@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-Ajku4z3aCp4",
-  "created_at": "2026-12-31T11:02:13.088746+00:00",
+  "created_at": "2026-12-31T11:30:12.666821+00:00",
   "destination": "Video Generator Agent",
   "topic": "Microwave Food Ko Kaise Garam Karta Hai? Science Explained",
   "hook": "Microwave khana andar se hi garam karta hai? Science ka jawab kuch aur hai.",
@@ -54,7 +54,7 @@
     "publisher": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
     "publisher_title": "",
     "published_at": "",
-    "fetched_at": "2026-12-31T11:01:34.586449+00:00",
+    "fetched_at": "2026-12-31T11:28:28.078631+00:00",
     "text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426"
   },
   "independent_evidence": [],
@@ -202,7 +202,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-        "explanation": "The source explicitly states that microwave ovens produce short radio waves (microwaves) using a magnetron.",
+        "explanation": "The source explicitly states that microwave ovens produce microwaves using a magnetron.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -236,7 +236,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The source explicitly states that foods with high water content, like fresh vegetables, cook faster than other foods.",
+        "explanation": "The source explicitly states that foods with high water content, such as fresh vegetables, cook faster than other foods.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -253,7 +253,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The source explicitly states that shape, size, fat content, and sugar content influence how quickly a food is heated.",
+        "explanation": "The source explicitly confirms that shape, size, fat content, and sugar content influence how quickly a food is heated.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -270,7 +270,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The source explicitly states that microwave technology does not cook food from the inside out.",
+        "explanation": "The source explicitly addresses this and states that microwave technology does not cook food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],

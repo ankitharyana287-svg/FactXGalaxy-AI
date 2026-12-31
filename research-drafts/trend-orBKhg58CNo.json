@@ -70,7 +70,7 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-31T11:01:12.813785+00:00",
+    "checked_at": "2026-12-31T11:28:09.018594+00:00",
     "independent_sources": [
       {
         "source_name": "ESA",
@@ -166,7 +166,7 @@
         ]
       }
     ],
-    "limitations": "None of the claims are mentioned in the provided passages.",
+    "limitations": "None of the provided sources contain information related to psychology, the name-letter effect, or the Barnum effect.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [

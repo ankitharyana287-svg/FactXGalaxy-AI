@@ -120,12 +120,12 @@
       "discovered_from": "topic-specific archived official source seed"
     }
   ],
-  "primary_source_scan_at": "2026-12-31T11:01:03.427410+00:00",
+  "primary_source_scan_at": "2026-12-31T11:27:58.829768+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked.",
   "cross_source_review": {
     "status": "MIXED",
     "review_model": "Gemini",
-    "checked_at": "2026-12-31T11:01:44.557692+00:00",
+    "checked_at": "2026-12-31T11:29:38.383531+00:00",
     "independent_sources": [],
     "primary_sources_reviewed": [
       {
@@ -218,7 +218,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Technology Microwave ovens convert electric energy from a power source to produce short radio waves (microwaves) using a magnetron, a piece of equipment in all microwave devices.",
-        "explanation": "The source explicitly states that microwave ovens produce short radio waves (microwaves) using a magnetron.",
+        "explanation": "The source explicitly states that microwave ovens produce microwaves using a magnetron.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -244,7 +244,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "For example, foods with a high water content, like fresh vegetables, cook faster than other foods (FSIS 2013).",
-        "explanation": "The source explicitly states that foods with high water content, like fresh vegetables, cook faster than other foods.",
+        "explanation": "The source explicitly states that foods with high water content, such as fresh vegetables, cook faster than other foods.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -257,7 +257,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Other factors, such as the food’s shape, size, fat content, sugar content, and physical state (e.g., frozen or liquid), also influence how quickly a food is heated (Fellows 2009).",
-        "explanation": "The source explicitly states that shape, size, fat content, and sugar content influence how quickly a food is heated.",
+        "explanation": "The source explicitly confirms that shape, size, fat content, and sugar content influence how quickly a food is heated.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -270,7 +270,7 @@
           "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
         ],
         "exact_quote": "Contrary to popular belief, microwave technology does not cook food from the inside out.",
-        "explanation": "The source explicitly states that microwave technology does not cook food from the inside out.",
+        "explanation": "The source explicitly addresses this and states that microwave technology does not cook food from the inside out.",
         "corroboration_domains": [
           "vt.edu"
         ],
@@ -403,12 +403,12 @@
         ]
       }
     ],
-    "limitations": "Some claims could not be fully supported due to strict exact quote constraints (such as the specific wording for water molecules) or completely missing passages in the retrieved text (such as penetration depth and conduction).",
+    "limitations": "Some claims could not be fully supported due to missing exact matches in the provided passages or strict terminology requirements regarding water molecules.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "research_priority": 100,
   "force_research_review": true,
-  "source_fetched_at": "2026-12-31T11:01:34.586449+00:00",
+  "source_fetched_at": "2026-12-31T11:28:28.078631+00:00",
   "source_text_sha256": "2359c729e6ba116baddb8724d4fc16d35531004eecb516716d09ad4bc1ccb426",
   "source_name": "Hong Kong Centre for Food Safety — Microwave Cooking Principles",
   "source_title": ""

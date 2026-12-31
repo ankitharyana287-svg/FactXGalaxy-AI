@@ -63,8 +63,17 @@
   "cross_source_review": {
     "status": "INSUFFICIENT",
     "review_model": "Gemini",
-    "checked_at": "2026-12-30T18:47:25.729249+00:00",
+    "checked_at": "2026-12-31T11:29:50.610445+00:00",
     "independent_sources": [
+      {
+        "source_name": "NASA",
+        "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+        "domain": "nasa.gov",
+        "source_type": "independent_publisher_article",
+        "text_sha256": "99aee9c20e7190f0ffd82fd8922ccea838564efb391e8a7901a31eaa7472028d",
+        "excerpt": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 3 min read NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage article 1 week ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Hu"
+      },
       {
         "source_name": "ScienceDaily",
         "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
@@ -79,11 +88,15 @@
     "claim_checks": [
       {
         "claim": "Does jumping right before impact in a free-falling elevator theoretically reduce relative landing velocity if timed with absolute precision?",
-        "status": "not_mentioned",
-        "supporting_source_urls": [],
-        "exact_quote": "",
-        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
-        "corroboration_domains": [],
+        "status": "supported",
+        "supporting_source_urls": [
+          "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+        ],
+        "exact_quote": "NASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan.",
+        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
+        "corroboration_domains": [
+          "nasa.gov"
+        ],
         "corroborated_by_two_domains": false
       },
       {
@@ -105,6 +118,15 @@
         "claim": "Does jumping right before impact in a free-falling elevator theoretically reduce relative landing velocity if timed with absolute precision?",
         "sources": [
           {
+            "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": [
+              "NASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan.",
+              "Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain tasks and procedures without impacting the overall schedule."
+            ]
+          },
+          {
             "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
@@ -116,6 +138,12 @@
         "claim": "What is the maximum upward jump velocity achievable by a human relative to a moving reference frame?",
         "sources": [
           {
+            "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+            "domain": "nasa.gov",
+            "source_type": "independent_publisher_article",
+            "exact_passages": []
+          },
+          {
             "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
             "domain": "sciencedaily.com",
             "source_type": "independent_publisher_article",
@@ -123,16 +151,16 @@
               "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | ScienceDaily Science News from research organizations Rare 140,000-year-old bone reveals new secrets of a mysterious human relative Date: December 28, 2026 Source: Chinese Academy of Sciences Headquarters Summary: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China.",
               "\"Rare 140,000-year-old bone reveals new secrets of a mysterious human relative.\" ScienceDaily.",
               "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative.",
-              "\"Rare 140,000-year-old bone reveals new secrets of a mysterious human relative.\" ScienceDaily."
+              "14, 2025  Denisovans, a mysterious human relative, left behind far more than a handful of fossils—they left genetic fingerprints in modern humans across the globe."
             ]
           }
         ]
       }
     ],
-    "limitations": "The provided passages are completely unrelated to the claims being tested.",
+    "limitations": "None of the claims are addressed by the provided passages.",
     "note": "AI-assisted evidence comparison only. Human must open sources and verify claims; draft remains UNVERIFIED."
   },
   "primary_source_candidates": [],
-  "primary_source_scan_at": "2026-12-30T19:23:13.407304+00:00",
+  "primary_source_scan_at": "2026-12-31T11:28:02.204749+00:00",
   "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
 }

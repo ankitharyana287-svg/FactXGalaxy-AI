@@ -1,6 +1,6 @@
 {
   "handoff_id": "trend-oHoUtSgcBm4",
-  "created_at": "2026-12-30T19:02:34.657849+00:00",
+  "created_at": "2026-12-31T11:30:12.668817+00:00",
   "destination": "Video Generator Agent",
   "topic": "Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?",
   "hook": "Socho, hazaaron ton ka rocket aasmaan se wapas aaye aur bina kiske sahare ke seedha zameen par khada ho jaye! Yeh kaise mumkin hai?",
@@ -66,13 +66,13 @@
       "excerpt": "NOAA advances the future of fire detection | National Oceanic and Atmospheric Administration Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting Focus areas: Satellites Weather Topics: wildfires satellite data fire weather wildfire smoke modeling forecasting Share: Share to Twitter Share to Facebook Share by email Print December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud computing technology, NGFS products – including information on heat locations and fire intensity – are rapidly integrated into NOAA Nat"
     },
     {
-      "source_name": "MIT Technology Review",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "domain": "technologyreview.com",
+      "source_name": "ScienceDaily",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "domain": "sciencedaily.com",
       "source_type": "independent_publisher_article",
-      "text_sha256": "94aa8ee1851257682c5c7dc8798d32ded339051a52ba6f2268cc7392f58cb715",
-      "excerpt": "The Download: Science's existential AI crisis and the right to know | MIT Technology Review Skip to Content This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors' interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered \"signals\" that help businesses sell to governments. At the same time, chatbots are making it easier for individu"
+      "text_sha256": "ea1dc99908412bee1ca18ec69f534bcaf23d52ca0bd4399256329f5a6efa3401",
+      "excerpt": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s | ScienceDaily Science News from research organizations Scientists discover how discarded strawberry leaves could help fight Parkinson’s Date: December 30, 2026 Source: Osaka Metropolitan University Summary: Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Discarded strawberry leaves could hold a surprising key to protecting the brain against Parkinson’s disease. Credit: Shutterstock Strawberry growers routinely throw away leaves that could hold unexpected benefits for brain health. A new study suggests that compounds in these discarded leaves could help protect nerve cells from damage associated with Parkinson's disease (PD). Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with symptoms resembling those of Parkinson's. The findings raise the possibility that an overlooked source of agricultural waste could one day play a role in preventing the disease. Millions of people worldwide live with Parkinson's, and that number continues to grow as populations age. The rising prevalence of the disease places an increasing burden on individuals and society. Why Strawberry Leaves Caught Scientists' Attention Scientists believe oxidative stress, which occ"
     }
   ],
   "primary_source_candidates": [],
@@ -82,18 +82,14 @@
       "claim": "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
       "ai_review": {
         "claim": "Do all reusable orbital-class rockets rely exclusively on retro-propulsion for landing, or are aerodynamic surfaces/parachutes also primary factors in certain designs?",
-        "status": "supported",
-        "supporting_source_urls": [
-          "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
-        ],
-        "exact_quote": "1 SpaceX has fully recovered an orbital rocket for the first time CEO Elon Musk said both the ship and booster will fly again.",
-        "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
-        "corroboration_domains": [
-          "technologyreview.com"
-        ],
+        "status": "not_mentioned",
+        "supporting_source_urls": [],
+        "exact_quote": "",
+        "explanation": "No retrieved passage both matched this claim specifically and verified against a cited URL.",
+        "corroboration_domains": [],
         "corroborated_by_two_domains": false
       },
-      "exact_quote_found_in_retrieved_passage": true
+      "exact_quote_found_in_retrieved_passage": false
     },
     {
       "claim": "How do onboard flight computers calculate wind shear variations in real-time during the final seconds of vertical touchdown?",
@@ -106,9 +102,10 @@
         "exact_quote": "Near-real-time NGFS products are also available to the broader user community via the NESDIS Wildland Fire Data Portal .",
         "explanation": "Quote was replaced with a verbatim, claim-specific passage from the exact fetched URL.",
         "corroboration_domains": [
-          "noaa.gov"
+          "noaa.gov",
+          "sciencedaily.com"
         ],
-        "corroborated_by_two_domains": false
+        "corroborated_by_two_domains": true
       },
       "exact_quote_found_in_retrieved_passage": true
     }
@@ -124,13 +121,10 @@
           "exact_passages": []
         },
         {
-          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-          "domain": "technologyreview.com",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": [
-            "1 SpaceX has fully recovered an orbital rocket for the first time CEO Elon Musk said both the ship and booster will fly again.",
-            "( CNBC ) + No other rocket has come close to full reusability."
-          ]
+          "exact_passages": []
         }
       ]
     },
@@ -147,10 +141,12 @@
           ]
         },
         {
-          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-          "domain": "technologyreview.com",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "domain": "sciencedaily.com",
           "source_type": "independent_publisher_article",
-          "exact_passages": []
+          "exact_passages": [
+            "Strawberry Leaves May Fight Parkinson’s Zombie Ants Have a 10-Month Death Grip Popular Sweetener May Increase Stroke Risk Moon Rocks Challenge Earth’s Water Origins Velociraptor’s Hidden Species Revealed The Earth Didn’t Just Crack, It Curved Chimpanzee Empire Descends Into Violence Cosmic Light Could Unmask Dark Matter Trending Topics this week HEALTH & MEDICINE Gastrointestinal Problems Alternative Medicine Kidney Disease MIND & BRAIN Perception Behavior Dementia LIVING & WELL Skin Care Behavior Fitness Strange & Offbeat HEALTH & MEDICINE Popular Sugar Substitute Linked to Brain Cell Damage and Increased Stroke Risk The Mummy’s Curse May Be Real, but It’s Not Supernatural Stanford Scientists Discover a Surprising Seafood That May Reverse Signs of Aging MIND & BRAIN Man Starts Seeing His Cat’s Eyes on Human Faces After Brain Surgery Massive Study of 1.1 Million People Reveals How DNA Helps Shape Your Personality Yale Scientists Develop Brain-Computer Interface That Lets You Play Video Games With Your Mind LIVING & WELL Mice Slept 70% Less After Scientists Switched Off These Brain Cells Alzheimer’s May Have Early Warning Signs Outside the Brain When Your Gut Bacteria Run out of Fib"
+          ]
         }
       ]
     }

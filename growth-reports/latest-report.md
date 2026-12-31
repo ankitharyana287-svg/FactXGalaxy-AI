@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-31T10:55:07.113447+00:00
+- Generated: 2026-12-31T11:23:16.928707+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 44,500 | 7,143.7 | 0.01% | 88.75 |
-| 2 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 841 | 561.7 | 5.23% | 68.56 |
-| 3 | [गोली रुकेगी या नहीं? 😱 #Shorts #BulletproofJacket #Science #3DAnimation #HowItWorks #Facts #Hindi](https://www.youtube.com/shorts/sd1wNvUBCIw) — Naved_Vlogs | 771 | 848.4 | 0.26% | 67.71 |
-| 4 | [पेट्रोल पंप का नोजल टंकी भरते ही अपने आप कैसे रुक जाता है? 😱 \| #ScienceFacts#PetrolPump#Shorts](https://www.youtube.com/shorts/CmP-XmVnZD0) — Meanwhile Info | 364 | 728.0 | 0.27% | 66.19 |
-| 5 | [2 Minute Mein AI Se Happy New Year 2027 Video Banao! 🎉🔥 \| Free AI Trick #Shorts #digitalskillslab](https://www.youtube.com/shorts/GXfQG1J7pqM) — Digital skills lab  | 229 | 458.0 | 3.49% | 64.78 |
-| 6 | [Engineers ने बनाया नकली Tsunami 😱#shorts #viral #facts #tsunami #trending #explore #inspiration](https://www.youtube.com/shorts/-PyVMWNCZVU) — Facts On | 273 | 546.0 | 1.10% | 64.14 |
-| 7 | [अब सड़क के गड्ढों का भी बनेगा बिल! 💸😱 \| Dear Gormint App \| Prithvi Sahu \| Amazing knowledge #shorts](https://www.youtube.com/shorts/-u4vPgONetc) — Prithvi Sahu | 808 | 486.2 | 0.00% | 61.89 |
-| 8 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,806 | 439.1 | 0.43% | 61.30 |
-| 9 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 1,276 | 314.7 | 3.37% | 60.92 |
-| 10 | [समुंदर का पानी खारा क्यों होता है? 🌊🧂 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/DIYvWmzecNM) — KidVerse | 851 | 407.1 | 0.70% | 60.82 |
+| 1 | [Engineers ने बनाया नकली Tsunami 😱#shorts #viral #facts #tsunami #trending #explore #inspiration](https://www.youtube.com/shorts/-PyVMWNCZVU) — Facts On | 745 | 936.1 | 0.40% | 68.83 |
+| 2 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 923 | 469.3 | 7.04% | 68.58 |
+| 3 | [Christmas Dinner Was Fine Until the Potato Helped 😂🥔 #shorts #games #trending #ytshorts #gaming](https://www.youtube.com/shorts/wThVkdoAF4w) — Game Adda | 8,537 | 822.0 | 1.32% | 68.45 |
+| 4 | [पेट्रोल पंप का नोजल टंकी भरते ही अपने आप कैसे रुक जाता है? 😱 \| #ScienceFacts#PetrolPump#Shorts](https://www.youtube.com/shorts/CmP-XmVnZD0) — Meanwhile Info | 731 | 826.2 | 0.41% | 67.59 |
+| 5 | [How to Make Roblox Story Animations for FREE Using AI 😱 \| 1.3K Views on First Short](https://www.youtube.com/shorts/6hfK3PT0OZY) — OFF TUBEZ | 618 | 662.5 | 0.48% | 65.46 |
+| 6 | [गोली रुकेगी या नहीं? 😱 #Shorts #BulletproofJacket #Science #3DAnimation #HowItWorks #Facts #Hindi](https://www.youtube.com/shorts/sd1wNvUBCIw) — Naved_Vlogs | 875 | 634.9 | 0.23% | 64.78 |
+| 7 | [पानी में उंगलियाँ झुर्रीदार क्यों हो जाती हैं असली वजह चौंका देगी! 🖐️💧](https://www.youtube.com/shorts/Siq8GQG4Hdc) — Appeased Appetizers | 176 | 352.0 | 4.54% | 63.21 |
+| 8 | [Waiters in India Wear 5 Cameras to Train Robots #Shorts](https://www.youtube.com/shorts/7OA2SV9jKk4) — Agents Hacks | 661 | 446.9 | 1.21% | 62.26 |
+| 9 | [😱 इंसान का शरीर खुद की मरम्मत कैसे करता है? \| Amazing Human Body Facts 🧬 #shorts](https://www.youtube.com/shorts/fK19efOgt5k) — NAMMUYX4 factu | 276 | 467.8 | 0.00% | 61.50 |
+| 10 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,827 | 435.0 | 0.43% | 61.21 |
 
 ## Weekly content direction
 

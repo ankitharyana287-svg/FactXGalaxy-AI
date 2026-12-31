@@ -1,32 +1,18 @@
 # Research Signals
 
 - Trend candidates: 50
-- Rising score signals since previous run: 4
-- Cooling score signals since previous run: 21
+- Rising score signals since previous run: 10
+- Cooling score signals since previous run: 30
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
 
-### TB 26-11: Woven Fabric for High Oxygen Environments
+### Aloo Sticky Glue Kyun Ban Jata Hai? Mashed Potato Science!
 - Language hint: English_or_Latin
 - Evidence coverage: 100% (not a truth probability)
 - Review disposition: HUMAN_REVIEW_REQUIRED
 - Risk flags: none detected
 - Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
-
-### Copenhagen's Clean Shipping Revolution
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### ChatGPT ka hidden feature jo sab miss karte hain!
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ### Galti se delete hua data? Stop using this trick!
 - Language hint: English_or_Latin
@@ -34,6 +20,20 @@
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
+- Language hint: English_or_Latin
+- Evidence coverage: 50% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Lift Free Fall Myth: Jump Karke Bach Jaoge?
+- Language hint: English_or_Latin
+- Evidence coverage: 100% (not a truth probability)
+- Review disposition: HUMAN_REVIEW_REQUIRED
+- Risk flags: none detected
+- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
 ### Microwave Food Ko Kaise Garam Karta Hai? Science Explained
 - Language hint: English_or_Latin
@@ -49,16 +49,16 @@
 - Risk flags: none detected
 - Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
-### Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
+### ChatGPT ka hidden feature jo sab miss karte hain!
 - Language hint: English_or_Latin
-- Evidence coverage: 100% (not a truth probability)
-- Review disposition: HUMAN_REVIEW_REQUIRED
-- Risk flags: none detected
-- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Lift Free Fall Myth: Jump Karke Bach Jaoge?
+### Ocean Giants ka Yeh Secret Kaise Kaam Karta Hai?
 - Language hint: English_or_Latin
-- Evidence coverage: 50% (not a truth probability)
+- Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.

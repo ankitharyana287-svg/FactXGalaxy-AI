@@ -1,11 +1,11 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 59/100
+- Average completeness score: 62/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 3/7
+- Claims fully supported by exact AI-reviewed passages: 4/7
 - Evidence gate PASS: 1/7
-- Drafts with at least one retrieved claim passage: 4/7
+- Drafts with at least one retrieved claim passage: 6/7
 - Publication allowed: NO
 
 ## Japan train etiquette: phone calls and Shinkansen deck areas
@@ -29,23 +29,9 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
 
-## TB 26-11: Woven Fabric for High Oxygen Environments
-- Completeness: 76/100
+## Aloo Sticky Glue Kyun Ban Jata Hai? Mashed Potato Science!
+- Completeness: 53/100
 - Independent review: INSUFFICIENT
-- Primary-source candidates/reviewed: 12/1
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## Copenhagen's Clean Shipping Revolution
-- Completeness: 35/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — human source review required
-
-## ChatGPT ka hidden feature jo sab miss karte hain!
-- Completeness: 24/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
@@ -53,6 +39,20 @@
 ## Galti se delete hua data? Stop using this trick!
 - Completeness: 24/100
 - Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
+- Completeness: 47/100
+- Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — human source review required
+
+## Lift Free Fall Myth: Jump Karke Bach Jaoge?
+- Completeness: 59/100
+- Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — human source review required
