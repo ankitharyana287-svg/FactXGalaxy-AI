@@ -300,5 +300,12 @@ class ResearchEvidenceGateTests(unittest.TestCase):
         passages = retrieve_passages(claim, "Microwave ovens heat food using electromagnetic waves. A magnetron generates microwaves inside the oven.")
         self.assertEqual(passages, ["A magnetron generates microwaves inside the oven."])
 
+    def test_water_molecule_rotation_and_temperature_rise_is_valid_exact_evidence(self):
+        claim = "Do microwaves cause water molecules in food to vibrate and produce heat?"
+        quote = ("When this energy comes in contact with food, the absorbed energy causes "
+                 "the water molecules in the food to rotate. This movement causes friction "
+                 "between the molecules and produces a rapid rise in temperature.")
+        self.assertTrue(claim_quote_is_semantically_specific(claim, quote))
+
 if __name__ == "__main__":
     unittest.main()
