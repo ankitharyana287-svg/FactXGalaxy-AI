@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-from research_priority import prioritize
+from research_priority import select_review_candidates
 
 DRAFTS = Path("research-drafts")
 INBOX = Path("research-inbox")
@@ -197,17 +197,7 @@ def main():
             pass
     saved = 0
     diagnostics = []
-    recent = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:1]
-    # Always include drafts explicitly queued for a focused evidence audit.
-    priority = []
-    for candidate in DRAFTS.glob("*.json"):
-        try:
-            if json.loads(candidate.read_text(encoding="utf-8")).get("force_research_review"):
-                priority.append(candidate)
-        except Exception:
-            pass
-    priority = prioritize(priority)
-    recent = list(dict.fromkeys(priority + recent))[:1]
+    recent = select_review_candidates(DRAFTS.glob("*.json"), limit=2)
     for path in recent:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
