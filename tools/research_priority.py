@@ -54,5 +54,8 @@ def select_review_candidates(paths, limit=2):
         review = data.get("cross_source_review")
         never_reviewed = not isinstance(review, dict) or not review.get("checked_at")
         eligible.append((0 if never_reviewed else 1, priority_key(path), Path(path)))
-    eligible.sort(key=lambda row: (row[0], row[1]), reverse=False)
-    return [row[2] for row in eligible[:max(0, int(limit))]]
+    eligible.sort(key=lambda row: (row[0], tuple(-v if isinstance(v, (int, float)) else v for v in row[1][:3])))
+    # Re-sort each review-status group by the established priority order.
+    never = prioritize(row[2] for row in eligible if row[0] == 0)
+    retried = prioritize(row[2] for row in eligible if row[0] == 1)
+    return (never + retried)[:max(0, int(limit))]
