@@ -165,7 +165,7 @@ def main():
                 })
             expected_claims = {str(x).strip() for x in claims if str(x).strip()}
             reviewed_claims = {str(x.get("claim", "")).strip() for x in checks if isinstance(x, dict)}
-            enough_evidence = bool(sources and (evidence or primary_evidence)
+            enough_evidence = bool((sources or primary_candidates) and (independent_evidence or primary_evidence)
                                    and all_claims_verified(claims, checks, passages_by_claim))
             package = {
                 "handoff_id": path.stem,
