@@ -62,6 +62,7 @@ def get_text(url, limit=1_500_000):
     raise last
 
 def get_gdelt(query):
+    time.sleep(6)
     params = urllib.parse.urlencode({
         "query": query, "mode": "ArtList", "format": "json",
         "maxrecords": 10, "timespan": "30d", "sort": "HybridRel"
