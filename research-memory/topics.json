@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:25:21.232318+00:00",
+  "updated_at": "2027-01-01T04:42:40.808883+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -9003,6 +9003,68 @@
         "tech"
       ],
       "trend_score_at_first_seen": 3.33
+    },
+    {
+      "title": "Animals Smarter Than Humans?! 😱 #shorts #facts",
+      "first_seen": "2027-01-01T04:42:40.808883+00:00",
+      "source_url": "https://www.youtube.com/shorts/X7dVKvBqa54",
+      "source_video_id": "X7dVKvBqa54",
+      "topic_tokens": [
+        "animals",
+        "facts",
+        "humans",
+        "smarter"
+      ],
+      "trend_score_at_first_seen": 53.7
+    },
+    {
+      "title": "There Is No Night in This City! 😮 #shorts #facts",
+      "first_seen": "2027-01-01T04:42:40.808883+00:00",
+      "source_url": "https://www.youtube.com/shorts/kCOeRgoltN0",
+      "source_video_id": "kCOeRgoltN0",
+      "topic_tokens": [
+        "city",
+        "facts",
+        "in",
+        "night",
+        "no"
+      ],
+      "trend_score_at_first_seen": 45.02
+    },
+    {
+      "title": "Area 51 क्या छिपा है यहाँ?  Hindi Documentary #viral #space #facts#shorts #shortsfeed",
+      "first_seen": "2027-01-01T04:42:40.808883+00:00",
+      "source_url": "https://www.youtube.com/shorts/Eo6kp1PsT_U",
+      "source_video_id": "Eo6kp1PsT_U",
+      "topic_tokens": [
+        "area",
+        "documentary",
+        "facts",
+        "shortsfeed",
+        "space",
+        "क्या",
+        "छिपा",
+        "यहाँ",
+        "है"
+      ],
+      "trend_score_at_first_seen": 5.19
+    },
+    {
+      "title": "3 Dil Wala Jaanwar?! 🐙 Octopus Ka Neela Khoon | Science Facts Hindi #shorts",
+      "first_seen": "2027-01-01T04:42:40.808883+00:00",
+      "source_url": "https://www.youtube.com/shorts/JD8wmiadON8",
+      "source_video_id": "JD8wmiadON8",
+      "topic_tokens": [
+        "dil",
+        "facts",
+        "jaanwar",
+        "khoon",
+        "neela",
+        "octopus",
+        "science",
+        "wala"
+      ],
+      "trend_score_at_first_seen": 0.0
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

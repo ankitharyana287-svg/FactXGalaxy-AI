@@ -1,0 +1,66 @@
+{
+  "title": "Kiya Yeh Janwar Humse Zyada Tez Hain?",
+  "hook": "Kya kuch animals sach mein humans se zyada smart hote hain? Chaliye dekhte hain!",
+  "voiceover": "Kya animals humse zyada intelligent ho sakte hain? Aam taur par hum sochte hain ki human brain sabse advanced hai. Lekin science mein kuch aise experiments samne aaye hain jo is soch ko challenge karte hain. Jaise kuch primates numbers ko yaad rakhne mein humans ko peeche chhod dete hain. Kuch birds tools ka istemal karna aapse behtar janti hain. Iska matlab yeh nahi ki woh humse superior hain, balki yeh dikhata hai ki intelligence ke alag-alag roop hote hain. Har species apne environment ke mutabiq adapt karti hai. Is bare mein aapki kya raaye hai?",
+  "key_points": [
+    "Kuch animal species memory aur pattern recognition mein human speed ko takkar deti hain.",
+    "Intelligence ka matlab sirf human-centric traits nahi hota, balki survival adaptation bhi hai.",
+    "Kuch birds aur primates tools banane aur use karne ki kshamta rakhte hain."
+  ],
+  "caveat": "Yeh daava unverified hai aur animal intelligence par scientific studies ke alag-alag interpretations par adharit hai. Isse absolute comparison nahi maana ja sakta.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Kya animals humse zyada smart hain?",
+      "visual_type": "stock_video",
+      "visual": "A split screen showing a human thinking and a chimpanzee looking curiously at a camera."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Memory test mein hairaan karne wale natije",
+      "visual_type": "animation",
+      "visual": "Animated numbers flashing on a screen quickly, followed by a primate tapping correct spots effortlessly."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Tools ka istemal karne ki kala",
+      "visual_type": "stock_video",
+      "visual": "A crow using a small twig to extract food from a narrow tube."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Intelligence ke alag-alag maane",
+      "visual_type": "graphic",
+      "visual": "An infographic showing different types of intelligence like spatial, memory, and adaptation."
+    }
+  ],
+  "description": "Kya animals human se zyada smart hain? Is video mein hum animal intelligence aur unke alag skills par baat karte hain. Note: Yeh draft unverified claims par adharit hai.",
+  "hashtags": [
+    "#AnimalIntelligence",
+    "#ScienceFacts",
+    "#SmartAnimals",
+    "#HinglishEducation"
+  ],
+  "claims_to_check": [
+    "Kya kuch primates memory tests mein consistently humans se behtar perform karte hain?",
+    "Kya sabhi bird species tools ka istemal natural survival ke liye karti hain?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/X7dVKvBqa54"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/X7dVKvBqa54"
+  ],
+  "trend_reference_title": "Animals Smarter Than Humans?! 😱 #shorts #facts",
+  "trend_reference_channel": "FactoNavee",
+  "trend_score_at_discovery": 53.7,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-X7dVKvBqa54",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2027-01-01T04:45:18.851566+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+}

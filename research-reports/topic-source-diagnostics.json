@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T04:28:01.005092+00:00",
+  "generated_at": "2027-01-01T04:45:18.781264+00:00",
   "drafts": [
     {
-      "draft": "trend-LerO16_Tibg.json",
-      "query": "rapidly blurring the line between real and virtual",
+      "draft": "trend-X7dVKvBqa54.json",
+      "query": "kuch animal species memory",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -13,14 +13,14 @@
       "rejected_low_overlap": 0,
       "claim_specific_searches": [
         {
-          "claim": "Do modern algorithms understand user preferences better than humans understand themselves in specific contexts?",
-          "query": "modern algorithms understand user preferences better humans themselves",
+          "claim": "Kya kuch primates memory tests mein consistently humans se behtar perform karte hain?",
+          "query": "kuch primates memory tests",
           "publisher_results": 0,
           "new_candidates": 0
         },
         {
-          "claim": "Is the line between real and virtual content blurring at an unprecedented rate across all digital platforms?",
-          "query": "the line between real and virtual content blurring",
+          "claim": "Kya sabhi bird species tools ka istemal natural survival ke liye karti hain?",
+          "query": "sabhi bird species tools",
           "publisher_results": 0,
           "new_candidates": 0
         }
@@ -29,7 +29,7 @@
     },
     {
       "draft": "trend-rxIfVJwZipo.json",
-      "query": "tools use karke style visuals horror characters generate",
+      "query": "tools use karke style",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -40,13 +40,13 @@
       "claim_specific_searches": [
         {
           "claim": "Current AI video tools can maintain consistent character models across a 3D horror narrative.",
-          "query": "current tools maintain consistent character models across horror",
+          "query": "current tools maintain consistent",
           "publisher_results": 0,
           "new_candidates": 0
         },
         {
           "claim": "AI-generated video clips can completely replace traditional 3D animation pipelines for independent creators.",
-          "query": "ai-generated clips completely replace traditional animation pipelines for",
+          "query": "ai-generated clips completely replace",
           "publisher_results": 0,
           "new_candidates": 0
         }

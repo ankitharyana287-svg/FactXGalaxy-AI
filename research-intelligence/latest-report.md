@@ -1,31 +1,31 @@
 # Research Intelligence
 
 - Candidates analysed: 20
-- New/non-duplicate candidates: 2
-- Repeat/near-duplicate candidates: 18
+- New/non-duplicate candidates: 4
+- Repeat/near-duplicate candidates: 16
 - YouTube CTR/retention metrics available: no
 - Similarity is a screening signal; human review still needed.
 
-- REPEAT (1.00): **Trending AI New Year Photo Kaise Banaye | New Year 2027 AI Photo Editing #shorts** — trend score 71.12; possible channel matches: 2
-- REPEAT (1.00): **AI Robot Simulation #shorts** — trend score 70.37; possible channel matches: 3
-- REPEAT (1.00): **২০২৭ সালে AI বদলে দেবে পুরো পৃথিবী! 🤖 #ai2027 #shorts #viral #trendingshorts #reels** — trend score 57.3; possible channel matches: 3
-- REPEAT (1.00): **2026 to 2027 Couple AI Video Editing ❤️🔥 | New Year 2027 AI Video Trend** — trend score 56.32; possible channel matches: 3
-- REPEAT (1.00): **Why Can’t Big Tech Just Replace NVIDIA? #shorts #tech #ai #jensenhuang #elonmusk #nvidia #animation** — trend score 52.5; possible channel matches: 3
-- REPEAT (1.00): **Can You Even Trust Live Video Anymore? #AI #Tech #Shorts** — trend score 45.83; possible channel matches: 3
-- NEW (0.46): **🚀 Welcome to RahulVerse26 | AI &amp; Technology 🌎 #Shorts** — trend score 35.65; possible channel matches: 3
-- REPEAT (0.72): **5 Chatgpt Commands #chatgpt #ai #tech #shorts** — trend score 33.31; possible channel matches: 3
-- REPEAT (1.00): **2027: The Future of AI Begins Now 🚀 #artificialintelligence #shorts** — trend score 22.21; possible channel matches: 3
-- REPEAT (1.00): **Happy New year 2027 #ai #phonetipsguru #androidtips #hinditech #tech #shorts** — trend score 19.29; possible channel matches: 3
-- REPEAT (1.00): **Stop Reading PDFs. Let AI Podcast Them #ai #technology #viral #shorts #helpfulcontent** — trend score 13.24; possible channel matches: 3
-- REPEAT (1.00): **How does AI handle physics it hasn&#39;t seen before? #Shorts** — trend score 11.86; possible channel matches: 3
-- REPEAT (1.00): **New Year, New AI Employee 🤖 #shorts #AIAgents #NewYear2027** — trend score 11.27; possible channel matches: 3
-- NEW (0.52): **AI Just Invented A Bizarre New Math! #Shorts #AI #Tech** — trend score 3.33; possible channel matches: 3
-- REPEAT (0.60): **Happy New Year 2027 from MJN AI Tech #Shorts** — trend score 1.12; possible channel matches: 3
-- REPEAT (1.00): **Sparse Autoencoders: Finding Features Inside AI #Shorts** — trend score 0.0; possible channel matches: 3
-- REPEAT (1.00): **FAA strikes deal for potential stake in AI firm Air Space... #shorts** — trend score 0.0; possible channel matches: 2
-- REPEAT (1.00): **नववर्ष 2027 की हार्दिक शुभकामनाएँ | MANOJ AI TECH #Shorts** — trend score 0.0; possible channel matches: 3
-- REPEAT (1.00): **New AI Job: Human Trust #Shorts** — trend score 0.0; possible channel matches: 3
-- REPEAT (0.66): **New AI Job: AI Trainer #Shorts** — trend score 0.0; possible channel matches: 3
+- REPEAT (1.00): **🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts** — trend score 76.53; possible channel matches: 3
+- REPEAT (1.00): **ଏ ଝିଅଟି ସହିତ ଯାହା କଲା 😳😳😳#viral #fact #shorts #youtubeshorts** — trend score 62.52; possible channel matches: 3
+- REPEAT (0.75): **dost Chinese drama Hindi love story 💖 #love #trending #facts #cute#funny #kdrama #bts #shorts #viral** — trend score 60.66; possible channel matches: 3
+- REPEAT (1.00): **Dam ka gate kaise khulta hai? | Engineering Facts in Hindi #shorts #newshorts** — trend score 57.36; possible channel matches: 3
+- NEW (0.48): **Animals Smarter Than Humans?! 😱 #shorts #facts** — trend score 53.7; possible channel matches: 3
+- REPEAT (0.58): **New year 🕛 | Hindi #shorts #trending #facts #islam #viral** — trend score 49.95; possible channel matches: 3
+- REPEAT (1.00): **Factory me sharpener ka sach?😱 #trending #facts #viral** — trend score 47.76; possible channel matches: 3
+- REPEAT (1.00): **क्या धरती के दो चाँद हैं? 🌙 | Mini Moon Facts in Hindi #shorts** — trend score 47.42; possible channel matches: 3
+- REPEAT (1.00): **Coconut Se Pani Ka Pta ? 😁 #viral #facts #trending #animation #shorts** — trend score 46.95; possible channel matches: 3
+- REPEAT (1.00): **Aeroplane ke bathroom mein safety kaisi hoti hai#shorts#facts#trending#Hindi facts 😱😱😱😱😱** — trend score 46.52; possible channel matches: 3
+- REPEAT (1.00): **भारत से 8.5 घंटे पहले New Year 🤯 | 2027 Facts Hindi** — trend score 45.85; possible channel matches: 3
+- REPEAT (1.00): **Superhero Papa 😅 | Indian family| Mummy ko lga current | #factsinhindi #trending #facts #shorts** — trend score 45.39; possible channel matches: 3
+- NEW (0.48): **There Is No Night in This City! 😮 #shorts #facts** — trend score 45.02; possible channel matches: 3
+- REPEAT (0.58): **मच्छर सिर्फ़ आपको ही क्यों काटते हैं? 🦟 #shorts #viral #facts** — trend score 44.36; possible channel matches: 3
+- REPEAT (1.00): **99 में छिपा 6 ढूँढ पाओगे? 🧠 #Shorts #facts #viral** — trend score 42.69; possible channel matches: 3
+- REPEAT (1.00): **एक कागज से चाँद तक का सफर! 🚀 42 Folding Fact #shorts #hindi** — trend score 42.43; possible channel matches: 3
+- REPEAT (1.00): **हर कुछ किलोमीटर पर बोली क्यों बदल जाती है? 🇮🇳 #shorts #viral #facts** — trend score 38.27; possible channel matches: 3
+- REPEAT (0.67): **5 Amazing Facts 😱 नर मछली मादा बन जाती है?! #shorts #viral #youtube #subscribe #facts #hindi** — trend score 29.87; possible channel matches: 2
+- NEW (0.46): **Area 51 क्या छिपा है यहाँ?  Hindi Documentary #viral #space #facts#shorts #shortsfeed** — trend score 5.19; possible channel matches: 3
+- NEW (0.51): **3 Dil Wala Jaanwar?! 🐙 Octopus Ka Neela Khoon | Science Facts Hindi #shorts** — trend score 0.0; possible channel matches: 3
 
 ## Limits
 - Duplicate detection combines exact YouTube source IDs, normalized Hindi/English tokens, token containment and fuzzy title similarity; it can still miss paraphrases.
