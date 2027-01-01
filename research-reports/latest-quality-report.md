@@ -29,20 +29,6 @@
 - Missing fields: none
 - Fact status: RESEARCH EVIDENCE PASS — human review required before publication
 
-## AI Se 3D Horror Stories Banana Kitna Mumkin Hai?
-- Completeness: 24/100
-- Independent review: NOT_REVIEWED
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — evidence requirements not met
-
-## Kiya Yeh Janwar Humse Zyada Tez Hain?
-- Completeness: 18/100
-- Independent review: NOT_REVIEWED
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — evidence requirements not met
-
 ## Kya Humara Ek Aur Moon Hai? 🌙
 - Completeness: 24/100
 - Independent review: NOT_REVIEWED
@@ -50,8 +36,22 @@
 - Missing fields: none
 - Fact status: UNVERIFIED — evidence requirements not met
 
-## Gravity ko Dhokha: Rocket Seedha Land Kaise Hota Hai?
-- Completeness: 47/100
+## AI Se 3D Horror Stories Banana Kitna Mumkin Hai?
+- Completeness: 24/100
+- Independent review: NOT_REVIEWED
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — evidence requirements not met
+
+## Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
+- Completeness: 24/100
+- Independent review: NO_INDEPENDENT_MATCH_FOUND
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — evidence requirements not met
+
+## Kya AI aapki Local Boli samajhta hai?
+- Completeness: 41/100
 - Independent review: INSUFFICIENT
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none

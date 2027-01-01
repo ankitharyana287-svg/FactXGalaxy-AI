@@ -1,32 +1,6 @@
 {
-  "generated_at": "2027-01-01T04:45:18.781264+00:00",
+  "generated_at": "2027-01-01T05:10:07.130652+00:00",
   "drafts": [
-    {
-      "draft": "trend-X7dVKvBqa54.json",
-      "query": "kuch animal species memory",
-      "gdelt_results": 0,
-      "gdelt_allowlisted": 0,
-      "google_news_allowlisted": 0,
-      "bing_news_direct_publisher_urls": 0,
-      "saved_candidates": 0,
-      "official_sources_seeded": 0,
-      "rejected_low_overlap": 0,
-      "claim_specific_searches": [
-        {
-          "claim": "Kya kuch primates memory tests mein consistently humans se behtar perform karte hain?",
-          "query": "kuch primates memory tests",
-          "publisher_results": 0,
-          "new_candidates": 0
-        },
-        {
-          "claim": "Kya sabhi bird species tools ka istemal natural survival ke liye karti hain?",
-          "query": "sabhi bird species tools",
-          "publisher_results": 0,
-          "new_candidates": 0
-        }
-      ],
-      "claim_specific_candidates": 0
-    },
     {
       "draft": "trend-rxIfVJwZipo.json",
       "query": "tools use karke style",
@@ -52,8 +26,34 @@
         }
       ],
       "claim_specific_candidates": 0
+    },
+    {
+      "draft": "trend-raCOfdKVqTQ.json",
+      "query": "earth gravitational pull wajah",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 1,
+      "saved_candidates": 1,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0,
+      "claim_specific_searches": [
+        {
+          "claim": "Do small asteroids frequently enter Earth's orbit and get trapped temporarily as mini-moons?",
+          "query": "small asteroids frequently enter",
+          "publisher_results": 1,
+          "new_candidates": 1
+        },
+        {
+          "claim": "What are the scientific criteria used by astronomers to classify a temporary captured asteroid as a 'mini-moon'?",
+          "query": "are the criteria used",
+          "publisher_results": 1,
+          "new_candidates": 1
+        }
+      ],
+      "claim_specific_candidates": 2
     }
   ],
-  "candidates_saved_this_run": 0,
+  "candidates_saved_this_run": 3,
   "note": "Discovery diagnostics only. Candidate count does not mean article text was fetched or claims were verified."
 }

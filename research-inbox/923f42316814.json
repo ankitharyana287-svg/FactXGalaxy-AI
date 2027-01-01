@@ -1,0 +1,17 @@
+{
+  "id": "923f42316814",
+  "source_name": "phys.org",
+  "title": "Did gravitational tides cause Earth's extinctions?",
+  "feed_summary": "The article discusses a hypothesis that close passages of planetary-mass or dwarf-planet objects could generate strong gravitational tides, triggering giant tsunamis, enhanced volcanism, climate ...",
+  "source_url": "https://phys.org/news/2026-06-gravitational-tides-earth-extinctions.html",
+  "published": "Wed, 24 Jun 2026 17:00:00 GMT",
+  "publisher_domain": "phys.org",
+  "source_type": "independent_publisher_article",
+  "discovery_quality": "topic_specific_candidate",
+  "related_draft": "trend-raCOfdKVqTQ.json",
+  "topic_overlap": 2,
+  "target_claims": [],
+  "discovered_at": "2027-01-01T05:08:59.044578+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a complete article. Fetch the original publisher page and verify exact claim-specific passages."
+}

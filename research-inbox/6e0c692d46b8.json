@@ -1,0 +1,19 @@
+{
+  "id": "6e0c692d46b8",
+  "source_name": "phys.org",
+  "title": "Some small asteroids can abruptly explode",
+  "feed_summary": "Some small asteroids, such as 2023 CX 1, can remain intact until deep in Earth's atmosphere before abruptly disintegrating and releasing nearly all their kinetic energy at once. This sudden ...",
+  "source_url": "https://phys.org/news/2025-09-small-asteroids-abruptly.html",
+  "published": "Wed, 17 Sep 2025 13:44:00 GMT",
+  "publisher_domain": "phys.org",
+  "source_type": "independent_publisher_article",
+  "discovery_quality": "claim_specific_candidate",
+  "related_draft": "trend-raCOfdKVqTQ.json",
+  "topic_overlap": 4,
+  "target_claims": [
+    "Do small asteroids frequently enter Earth's orbit and get trapped temporarily as mini-moons?"
+  ],
+  "discovered_at": "2027-01-01T05:09:34.146959+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a complete article. Fetch the original publisher page and verify exact claim-specific passages."
+}

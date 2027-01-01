@@ -1,0 +1,19 @@
+{
+  "id": "0552f754a0d6",
+  "source_name": "epa.gov",
+  "title": "Criteria used by Regional Response Teams to review emergency plans",
+  "feed_summary": "Title III states that the Regional Response Teams (RRTs) \"may\" review and comment upon an emergency plan. What criteria will the RRT use for reviewing these plans? The National Response Team (NRT) ...",
+  "source_url": "https://www.epa.gov/epcra/criteria-used-regional-response-teams-review-emergency-plans",
+  "published": "Wed, 10 Apr 2019 04:16:00 GMT",
+  "publisher_domain": "epa.gov",
+  "source_type": "independent_publisher_article",
+  "discovery_quality": "claim_specific_candidate",
+  "related_draft": "trend-raCOfdKVqTQ.json",
+  "topic_overlap": 3,
+  "target_claims": [
+    "What are the scientific criteria used by astronomers to classify a temporary captured asteroid as a 'mini-moon'?"
+  ],
+  "discovered_at": "2027-01-01T05:10:06.530039+00:00",
+  "research_status": "needs_human_source_review",
+  "note": "Discovery lead only. RSS text is an excerpt, not a complete article. Fetch the original publisher page and verify exact claim-specific passages."
+}

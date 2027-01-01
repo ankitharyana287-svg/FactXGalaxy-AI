@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2027-01-01T04:42:40.761687+00:00
+- Generated: 2027-01-01T05:06:45.397474+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,7 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 32,988 | 1,954.1 | 0.75% | 76.53 |
-| 2 | [ଏ ଝିଅଟି ସହିତ ଯାହା କଲା 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/Ks8zJ5B3nGg) — rk fact odia | 904 | 517.9 | 0.00% | 62.52 |
-| 3 | [dost Chinese drama Hindi love story 💖 #love #trending #facts #cute#funny #kdrama #bts #shorts #viral](https://www.youtube.com/shorts/f2XhlE7Vn1k) — Md Nabi Alam short  | 928 | 250.5 | 5.39% | 60.66 |
-| 4 | [Dam ka gate kaise khulta hai? \| Engineering Facts in Hindi #shorts #newshorts](https://www.youtube.com/shorts/A6PzO-Eizhc) — Wonderful gyan | 4,129 | 263.1 | 1.60% | 57.36 |
-| 5 | [Animals Smarter Than Humans?! 😱 #shorts #facts](https://www.youtube.com/shorts/X7dVKvBqa54) — FactoNavee | 222 | 213.8 | 0.00% | 53.70 |
-| 6 | [New year 🕛 \| Hindi #shorts #trending #facts #islam #viral](https://www.youtube.com/shorts/AmCfM2PH9Tc) — Usaid Butt | 779 | 64.8 | 8.09% | 49.95 |
-| 7 | [Factory me sharpener ka sach?😱 #trending #facts #viral](https://www.youtube.com/shorts/2x1iEUceb4o) — FACTO_hack | 1,507 | 104.2 | 1.19% | 47.76 |
-| 8 | [क्या धरती के दो चाँद हैं? 🌙 \| Mini Moon Facts in Hindi #shorts](https://www.youtube.com/shorts/raCOfdKVqTQ) — Soch Upgrade | 1,603 | 102.1 | 1.06% | 47.42 |
-| 9 | [Coconut Se Pani Ka Pta ? 😁 #viral #facts #trending #animation #shorts](https://www.youtube.com/shorts/8FNbsckaVjQ) — FACTORA  | 1,179 | 90.5 | 1.78% | 46.95 |
-| 10 | [Aeroplane ke bathroom mein safety kaisi hoti hai#shorts#facts#trending#Hindi facts 😱😱😱😱😱](https://www.youtube.com/shorts/UdEGY-Z23Yw) — Video Kosh  | 1,250 | 95.7 | 0.80% | 46.52 |
+Trend report not available in this run.
 
 ## Weekly content direction
 
