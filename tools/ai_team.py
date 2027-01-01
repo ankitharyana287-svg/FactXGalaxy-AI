@@ -159,6 +159,8 @@ def main():
         "> AI output is a draft only. A human must verify every factual claim and approve the final script.", ""
     ]
     used = 0
+    completed_providers = []
+    skipped_providers = []
     for title, fn, prompt in jobs:
         out += ["## " + title, ""]
         try:
@@ -166,7 +168,9 @@ def main():
             if answer:
                 out += [answer, ""]
                 used += 1
+                completed_providers.append(title)
             else:
+                skipped_providers.append(title)
                 out += ["Skipped: API credentials are not configured.", ""]
         except Exception as exc:
             skipped_providers.append(title)
