@@ -1,0 +1,67 @@
+{
+  "title": "Kya AI Hamari Reality Badal Raha Hai?",
+  "hook": "Socho, agar kal subah aapka favorite content creator asli insaan hi na ho?",
+  "voiceover": "Aaj kal AI technology itni tezi se badal rahi hai ki real aur virtual ki beech ki line blur hoti jaa rahi hai. Hum aisi duniya ki taraf badh rahe hain jahan algorithms humari preferences ko humse behtar samajhte hain. Lekin kya yeh digital evolution humare liye ek helpful tool hai, ya hum ek aise maze mein fas rahe hain jisse bahar nikalna mushkil hoga? Is naye tech era mein, critical thinking rakhna sabse zaroori ho gaya hai. Har nayi cheez jo screen par dikhti hai, use blind trust karne se pehle sochna padega ki iske peeche ka sach kya hai.",
+  "key_points": [
+    "AI technology is rapidly blurring the line between real and virtual content.",
+    "Algorithms understand user preferences deeply, raising questions about digital autonomy.",
+    "Critical thinking is essential to evaluate the digital media we consume daily."
+  ],
+  "caveat": "Tech trends and AI capabilities evolve quickly; specific impacts on human behavior and digital autonomy require ongoing empirical observation.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Real vs Virtual world",
+      "visual_type": "stock video",
+      "visual": "A split-screen showing a person looking at a glowing smartphone on one side and a futuristic digital interface on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Algorithms at work",
+      "visual_type": "animation",
+      "visual": "Abstract data streams and glowing code flowing across the screen, forming abstract human silhouettes."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Questioning reality",
+      "visual_type": "stock video",
+      "visual": "A close-up of a thoughtful person looking at a laptop screen reflecting complex code patterns."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "The future of tech",
+      "visual_type": "motion graphics",
+      "visual": "A minimalist graphic balancing a human brain icon and a microchip icon with a blinking question mark."
+    }
+  ],
+  "description": "Explore the shifting boundaries of AI and digital reality. Are we in control of technology, or is technology shaping our perception? Let's discuss in the comments!",
+  "hashtags": [
+    "#TechTrends",
+    "#ArtificialIntelligence",
+    "#FutureTech",
+    "#DigitalEra",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Do modern algorithms understand user preferences better than humans understand themselves in specific contexts?",
+    "Is the line between real and virtual content blurring at an unprecedented rate across all digital platforms?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/LerO16_Tibg"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/LerO16_Tibg"
+  ],
+  "trend_reference_title": "🚀 Welcome to RahulVerse26 | AI &amp; Technology 🌎 #Shorts",
+  "trend_reference_channel": "RahulVerse26",
+  "trend_score_at_discovery": 35.65,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-LerO16_Tibg",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval.",
+  "primary_source_candidates": [],
+  "primary_source_scan_at": "2027-01-01T04:28:01.126035+00:00",
+  "primary_source_scan_note": "Links are candidate original evidence only. They are not verified until the page is fetched, its methodology/context is read, and exact claim support is checked."
+}

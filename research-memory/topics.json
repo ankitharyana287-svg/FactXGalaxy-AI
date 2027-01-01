@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:03:45.954937+00:00",
+  "updated_at": "2027-01-01T04:25:21.232318+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -8972,6 +8972,37 @@
         "trust"
       ],
       "trend_score_at_first_seen": 0.0
+    },
+    {
+      "title": "🚀 Welcome to RahulVerse26 | AI &amp; Technology 🌎 #Shorts",
+      "first_seen": "2027-01-01T04:25:21.232318+00:00",
+      "source_url": "https://www.youtube.com/shorts/LerO16_Tibg",
+      "source_video_id": "LerO16_Tibg",
+      "topic_tokens": [
+        "ai",
+        "amp",
+        "rahulverse26",
+        "technology",
+        "to",
+        "welcome"
+      ],
+      "trend_score_at_first_seen": 35.65
+    },
+    {
+      "title": "AI Just Invented A Bizarre New Math! #Shorts #AI #Tech",
+      "first_seen": "2027-01-01T04:25:21.232318+00:00",
+      "source_url": "https://www.youtube.com/shorts/sVN4YtKTNi4",
+      "source_video_id": "sVN4YtKTNi4",
+      "topic_tokens": [
+        "ai",
+        "bizarre",
+        "invented",
+        "just",
+        "math",
+        "new",
+        "tech"
+      ],
+      "trend_score_at_first_seen": 3.33
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

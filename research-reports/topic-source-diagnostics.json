@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T04:06:04.359511+00:00",
+  "generated_at": "2027-01-01T04:28:01.005092+00:00",
   "drafts": [
     {
-      "draft": "trend-Ajku4z3aCp4.json",
-      "query": "magnetron generates microwaves inside microwave oven make water",
+      "draft": "trend-LerO16_Tibg.json",
+      "query": "rapidly blurring the line between real and virtual",
       "gdelt_results": 0,
       "gdelt_allowlisted": 0,
       "google_news_allowlisted": 0,
@@ -13,20 +13,40 @@
       "rejected_low_overlap": 0,
       "claim_specific_searches": [
         {
-          "claim": "Does a magnetron inside a microwave oven produce microwaves?",
-          "query": "magnetron inside microwave oven produce microwaves",
+          "claim": "Do modern algorithms understand user preferences better than humans understand themselves in specific contexts?",
+          "query": "modern algorithms understand user preferences better humans themselves",
           "publisher_results": 0,
           "new_candidates": 0
         },
         {
-          "claim": "Do microwaves cause water molecules in food to rotate and generate heat?",
-          "query": "microwaves cause water molecules food rotate and generate",
+          "claim": "Is the line between real and virtual content blurring at an unprecedented rate across all digital platforms?",
+          "query": "the line between real and virtual content blurring",
+          "publisher_results": 0,
+          "new_candidates": 0
+        }
+      ],
+      "claim_specific_candidates": 0
+    },
+    {
+      "draft": "trend-rxIfVJwZipo.json",
+      "query": "tools use karke style visuals horror characters generate",
+      "gdelt_results": 0,
+      "gdelt_allowlisted": 0,
+      "google_news_allowlisted": 0,
+      "bing_news_direct_publisher_urls": 0,
+      "saved_candidates": 0,
+      "official_sources_seeded": 0,
+      "rejected_low_overlap": 0,
+      "claim_specific_searches": [
+        {
+          "claim": "Current AI video tools can maintain consistent character models across a 3D horror narrative.",
+          "query": "current tools maintain consistent character models across horror",
           "publisher_results": 0,
           "new_candidates": 0
         },
         {
-          "claim": "Do foods with higher water content, such as vegetables, cook faster in microwave ovens?",
-          "query": "foods higher water content such vegetables cook faster",
+          "claim": "AI-generated video clips can completely replace traditional 3D animation pipelines for independent creators.",
+          "query": "ai-generated clips completely replace traditional animation pipelines for",
           "publisher_results": 0,
           "new_candidates": 0
         }
