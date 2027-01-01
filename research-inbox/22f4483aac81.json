@@ -9,6 +9,6 @@
   "publisher_domain": "science.nasa.gov",
   "discovery_quality": "recent_source_linked_lead",
   "discovered_at": "2027-01-01T02:59:48.183258+00:00",
-  "research_status": "needs_human_source_review",
+  "research_status": "draft_created_needs_human_review",
   "note": "Lead only. Open the source, confirm the claims and context, then write a separate approved content-queue brief."
 }

@@ -1,0 +1,64 @@
+{
+  "title": "Kya Hum Sach Mein Cosmos Ki Bhasha Samajh Sakte Hain?",
+  "hook": "Kya universe ka bhi apna ek math aur language hai, ya hum bas patterns dekh kar khud ko bewakoof bana rahe hain?",
+  "voiceover": "Socho, agar universe ki koi apni bhasha ho, toh woh kya hogi? Hum aksar dekhte hain ki galaxies ke spiral aur shells ke patterns mein ek jaisa mathematical ratio milta hai. Lekin kya ye sach mein kisi cosmic design ka hissa hai, ya hamara dimaag hi random cheezon mein order dhoondhne ki koshish karta hai? Science mein isko 'patternicity' kehte hain – jahan hum wahan bhi connections dekh lete hain jahan kuch nahi hota. Jab tak humare paas strict empirical data aur independent verification na ho, tab tak ye sirf ek fascinating coincidence bhi ho sakta hai. Kya aapko lagta hai ki math nature ka sach hai, ya sirf hamari banayi hui ek language?",
+  "key_points": [
+    "Nature mein kai jagah similar mathematical patterns (jaise spirals) dikhayi dete hain.",
+    "Patternicity hamare dimaag ki woh tendency hai jo random cheezon mein bhi meaning dhoondhti hai.",
+    "Scientific claim ko verify karne ke liye strict evidence aur peer-reviewed data ki zaroorat hoti hai."
+  ],
+  "caveat": "Mathematical patterns in nature are often fascinating, but whether they represent a fundamental cosmic language or are just cognitive biases of human perception requires careful scientific validation.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Cosmic patterns vs Human perception",
+      "visual_type": "Stock Footage",
+      "visual": "A split screen showing a spiral galaxy on one side and a human brain glowing with neural connections on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Do we see order where there is none?",
+      "visual_type": "Motion Graphics",
+      "visual": "Random dots on a screen connecting themselves into a recognizable shape automatically, highlighting the concept of pattern recognition."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "The role of empirical science",
+      "visual_type": "Stock Footage",
+      "visual": "A scientist looking intently through a microscope or at complex data graphs on a computer screen in a dimly lit lab."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "What do you think?",
+      "visual_type": "Text Animation",
+      "visual": "Bold Hinglish text on a dark gradient background: 'Is math a universal truth or human invention?' with a subtle question mark animation."
+    }
+  ],
+  "description": "Explore the fine line between actual cosmic laws and human cognitive bias. Does nature truly speak in mathematics, or are we just seeing patterns that aren't there? Let's dive into the science of perception.",
+  "hashtags": [
+    "#Science",
+    "#Knowledge",
+    "#Cosmos",
+    "#CriticalThinking",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Is 'patternicity' universally accepted in cognitive psychology as the sole explanation for mathematical occurrences in nature?",
+    "To what extent do fundamental physical laws dictate specific visual patterns across different scales of the universe?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/U0nOgJXE3tM"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/U0nOgJXE3tM"
+  ],
+  "trend_reference_title": "Science Knowledge||#knowledge#entertainment#shorts",
+  "trend_reference_channel": "Science Cover",
+  "trend_score_at_discovery": 31.34,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-U0nOgJXE3tM",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+}

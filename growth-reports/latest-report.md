@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2027-01-01T03:19:41.725302+00:00
+- Generated: 2027-01-01T03:40:53.205277+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 32,857 | 2,120.1 | 0.74% | 77.34 |
-| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 13,788 | 935.5 | 3.98% | 72.40 |
-| 3 | [Trending AI New Year Photo Kaise Banaye \| New Year 2027 AI Photo Editing #shorts](https://www.youtube.com/shorts/nqKVzpm6Cjo) — Technical Rohit Vyas | 1,533 | 879.3 | 1.11% | 68.91 |
-| 4 | [60 Ton Ka Tank Kaise Kaam Karta Hai? 😱 #shorts #tank](https://www.youtube.com/shorts/JCCeVERgBig) — sOeTenT | 941 | 856.2 | 0.00% | 67.54 |
-| 5 | [AI Robot Simulation #shorts](https://www.youtube.com/shorts/5JIIneq-IgQ) — সত্যচিত্র | 300 | 600.0 | 0.00% | 63.99 |
-| 6 | [China hospitals ! #travel](https://www.youtube.com/shorts/pIqxg6fUA20) — Nk facts | 320 | 561.3 | 0.00% | 63.32 |
-| 7 | [dost Chinese drama Hindi love story 💖 #love #trending #facts #cute#funny #kdrama #bts #shorts #viral](https://www.youtube.com/shorts/f2XhlE7Vn1k) — Md Nabi Alam short  | 646 | 278.3 | 6.50% | 62.82 |
-| 8 | [ଏ ଝିଅଟି ସହିତ ଯାହା କଲା 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/Ks8zJ5B3nGg) — rk fact odia | 239 | 478.0 | 0.00% | 61.72 |
-| 9 | [3D Shortss 🔥 \| Best AI Animated Stories \| Hindi 3D Shorts #3danimation #aistories](https://www.youtube.com/shorts/BLh8fY5kWYU) — 3D Shortss | 483 | 265.9 | 4.35% | 60.22 |
-| 10 | [Sirf Ek jump mein Pura Solar System? 8 planet ka journey 🪐#shorts](https://www.youtube.com/shorts/CAZXmx1zCcM) — BeyondThefact | 342 | 347.3 | 0.00% | 58.53 |
+| 1 | [AI Robot Simulation #shorts](https://www.youtube.com/shorts/5JIIneq-IgQ) — সত্যচিত্র | 941 | 1,381.8 | 0.00% | 72.32 |
+| 2 | [Trending AI New Year Photo Kaise Banaye \| New Year 2027 AI Photo Editing #shorts](https://www.youtube.com/shorts/nqKVzpm6Cjo) — Technical Rohit Vyas | 1,800 | 858.3 | 0.94% | 68.51 |
+| 3 | [60 Ton Ka Tank Kaise Kaam Karta Hai? 😱 #shorts #tank](https://www.youtube.com/shorts/JCCeVERgBig) — sOeTenT | 1,013 | 697.3 | 0.00% | 65.49 |
+| 4 | [3D Shortss 🔥 \| Best AI Animated Stories \| Hindi 3D Shorts #3danimation #aistories](https://www.youtube.com/shorts/BLh8fY5kWYU) — 3D Shortss | 576 | 265.4 | 3.82% | 59.67 |
+| 5 | [L&#39;ultimo Capodanno degli umani? 🎆 #shorts](https://www.youtube.com/shorts/sImJ4U-_kmM) — Danila Kardin | 266 | 128.2 | 9.02% | 57.63 |
+| 6 | [2026 to 2027 Couple AI Video Editing ❤️🔥 \| New Year 2027 AI Video Trend](https://www.youtube.com/shorts/aTzg3Kkthko) — Prompt View | 200 | 249.0 | 1.50% | 56.71 |
+| 7 | [২০২৭ সালে AI বদলে দেবে পুরো পৃথিবী! 🤖 #ai2027 #shorts #viral #trendingshorts #reels](https://www.youtube.com/shorts/ALmQjZABP8U) — Arafat Ai Video | 395 | 250.7 | 0.00% | 55.28 |
+| 8 | [हवाई जहाज की खिड़कियाँ गोल क्यों होती हैं? 😱✈️ \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/671F9kQ-Rg0) — Tavren | 484 | 152.2 | 3.10% | 53.42 |
+| 9 | [Scientists Painted Fake Eyes on a Peacock 😱🦚 \| Female Peacocks Attracted అయ్యాయా?#shorts](https://www.youtube.com/shorts/GM1Z1XHa3Yg) — Infoo_Sphere | 2,237 | 189.5 | 0.40% | 52.90 |
+| 10 | [Why Can’t Big Tech Just Replace NVIDIA? #shorts #tech #ai #jensenhuang #elonmusk #nvidia #animation](https://www.youtube.com/shorts/h2-LOxpOIn4) — SAFIRANG FILMS | 1,580 | 157.8 | 2.21% | 52.89 |
 
 ## Weekly content direction
 

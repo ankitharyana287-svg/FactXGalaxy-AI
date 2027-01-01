@@ -1,8 +1,8 @@
 # Research Signals
 
-- Trend candidates: 50
-- Rising score signals since previous run: 6
-- Cooling score signals since previous run: 36
+- Trend candidates: 40
+- Rising score signals since previous run: 2
+- Cooling score signals since previous run: 19
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
@@ -14,42 +14,14 @@
 - Risk flags: none detected
 - Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
-### Artemis III SLS Short Stack Rolls Out
+### What’s Up: January 2027 Skywatching Tips from NASA
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Jab AI khud ko insaan samajhne lage!
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Kya Humara Ek Aur Moon Hai? 🌙
-- Language hint: English_or_Latin
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### Aloo Sticky Glue Kyun Ban Jata Hai? Mashed Potato Science!
-- Language hint: English_or_Latin
-- Evidence coverage: 100% (not a truth probability)
-- Review disposition: HUMAN_REVIEW_REQUIRED
-- Risk flags: none detected
-- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
-
-### Galti se delete hua data? Stop using this trick!
+### Kya Hum Sach Mein Cosmos Ki Bhasha Samajh Sakte Hain?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
@@ -70,7 +42,35 @@
 - Risk flags: none detected
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### AI Se 3D Horror Stories Banana Kitna Mumkin Hai?
+### 20 मंजिला तैरता शहर: इतने बड़े जहाज़ की नींव ज़मीन पर नहीं, बल्कि पानी में या ड्राई डॉक में कैसे रखी जाती है?
+- Language hint: Hindi_or_Devanagari
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Naam Ke Initials Aur Personality: Science Kya Kehti Hai?
+- Language hint: English_or_Latin
+- Evidence coverage: 100% (not a truth probability)
+- Review disposition: HUMAN_REVIEW_REQUIRED
+- Risk flags: none detected
+- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
+
+### Extreme Spice Se Body Me Kya Hota Hai? 🌶️
+- Language hint: English_or_Latin
+- Evidence coverage: 50% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: none detected
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Kya Humara Ek Aur Moon Hai? 🌙
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Agle Saal 2027 Ka AI Photo Abhi Kaise Banaye? 🤯
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW

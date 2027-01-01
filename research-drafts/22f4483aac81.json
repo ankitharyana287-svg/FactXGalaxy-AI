@@ -1,0 +1,67 @@
+{
+  "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+  "hook": "January 2027 ke skywatching highlights: Ek Supermoon, Quadrantid meteor shower, aur Comet Encke!",
+  "voiceover": "January 2027 mein skywatching ke liye taiyar ho jao! Jan 3rd ko sunrise se pehle crescent Moon ke paas Venus chamkega, kyunki yeh greatest western elongation par hoga. Phir, January 3 aur 4 ki raat ko Quadrantid meteor shower peak par hoga, jismein 2003 EH1 asteroid ke dust trail se meteors dikhenge. January 22nd ko 2027 ka sabse close full Moon yaani supermoon dikhega, jismein aap telescope se Kircher aur Schomberger craters dekh sakte hain. Aur late January yaani Jan 23 se 25 tak, sunset ke baad western sky mein Comet Encke ko spot karne ka mauka milega!",
+  "key_points": [
+    "Jan 3: Venus shines near the crescent Moon at greatest western elongation.",
+    "Jan 3-4: Quadrantid meteor shower peaks from asteroid 2003 EH1 dust trail.",
+    "Jan 22: The closest full Moon (supermoon) of 2027 with views of Kircher and Schomberger craters.",
+    "Jan 23-25: Comet Encke visible low in the western sky after sunset using a telescope."
+  ],
+  "caveat": "Yeh information sirf provided NASA source text par आधारित hai aur unverified hai.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "January 2027 Skywatching Highlights",
+      "visual_type": "science",
+      "visual": "NASA skywatching animation showing the January night sky."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Jan 3: Venus near Crescent Moon",
+      "visual_type": "science",
+      "visual": "Graphic showing Venus shining near the crescent Moon before sunrise."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Jan 3-4: Quadrantid Meteor Shower",
+      "visual_type": "science",
+      "visual": "Meteors streaking across a dark night sky."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Jan 22: Supermoon of 2027",
+      "visual_type": "science",
+      "visual": "Close-up view of the full Moon highlighting southern craters."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Jan 23-25: Comet Encke",
+      "visual_type": "science",
+      "visual": "Sky chart graphic highlighting Comet Encke in the western dusk sky."
+    }
+  ],
+  "description": "NASA ke January 2027 skywatching tips ke anusaar, is mahine Venus, Quadrantid meteor shower, 2027 ka sabse close supermoon, aur Comet Encke dekhne ko milenge.",
+  "hashtags": "#NASA #Skywatching #Astronomy #Supermoon #MeteorShower #Space #January2027",
+  "claims_to_check": [
+    "Venus reaches greatest western elongation on January 3, 2027.",
+    "Quadrantid meteor shower peaks between Jan 3 and 4 from asteroid 2003 EH1.",
+    "The closest full Moon of 2027 occurs on January 22.",
+    "Comet Encke is visible low in the west from Jan 23 to 25, 2027."
+  ],
+  "sources": [
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+  ],
+  "source_name": "NASA",
+  "source_title": "What’s Up: January 2027 Skywatching Tips from NASA",
+  "research_model": "Gemini",
+  "source_text_sha256": "16eaff0e56878650156548062d2f1c178f3305e54c7a342c2449a573ffcb9af8",
+  "source_fetched_at": "2027-01-01T03:41:08.230305+00:00",
+  "source_domain": "science.nasa.gov",
+  "source_published": "2026-12-31T17:00:05+00:00",
+  "source_excerpt": "What’s Up: January 2027 Skywatching Tips from NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago 1 min read Astronauts Complete Spacewalk, Restore Station Cooling Functionality article 2 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets ",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "22f4483aac81",
+  "draft_id": "7aff37441d54"
+}
