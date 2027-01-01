@@ -77,6 +77,9 @@ def get_bing_news(query):
     for item in root.findall(".//item")[:15]:
         title = html.unescape((item.findtext("title") or "").strip())
         link = html.unescape((item.findtext("link") or "").strip())
+        wrapped = urllib.parse.parse_qs(urlparse(link).query).get("url")
+        if urlparse(link).hostname in {"bing.com", "www.bing.com"} and wrapped:
+            link = wrapped[0]
         summary = re.sub(r"<[^>]+>", " ", item.findtext("description") or "")
         summary = re.sub(r"\s+", " ", html.unescape(summary)).strip()
         host = publisher_domain(link)
@@ -217,7 +220,7 @@ def main():
             official_seeded = add_official_topic_sources(draft, path, seen)
             if len(query_terms) < 2:
                 continue
-            query = " ".join(query_terms[:8])
+            query = " ".join(query_terms[:4])
             found = []
             gdelt_total = 0
             gdelt_allowed = 0
@@ -272,7 +275,7 @@ def main():
                 claim_terms = list(dict.fromkeys(terms(claim)))
                 if len(claim_terms) < 2:
                     continue
-                claim_query = " ".join(claim_terms[:8])
+                claim_query = " ".join(claim_terms[:4])
                 claim_rows = []
                 try:
                     claim_rows = get_bing_news(claim_query)
