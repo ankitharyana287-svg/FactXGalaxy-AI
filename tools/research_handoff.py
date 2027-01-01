@@ -25,11 +25,13 @@ def quote_is_grounded(quote, passages):
 
 
 def collect_reviewed_sources(review):
-    """Keep independent corroboration distinct from primary-source review."""
+    """Collect fetched claim evidence while keeping source roles explicit."""
     independent = review.get("independent_sources", [])
     primary = review.get("primary_sources_reviewed", [])
+    passage_rows = review.get("retrieved_passages_by_claim", [])
     independent = independent if isinstance(independent, list) else []
     primary = primary if isinstance(primary, list) else []
+    passage_rows = passage_rows if isinstance(passage_rows, list) else []
 
     def safe_rows(rows):
         return [
@@ -37,13 +39,28 @@ def collect_reviewed_sources(review):
             if isinstance(item, dict) and safe_url(item.get("url"))
         ]
 
+    # Claim-level fetched passages are the evidence actually used to corroborate
+    # claims. The summary independent_sources field can be incomplete.
+    fetched = []
+    for row in passage_rows:
+        if isinstance(row, dict) and isinstance(row.get("sources"), list):
+            fetched.extend(
+                source for source in row["sources"]
+                if isinstance(source, dict)
+                and source.get("exact_passages")
+                and safe_url(source.get("url"))
+            )
+
     independent = safe_rows(independent)
     primary = safe_rows(primary)
-    combined = {}
-    for item in independent + primary:
-        combined[item["url"]] = item
-    return independent, primary, list(combined.values())
-
+    # Keep only records with claim-specific fetched passages in evidence.
+    evidence_by_url = {}
+    for item in safe_rows(independent + fetched):
+        evidence_by_url[item["url"]] = item
+    primary_by_url = {item["url"]: item for item in primary}
+    reviewed_by_url = dict(evidence_by_url)
+    reviewed_by_url.update(primary_by_url)
+    return list(evidence_by_url.values()), list(primary_by_url.values()), list(reviewed_by_url.values())
 
 def claim_quote_is_source_grounded(check, source_rows):
     claim = check.get("claim", "")
