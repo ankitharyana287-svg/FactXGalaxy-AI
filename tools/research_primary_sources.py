@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from datetime import datetime, timezone
 
-from research_priority import prioritize
+from research_priority import select_review_candidates
 
 DRAFTS = Path("research-drafts")
 INBOX = Path("research-inbox")
@@ -55,17 +55,7 @@ class Links(HTMLParser):
 
 def main():
     found = 0
-    recent_drafts = sorted(DRAFTS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:1]
-    # Always include drafts explicitly queued for a focused evidence audit.
-    priority = []
-    for candidate in DRAFTS.glob("*.json"):
-        try:
-            if json.loads(candidate.read_text(encoding="utf-8")).get("force_research_review"):
-                priority.append(candidate)
-        except Exception:
-            pass
-    priority = prioritize(priority)
-    recent_drafts = list(dict.fromkeys(priority + recent_drafts))[:1]
+    recent_drafts = select_review_candidates(DRAFTS.glob("*.json"), limit=2)
     for path in recent_drafts:
         try:
             draft = json.loads(path.read_text(encoding="utf-8"))
