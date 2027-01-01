@@ -37,6 +37,7 @@ on:
       - "tools/research_intelligence.py"
       - "tools/research_signals.py"
       - "tests/test_research_signals.py"
+      - "tests/test_research_handoff.py"
       - "content-queue/*.json"
       - "research-drafts/*.json"
       - ".github/workflows/daily-factory.yml"
