@@ -1,0 +1,65 @@
+{
+  "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+  "hook": "Australia once ruled by giant, land-hunting, and dwarf crocodiles? Kya hua inke saath?",
+  "voiceover": "Did you know Australia was once dominated by a bizarre family of crocodilians called mekosuchines? For over 50 million years, they were the apex predators! Kuch giants the, toh kuch island-dwelling dwarf species jo land par hunt karte the with blade-like serrated teeth! Mainlands par ye fossils me milte hain aur extinct ho gaye. Lekin islands jaise New Caledonia aur Vanuatu me ye humans ke aane ke baad disappear hue. Was it direct or indirect human involvement? Evidence kehta hai ki dwarf statures aur terrestrial life ki wajah se ye easy targets the! Prehistoric past ek warning hai future ke liye.",
+  "key_points": [
+    "Mekosuchines ruled Australasia for over 50 million years as apex predators.",
+    "Included giant semi-aquatic predators, island dwarfs, and land hunters with serrated teeth.",
+    "Island species in New Caledonia and Vanuatu went extinct within centuries of human settlement.",
+    "Their small size and land-based habits made them accessible to human hunters."
+  ],
+  "caveat": "While remains were found with human artifacts and middens, definitive proof of human-caused extinction is still elusive.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Bizarre ancient crocs ruled Australia!",
+      "visual_type": "science",
+      "visual": "Illustration of prehistoric prehistoric mekosuchines in ancient Australian landscape."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Land hunters with blade-like teeth!",
+      "visual_type": "science",
+      "visual": "Graphic highlighting sharp, serrated teeth of a land-dwelling crocodile."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Island dwarfs faced human arrival.",
+      "visual_type": "science",
+      "visual": "Map pointing to islands like New Caledonia, Vanuatu, and Fiji."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Extinct within centuries of settlement.",
+      "visual_type": "science",
+      "visual": "Fossil bones discovered near archaeological human middens."
+    }
+  ],
+  "description": "Discover how bizarre prehistoric crocodiles ruled Australasia for 50 million years before disappearing following human settlement on islands.",
+  "hashtags": [
+    "#Prehistoric",
+    "#Crocodiles",
+    "#Australia",
+    "#Fossils",
+    "#ScienceNews"
+  ],
+  "claims_to_check": [
+    "Mekosuchines ruled Australasia for more than 50 million years.",
+    "Island mekosuchines in New Caledonia and Vanuatu went extinct within centuries of human settlement."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+  "research_model": "Gemini",
+  "source_text_sha256": "b0e1934bf5bbbc14d7484f035bfa9077542ece9adc4c88f0f8d78afbcff40f25",
+  "source_fetched_at": "2027-01-01T03:01:37.260593+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-31T09:07:41+00:00",
+  "source_excerpt": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them? | ScienceDaily Science News from research organizations Bizarre crocodiles ruled Australia for 50 million years. What happened to them? Date: December 31, 2026 Source: The Conversation Summary: Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have reconstructed a lost world of bizarre prehistoric crocodiles, some of which may have been driven to extinction by humans. Credit: Jorgo Ristevski, CC BY The sight of a saltwater crocodile basking on a mudbank is one of the most iconic and intimidating images of northern Australia. Yet the crocodiles that inhabit the region today are just the survivors of a much richer and stranger lost world. Until recently, Australasia was home not just to the familiar crocodiles found in tropical waterways, but also to a unique cast of crocs",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "ceb046aba412",
+  "draft_id": "7447ea65a032"
+}

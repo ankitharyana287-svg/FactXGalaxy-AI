@@ -1,0 +1,71 @@
+{
+  "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+  "hook": "Kya plants ke paas hai cancer se ladne ka secret recipe? Scientists ne ek bada raaz khola hai!",
+  "voiceover": "Kya plants ke paas hai cancer se ladne ka secret recipe? Scientists ne ek bada raaz khola hai! UBC Okanagan ke researchers ne decode kar liya hai ki kaise tropical plants ek rare compound, mitraphylline, banate hain. Yeh compound spirooxindole alkaloids family se hai, jiske paas promising anticancer aur anti-inflammatory properties hain. Pehle yeh plants mein bahut kam quantity mein milta tha aur lab mein banana mushkil tha. Lekin ab, scientists ne do aise enzymes discover kiye hain jo milkar is complex 3D twisted structure ko banate hain. Yeh green chemistry approach future medicines ke liye sustainable production ka rasta khol sakti hai!",
+  "key_points": [
+    "UBC Okanagan researchers decoded how plants produce mitraphylline, a rare compound with anticancer and anti-inflammatory properties.",
+    "Mitraphylline belongs to spirooxindole alkaloids, known for complex twisted 3D structures.",
+    "Researchers identified two enzymes working together like an assembly line to build this molecule.",
+    "Discovery provides a green chemistry blueprint for sustainable manufacturing without relying on rare plant extraction or complex lab synthesis."
+  ],
+  "caveat": "Mitraphylline's effectiveness as a cancer treatment in humans remains unproven.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Nature's hidden chemical secret!",
+      "visual_type": "science",
+      "visual": "3D animated graphics of glowing plant leaves transforming into complex chemical structures."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Meet Mitraphylline: A rare compound",
+      "visual_type": "science",
+      "visual": "Close-up microscopic view of tropical plants like kratom and cat's claw with molecular overlays."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Cracking the twisted 3D structure",
+      "visual_type": "science",
+      "visual": "Animation showing intricate chemical rings sharing a single atom to form a spiro shape."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Two enzymes working as an assembly line",
+      "visual_type": "science",
+      "visual": "Graphic representation of two biological catalysts (enzymes) altering a molecule step-by-step."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Sustainable future medicines",
+      "visual_type": "science",
+      "visual": "Laboratory setting with glowing green chemistry formulas and research notes."
+    }
+  ],
+  "description": "Scientists at UBC Okanagan have unlocked nature's recipe for mitraphylline, a rare compound found in tropical plants with potential anticancer properties. By identifying two key enzymes, researchers hope to enable sustainable green chemistry production for future medicines.",
+  "hashtags": [
+    "#ScienceNews",
+    "#CancerResearch",
+    "#GreenChemistry",
+    "#PlantScience",
+    "#Biotechnology",
+    "#Hinglish"
+  ],
+  "claims_to_check": [
+    "Mitraphylline has proven effectiveness as a cancer treatment in humans."
+  ],
+  "sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261222011751.htm"
+  ],
+  "source_name": "ScienceDaily",
+  "source_title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+  "research_model": "Gemini",
+  "source_text_sha256": "7868e57836eda1c973f212e4b56b9552f828f3bf69f4417297049d43acb5d638",
+  "source_fetched_at": "2027-01-01T03:01:27.897480+00:00",
+  "source_domain": "www.sciencedaily.com",
+  "source_published": "2026-12-31T10:27:35+00:00",
+  "source_excerpt": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound | ScienceDaily Science News from research organizations Scientists unlock nature’s secret recipe for a rare cancer-fighting compound Date: December 31, 2026 Source: University of British Columbia Okanagan Summary: Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have unlocked nature’s recipe for a rare cancer-fighting compound, opening new possibilities for drug development. Credit: AI/ScienceDaily.com Scientists at UBC Okanagan have uncovered nature's recipe for making a rare compound that could help fight cancer. The discovery solves a longstanding mystery in plant chemistry and could make it easier to produce valuable natural compounds with pharmaceutical potential. The molecule, known as mitraphylline, belongs to an unusual family of naturally occurring substances called spirooxindole alkaloids. These compounds are distinguished ",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "666433106351",
+  "draft_id": "4f8dfc5aeb4f"
+}

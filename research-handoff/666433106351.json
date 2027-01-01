@@ -1,0 +1,86 @@
+{
+  "handoff_id": "666433106351",
+  "created_at": "2027-01-01T03:03:27.389893+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+  "hook": "Kya plants ke paas hai cancer se ladne ka secret recipe? Scientists ne ek bada raaz khola hai!",
+  "voiceover": "Kya plants ke paas hai cancer se ladne ka secret recipe? Scientists ne ek bada raaz khola hai! UBC Okanagan ke researchers ne decode kar liya hai ki kaise tropical plants ek rare compound, mitraphylline, banate hain. Yeh compound spirooxindole alkaloids family se hai, jiske paas promising anticancer aur anti-inflammatory properties hain. Pehle yeh plants mein bahut kam quantity mein milta tha aur lab mein banana mushkil tha. Lekin ab, scientists ne do aise enzymes discover kiye hain jo milkar is complex 3D twisted structure ko banate hain. Yeh green chemistry approach future medicines ke liye sustainable production ka rasta khol sakti hai!",
+  "key_points": [
+    "UBC Okanagan researchers decoded how plants produce mitraphylline, a rare compound with anticancer and anti-inflammatory properties.",
+    "Mitraphylline belongs to spirooxindole alkaloids, known for complex twisted 3D structures.",
+    "Researchers identified two enzymes working together like an assembly line to build this molecule.",
+    "Discovery provides a green chemistry blueprint for sustainable manufacturing without relying on rare plant extraction or complex lab synthesis."
+  ],
+  "caveat": "Mitraphylline's effectiveness as a cancer treatment in humans remains unproven.",
+  "scenes": [
+    {
+      "duration_seconds": 8,
+      "caption": "Nature's hidden chemical secret!",
+      "visual_type": "science",
+      "visual": "3D animated graphics of glowing plant leaves transforming into complex chemical structures."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Meet Mitraphylline: A rare compound",
+      "visual_type": "science",
+      "visual": "Close-up microscopic view of tropical plants like kratom and cat's claw with molecular overlays."
+    },
+    {
+      "duration_seconds": 9,
+      "caption": "Cracking the twisted 3D structure",
+      "visual_type": "science",
+      "visual": "Animation showing intricate chemical rings sharing a single atom to form a spiro shape."
+    },
+    {
+      "duration_seconds": 10,
+      "caption": "Two enzymes working as an assembly line",
+      "visual_type": "science",
+      "visual": "Graphic representation of two biological catalysts (enzymes) altering a molecule step-by-step."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Sustainable future medicines",
+      "visual_type": "science",
+      "visual": "Laboratory setting with glowing green chemistry formulas and research notes."
+    }
+  ],
+  "description": "Scientists at UBC Okanagan have unlocked nature's recipe for mitraphylline, a rare compound found in tropical plants with potential anticancer properties. By identifying two key enzymes, researchers hope to enable sustainable green chemistry production for future medicines.",
+  "hashtags": [
+    "#ScienceNews",
+    "#CancerResearch",
+    "#GreenChemistry",
+    "#PlantScience",
+    "#Biotechnology",
+    "#Hinglish"
+  ],
+  "primary_sources": [
+    "https://www.sciencedaily.com/releases/2026/12/261222011751.htm"
+  ],
+  "source_provenance": {
+    "publisher": "ScienceDaily",
+    "publisher_title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+    "published_at": "2026-12-31T10:27:35+00:00",
+    "fetched_at": "2027-01-01T03:01:27.897480+00:00",
+    "text_sha256": "7868e57836eda1c973f212e4b56b9552f828f3bf69f4417297049d43acb5d638"
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Mitraphylline has proven effectiveness as a cancer treatment in humans.",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NOT_REVIEWED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}

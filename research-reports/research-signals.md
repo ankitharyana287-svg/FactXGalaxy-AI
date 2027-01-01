@@ -1,8 +1,8 @@
 # Research Signals
 
 - Trend candidates: 50
-- Rising score signals since previous run: 13
-- Cooling score signals since previous run: 28
+- Rising score signals since previous run: 1
+- Cooling score signals since previous run: 13
 - Trend movement is not a virality prediction.
 
 ## Draft evidence and risk review
@@ -14,19 +14,26 @@
 - Risk flags: none detected
 - Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
 
-### Jab AI ne Rubik's Cube ko Chu Liya! 🤖🧊
+### Bizarre crocodiles ruled Australia for 50 million years. What happened to them?
 - Language hint: English_or_Latin
 - Evidence coverage: 0% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
-### Aloo Sticky Glue Kyun Ban Jata Hai? Mashed Potato Science!
+### Scientists unlock nature’s secret recipe for a rare cancer-fighting compound
 - Language hint: English_or_Latin
-- Evidence coverage: 100% (not a truth probability)
-- Review disposition: HUMAN_REVIEW_REQUIRED
-- Risk flags: none detected
-- Hindi note: Claims ke liye evidence passages mile hain; publish karne se pehle original sources khud check karein.
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
+
+### Agle Saal 2027 Ka AI Photo Abhi Kaise Banaye? 🤯
+- Language hint: English_or_Latin
+- Evidence coverage: 0% (not a truth probability)
+- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
+- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
+- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ### Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
 - Language hint: English_or_Latin
@@ -40,13 +47,6 @@
 - Evidence coverage: 50% (not a truth probability)
 - Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
 - Risk flags: none detected
-- Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
-
-### 20 मंजिला तैरता शहर: इतने बड़े जहाज़ की नींव ज़मीन पर नहीं, बल्कि पानी में या ड्राई डॉक में कैसे रखी जाती है?
-- Language hint: Hindi_or_Devanagari
-- Evidence coverage: 0% (not a truth probability)
-- Review disposition: HOLD_FOR_MORE_EVIDENCE_AND_HUMAN_REVIEW
-- Risk flags: claims_missing_review, no_fetched_independent_or_primary_evidence
 - Hindi note: Abhi sabhi claims ke liye poora source-evidence nahi mila; manual checking zaroori hai.
 
 ### Naam Ke Initials Aur Personality: Science Kya Kehti Hai?

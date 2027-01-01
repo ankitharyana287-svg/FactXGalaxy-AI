@@ -1,48 +1,46 @@
 # Fact.xGalaxy — Viral Shorts Finder
 
-- Scanned: 2026-12-31T14:45:26.505041+00:00
+- Scanned: 2027-01-01T03:01:09.717179+00:00
 - Region: India | Search focus: Hindi/Hinglish Facts, AI Tools, Science and Tech
 - Recent upload window: 72 hours
 - Maximum candidate duration: 180 seconds
-- Short-form candidates: 137
+- Short-form candidates: 118
 - Excluded safety-sensitive candidates: 1
 
 Ranked by estimated views/hour plus a capped engagement signal. This is a discovery shortlist, not a guaranteed viral ranking. YouTube's API does not expose a definitive Shorts flag, so some ordinary short videos may appear.
 
 | Rank | Short-form candidate | Views | Est. views/hour | Engagement | Score |
 |---:|---|---:|---:|---:|---:|
-| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 63,449 | 6,301.4 | 0.01% | 87.49 |
-| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 2,812 | 1,296.6 | 4.48% | 76.16 |
-| 3 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 3,227 | 1,102.0 | 1.43% | 71.48 |
-| 4 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 6,773 | 857.9 | 3.51% | 71.07 |
-| 5 | [New Cube Solving By AI 😵😱 #viralvideo #rubikscube #solving #viral #shorts 🔥](https://www.youtube.com/shorts/7XW6CstuLWs) — NextGen Cubing 🔥 | 742 | 1,202.4 | 0.00% | 70.93 |
-| 6 | [Factory me sharpener ka sach?😱 #trending #facts #viral](https://www.youtube.com/shorts/2x1iEUceb4o) — FACTO_hack | 339 | 669.6 | 4.42% | 69.51 |
-| 7 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,969 | 368.9 | 10.72% | 69.13 |
-| 8 | [New Year 2027 Ai Photo Prompt🔥🥰\| Chatgpt Se Photo KaiseBanaye #viral #shorts](https://www.youtube.com/shorts/GwaEk_QiBqA) — YUVRAJ EDITZ.. | 602 | 665.7 | 0.83% | 65.85 |
-| 9 | [Tyre Puncture! 😱 Par Use Hamara Naam Kaise Pata Tha? \| Hindi Suspense Story #shorts #viral #facts](https://www.youtube.com/shorts/FyUDdDpEObM) — SUNO ZARA  | 550 | 711.8 | 0.00% | 65.69 |
-| 10 | [क्या धरती के दो चाँद हैं? 🌙 \| Mini Moon Facts in Hindi #shorts](https://www.youtube.com/shorts/raCOfdKVqTQ) — Soch Upgrade | 969 | 557.1 | 1.96% | 65.21 |
-| 11 | [What If Earth Suddenly Stopped Spinning? 🌍😱 (Hindi) #shorts](https://www.youtube.com/shorts/jvlw-ja8Bk0) — ZoomToon
-
- | 931 | 554.2 | 1.29% | 64.48 |
-| 12 | [Superhero Papa 😅 \| Indian family\| Mummy ko lga current \| #factsinhindi #trending #facts #shorts](https://www.youtube.com/shorts/CSKXjUYjU7Q) — Eniggma | 549 | 548.9 | 1.27% | 64.37 |
-| 13 | [2026 to 2027 Trending AI Couple Video 🔥 \| New Year Transition #Shorts](https://www.youtube.com/shorts/LwWA2kj8CPQ) — Wahid Tech Ai | 211 | 422.0 | 3.32% | 63.79 |
-| 14 | [Никто не верил, что это возможно: мой JARVIS #ai #tech #shorts](https://www.youtube.com/shorts/58Yaz5GP_z8) — Jarvis Assistant | Nechaev | 847 | 444.1 | 2.60% | 63.58 |
-| 15 | [Agar Insaan Kangaroo Ki Tarah Jump Kar Sake Toh? 😱 \| Amazing Science Facts #shorts #amazing](https://www.youtube.com/shorts/80U_9kNQPkU) — StickyAvailable | 973 | 565.5 | 0.10% | 63.50 |
-| 16 | [क्या आप जानते हैं? 🤯 सबसे Viral General Knowledge सवाल #shorts](https://www.youtube.com/shorts/Z80buzkbeOo) — General knowledge wala | 919 | 523.9 | 0.22% | 62.85 |
-| 17 | [What Happens If You Jump Into Jupiter? 😱 No Way Back! \| #shorts](https://www.youtube.com/shorts/RH01riHdYC4) — CuriosityWorld | 936 | 492.1 | 0.32% | 62.33 |
-| 18 | [Meeku Teliyani Mamidi Pandu Venuka Unna Science! 🥭🤔 #telugu #sciencefacts #shorts #ai #animation](https://www.youtube.com/shorts/mdHs3qN80dY) — Around World | 883 | 440.7 | 1.02% | 61.93 |
-| 19 | [How To Make 3D Horror story Videos Using AI 2027 🤯](https://www.youtube.com/shorts/rxIfVJwZipo) — TALKONITESH  | 2,681 | 434.6 | 0.34% | 61.10 |
-| 20 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,850 | 405.5 | 0.43% | 60.51 |
-| 21 | [Microsoft báo động kịch bản AI vượt quyền con người #shorts](https://www.youtube.com/shorts/n2mz91BhSk4) — BNC Now | 362 | 332.2 | 2.21% | 60.30 |
-| 22 | [बिना ऑक्सीजन के सूरज कैसे जल रहा है? 😱🔥 \| Sun Science Explained #Shorts](https://www.youtube.com/shorts/m4lqiIwhrUI) — FactoLab | 569 | 300.2 | 2.99% | 60.07 |
-| 23 | [Yahan Insaan Nahi, Astronauts Hote Hain Sabse Kareeb! 😱 \| Point Nemo #shorts #ytshorts](https://www.youtube.com/shorts/pf8iXqxeqkk) — Facto Zoniaa | 875 | 347.3 | 1.37% | 59.90 |
-| 24 | [👁️ How Do Our Eyes Help Us See the World? #facts #shorts](https://www.youtube.com/shorts/ceqisw93cIY) — @Fact_MinuteX | 898 | 398.2 | 0.00% | 59.89 |
-| 25 | [Aakhir China Mein In MURTIYON Ka Kya Raaz Hai? 😳#facts #shorts](https://www.youtube.com/shorts/Jj9-vk7DDYs) — Tech Ankit  | 1,214 | 375.8 | 0.00% | 59.32 |
-| 26 | [ये पक्षी उड़ते-उड़ते सो भी सकते हैं! 😱 \| Amazing Science Facts](https://www.youtube.com/shorts/QsrD1IfXDPs) — Naach Re Cartoon | 655 | 374.9 | 0.00% | 59.29 |
-| 27 | [आसमान नीला क्यों होता है? 😱🌍 \| Amazing Science Fact! #Shorts# #shortsfeed](https://www.youtube.com/shorts/DY1tQFKHYz4) — OmniFact  | 451 | 330.1 | 1.11% | 59.13 |
-| 28 | [Why You Only See One Side of the Moon 🌕 (Yes, It Still Spins!) #shorts #space](https://www.youtube.com/shorts/cT4Gp3mCAF0) — MotionVerse | 1,018 | 290.7 | 1.97% | 58.72 |
-| 29 | [5 Amazing Facts 😱 नर मछली मादा बन जाती है?! #shorts #viral #youtube #subscribe #facts #hindi](https://www.youtube.com/shorts/M4Qe8B7WtNU) — AH Facts | 191 | 294.8 | 1.57% | 58.47 |
-| 30 | [Venus pe ek chakkar, saal se bhi lamba! 🤯#Venus #SpaceFacts #shorts  #SolarSystem #AmazingFacts #gk](https://www.youtube.com/shorts/FQpBxGXTsu0) — ZEditsm | 384 | 270.8 | 2.34% | 58.39 |
+| 1 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 32,818 | 2,160.5 | 0.74% | 77.53 |
+| 2 | [Trending AI New Year Photo Kaise Banaye \| New Year 2027 AI Photo Editing #shorts](https://www.youtube.com/shorts/nqKVzpm6Cjo) — Technical Rohit Vyas | 1,384 | 964.1 | 1.08% | 69.81 |
+| 3 | [60 Ton Ka Tank Kaise Kaam Karta Hai? 😱 #shorts #tank](https://www.youtube.com/shorts/JCCeVERgBig) — sOeTenT | 739 | 934.2 | 0.00% | 68.41 |
+| 4 | [dost Chinese drama Hindi love story 💖 #love #trending #facts #cute#funny #kdrama #bts #shorts #viral](https://www.youtube.com/shorts/f2XhlE7Vn1k) — Md Nabi Alam short  | 536 | 266.2 | 6.34% | 62.22 |
+| 5 | [3D Shortss 🔥 \| Best AI Animated Stories \| Hindi 3D Shorts #3danimation #aistories](https://www.youtube.com/shorts/BLh8fY5kWYU) — 3D Shortss | 483 | 320.2 | 4.35% | 62.07 |
+| 6 | [Happy new year 🎊 😃     #shortvideo #ai #aianimation  #funny #2danimation #aivideo #happynewyear2027](https://www.youtube.com/shorts/mVNNbZ4KwiE) — WiZxAI | 861 | 344.4 | 1.51% | 59.96 |
+| 7 | [Sirf Ek jump mein Pura Solar System? 8 planet ka journey 🪐#shorts](https://www.youtube.com/shorts/CAZXmx1zCcM) — BeyondThefact | 236 | 348.7 | 0.00% | 58.57 |
+| 8 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,869 | 324.6 | 0.44% | 58.30 |
+| 9 | [1 दिन एक साल के बराबर 👽 \|        #shorts #trending #viral](https://www.youtube.com/shorts/ZuXt8-CvRGw) — Shahnavaj Factsz | 275 | 307.2 | 0.73% | 58.03 |
+| 10 | [#AmazingFacts #InterestingFacts #ScienceFacts #Knowledge #EducationalVideos #TechnologyFacts](https://www.youtube.com/shorts/-BZRSU8QOPI) — FactoAS | 218 | 236.8 | 0.92% | 55.63 |
+| 11 | [अगर चाँद गायब हो जाए तो? 🌑 What If Moon Disappeared? #Shorts](https://www.youtube.com/shorts/jkw7PfGS674) — Comet | 635 | 253.1 | 0.16% | 55.54 |
+| 12 | [हवाई जहाज की खिड़कियाँ गोल क्यों होती हैं? 😱✈️ \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/671F9kQ-Rg0) — Tavren | 421 | 167.2 | 3.56% | 54.82 |
+| 13 | [২০২৭ সালে AI বদলে দেবে পুরো পৃথিবী! 🤖 #ai2027 #shorts #viral #trendingshorts #reels](https://www.youtube.com/shorts/ALmQjZABP8U) — Arafat Ai Video | 208 | 227.5 | 0.00% | 54.32 |
+| 14 | [Why Can’t Big Tech Just Replace NVIDIA? #shorts #tech #ai #jensenhuang #elonmusk #nvidia #animation](https://www.youtube.com/shorts/h2-LOxpOIn4) — SAFIRANG FILMS | 1,529 | 163.5 | 2.22% | 53.25 |
+| 15 | [Dam ka gate kaise khulta hai? \| Engineering Facts in Hindi #shorts #newshorts](https://www.youtube.com/shorts/A6PzO-Eizhc) — Wonderful gyan | 2,215 | 158.2 | 2.48% | 53.18 |
+| 16 | [How to Make Roblox Story Animations for FREE Using AI 😱 \| 1.3K Views on First Short](https://www.youtube.com/shorts/6hfK3PT0OZY) — OFF TUBEZ | 3,239 | 195.5 | 0.31% | 53.12 |
+| 17 | [Scientists Painted Fake Eyes on a Peacock 😱🦚 \| Female Peacocks Attracted అయ్యాయా?#shorts](https://www.youtube.com/shorts/GM1Z1XHa3Yg) — Infoo_Sphere | 2,153 | 193.2 | 0.23% | 52.92 |
+| 18 | [Engineers ने बनाया नकली Tsunami 😱#shorts #viral #facts #tsunami #trending #explore #inspiration](https://www.youtube.com/shorts/-PyVMWNCZVU) — Facts On | 3,197 | 194.6 | 0.12% | 52.89 |
+| 19 | [Why would anyone invent a new programming language now that AI writes the code?](https://www.youtube.com/shorts/m-okCee367Y) — Desault Explains | 1,377 | 155.3 | 1.45% | 51.97 |
+| 20 | [New year 🕛 \| Hindi #shorts #trending #facts #islam #viral](https://www.youtube.com/shorts/AmCfM2PH9Tc) — Usaid Butt | 763 | 73.9 | 8.13% | 51.28 |
+| 21 | [He Dropped a Raw Egg From a Roof… It Didn’t Break! 🥚😱 #Shorts](https://www.youtube.com/shorts/MJYjiwNrYzA) — CURIVOX | 1,205 | 155.3 | 0.50% | 51.02 |
+| 22 | [The Weird Science Behind Wrinkly Fingers #shorts #science  #animation #facts #8bit #humanbody](https://www.youtube.com/shorts/X1PGrVfYvEg) — Leir4 | 1,264 | 146.2 | 0.87% | 50.79 |
+| 23 | [2026 to 2027 Trending AI Couple Video 🔥 \| New Year Transition #Shorts](https://www.youtube.com/shorts/LwWA2kj8CPQ) — Wahid Tech Ai | 1,638 | 131.1 | 1.04% | 49.87 |
+| 24 | [Don&#39;t Scroll. Screenshot These AI Tools \| AI News Hindi](https://www.youtube.com/shorts/vXuZSy8krHk) — Danish Decoded | 1,183 | 87.5 | 4.65% | 49.48 |
+| 25 | [✈️ हवाई जहाज के टायर लैंडिंग पर फटते क्यों नहीं? 😱 \| Amazing Aircraft Technology #shorts #shortsfeed](https://www.youtube.com/shorts/rTevgXwyiT8) — Jahid Hasan | 1,282 | 102.5 | 2.73% | 49.12 |
+| 26 | [Factory me sharpener ka sach?😱 #trending #facts #viral](https://www.youtube.com/shorts/2x1iEUceb4o) — FACTO_hack | 1,501 | 117.6 | 1.20% | 48.95 |
+| 27 | [1 January Ko Earth Space Mein Kitni Tez Bhaagti Hai? 😱🌍 \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/CJha4QAql2Q) — BoomBastic World | 1,078 | 126.6 | 0.28% | 48.77 |
+| 28 | [ElevenLabs, Claude Code &amp; Higgsfield Ke Free Alternatives #aitools #opensource #elevenlabs #shorts](https://www.youtube.com/shorts/rLwmD-r72f8) — Kulvant Sagar | 992 | 91.1 | 3.53% | 48.76 |
+| 29 | [Train Bina Steering Ke Kaise Mudti Hai? 🚆😱 \| Amazing Science Facts #shorts](https://www.youtube.com/shorts/tNC-Uxp5yTY) — SatisfyLoop | 1,359 | 119.3 | 0.81% | 48.71 |
+| 30 | [Coconut Se Pani Ka Pta ? 😁 #viral #facts #trending #animation #shorts](https://www.youtube.com/shorts/8FNbsckaVjQ) — FACTORA  | 1,171 | 103.3 | 1.79% | 48.27 |
 
 ## How the factory uses these results
 

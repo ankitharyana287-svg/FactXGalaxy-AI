@@ -1,11 +1,11 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2026-12-31T14:45:30.325323+00:00
+- Generated: 2027-01-01T03:01:13.645208+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
 - Latest uploads reviewed: 10
-- Analytics period: 2026-12-03 to 2026-12-31
+- Analytics period: 2026-12-04 to 2027-01-01
 
 ## Latest videos — public metrics
 
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [ପିଜାରେ କଲା ଖେଳ 😳😳😳#viral #fact #shorts #youtubeshorts](https://www.youtube.com/shorts/6T-PV2h5-r4) — rk fact odia | 63,449 | 6,301.4 | 0.01% | 87.49 |
-| 2 | [রাবার দিয়ে চিপস ভাঙবো কিভাবে ? 🤔#shorts #technology #facts](https://www.youtube.com/shorts/lph_l5Ei2as) — Talim lifestyle  | 2,812 | 1,296.6 | 4.48% | 76.16 |
-| 3 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 3,227 | 1,102.0 | 1.43% | 71.48 |
-| 4 | [Amazing Food Facts in Hindi 🤯 \| खाने के बारे में 5 रोचक तथ्य जो हर किसी को जानने चाहिए #shorts](https://www.youtube.com/shorts/lENdKbQDyQ0) — Food FB | 6,773 | 857.9 | 3.51% | 71.07 |
-| 5 | [New Cube Solving By AI 😵😱 #viralvideo #rubikscube #solving #viral #shorts 🔥](https://www.youtube.com/shorts/7XW6CstuLWs) — NextGen Cubing 🔥 | 742 | 1,202.4 | 0.00% | 70.93 |
-| 6 | [Factory me sharpener ka sach?😱 #trending #facts #viral](https://www.youtube.com/shorts/2x1iEUceb4o) — FACTO_hack | 339 | 669.6 | 4.42% | 69.51 |
-| 7 | [ChatGPT Ki 4 Tricks #chatgpt #promptengineering #shorts #aitools #productivity](https://www.youtube.com/shorts/cvs4yAo-dBc) — Kulvant Sagar | 1,969 | 368.9 | 10.72% | 69.13 |
-| 8 | [New Year 2027 Ai Photo Prompt🔥🥰\| Chatgpt Se Photo KaiseBanaye #viral #shorts](https://www.youtube.com/shorts/GwaEk_QiBqA) — YUVRAJ EDITZ.. | 602 | 665.7 | 0.83% | 65.85 |
-| 9 | [Tyre Puncture! 😱 Par Use Hamara Naam Kaise Pata Tha? \| Hindi Suspense Story #shorts #viral #facts](https://www.youtube.com/shorts/FyUDdDpEObM) — SUNO ZARA  | 550 | 711.8 | 0.00% | 65.69 |
-| 10 | [क्या धरती के दो चाँद हैं? 🌙 \| Mini Moon Facts in Hindi #shorts](https://www.youtube.com/shorts/raCOfdKVqTQ) — Soch Upgrade | 969 | 557.1 | 1.96% | 65.21 |
+| 1 | [🌿5 super saag benefits!🥦😱#shorts #vairal #trending #health #facts](https://www.youtube.com/shorts/7HDYeKdyf6U) — HELTH Guru2  | 32,818 | 2,160.5 | 0.74% | 77.53 |
+| 2 | [Trending AI New Year Photo Kaise Banaye \| New Year 2027 AI Photo Editing #shorts](https://www.youtube.com/shorts/nqKVzpm6Cjo) — Technical Rohit Vyas | 1,384 | 964.1 | 1.08% | 69.81 |
+| 3 | [60 Ton Ka Tank Kaise Kaam Karta Hai? 😱 #shorts #tank](https://www.youtube.com/shorts/JCCeVERgBig) — sOeTenT | 739 | 934.2 | 0.00% | 68.41 |
+| 4 | [dost Chinese drama Hindi love story 💖 #love #trending #facts #cute#funny #kdrama #bts #shorts #viral](https://www.youtube.com/shorts/f2XhlE7Vn1k) — Md Nabi Alam short  | 536 | 266.2 | 6.34% | 62.22 |
+| 5 | [3D Shortss 🔥 \| Best AI Animated Stories \| Hindi 3D Shorts #3danimation #aistories](https://www.youtube.com/shorts/BLh8fY5kWYU) — 3D Shortss | 483 | 320.2 | 4.35% | 62.07 |
+| 6 | [Happy new year 🎊 😃     #shortvideo #ai #aianimation  #funny #2danimation #aivideo #happynewyear2027](https://www.youtube.com/shorts/mVNNbZ4KwiE) — WiZxAI | 861 | 344.4 | 1.51% | 59.96 |
+| 7 | [Sirf Ek jump mein Pura Solar System? 8 planet ka journey 🪐#shorts](https://www.youtube.com/shorts/CAZXmx1zCcM) — BeyondThefact | 236 | 348.7 | 0.00% | 58.57 |
+| 8 | [#Apple Users In India Face 2nd #SecurityAlert In A Week: #Hackers Exploit Software Flaw \| #Shorts](https://www.youtube.com/shorts/ZEw6srkhqEc) — Mint | 19,869 | 324.6 | 0.44% | 58.30 |
+| 9 | [1 दिन एक साल के बराबर 👽 \|        #shorts #trending #viral](https://www.youtube.com/shorts/ZuXt8-CvRGw) — Shahnavaj Factsz | 275 | 307.2 | 0.73% | 58.03 |
+| 10 | [#AmazingFacts #InterestingFacts #ScienceFacts #Knowledge #EducationalVideos #TechnologyFacts](https://www.youtube.com/shorts/-BZRSU8QOPI) — FactoAS | 218 | 236.8 | 0.92% | 55.63 |
 
 ## Weekly content direction
 

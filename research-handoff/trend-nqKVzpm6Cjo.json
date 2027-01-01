@@ -1,0 +1,86 @@
+{
+  "handoff_id": "trend-nqKVzpm6Cjo",
+  "created_at": "2027-01-01T03:03:27.390084+00:00",
+  "destination": "Video Generator Agent",
+  "topic": "Agle Saal 2027 Ka AI Photo Abhi Kaise Banaye? 🤯",
+  "hook": "Log abhi se 2027 ke New Year waale AI photos kyu bana rahe hain?",
+  "voiceover": "Kya aapne notice kiya ki social media par achanak 2027 ke New Year wali AI photos viral ho rahi hain? Sawaal yeh hai ki log aane wale saal ki tasveeren abhi se kaise generate kar rahe hain? Bahut se log iske liye alag-alag AI prompt generators aur photo editing apps ka use kar rahe hain, jismein futuristic background aur 3D text add kiya jata hai. Lekin kya ye sabhi free apps safe hain aur aapka data kahan store hota hai? Yeh janna zaroori hai ki har AI tool reliable nahi hota. Is video mein hum yahi explore karenge ki ye trend kaise shuru hua.",
+  "key_points": [
+    "Social media par 2027 New Year AI photos ka naya trend dekhne ko mil raha hai.",
+    "Users futuristic effects aur custom text ke liye AI photo generators ka use kar rahe hain.",
+    "AI tools ka use karte waqt privacy aur data security ke baare mein sochna zaroori hai."
+  ],
+  "caveat": "AI photo generation tools user data ko kaise handle karte hain, iski puri jankari har app ke terms and conditions mein alag hoti hai.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "Social media feed par achanak viral hoti 2027 wali AI photos",
+      "visual_type": "Stock Footage",
+      "visual": "A fast-scrolling smartphone screen showing futuristic New Year 2027 images with neon lighting effects."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Log kaise bana rahe hain aisi futuristic tasveeren?",
+      "visual_type": "Screen Recording Mockup",
+      "visual": "A simulated screen recording showing someone typing a prompt into an AI image generator app."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Futuristic 3D text aur AI elements ka badhta trend",
+      "visual_type": "Motion Graphics",
+      "visual": "Close-up animation of '2027' glowing in 3D typography with digital particle effects in the background."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Lekin kya ye sabhi AI editing apps puri tarah safe hain?",
+      "visual_type": "Stock Footage",
+      "visual": "A person looking thoughtfully at a phone screen with a small digital lock icon floating nearby."
+    }
+  ],
+  "description": "Kya aapne bhi social media par 2027 ke New Year wali AI photos dekhi hain? Aaiye dekhte hain yeh trend kaise kaam karta hai aur iske peeche kya cheezein dhyan rakhni chahiye. Ye video sirf educational aur exploratory purpose ke liye hai.",
+  "hashtags": [
+    "#AITrend",
+    "#NewYear2027",
+    "#TechNews",
+    "#DigitalTrends",
+    "#Shorts"
+  ],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/nqKVzpm6Cjo"
+  ],
+  "source_provenance": {
+    "publisher": "",
+    "publisher_title": "",
+    "published_at": "",
+    "fetched_at": "",
+    "text_sha256": ""
+  },
+  "independent_evidence": [],
+  "primary_source_candidates": [],
+  "primary_sources_reviewed": [],
+  "claim_checks": [
+    {
+      "claim": "Kya 2027 ke New Year ki AI photos sach mein ek bada global social media trend ban chuki hain?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    },
+    {
+      "claim": "Kya aam taur par use hone wale AI image generator apps user ki photos ko apne server par store karte hain?",
+      "ai_review": {
+        "status": "NOT_CHECKED",
+        "explanation": "No exact claim-level review was returned."
+      },
+      "exact_quote_found_in_retrieved_passage": false
+    }
+  ],
+  "retrieved_passages_by_claim": [],
+  "cross_source_status": "NOT_REVIEWED",
+  "all_claims_corroborated_by_two_domains": false,
+  "handoff_status": "needs_more_evidence_or_human_review",
+  "fact_status": "UNVERIFIED — AI comparison is not factual certification.",
+  "publication_allowed": false,
+  "generator_instruction": "Use this as a review-only creative brief. Preserve caveats, do not add unsupported factual details, and do not treat AI evidence labels as proof. A human must open the original sources and approve every claim before publishing."
+}
