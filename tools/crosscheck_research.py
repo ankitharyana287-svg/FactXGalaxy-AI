@@ -18,7 +18,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ai_team import call_openai, call_gemini
-from research_priority import prioritize
+from research_priority import select_review_candidates
 
 INBOX = Path("research-inbox")
 DRAFTS = Path("research-drafts")
