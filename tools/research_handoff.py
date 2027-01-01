@@ -24,6 +24,27 @@ def quote_is_grounded(quote, passages):
     ))
 
 
+def collect_reviewed_sources(review):
+    """Keep independent corroboration distinct from primary-source review."""
+    independent = review.get("independent_sources", [])
+    primary = review.get("primary_sources_reviewed", [])
+    independent = independent if isinstance(independent, list) else []
+    primary = primary if isinstance(primary, list) else []
+
+    def safe_rows(rows):
+        return [
+            item for item in rows
+            if isinstance(item, dict) and safe_url(item.get("url"))
+        ]
+
+    independent = safe_rows(independent)
+    primary = safe_rows(primary)
+    combined = {}
+    for item in independent + primary:
+        combined[item["url"]] = item
+    return independent, primary, list(combined.values())
+
+
 def claim_quote_is_source_grounded(check, source_rows):
     claim = check.get("claim", "")
     quote = " ".join(str(check.get("exact_quote", "")).split()).casefold()
@@ -87,17 +108,14 @@ def main():
             draft = json.loads(path.read_text(encoding="utf-8"))
             sources = [u for u in draft.get("sources", []) if safe_url(u)]
             review = draft.get("cross_source_review") or {}
-            primary_candidates = [item for item in draft.get("primary_source_candidates", []) if safe_url(item.get("url"))]
-            primary_evidence = [item for item in review.get("primary_sources_reviewed", []) if safe_url(item.get("url"))]
-            # Include all fetched/reviewed publisher records in the handoff.
-            # Some reviewers populate primary_sources_reviewed but leave
-            # independent_sources as a short summary list; dropping the former
-            # made the handoff report fewer sources than were actually checked.
-            evidence_by_url = {}
-            for item in review.get("independent_sources", []) + primary_evidence:
-                if isinstance(item, dict) and safe_url(item.get("url")):
-                    evidence_by_url[item["url"]] = item
-            evidence = list(evidence_by_url.values())
+            candidates = draft.get("primary_source_candidates", [])
+            primary_candidates = [
+                item for item in candidates
+                if isinstance(item, dict) and safe_url(item.get("url"))
+            ] if isinstance(candidates, list) else []
+            independent_evidence, primary_evidence, reviewed_sources = collect_reviewed_sources(review)
+            # Keep source roles explicit: primary studies/official records are
+            # reviewed sources, but must not inflate the independent-source list.
             # Pass reviewed official sources as primary evidence; trend links are provenance only.
             verified_primary_urls = list(dict.fromkeys(item.get("url") for item in primary_evidence))
             claims = draft.get("claims_to_check") or draft.get("key_points", [])
@@ -152,7 +170,8 @@ def main():
                     "fetched_at": draft.get("source_fetched_at", ""),
                     "text_sha256": draft.get("source_text_sha256", "")
                 },
-                "independent_evidence": evidence,
+                "independent_evidence": independent_evidence,
+                "reviewed_sources": reviewed_sources,
                 "primary_source_candidates": primary_candidates,
                 "primary_sources_reviewed": primary_evidence,
                 "claim_checks": claim_rows,
