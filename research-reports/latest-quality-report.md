@@ -1,7 +1,7 @@
 # Research Quality Report
 
 - Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 56/100
+- Average completeness score: 54/100
 - Scores measure metadata/completeness only, not factual accuracy.
 - Claims fully supported by exact AI-reviewed passages: 3/7
 - Evidence gate PASS: 2/7
@@ -29,30 +29,30 @@
 - Missing fields: none
 - Fact status: RESEARCH EVIDENCE PASS — human review required before publication
 
-## Bizarre crocodiles ruled Australia for 50 million years. What happened to them?
-- Completeness: 35/100
+## Artemis III SLS Short Stack Rolls Out
+- Completeness: 29/100
 - Independent review: NOT_REVIEWED
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — evidence requirements not met
 
-## Scientists unlock nature’s secret recipe for a rare cancer-fighting compound
-- Completeness: 35/100
+## NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
+- Completeness: 29/100
 - Independent review: NOT_REVIEWED
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — evidence requirements not met
 
-## Agle Saal 2027 Ka AI Photo Abhi Kaise Banaye? 🤯
+## Jab AI khud ko insaan samajhne lage!
+- Completeness: 18/100
+- Independent review: NOT_REVIEWED
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — evidence requirements not met
+
+## Kya Humara Ek Aur Moon Hai? 🌙
 - Completeness: 24/100
 - Independent review: NOT_REVIEWED
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — evidence requirements not met
-
-## Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
-- Completeness: 24/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — evidence requirements not met

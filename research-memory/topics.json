@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:01:13.709263+00:00",
+  "updated_at": "2027-01-01T03:19:41.780878+00:00",
   "topics": [
     {
       "title": "8 Amazing Science Experiments जो बच्चों को Mobile से दूर रखेंगे! 💡🔥 #shorts #science #experiment",
@@ -8652,6 +8652,80 @@
         "में"
       ],
       "trend_score_at_first_seen": 43.76
+    },
+    {
+      "title": "AI Robot Simulation #shorts",
+      "first_seen": "2027-01-01T03:19:41.780878+00:00",
+      "source_url": "https://www.youtube.com/shorts/5JIIneq-IgQ",
+      "source_video_id": "5JIIneq-IgQ",
+      "topic_tokens": [
+        "ai",
+        "robot",
+        "simulation"
+      ],
+      "trend_score_at_first_seen": 63.99
+    },
+    {
+      "title": "China hospitals ! #travel",
+      "first_seen": "2027-01-01T03:19:41.780878+00:00",
+      "source_url": "https://www.youtube.com/shorts/pIqxg6fUA20",
+      "source_video_id": "pIqxg6fUA20",
+      "topic_tokens": [
+        "china",
+        "hospitals",
+        "travel"
+      ],
+      "trend_score_at_first_seen": 63.32
+    },
+    {
+      "title": "2026 to 2027 Couple AI Video Editing ❤️🔥 | New Year 2027 AI Video Trend",
+      "first_seen": "2027-01-01T03:19:41.780878+00:00",
+      "source_url": "https://www.youtube.com/shorts/aTzg3Kkthko",
+      "source_video_id": "aTzg3Kkthko",
+      "topic_tokens": [
+        "ai",
+        "couple",
+        "editing",
+        "new",
+        "to",
+        "trend",
+        "year"
+      ],
+      "trend_score_at_first_seen": 58.53
+    },
+    {
+      "title": "L&#39;ultimo Capodanno degli umani? 🎆 #shorts",
+      "first_seen": "2027-01-01T03:19:41.780878+00:00",
+      "source_url": "https://www.youtube.com/shorts/sImJ4U-_kmM",
+      "source_video_id": "sImJ4U-_kmM",
+      "topic_tokens": [
+        "capodanno",
+        "degli",
+        "ultimo",
+        "umani"
+      ],
+      "trend_score_at_first_seen": 58.13
+    },
+    {
+      "title": "अंतरिक्ष में चीखो तो कोई क्यों नहीं सुनेगा? 😱🚀 #Shorts #space #facts #ytshorts #science",
+      "first_seen": "2027-01-01T03:19:41.780878+00:00",
+      "source_url": "https://www.youtube.com/shorts/Y4i0_DLgYEw",
+      "source_video_id": "Y4i0_DLgYEw",
+      "topic_tokens": [
+        "facts",
+        "science",
+        "space",
+        "ytshorts",
+        "अंतरिक्ष",
+        "कोई",
+        "क्यों",
+        "चीखो",
+        "तो",
+        "नहीं",
+        "में",
+        "सुनेगा"
+      ],
+      "trend_score_at_first_seen": 48.53
     }
   ],
   "note": "Topic memory uses source IDs, normalized Hindi/English title tokens and fuzzy similarity; it does not certify facts or predict virality."

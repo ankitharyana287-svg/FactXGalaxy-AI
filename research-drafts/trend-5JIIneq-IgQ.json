@@ -1,0 +1,64 @@
+{
+  "title": "Jab AI khud ko insaan samajhne lage!",
+  "hook": "Kya aapko lagta hai ki AI robots bas computer code hain, ya phir yeh dheere-dheere insaani harkatein seekh rahe hain?",
+  "voiceover": "Aajkal AI robot simulations itne advanced ho gaye hain ki unhe dekh kar hairani hoti hai. Jab ek machine ko chalne ya react karne ki training di jaati hai, toh computer algorithms aur physics engines ka use hota hai. Lekin sawal yeh uthta hai ki kya yeh sirf ek mathematical prediction hai, ya phir isme real-world behavior ki koi samajh bhi hai? Kuch log kehte hain ki yeh simulations future ki technology ke liye zaroori hain, toh kuch ka manna hai ki yeh bina kisi verified blueprint ke bas ek visual gimmick ho sakte hain. Is baare mein aapka kya sochna hai?",
+  "key_points": [
+    "AI robot simulations mein advanced computer algorithms aur physics engines ka use hota hai.",
+    "Yeh simulations robots ko real-world environments ke liye train karne ke liye banaye jaate hain.",
+    "Inki accuracy aur reality par abhi bhi tech experts ke beech behas jaari hai."
+  ],
+  "caveat": "Yeh daava unverified hai ki AI simulations human consciousness ko poori tarah replicate kar sakte hain; yeh sirf mathematical models ho sakte hain.",
+  "scenes": [
+    {
+      "duration_seconds": 6,
+      "caption": "AI robots aur simulations ka badalta hua daur",
+      "visual_type": "Stock Footage",
+      "visual": "A split screen showing computer code on one side and a 3D wireframe of a robot moving on the other."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Physics engines kaise kaam karte hain?",
+      "visual_type": "Graphic/Animation",
+      "visual": "An animated simulation of a bipedal robot walking on uneven virtual terrain, showing gravity vectors."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Insaani harkatein ya sirf ek code?",
+      "visual_type": "Stock Footage",
+      "visual": "A close-up shot of a researcher typing lines of code on a multi-monitor setup in a lab."
+    },
+    {
+      "duration_seconds": 6,
+      "caption": "Aapki kya rai hai is tech par?",
+      "visual_type": "Text Overlay",
+      "visual": "Bold Hinglish text on screen asking viewers for their opinion, with a subtle glowing tech background."
+    }
+  ],
+  "description": "Kya AI robot simulations sach mein itne advanced ho gaye hain? Let's explore how virtual physics and coding shape the future of robotics. Remember to verify tech claims from primary sources!",
+  "hashtags": [
+    "#AIRobots",
+    "#TechSimulation",
+    "#FutureTech",
+    "#HinglishTech",
+    "#Shorts"
+  ],
+  "claims_to_check": [
+    "Do current AI robot simulations accurately predict real-world physical dynamics in every scenario?",
+    "Are physics engines entirely sufficient to replicate complex biological movements in humanoid robots?"
+  ],
+  "sources": [
+    "https://www.youtube.com/shorts/5JIIneq-IgQ"
+  ],
+  "trend_reference_urls": [
+    "https://www.youtube.com/shorts/5JIIneq-IgQ"
+  ],
+  "trend_reference_title": "AI Robot Simulation #shorts",
+  "trend_reference_channel": "সত্যচিত্র",
+  "trend_score_at_discovery": 63.99,
+  "research_model": "Gemini",
+  "fact_status": "UNVERIFIED — TREND-INSPIRED DRAFT; PRIMARY-SOURCE REVIEW REQUIRED",
+  "queue_status": "draft_only",
+  "publication_allowed": false,
+  "draft_id": "trend-5JIIneq-IgQ",
+  "review_notice": "Trend video is inspiration only, not factual evidence. Verify every factual claim independently and create an original final edit before approval."
+}

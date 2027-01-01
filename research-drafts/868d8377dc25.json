@@ -1,0 +1,65 @@
+{
+  "title": "Artemis III SLS Short Stack Rolls Out",
+  "hook": "Artemis III SLS rocket ka short stack roll out ho gaya hai!",
+  "voiceover": "NASA ka Artemis III SLS rocket apne short stack configuration mein Vehicle Assembly Building se Launch Complex 39B, Kennedy Space Center, Florida ki taraf roll out ho chuka hai. Is short stack mein rocket ka core stage aur twin solid rocket boosters shamil hain. Ye pad par tanking test se guzrega, jisse redesigned propellant loading hardware ka evaluation hoga aur Artemis III mission se pehle countdown procedures demonstrate kiye jayenge. Artemis III mission char astronauts ko low Earth orbit mein bhejega, jahan wo commercial human landing systems ke test versions ke sath rendezvous aur docking capabilities demonstrate karenge.",
+  "key_points": [
+    "Artemis III SLS rocket short stack rolled out to Launch Complex 39B.",
+    "Consists of core stage and twin solid rocket boosters.",
+    "Will undergo a tanking test to evaluate propellant loading hardware.",
+    "Sends four astronauts to low Earth orbit for rendezvous and docking tests."
+  ],
+  "caveat": "Unverified draft based strictly on the provided NASA source text.",
+  "scenes": [
+    {
+      "duration_seconds": 7,
+      "caption": "Artemis III SLS Short Stack Rolls Out",
+      "visual_type": "science",
+      "visual": "NASA's Artemis III SLS rocket in its short stack configuration rolling out of the Vehicle Assembly Building."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Heading to Launch Complex 39B",
+      "visual_type": "science",
+      "visual": "The rocket moving toward Launch Complex 39B at NASA's Kennedy Space Center in Florida."
+    },
+    {
+      "duration_seconds": 8,
+      "caption": "Core Stage and Solid Rocket Boosters",
+      "visual_type": "science",
+      "visual": "Close up showing the short stack consisting of the rocket's core stage and twin solid rocket boosters."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Tanking Test at the Pad",
+      "visual_type": "science",
+      "visual": "Rocket at the launch pad preparing to undergo a tanking test to evaluate propellant loading hardware."
+    },
+    {
+      "duration_seconds": 7,
+      "caption": "Artemis III Mission Preparations",
+      "visual_type": "science",
+      "visual": "Illustration or conceptual imagery related to four astronauts in low Earth orbit for rendezvous and docking tests."
+    }
+  ],
+  "description": "NASA's Artemis III SLS rocket short stack rolls out to Launch Complex 39B for a tanking test ahead of the Artemis III mission.",
+  "hashtags": "#ArtemisIII #NASA #SLS #SpaceLaunchSystem #SpaceExploration",
+  "claims_to_check": [
+    "Artemis III SLS rocket short stack rolled out on December 28, 2026.",
+    "Artemis III will send four astronauts into low Earth orbit to demonstrate rendezvous and docking capabilities."
+  ],
+  "sources": [
+    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+  ],
+  "source_name": "NASA",
+  "source_title": "Artemis III SLS Short Stack Rolls Out",
+  "research_model": "Gemini",
+  "source_text_sha256": "a87d6c1d1b37eb94983551f5bdcea8d88f746f23404b365d1b32ac949a0743bc",
+  "source_fetched_at": "2027-01-01T03:20:06.463567+00:00",
+  "source_domain": "www.nasa.gov",
+  "source_published": "2026-12-31T15:38:20+00:00",
+  "source_excerpt": "Artemis III SLS Short Stack Rolls Out - NASA Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 31 min read NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago 1 min read Astronauts Complete Spacewalk, Restore Station Cooling Functionality article 2 days ago 3 min read NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroid",
+  "fact_status": "UNVERIFIED — human review required",
+  "queue_status": "draft_only",
+  "research_lead_id": "868d8377dc25",
+  "draft_id": "e0dd73e8ffee"
+}
