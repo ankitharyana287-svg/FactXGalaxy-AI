@@ -197,8 +197,7 @@ def retrieve_passages(claim, source_text, limit=4, anchors=None, topic_words=Non
     return [passage for _, _, passage in ranked[:limit]]
 
 def claim_quote_is_semantically_specific(claim, quote):
-    """Require claim-specific language; water-molecule claims need explicit water evidence."""
-    claim_text = " ".join(str(claim or "").split()).casefold()
+    """Require claim-specific language; water-molecule claims need explicit water evidence."""    claim_text = " ".join(str(claim or "").split()).casefold()
     quote_text = " ".join(str(quote or "").split()).casefold()
     if "water molecules" in claim_text:
         return ("water" in quote_text and "molecul" in quote_text
@@ -382,7 +381,7 @@ def main():
                 priority.append(candidate)
         except Exception:
             pass
-    priority = prioritize(priority)
+    priority = select_review_candidates(priority, limit=1)
     recent_drafts = list(dict.fromkeys(priority + recent_drafts))[:1]
     for path in recent_drafts:
         try:
@@ -397,8 +396,7 @@ def main():
                 for row in prior.get("retrieved_passages_by_claim", []) if isinstance(row, dict)
             }
             prior_grounded = prior_review_is_grounded(expected_prior, list(prior_checks.values()), prior_passages)
-            if prior.get("status") == "CORROBORATED" and prior_grounded:
-                print("Skipping fully grounded prior review:", path.name)
+            if prior.get("status") == "CORROBORATED" and prior_grounded:                print("Skipping fully grounded prior review:", path.name)
                 continue
             primary = (draft.get("title", "") + " " + draft.get("source_title", "") + " " +
                        draft.get("trend_reference_title", "") + " " + draft.get("hook", "") + " " +
