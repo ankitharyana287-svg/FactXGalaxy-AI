@@ -87,12 +87,17 @@ def main():
             draft = json.loads(path.read_text(encoding="utf-8"))
             sources = [u for u in draft.get("sources", []) if safe_url(u)]
             review = draft.get("cross_source_review") or {}
-            evidence = [
-                item for item in review.get("independent_sources", [])
-                if safe_url(item.get("url"))
-            ]
             primary_candidates = [item for item in draft.get("primary_source_candidates", []) if safe_url(item.get("url"))]
             primary_evidence = [item for item in review.get("primary_sources_reviewed", []) if safe_url(item.get("url"))]
+            # Include all fetched/reviewed publisher records in the handoff.
+            # Some reviewers populate primary_sources_reviewed but leave
+            # independent_sources as a short summary list; dropping the former
+            # made the handoff report fewer sources than were actually checked.
+            evidence_by_url = {}
+            for item in review.get("independent_sources", []) + primary_evidence:
+                if isinstance(item, dict) and safe_url(item.get("url")):
+                    evidence_by_url[item["url"]] = item
+            evidence = list(evidence_by_url.values())
             # Pass reviewed official sources as primary evidence; trend links are provenance only.
             verified_primary_urls = list(dict.fromkeys(item.get("url") for item in primary_evidence))
             claims = draft.get("claims_to_check") or draft.get("key_points", [])
