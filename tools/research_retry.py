@@ -3,7 +3,7 @@
 import json, subprocess, sys, time
 from pathlib import Path
 
-from research_priority import prioritize
+from research_priority import select_review_candidates
 
 def main():
     attempts = 2
@@ -12,7 +12,7 @@ def main():
         print(f"Research cross-check attempt {attempt}/{attempts}", flush=True)
         result = subprocess.run([sys.executable, "tools/crosscheck_research.py"], check=False)
         unresolved = 0
-        recent_drafts = prioritize(Path("research-drafts").glob("*.json"))[:1]
+        recent_drafts = select_review_candidates(Path("research-drafts").glob("*.json"), limit=2)
         for path in recent_drafts:
             try:
                 draft = json.loads(path.read_text(encoding="utf-8"))
