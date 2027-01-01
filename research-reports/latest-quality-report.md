@@ -1,11 +1,11 @@
 # Research Quality Report
 
-- Recent drafts checked: 7 (latest batch, max 5)
-- Average completeness score: 55/100
+- Recent drafts checked: 6 (latest batch, max 5)
+- Average completeness score: 64/100
 - Scores measure metadata/completeness only, not factual accuracy.
-- Claims fully supported by exact AI-reviewed passages: 3/7
-- Evidence gate PASS: 2/7
-- Drafts with at least one retrieved claim passage: 4/7
+- Claims fully supported by exact AI-reviewed passages: 3/6
+- Evidence gate PASS: 2/6
+- Drafts with at least one retrieved claim passage: 5/6
 - Publication allowed: NO
 
 ## Microwave Food Ko Kaise Garam Karta Hai? Magnetron & Water Molecules
@@ -29,30 +29,23 @@
 - Missing fields: none
 - Fact status: RESEARCH EVIDENCE PASS — human review required before publication
 
-## What’s Up: January 2027 Skywatching Tips from NASA
-- Completeness: 29/100
-- Independent review: NOT_REVIEWED
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — evidence requirements not met
-
-## Kya Hum Sach Mein Cosmos Ki Bhasha Samajh Sakte Hain?
-- Completeness: 18/100
-- Independent review: NOT_REVIEWED
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — evidence requirements not met
-
-## Chhipkali Khane Me Gire Toh Kya Sach Me Zeher Failta Hai?
-- Completeness: 24/100
-- Independent review: NO_INDEPENDENT_MATCH_FOUND
-- Primary-source candidates/reviewed: 0/0
-- Missing fields: none
-- Fact status: UNVERIFIED — evidence requirements not met
-
 ## Kya AI aapki Local Boli samajhta hai?
 - Completeness: 41/100
 - Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — evidence requirements not met
+
+## Extreme Spice Se Body Me Kya Hota Hai? 🌶️
+- Completeness: 41/100
+- Independent review: INSUFFICIENT
+- Primary-source candidates/reviewed: 0/0
+- Missing fields: none
+- Fact status: UNVERIFIED — evidence requirements not met
+
+## Kya Humara Ek Aur Moon Hai? 🌙
+- Completeness: 24/100
+- Independent review: NOT_REVIEWED
 - Primary-source candidates/reviewed: 0/0
 - Missing fields: none
 - Fact status: UNVERIFIED — evidence requirements not met

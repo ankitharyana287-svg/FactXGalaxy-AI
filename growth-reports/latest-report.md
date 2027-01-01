@@ -1,6 +1,6 @@
 # Fact.xGalaxy — Growth Manager Report
 
-- Generated: 2027-01-01T03:40:53.205277+00:00
+- Generated: 2027-01-01T04:03:45.900567+00:00
 - Channel: Fact Galaxy
 - Subscribers: 3
 - Total channel views: 1493
@@ -51,16 +51,16 @@ No comments returned, or comment access is unavailable: unavailable: HTTP 403: {
 
 ## Trend candidates
 
-| 1 | [AI Robot Simulation #shorts](https://www.youtube.com/shorts/5JIIneq-IgQ) — সত্যচিত্র | 941 | 1,381.8 | 0.00% | 72.32 |
-| 2 | [Trending AI New Year Photo Kaise Banaye \| New Year 2027 AI Photo Editing #shorts](https://www.youtube.com/shorts/nqKVzpm6Cjo) — Technical Rohit Vyas | 1,800 | 858.3 | 0.94% | 68.51 |
-| 3 | [60 Ton Ka Tank Kaise Kaam Karta Hai? 😱 #shorts #tank](https://www.youtube.com/shorts/JCCeVERgBig) — sOeTenT | 1,013 | 697.3 | 0.00% | 65.49 |
-| 4 | [3D Shortss 🔥 \| Best AI Animated Stories \| Hindi 3D Shorts #3danimation #aistories](https://www.youtube.com/shorts/BLh8fY5kWYU) — 3D Shortss | 576 | 265.4 | 3.82% | 59.67 |
-| 5 | [L&#39;ultimo Capodanno degli umani? 🎆 #shorts](https://www.youtube.com/shorts/sImJ4U-_kmM) — Danila Kardin | 266 | 128.2 | 9.02% | 57.63 |
-| 6 | [2026 to 2027 Couple AI Video Editing ❤️🔥 \| New Year 2027 AI Video Trend](https://www.youtube.com/shorts/aTzg3Kkthko) — Prompt View | 200 | 249.0 | 1.50% | 56.71 |
-| 7 | [২০২৭ সালে AI বদলে দেবে পুরো পৃথিবী! 🤖 #ai2027 #shorts #viral #trendingshorts #reels](https://www.youtube.com/shorts/ALmQjZABP8U) — Arafat Ai Video | 395 | 250.7 | 0.00% | 55.28 |
-| 8 | [हवाई जहाज की खिड़कियाँ गोल क्यों होती हैं? 😱✈️ \| Amazing Science Facts #Shorts](https://www.youtube.com/shorts/671F9kQ-Rg0) — Tavren | 484 | 152.2 | 3.10% | 53.42 |
-| 9 | [Scientists Painted Fake Eyes on a Peacock 😱🦚 \| Female Peacocks Attracted అయ్యాయా?#shorts](https://www.youtube.com/shorts/GM1Z1XHa3Yg) — Infoo_Sphere | 2,237 | 189.5 | 0.40% | 52.90 |
-| 10 | [Why Can’t Big Tech Just Replace NVIDIA? #shorts #tech #ai #jensenhuang #elonmusk #nvidia #animation](https://www.youtube.com/shorts/h2-LOxpOIn4) — SAFIRANG FILMS | 1,580 | 157.8 | 2.21% | 52.89 |
+| 1 | [AI Robot Simulation #shorts](https://www.youtube.com/shorts/5JIIneq-IgQ) — সত্যচিত্র | 1,208 | 1,137.3 | 0.00% | 70.37 |
+| 2 | [Trending AI New Year Photo Kaise Banaye \| New Year 2027 AI Photo Editing #shorts](https://www.youtube.com/shorts/nqKVzpm6Cjo) — Technical Rohit Vyas | 2,587 | 1,043.9 | 0.70% | 70.21 |
+| 3 | [3D Shortss 🔥 \| Best AI Animated Stories \| Hindi 3D Shorts #3danimation #aistories](https://www.youtube.com/shorts/BLh8fY5kWYU) — 3D Shortss | 709 | 277.9 | 3.10% | 59.41 |
+| 4 | [L&#39;ultimo Capodanno degli umani? 🎆 #shorts](https://www.youtube.com/shorts/sImJ4U-_kmM) — Danila Kardin | 295 | 120.1 | 8.81% | 56.78 |
+| 5 | [২০২৭ সালে AI বদলে দেবে পুরো পৃথিবী! 🤖 #ai2027 #shorts #viral #trendingshorts #reels](https://www.youtube.com/shorts/ALmQjZABP8U) — Arafat Ai Video | 558 | 285.1 | 0.00% | 56.57 |
+| 6 | [2026 to 2027 Couple AI Video Editing ❤️🔥 \| New Year 2027 AI Video Trend](https://www.youtube.com/shorts/aTzg3Kkthko) — Prompt View | 259 | 218.7 | 1.54% | 55.47 |
+| 7 | [Why Can’t Big Tech Just Replace NVIDIA? #shorts #tech #ai #jensenhuang #elonmusk #nvidia #animation](https://www.youtube.com/shorts/h2-LOxpOIn4) — SAFIRANG FILMS | 1,622 | 156.1 | 2.16% | 52.73 |
+| 8 | [Can You Even Trust Live Video Anymore? #AI #Tech #Shorts](https://www.youtube.com/shorts/vzECFdAaxZE) — Question The Feed | 639 | 79.7 | 2.19% | 46.10 |
+| 9 | [5 Chatgpt Commands #chatgpt #ai #tech #shorts](https://www.youtube.com/shorts/_0Y6o188qXY) — AMS Services  | 285 | 27.8 | 0.00% | 33.61 |
+| 10 | [2027: The Future of AI Begins Now 🚀 #artificialintelligence #shorts](https://www.youtube.com/shorts/MAHFZFd5teA) — AI Playground | 3 | 3.4 | 33.33% | 24.71 |
 
 ## Weekly content direction
 
